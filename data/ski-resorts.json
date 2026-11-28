@@ -409,7 +409,10 @@
       }
     ],
     "source": "공식 덕유산 실시간보기 페이지. 카메라 선택형이며 공식 안내상 카메라 이용시간은 1분.",
-    "webcam_count": 11
+    "webcam_count": 11,
+    "logo_url": "https://dnyjvzj5aqor7.cloudfront.net/logos/8587c6cb-6b83-e2d4-9787-7f1634f39108/qYjmPnsYMHBasokr5adIu3sCHescytAeNHnvpm60.png",
+    "logo_source": "GetSlopes 리조트 로고 아카이브 - 무주덕유산",
+    "logo_crop": "top"
   },
   {
     "id": "phoenix",
@@ -521,7 +524,10 @@
       }
     ],
     "source": "공식 웹캠 페이지에 명시된 6개 채널.",
-    "webcam_count": 6
+    "webcam_count": 6,
+    "logo_url": "https://cdn.imweb.me/upload/S20190812243111747c2f8/48a63d5a7172b.jpg",
+    "logo_source": "공개 브랜드 자료 이미지 - 오크밸리",
+    "logo_crop": "top"
   },
   {
     "id": "wellihilli",
@@ -619,7 +625,10 @@
     ],
     "official_url": "https://www.konjiamresort.co.kr/",
     "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
-    "webcam_count": 5
+    "webcam_count": 5,
+    "logo_url": "https://www.brandb.net/_next/image?q=75&url=https%3A%2F%2Fapi.brandb.net%2Fapi%2Fv2%2Fcommon%2Fimage%3FfileId%3D9580&w=1920",
+    "logo_source": "BrandB 브랜드 아카이브 - 곤지암리조트 심볼 포함 로고",
+    "logo_crop": "top"
   },
   {
     "id": "jisan",
@@ -665,7 +674,10 @@
     ],
     "official_url": "https://www.jisanresort.co.kr/",
     "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
-    "webcam_count": 5
+    "webcam_count": 5,
+    "logo_url": "https://pbs.twimg.com/profile_images/1190279278/phpSUiTSg_400x400",
+    "logo_source": "지산리조트 공식 X 계정 프로필 이미지 아카이브",
+    "logo_crop": "top"
   },
   {
     "id": "edenvalley",
@@ -690,7 +702,10 @@
     ],
     "official_url": "https://www.edenvalley.co.kr/",
     "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
-    "webcam_count": 2
+    "webcam_count": 2,
+    "logo_url": "https://dnyjvzj5aqor7.cloudfront.net/logos/ceb8ca25-27bd-4f3e-9997-2969711db642/SMcfPHYtbcW1Uqrs1UJKEv0IusJLG6CD9yIj6orS.png",
+    "logo_source": "GetSlopes 리조트 로고 아카이브 - 에덴밸리",
+    "logo_crop": "top"
   },
   {
     "id": "alpensia",
