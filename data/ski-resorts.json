@@ -1,0 +1,99 @@
+[
+  {
+    "id": "yongpyong",
+    "name": "모나 용평",
+    "icon": "🏔️",
+    "region": "강원 평창",
+    "webcams": []
+  },
+  {
+    "id": "alpensia",
+    "name": "알펜시아",
+    "icon": "🏔️",
+    "region": "강원 평창",
+    "webcams": []
+  },
+  {
+    "id": "elysian",
+    "name": "엘리시안 강촌",
+    "icon": "⛷️",
+    "region": "강원 춘천",
+    "webcams": []
+  },
+  {
+    "id": "oakvalley",
+    "name": "오크밸리",
+    "icon": "🌲",
+    "region": "강원 원주",
+    "webcams": [
+      {
+        "name": "오크밸리 공식 웹캠 페이지",
+        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "embed_allowed": false
+      }
+    ]
+  },
+  {
+    "id": "wellihilli",
+    "name": "웰리힐리파크",
+    "icon": "⛷️",
+    "region": "강원 횡성",
+    "webcams": []
+  },
+  {
+    "id": "phoenix",
+    "name": "휘닉스 평창",
+    "icon": "🏔️",
+    "region": "강원 평창",
+    "webcams": []
+  },
+  {
+    "id": "konjiam",
+    "name": "곤지암리조트",
+    "icon": "⛷️",
+    "region": "경기 광주",
+    "webcams": []
+  },
+  {
+    "id": "jisan",
+    "name": "지산 포레스트",
+    "icon": "🌲",
+    "region": "경기 이천",
+    "webcams": []
+  },
+  {
+    "id": "muju",
+    "name": "무주 덕유산",
+    "icon": "🏔️",
+    "region": "전북 무주",
+    "webcams": []
+  },
+  {
+    "id": "edenvalley",
+    "name": "에덴밸리",
+    "icon": "⛷️",
+    "region": "경남 양산",
+    "webcams": []
+  },
+  {
+    "id": "vivaldi",
+    "name": "비발디파크",
+    "icon": "🏔️",
+    "region": "강원 홍천",
+    "webcams": []
+  },
+  {
+    "id": "oto",
+    "name": "오투리조트",
+    "icon": "🌲",
+    "region": "강원 태백",
+    "webcams": []
+  },
+  {
+    "id": "high1",
+    "name": "하이원",
+    "icon": "⛷️",
+    "region": "강원 정선",
+    "webcams": []
+  }
+]
