@@ -6,7 +6,7 @@
     "region": "강원 평창",
     "webcams": [
       {
-        "name": "베이스 전경 / 레드 슬로프",
+        "name": "베이스전경 / 레드 슬로프",
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
@@ -39,10 +39,25 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
+      },
+      {
+        "name": "발왕산 천년주목숲길",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "external"
+      },
+      {
+        "name": "모나용평 진입로",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "external"
       }
     ],
-    "source": "공식 웹캠 페이지에서 확인한 5개 지점. 원본 페이지에서 지점을 선택해 영상 확인.",
-    "webcam_count": 5
+    "source": "모나용평 공식 HD 웹캠 페이지에 게시된 7개 카메라 지점. 직접 스트림 주소 및 외부 임베딩 허용은 별도 확인 필요.",
+    "webcam_count": 7,
+    "official_url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do"
   },
   {
     "id": "high1",
