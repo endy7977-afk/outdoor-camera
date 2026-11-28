@@ -1,5 +1,50 @@
 [
   {
+    "id": "yongpyong",
+    "name": "모나 용평",
+    "icon": "🏔️",
+    "region": "강원 평창",
+    "webcams": [
+      {
+        "name": "베이스 전경 / 레드 슬로프",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "external"
+      },
+      {
+        "name": "핑크 슬로프",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "external"
+      },
+      {
+        "name": "옐로우 슬로프",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "external"
+      },
+      {
+        "name": "메가그린 슬로프",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "external"
+      },
+      {
+        "name": "발왕산 氣 스카이워크",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "external"
+      }
+    ],
+    "source": "공식 웹캠 페이지에서 확인한 5개 지점. 원본 페이지에서 지점을 선택해 영상 확인.",
+    "webcam_count": 5
+  },
+  {
     "id": "high1",
     "name": "하이원",
     "icon": "⛷️",
@@ -509,51 +554,6 @@
     ],
     "source": "공식 실시간 HD 웹캠 페이지. 6개 CAM 명칭은 공개된 공식 페이지 안내를 바탕으로 정리.",
     "webcam_count": 6
-  },
-  {
-    "id": "yongpyong",
-    "name": "모나 용평",
-    "icon": "🏔️",
-    "region": "강원 평창",
-    "webcams": [
-      {
-        "name": "베이스 전경 / 레드 슬로프",
-        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
-      },
-      {
-        "name": "핑크 슬로프",
-        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
-      },
-      {
-        "name": "옐로우 슬로프",
-        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
-      },
-      {
-        "name": "메가그린 슬로프",
-        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
-      },
-      {
-        "name": "발왕산 氣 스카이워크",
-        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
-      }
-    ],
-    "source": "공식 웹캠 페이지에서 확인한 5개 지점. 원본 페이지에서 지점을 선택해 영상 확인.",
-    "webcam_count": 5
   },
   {
     "id": "konjiam",
