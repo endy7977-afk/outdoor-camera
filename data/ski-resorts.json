@@ -75,130 +75,148 @@
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=1",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch1.stream/playlist.m3u8"
       },
       {
         "name": "하이원탑 (헤라2 입구)",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=2",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch2.stream/playlist.m3u8"
       },
       {
         "name": "하이원탑 (아폴로1 입구)",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=3",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch3.stream/playlist.m3u8"
       },
       {
         "name": "마운틴허브 (스노우월드 입구)",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=4",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch4.stream/playlist.m3u8"
       },
       {
         "name": "마운틴허브 (아폴로3 입구)",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=5",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch5.stream/playlist.m3u8"
       },
       {
         "name": "마운틴허브 (아테나2 입구)",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=6",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch6.stream/playlist.m3u8"
       },
       {
         "name": "마운틴 베이스 (아테나 리프트)",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=7",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch7.stream/playlist.m3u8"
       },
       {
         "name": "아테나2 하단",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=8",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch8.stream/playlist.m3u8"
       },
       {
         "name": "밸리탑 (빅토리아1 입구)",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=9",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch9.stream/playlist.m3u8"
       },
       {
         "name": "제우스2 합류구간",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=10",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch10.stream/playlist.m3u8"
       },
       {
         "name": "밸리허브 (헤라 리프트 입구)",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=11",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch11.stream/playlist.m3u8"
       },
       {
         "name": "밸리허브 (아폴로3 합류)",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=12",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch12.stream/playlist.m3u8"
       },
       {
         "name": "밸리허브 (제우스3)",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=13",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch13.stream/playlist.m3u8"
       },
       {
         "name": "제우스3 중단",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=14",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch14.stream/playlist.m3u8"
       },
       {
         "name": "아폴로4 중단",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=15",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch15.stream/playlist.m3u8"
       },
       {
         "name": "아폴로 베이스",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=16",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch16.stream/playlist.m3u8"
       },
       {
         "name": "제우스3 하단",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=17",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch17.stream/playlist.m3u8"
       },
       {
         "name": "밸리 베이스",
         "url": "https://www.high1.com/webcam/pop_webcam.do?ch=18",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch18.stream/playlist.m3u8"
       }
     ],
     "official_url": "https://www.high1.com/ski/index.do",
-    "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
+    "source": "공개 스트림 디렉터리에 등록된 18개 HLS 경로를 Cloudflare Worker 경유로 연결. 실제 재생 여부는 현장 테스트 필요.",
     "webcam_count": 18
   },
   {
@@ -575,39 +593,44 @@
         "url": "https://m.konjiamresort.co.kr/ski/skiLveCam.dev",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://konjiam.live.cdn.cloudn.co.kr/konjiam/cam01.stream/playlist.m3u8"
       },
       {
         "name": "정상부 슬로프 (씽큐, 그램)",
         "url": "https://m.konjiamresort.co.kr/ski/skiLveCam.dev",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://konjiam.live.cdn.cloudn.co.kr/konjiam/cam02.stream/playlist.m3u8"
       },
       {
         "name": "초중급 베이스 (휘센)",
         "url": "https://m.konjiamresort.co.kr/ski/skiLveCam.dev",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://konjiam.live.cdn.cloudn.co.kr/konjiam/cam03.stream/playlist.m3u8"
       },
       {
         "name": "중상급 베이스 (와이낫, CNP)",
         "url": "https://m.konjiamresort.co.kr/ski/skiLveCam.dev",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://konjiam.live.cdn.cloudn.co.kr/konjiam/cam04.stream/playlist.m3u8"
       },
       {
         "name": "중간 슬로프 (와이낫 상단)",
         "url": "https://m.konjiamresort.co.kr/ski/skiLveCam.dev",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "http://konjiam.live.cdn.cloudn.co.kr/konjiam/cam05.stream/playlist.m3u8"
       }
     ],
     "official_url": "https://www.konjiamresort.co.kr/",
-    "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
+    "source": "공개 스트림 디렉터리에 등록된 5개 HLS 경로를 Cloudflare Worker 경유로 연결. 실제 재생 여부는 현장 테스트 필요.",
     "webcam_count": 5
   },
   {
