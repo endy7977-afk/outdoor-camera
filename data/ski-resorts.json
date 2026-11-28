@@ -422,48 +422,42 @@
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/yh_02_02.m3u8"
+        "playback": "external"
       },
       {
         "name": "도도",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/sp_01_01.m3u8"
+        "playback": "external"
       },
       {
         "name": "불새마루",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/ht_01_01.m3u8"
+        "playback": "external"
       },
       {
         "name": "베이스",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/bc_02_01.m3u8"
+        "playback": "external"
       },
       {
         "name": "루지랜드",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/bc_01.m3u8"
+        "playback": "external"
       },
       {
         "name": "스노우 빌리지",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/yh_01_01.m3u8"
+        "playback": "external"
       },
       {
         "name": "몽블랑 정상",
@@ -485,34 +479,40 @@
     "region": "강원 원주",
     "webcams": [
       {
-        "name": "스노우파크 옥탑",
-        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
-        "stream_url": "https://cctv-oak9.ktcdn.co.kr/cctv/ch2.stream/playlist.m3u8",
-        "embed_allowed": false
+        "name": "I 슬로프 (Ch.2)",
+        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "embed_allowed": false,
+        "playback": "external"
       },
       {
-        "name": "I 슬로프 전경",
-        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
-        "stream_url": "https://cctv-oak9.ktcdn.co.kr/cctv/ch9.stream/playlist.m3u8",
-        "embed_allowed": false
+        "name": "마운틴 정상 (Ch.4)",
+        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "embed_allowed": false,
+        "playback": "external"
       },
       {
-        "name": "G 슬로프 전경",
-        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
-        "stream_url": "https://cctv-oak9.ktcdn.co.kr/cctv/ch7.stream/playlist.m3u8",
-        "embed_allowed": false
+        "name": "A 슬로프 (Ch.5)",
+        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "embed_allowed": false,
+        "playback": "external"
       },
       {
-        "name": "F 슬로프 전경",
-        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
-        "stream_url": "https://cctv-oak9.ktcdn.co.kr/cctv/ch6.stream/playlist.m3u8",
-        "embed_allowed": false
+        "name": "H 슬로프 (Ch.6)",
+        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "embed_allowed": false,
+        "playback": "external"
       },
       {
-        "name": "플라워 정상",
-        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
-        "stream_url": "https://cctv-oak9.ktcdn.co.kr/cctv/ch5.stream/playlist.m3u8",
-        "embed_allowed": false
+        "name": "G 슬로프 (Ch.7)",
+        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "embed_allowed": false,
+        "playback": "external"
+      },
+      {
+        "name": "스키장 입구 (Ch.9)",
+        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "embed_allowed": false,
+        "playback": "external"
       }
     ],
     "source": "공식 웹캠 페이지에 명시된 6개 채널.",
@@ -545,8 +545,8 @@
       {
         "name": "정상 광장",
         "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam05.stream/playlist.m3u8",
-        "embed_allowed": false
+        "embed_allowed": false,
+        "playback": "external"
       },
       {
         "name": "고카트 / MTB파크",
@@ -621,40 +621,35 @@
         "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan1.m3u8"
+        "playback": "external"
       },
       {
         "name": "오렌지 / 뉴오렌지 탑승장",
-        "url": "https://www.jisanresort.co.kr/",
+        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan2.m3u8"
+        "playback": "external"
       },
       {
         "name": "5번 / 6번 슬로프",
-        "url": "https://www.jisanresort.co.kr/",
+        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan3.m3u8"
+        "playback": "external"
       },
       {
         "name": "블루 탑승장",
-        "url": "https://www.jisanresort.co.kr/",
+        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan4.m3u8"
+        "playback": "external"
       },
       {
         "name": "실버 탑승장",
-        "url": "https://www.jisanresort.co.kr/",
+        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan5.m3u8"
+        "playback": "external"
       }
     ],
     "official_url": "https://www.jisanresort.co.kr/",
