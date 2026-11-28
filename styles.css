@@ -188,3 +188,38 @@
     text-overflow:ellipsis;
   }
 }
+
+
+/* Use the full resort-button tile for a larger, clearer name */
+@media(max-width:700px){
+  #skiResortPicker.ski-resort-picker{gap:6px;}
+  #skiResortPicker .ski-resort{
+    min-height:66px;
+    height:66px;
+    padding:5px 3px;
+    gap:4px;
+    justify-content:center;
+  }
+  #skiResortPicker .ski-logo{
+    height:25px;
+    min-height:25px;
+  }
+  #skiResortPicker .ski-resort strong{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    min-height:25px;
+    white-space:normal;
+    overflow:visible;
+    text-overflow:clip;
+    overflow-wrap:anywhere;
+    text-align:center;
+    font-size:11px;
+    line-height:1.15;
+    letter-spacing:-.35px;
+  }
+}
+@media(min-width:701px){
+  #skiResortPicker .ski-resort strong{font-size:11px;}
+}
