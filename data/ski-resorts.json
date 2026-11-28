@@ -71,127 +71,127 @@
     "region": "강원 정선",
     "webcams": [
       {
-        "name": "제우스2 입구",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "하이원탑 (제우스1 입구)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=1",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "헤라2 입구",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "하이원탑 (헤라2 입구)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=2",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "하이원 탑",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "하이원탑 (아폴로1 입구)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=3",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "아테나1",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "마운틴허브 (스노우월드 입구)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=4",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "마운틴 허브",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "마운틴허브 (아폴로3 입구)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=5",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "아테나2",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "마운틴허브 (아테나2 입구)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=6",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "마운틴 베이스",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "마운틴 베이스 (아테나 리프트)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=7",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "아테나2 하단",
-        "url": "https://www.high1.com/ski/index.do",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=8",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "빅토리아 상단",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "밸리탑 (빅토리아1 입구)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=9",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "제우스2",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "제우스2 합류구간",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=10",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "밸리 허브",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "밸리허브 (헤라 리프트 입구)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=11",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "빅토리아1",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "밸리허브 (아폴로3 합류)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=12",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "제우스3",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "밸리허브 (제우스3)",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=13",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "제우스3 중단부",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "제우스3 중단",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=14",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "아폴로4 중단부",
-        "url": "https://www.high1.com/ski/index.do",
+        "name": "아폴로4 중단",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=15",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "아폴로 베이스",
-        "url": "https://www.high1.com/ski/index.do",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=16",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "제우스3 하단",
-        "url": "https://www.high1.com/ski/index.do",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=17",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "밸리 베이스",
-        "url": "https://www.high1.com/ski/index.do",
+        "url": "https://www.high1.com/webcam/pop_webcam.do?ch=18",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
@@ -332,77 +332,77 @@
     "webcams": [
       {
         "name": "만선하우스",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=01",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "만선봉 정상",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=02",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "하이디하우스",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=03",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "서역기행·썬다운",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=04",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "설천하우스",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=05",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "설천 상단 슬로프",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=06",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "설천봉 정상",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=07",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "모차르트·미뉴에트",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=08",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "폴카",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=09",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "실크로드·미뉴에트 하단",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=10",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "커넥션",
-        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=11",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
@@ -419,52 +419,59 @@
     "webcams": [
       {
         "name": "호크 / 스패로우",
-        "url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/yh_02_02.m3u8"
       },
       {
         "name": "도도",
-        "url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/sp_01_01.m3u8"
       },
       {
         "name": "불새마루",
-        "url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/ht_01_01.m3u8"
       },
       {
         "name": "베이스",
-        "url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/bc_02_01.m3u8"
       },
       {
         "name": "루지랜드",
-        "url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/bc_01.m3u8"
       },
       {
         "name": "스노우 빌리지",
-        "url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/yh_01_01.m3u8"
       },
       {
         "name": "몽블랑 정상",
-        "url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/mb_03_02.m3u8"
       }
     ],
     "official_url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
@@ -478,46 +485,34 @@
     "region": "강원 원주",
     "webcams": [
       {
-        "name": "Ch.2 I 슬로프",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "name": "스노우파크 옥탑",
+        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
+        "stream_url": "https://cctv-oak9.ktcdn.co.kr/cctv/ch2.stream/playlist.m3u8",
+        "embed_allowed": false
       },
       {
-        "name": "Ch.4 마운틴 정상",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "name": "I 슬로프 전경",
+        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
+        "stream_url": "https://cctv-oak9.ktcdn.co.kr/cctv/ch9.stream/playlist.m3u8",
+        "embed_allowed": false
       },
       {
-        "name": "Ch.5 A 슬로프",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "name": "G 슬로프 전경",
+        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
+        "stream_url": "https://cctv-oak9.ktcdn.co.kr/cctv/ch7.stream/playlist.m3u8",
+        "embed_allowed": false
       },
       {
-        "name": "Ch.6 H 슬로프",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "name": "F 슬로프 전경",
+        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
+        "stream_url": "https://cctv-oak9.ktcdn.co.kr/cctv/ch6.stream/playlist.m3u8",
+        "embed_allowed": false
       },
       {
-        "name": "Ch.7 G 슬로프",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
-      },
-      {
-        "name": "Ch.9 스키장 입구",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "name": "플라워 정상",
+        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
+        "stream_url": "https://cctv-oak9.ktcdn.co.kr/cctv/ch5.stream/playlist.m3u8",
+        "embed_allowed": false
       }
     ],
     "source": "공식 웹캠 페이지에 명시된 6개 채널.",
@@ -530,46 +525,40 @@
     "region": "강원 횡성",
     "webcams": [
       {
-        "name": "CAM 1 루지",
+        "name": "알파",
         "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam02.stream/playlist.m3u8",
+        "embed_allowed": false
       },
       {
-        "name": "CAM 2 야외무대·광장",
+        "name": "베이스",
         "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam03.stream/playlist.m3u8",
+        "embed_allowed": false
       },
       {
-        "name": "CAM 3 슬로프 전경",
+        "name": "슬로프 광장 / 전경",
         "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam04.stream/playlist.m3u8",
+        "embed_allowed": false
       },
       {
-        "name": "CAM 4 정상·광장",
+        "name": "정상 광장",
         "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam05.stream/playlist.m3u8",
+        "embed_allowed": false
       },
       {
-        "name": "CAM 5 고카트·MTB파크",
+        "name": "고카트 / MTB파크",
         "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam06.stream/playlist.m3u8",
+        "embed_allowed": false
       },
       {
-        "name": "CAM 6 워터플래닛",
+        "name": "워터플래닛",
         "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam07.stream/playlist.m3u8",
+        "embed_allowed": false
       }
     ],
     "source": "공식 실시간 HD 웹캠 페이지. 6개 CAM 명칭은 공개된 공식 페이지 안내를 바탕으로 정리.",
@@ -583,35 +572,35 @@
     "webcams": [
       {
         "name": "정상 휴게소",
-        "url": "https://www.konjiamresort.co.kr/",
+        "url": "https://m.konjiamresort.co.kr/ski/skiLveCam.dev",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "정상부 슬로프 (씽큐, 그램)",
-        "url": "https://www.konjiamresort.co.kr/",
+        "url": "https://m.konjiamresort.co.kr/ski/skiLveCam.dev",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "초중급 베이스 (휘센)",
-        "url": "https://www.konjiamresort.co.kr/",
+        "url": "https://m.konjiamresort.co.kr/ski/skiLveCam.dev",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "중상급 베이스 (와이낫, CNP)",
-        "url": "https://www.konjiamresort.co.kr/",
+        "url": "https://m.konjiamresort.co.kr/ski/skiLveCam.dev",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
         "name": "중간 슬로프 (와이낫 상단)",
-        "url": "https://www.konjiamresort.co.kr/",
+        "url": "https://m.konjiamresort.co.kr/ski/skiLveCam.dev",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
@@ -629,38 +618,43 @@
     "webcams": [
       {
         "name": "레몬 탑승장",
-        "url": "https://www.jisanresort.co.kr/",
+        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan1.m3u8"
       },
       {
         "name": "오렌지 / 뉴오렌지 탑승장",
         "url": "https://www.jisanresort.co.kr/",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan2.m3u8"
       },
       {
         "name": "5번 / 6번 슬로프",
         "url": "https://www.jisanresort.co.kr/",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan3.m3u8"
       },
       {
         "name": "블루 탑승장",
         "url": "https://www.jisanresort.co.kr/",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan4.m3u8"
       },
       {
         "name": "실버 탑승장",
         "url": "https://www.jisanresort.co.kr/",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan5.m3u8"
       }
     ],
     "official_url": "https://www.jisanresort.co.kr/",
@@ -700,10 +694,11 @@
     "webcams": [
       {
         "name": "현장 웹캠 (4분할 영상)",
-        "url": "https://m.alpensia.com/ski/web-cam.do?lang=ko",
-        "embed_allowed": false,
+        "url": "https://www.alpensia.com/guide/web-cam.do",
+        "embed_allowed": true,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "external",
+        "embed_url": "https://www.youtube.com/embed/482p_sVR2sA"
       }
     ],
     "source": "모바일 공식 현장 웹캠 페이지. 단일 영상 내 여러 화면을 제공하는 것으로 확인.",
