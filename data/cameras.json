@@ -1,0 +1,8 @@
+[
+ {"id":"seorak-ulsanbawi","category":"mountain","name":"설악산 울산바위","region":"강원","provider":"강원지방기상청 / 국립공원공단","url":"https://www.weather.go.kr/gangwon/maple/cctv_knps.php","mode":"official-page-link","rights_status":"commercial_embedding_not_verified"},
+ {"id":"odaesan-duro","category":"mountain","name":"오대산 두로령","region":"강원","provider":"강원지방기상청 / 국립공원공단","url":"https://www.weather.go.kr/gangwon/maple/cctv_knps.php","mode":"official-page-link","rights_status":"commercial_embedding_not_verified"},
+ {"id":"chiaksan-sangwonsa","category":"mountain","name":"치악산 상원사","region":"강원","provider":"강원지방기상청 / 국립공원공단","url":"https://www.weather.go.kr/gangwon/maple/cctv_knps.php","mode":"official-page-link","rights_status":"commercial_embedding_not_verified"},
+ {"id":"taebaeksan-cheonjedan","category":"mountain","name":"태백산 천제단","region":"강원","provider":"강원지방기상청 / 국립공원공단","url":"https://www.weather.go.kr/gangwon/maple/cctv_knps.php","mode":"official-page-link","rights_status":"commercial_embedding_not_verified"},
+ {"id":"oakvalley-ski","category":"ski","name":"오크밸리 스키장","region":"강원","provider":"오크밸리","url":"https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do","mode":"official-page-link","rights_status":"commercial_embedding_not_verified"},
+ {"id":"pinecreek-golf","category":"golf","name":"파인크리크CC","region":"경기","provider":"파인크리크CC","url":"https://www.tyleisure.co.kr/html_creek/webcam.asp","mode":"official-page-link","rights_status":"commercial_embedding_not_verified"}
+]
