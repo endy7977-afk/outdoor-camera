@@ -10,7 +10,8 @@
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://live.yongpyong.co.kr/cam08/index.m3u8"
       },
       {
         "name": "핑크 슬로프",
@@ -24,7 +25,8 @@
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://live.yongpyong.co.kr/cam11/index.m3u8"
       },
       {
         "name": "메가그린 슬로프",
@@ -38,24 +40,27 @@
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://live.yongpyong.co.kr/cam01/index.m3u8"
       },
       {
         "name": "발왕산 천년주목숲길",
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://live.yongpyong.co.kr/cam02/index.m3u8"
       },
       {
         "name": "모나용평 진입로",
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://live.yongpyong.co.kr/cam05/index.m3u8"
       }
     ],
-    "source": "모나용평 공식 HD 웹캠 페이지에서 확인한 7개 카메라 지점. 직접 스트림 주소 및 외부 임베딩 허용은 미확인.",
+    "source": "모나용평 공식 HD 웹캠 페이지의 5개 스트림 링크를 확인해 HLS 주소를 등록. 나머지 2개 카메라는 공식 페이지 링크만 제공.",
     "webcam_count": 7,
     "official_url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do"
   },
@@ -464,8 +469,7 @@
     ],
     "official_url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
     "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
-    "webcam_count": 7,
-    "logo_url": "https://phoenixhnr.co.kr/images/ko/company/identity-bi2.jpg"
+    "webcam_count": 7
   },
   {
     "id": "oakvalley",
