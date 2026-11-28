@@ -142,3 +142,8 @@
     font-size:8px;
   }
 }
+
+
+/* HLS video player sizing */
+.ski-video-frame video.ski-hls-video{display:block;width:100%;height:100%;object-fit:contain;background:#101c19;}
+.ski-player-status{margin:6px 2px 0;color:#71817b;font-size:11px;line-height:1.5;}
