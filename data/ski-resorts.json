@@ -6,42 +6,37 @@
     "region": "강원 평창",
     "webcams": [
       {
-        "name": "발왕산 氣 스카이워크",
-        "url": "https://live.yongpyong.co.kr/cam01/index.m3u8",
+        "name": "베이스 전경 / 레드 슬로프",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
-        "format": "HLS",
-        "source_type": "official_stream"
+        "source_type": "official_page"
       },
       {
-        "name": "발왕산 천년주목숲길",
-        "url": "https://live.yongpyong.co.kr/cam02/index.m3u8",
+        "name": "핑크 슬로프",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
-        "format": "HLS",
-        "source_type": "official_stream"
+        "source_type": "official_page"
       },
       {
         "name": "옐로우 슬로프",
-        "url": "https://live.yongpyong.co.kr/cam11/index.m3u8",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
-        "format": "HLS",
-        "source_type": "official_stream"
+        "source_type": "official_page"
       },
       {
-        "name": "베이스 전경 / 레드 슬로프",
-        "url": "https://live.yongpyong.co.kr/cam08/index.m3u8",
+        "name": "메가그린 슬로프",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
-        "format": "HLS",
-        "source_type": "official_stream"
+        "source_type": "official_page"
       },
       {
-        "name": "모나 용평 진입로",
-        "url": "https://live.yongpyong.co.kr/cam05/index.m3u8",
+        "name": "발왕산 氣 스카이워크",
+        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
-        "format": "HLS",
-        "source_type": "official_stream"
+        "source_type": "official_page"
       }
     ],
-    "source": "공식 웹사이트에서 확인한 개별 HLS 주소. 외부 페이지 직접 재생 링크로 연결하며 사이트 내 재생 권한은 별도 확인 필요."
+    "source": "공식 웹캠 페이지에서 확인한 5개 지점. 원본 페이지에서 지점을 선택해 영상 확인."
   },
   {
     "id": "alpensia",
@@ -50,20 +45,28 @@
     "region": "강원 평창",
     "webcams": [
       {
-        "name": "알펜시아 현장 웹캠",
+        "name": "현장 웹캠 (4분할 영상)",
         "url": "https://m.alpensia.com/ski/web-cam.do?lang=ko",
         "embed_allowed": false,
         "source_type": "official_page"
       }
     ],
-    "source": "공식 현장 웹캠 페이지."
+    "source": "모바일 공식 현장 웹캠 페이지. 단일 영상 내 여러 화면을 제공하는 것으로 확인."
   },
   {
     "id": "elysian",
     "name": "엘리시안 강촌",
     "icon": "⛷️",
     "region": "강원 춘천",
-    "webcams": []
+    "webcams": [
+      {
+        "name": "슬로프 웹캠",
+        "url": "https://www.elysian.co.kr/about-gangchon/ski?backpath=homeg",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      }
+    ],
+    "source": "공식 스키장 안내 페이지에 슬로프 웹캠 메뉴 존재 확인. 실제 재생 및 카메라 수는 미확인."
   },
   {
     "id": "oakvalley",
@@ -75,40 +78,40 @@
         "name": "Ch.2 I 슬로프",
         "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
         "embed_allowed": false,
-        "source_type": "official_multi_channel"
+        "source_type": "official_page"
       },
       {
         "name": "Ch.4 마운틴 정상",
         "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
         "embed_allowed": false,
-        "source_type": "official_multi_channel"
+        "source_type": "official_page"
       },
       {
         "name": "Ch.5 A 슬로프",
         "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
         "embed_allowed": false,
-        "source_type": "official_multi_channel"
+        "source_type": "official_page"
       },
       {
         "name": "Ch.6 H 슬로프",
         "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
         "embed_allowed": false,
-        "source_type": "official_multi_channel"
+        "source_type": "official_page"
       },
       {
         "name": "Ch.7 G 슬로프",
         "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
         "embed_allowed": false,
-        "source_type": "official_multi_channel"
+        "source_type": "official_page"
       },
       {
         "name": "Ch.9 스키장 입구",
         "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
         "embed_allowed": false,
-        "source_type": "official_multi_channel"
+        "source_type": "official_page"
       }
     ],
-    "source": "공식 모바일 웹캠 페이지에서 확인한 6개 채널. 개별 채널 스트림 주소는 페이지에서 직접 선택해야 함."
+    "source": "공식 웹캠 페이지에 명시된 6개 채널."
   },
   {
     "id": "wellihilli",
@@ -117,13 +120,43 @@
     "region": "강원 횡성",
     "webcams": [
       {
-        "name": "웰리힐리 공식 웹캠 (채널 선택)",
-        "url": "https://www.wellihillipark.com/sub3/mysungwoo/webcam_HD2/webcam1.html",
+        "name": "CAM 1 루지",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "CAM 2 야외무대·광장",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "CAM 3 슬로프 전경",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "CAM 4 정상·광장",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "CAM 5 고카트·MTB파크",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "CAM 6 워터플래닛",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
         "embed_allowed": false,
         "source_type": "official_page"
       }
     ],
-    "source": "공식 웹캠 페이지. 메뉴에서 Alpha, Slope, Outside Square, Hipe Pipe, Family Slop, Top Square 등을 선택하는 구조."
+    "source": "공식 실시간 HD 웹캠 페이지. 6개 CAM 명칭은 공개된 공식 페이지 안내를 바탕으로 정리."
   },
   {
     "id": "phoenix",
@@ -153,14 +186,73 @@
     "region": "전북 무주",
     "webcams": [
       {
-        "name": "덕유산 실시간 웹캠 (카메라 선택)",
+        "name": "만선하우스",
         "url": "https://www.mdysresort.com/guide/webcam.asp",
         "embed_allowed": false,
-        "source_type": "official_page",
-        "note": "공식 페이지에서 카메라 명칭을 선택. 이용시간 1분 제한."
+        "source_type": "official_page"
+      },
+      {
+        "name": "만선봉 정상",
+        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "하이디하우스",
+        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "서역기행·썬다운",
+        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "설천하우스",
+        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "설천 상단 슬로프",
+        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "설천봉 정상",
+        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "모차르트·미뉴에트",
+        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "폴카",
+        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "실크로드·미뉴에트 하단",
+        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page"
+      },
+      {
+        "name": "커넥션",
+        "url": "https://www.mdysresort.com/guide/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page"
       }
     ],
-    "source": "공식 실시간보기 페이지. 카메라 선택형이며 1분 이용 제한이 안내되어 있음."
+    "source": "공식 덕유산 실시간보기 페이지. 카메라 선택형이며 공식 안내상 카메라 이용시간은 1분."
   },
   {
     "id": "edenvalley",
@@ -183,13 +275,13 @@
     "region": "강원 태백",
     "webcams": [
       {
-        "name": "오투리조트 공식 웹캠",
+        "name": "오투리조트 설원 전경",
         "url": "https://www.o2resort.com/GDE/webcam.jsp",
         "embed_allowed": false,
         "source_type": "official_page"
       }
     ],
-    "source": "공식 웹캠 페이지. 개별 이미지/스트림 주소는 추가 확인 필요."
+    "source": "공식 웹캠 페이지에서 실시간 설원 전경 제공 안내 확인."
   },
   {
     "id": "high1",
