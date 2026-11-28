@@ -662,31 +662,6 @@
     "webcam_count": 5
   },
   {
-    "id": "edenvalley",
-    "name": "에덴밸리",
-    "icon": "⛷️",
-    "region": "경남 양산",
-    "webcams": [
-      {
-        "name": "베이직",
-        "url": "https://www.edenvalley.co.kr/",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
-      },
-      {
-        "name": "슬로프 광장",
-        "url": "https://www.edenvalley.co.kr/",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "external"
-      }
-    ],
-    "official_url": "https://www.edenvalley.co.kr/",
-    "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
-    "webcam_count": 2
-  },
-  {
     "id": "alpensia",
     "name": "알펜시아",
     "icon": "🏔️",
@@ -695,13 +670,12 @@
       {
         "name": "현장 웹캠 (4분할 영상)",
         "url": "https://www.alpensia.com/guide/web-cam.do",
-        "embed_allowed": true,
+        "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
-        "embed_url": "https://www.youtube.com/embed/482p_sVR2sA"
+        "playback": "external"
       }
     ],
-    "source": "모바일 공식 현장 웹캠 페이지. 단일 영상 내 여러 화면을 제공하는 것으로 확인.",
+    "source": "공식 웹캠 페이지 링크 제공. 기존 YouTube 임베드 영상은 사용자 확인 결과 재생 불가하여 임베드 비활성화.",
     "webcam_count": 1
   },
   {
