@@ -76,7 +76,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch1.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch1.stream/playlist.m3u8"
       },
       {
         "name": "하이원탑 (헤라2 입구)",
@@ -84,7 +84,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch2.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch2.stream/playlist.m3u8"
       },
       {
         "name": "하이원탑 (아폴로1 입구)",
@@ -92,7 +92,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch3.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch3.stream/playlist.m3u8"
       },
       {
         "name": "마운틴허브 (스노우월드 입구)",
@@ -100,7 +100,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch4.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch4.stream/playlist.m3u8"
       },
       {
         "name": "마운틴허브 (아폴로3 입구)",
@@ -108,7 +108,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch5.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch5.stream/playlist.m3u8"
       },
       {
         "name": "마운틴허브 (아테나2 입구)",
@@ -116,7 +116,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch6.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch6.stream/playlist.m3u8"
       },
       {
         "name": "마운틴 베이스 (아테나 리프트)",
@@ -124,7 +124,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch7.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch7.stream/playlist.m3u8"
       },
       {
         "name": "아테나2 하단",
@@ -132,7 +132,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch8.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch8.stream/playlist.m3u8"
       },
       {
         "name": "밸리탑 (빅토리아1 입구)",
@@ -140,7 +140,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch9.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch9.stream/playlist.m3u8"
       },
       {
         "name": "제우스2 합류구간",
@@ -148,7 +148,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch10.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch10.stream/playlist.m3u8"
       },
       {
         "name": "밸리허브 (헤라 리프트 입구)",
@@ -156,7 +156,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch11.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch11.stream/playlist.m3u8"
       },
       {
         "name": "밸리허브 (아폴로3 합류)",
@@ -164,7 +164,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch12.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch12.stream/playlist.m3u8"
       },
       {
         "name": "밸리허브 (제우스3)",
@@ -172,7 +172,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch13.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch13.stream/playlist.m3u8"
       },
       {
         "name": "제우스3 중단",
@@ -180,7 +180,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch14.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch14.stream/playlist.m3u8"
       },
       {
         "name": "아폴로4 중단",
@@ -188,7 +188,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch15.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch15.stream/playlist.m3u8"
       },
       {
         "name": "아폴로 베이스",
@@ -196,7 +196,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch16.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch16.stream/playlist.m3u8"
       },
       {
         "name": "제우스3 하단",
@@ -204,7 +204,7 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch17.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch17.stream/playlist.m3u8"
       },
       {
         "name": "밸리 베이스",
@@ -212,11 +212,11 @@
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "hls",
-        "stream_url": "http://59.30.12.195:1935/live/_definst_/ch18.stream/playlist.m3u8"
+        "stream_url": "http://59-30-12-195.sslip.io:1935/live/_definst_/ch18.stream/playlist.m3u8"
       }
     ],
     "official_url": "https://www.high1.com/ski/index.do",
-    "source": "공개 스트림 디렉터리에 등록된 18개 HLS 경로를 Cloudflare Worker 경유로 연결. 실제 재생 여부는 현장 테스트 필요.",
+    "source": "하이원 공개 HLS 경로를 무료 와일드카드 DNS 호스트명으로 변환해 Cloudflare Worker 중계 연결을 시험합니다. 실제 재생 여부는 현장 테스트 필요.",
     "webcam_count": 18
   },
   {
