@@ -223,3 +223,7 @@
 @media(min-width:701px){
   #skiResortPicker .ski-resort strong{font-size:11px;}
 }
+
+
+.ski-player-status[data-player-status]{margin:8px 0;padding:8px 10px;border-radius:8px;background:#fff4e5;color:#8a4b08;font-size:12px;line-height:1.45;}
+.ski-player-status[hidden]{display:none;}
