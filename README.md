@@ -18,3 +18,29 @@ GitHub Pages에서 Deploy from a branch, main, /(root)를 선택합니다. JSON 
 
 ## 데이터
 장소 인벤토리는 data/cameras.json에서 관리합니다. 새 장소를 추가할 때 이 파일에 항목을 추가하면 카테고리 페이지에 자동 반영됩니다.
+
+## HTTPS 영상 중계 Worker (Cloudflare)
+
+GitHub Pages는 정적 호스팅이므로 HTTP 기반 HLS 영상을 직접 중계할 수 없습니다. 이를 위해 `worker/` 디렉터리에 Cloudflare Workers용 중계 코드를 별도로 둡니다.
+
+### 지원 대상 (초기 단계)
+- 하이원: 공개 HLS 경로 `59.30.12.195:1935/live/_definst_/`
+- 곤지암: `konjiam.live.cdn.cloudn.co.kr/konjiam/`
+- 무주: `muju.cache.cdn.cloudn.co.kr/mujuresort/` (서명 URL이 유효한 동안만)
+
+허용된 호스트와 경로만 프록시하며, 임의 URL 프록시는 차단합니다. HLS 플레이리스트 안의 하위 플레이리스트·세그먼트·키 URI도 Worker 주소로 다시 작성합니다. 다른 출처의 웹페이지에서 호출하는 요청은 CORS 단계에서 차단합니다.
+
+### 배포 방법
+1. Cloudflare 계정에서 Workers & Pages를 엽니다.
+2. 로컬에 저장소를 내려받고 `worker/` 폴더로 이동합니다.
+3. Wrangler를 설치하고 Cloudflare 계정에 로그인합니다.
+   `npm install -g wrangler`
+   `wrangler login`
+4. `worker/` 폴더에서 `wrangler deploy`를 실행합니다.
+5. 배포가 끝나면 `https://outdoor-camera-stream-proxy.<계정>.workers.dev` 형태의 주소가 발급됩니다.
+
+### 주의
+- Worker 코드와 설정은 저장소에 추가했지만, Cloudflare 계정 인증 및 실제 배포는 계정 소유자가 수행해야 합니다.
+- Worker 배포 후 실제 발급된 주소를 확인해야 웹사이트의 HLS 플레이어에 연결할 수 있습니다. 배포 전에는 기존 영상 연결을 변경하지 않습니다.
+- 스트림 제공자의 이용약관·접근 제한·재송출 권리를 확인해야 합니다. 이 Worker는 공개된 원본 요청을 HTTPS로 전달하는 기술 구성일 뿐, 영상 재사용 권한을 부여하지 않습니다.
+- 무주 스트림은 원본 서버가 발급하는 서명 URL이 만료되면 재생되지 않습니다. 주소 갱신은 별도 조사·구현 대상입니다.
