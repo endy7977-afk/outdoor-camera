@@ -55,3 +55,22 @@
 @media(max-width:360px){
   .ski-resort-picker{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+
+/* Final mobile override: always four resort buttons per row */
+@media screen and (max-width: 700px) {
+  #skiResortPicker.ski-resort-picker {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    gap: 6px !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 3px 0 12px !important;
+  }
+  #skiResortPicker .ski-resort {
+    width: 100% !important;
+    min-width: 0 !important;
+    flex: initial !important;
+  }
+}
