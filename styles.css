@@ -156,3 +156,16 @@
 
 /* Fill the responsive 16:9 webcam frame without letterboxing */
 .ski-video-frame video.ski-hls-video{width:100%;height:100%;object-fit:cover;object-position:center center;}
+
+
+/* Archived ski-resort logo symbols: crop wordmarks and retain emblem areas */
+#skiResortPicker .ski-logo{position:relative;background:#fff;border-radius:6px;}
+#skiResortPicker .ski-logo img{
+  display:block;
+  width:100%;
+  height:190%;
+  max-width:none;
+  max-height:none;
+  object-fit:cover;
+  object-position:center top;
+}
