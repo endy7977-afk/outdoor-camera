@@ -204,9 +204,17 @@
       "address": "경기도 용인시 기흥구 흥덕4로 77",
       "provider": "태광컨트리클럽",
       "officialUrl": "https://taekwangcc.co.kr/",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "용인시 공공 교통 CCTV 지도",
+          "type": "external-page",
+          "url": "https://its.yongin.go.kr/traffic/cctv.do",
+          "sourceLabel": "용인시 공공 CCTV · 지도에서 주변 지점 선택",
+          "linkLabel": "공공 CCTV 지도 열기 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "official-camera-not-confirmed"
+      "cameraStatus": "municipal-cctv-map"
     },
     {
       "id": "suwoncc",
@@ -216,9 +224,17 @@
       "address": "경기도 용인시 기흥구 중부대로 495",
       "provider": "수원컨트리클럽",
       "officialUrl": "https://www.suwoncc.co.kr/",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "용인시 공공 교통 CCTV 지도",
+          "type": "external-page",
+          "url": "https://its.yongin.go.kr/traffic/cctv.do",
+          "sourceLabel": "용인시 공공 CCTV · 지도에서 주변 지점 선택",
+          "linkLabel": "공공 CCTV 지도 열기 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "official-camera-not-confirmed"
+      "cameraStatus": "municipal-cctv-map"
     },
     {
       "id": "namboo",
@@ -264,9 +280,17 @@
       "address": "경기 용인시 기흥구 석성로 521번길 169",
       "provider": "88컨트리클럽",
       "officialUrl": "https://www.88countryclub.co.kr/",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "용인시 공공 교통 CCTV 지도",
+          "type": "external-page",
+          "url": "https://its.yongin.go.kr/traffic/cctv.do",
+          "sourceLabel": "용인시 공공 CCTV · 지도에서 주변 지점 선택",
+          "linkLabel": "공공 CCTV 지도 열기 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "official-camera-not-confirmed"
+      "cameraStatus": "municipal-cctv-map"
     },
     {
       "id": "bearcreek-pocheon",
@@ -296,9 +320,17 @@
       "address": "경기 여주시 산북면 광여로 1115",
       "provider": "렉스필드 컨트리클럽",
       "officialUrl": "https://www.rexfield.com/",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "여주시 공공 교통 CCTV 지도",
+          "type": "external-page",
+          "url": "https://pantaoo.id/ko/cctv/yeoju",
+          "sourceLabel": "여주시 공공 CCTV · 지도에서 주변 지점 선택",
+          "linkLabel": "공공 CCTV 지도 열기 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "official-camera-not-confirmed"
+      "cameraStatus": "municipal-cctv-map"
     },
     {
       "id": "namchon",
@@ -320,9 +352,42 @@
       "address": "경기 용인시 처인구 모현읍 능원로 181",
       "provider": "레이크사이드 컨트리클럽",
       "officialUrl": "https://www.lakeside.kr/",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "용인시 공공 교통 CCTV 지도",
+          "type": "external-page",
+          "url": "https://its.yongin.go.kr/traffic/cctv.do",
+          "sourceLabel": "용인시 공공 CCTV · 지도에서 주변 지점 선택",
+          "linkLabel": "공공 CCTV 지도 열기 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "official-camera-not-confirmed"
+      "cameraStatus": "municipal-cctv-map"
+    },
+    {
+      "id": "namyeoju",
+      "name": "남여주GC",
+      "region": "경기도",
+      "city": "여주시",
+      "address": "경기 여주시 가남읍 여주남로 541",
+      "provider": "남여주 골프클럽",
+      "officialUrl": "https://www.namyeoju.co.kr/main/cam_dual.html",
+      "webcams": [
+        {
+          "name": "누리코스 실시간 상황중계",
+          "type": "official-page",
+          "url": "https://www.namyeoju.co.kr/main/cam_dual.html",
+          "sourceLabel": "골프장 공식 웹캠"
+        },
+        {
+          "name": "마루코스 실시간 상황중계",
+          "type": "official-page",
+          "url": "https://www.namyeoju.co.kr/main/cam_dual.html",
+          "sourceLabel": "골프장 공식 웹캠"
+        }
+      ],
+      "roadCameras": [],
+      "cameraStatus": "official-live-webcam"
     }
   ]
 }
