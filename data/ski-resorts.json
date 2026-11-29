@@ -363,54 +363,60 @@
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/yh_02_02.m3u8"
       },
       {
         "name": "도도",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/sp_01_01.m3u8"
       },
       {
         "name": "불새마루",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/ht_01_01.m3u8"
       },
       {
         "name": "베이스",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/bc_02_01.m3u8"
       },
       {
         "name": "루지랜드",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/bc_01.m3u8"
       },
       {
         "name": "스노우 빌리지",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/yh_01_01.m3u8"
       },
       {
         "name": "몽블랑 정상",
         "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external",
+        "playback": "hls",
         "stream_url": "https://streaming.phoenixhnr.co.kr/hls/mb_03_02.m3u8"
       }
     ],
     "official_url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
-    "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
+    "source": "휘닉스 파크 공식 무비 스케치 페이지를 원본으로 사용. 공식 스트림 도메인의 카메라별 HLS 주소를 등록했으며, 몽블랑 외 6개는 사이트에서 재생 테스트 필요.",
     "webcam_count": 7
   },
   {
