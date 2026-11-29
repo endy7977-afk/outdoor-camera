@@ -298,8 +298,7 @@
     "official_url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
     "source": "휘닉스 파크 공식 무비 스케치 페이지를 원본으로 사용. 공식 스트림 도메인의 카메라별 HLS 주소를 등록했으며, 몽블랑 외 6개는 사이트에서 재생 테스트 필요.",
     "webcam_count": 7,
-    "logo_text": "PHOENIX",
-    "logo_url": "https://phoenixhnr.co.kr/images/ko/company/identity-bi2.jpg"
+    "logo_text": "PHOENIX"
   },
   {
     "id": "wellihilli",
@@ -621,8 +620,7 @@
     "official_url": "https://www.konjiamresort.co.kr/",
     "source": "공개 스트림 디렉터리에 등록된 5개 HLS 경로를 Cloudflare Worker 경유로 연결. 실제 재생 여부는 현장 테스트 필요.",
     "webcam_count": 5,
-    "logo_text": "KONJIAM",
-    "logo_url": "https://m.konjiamresort.co.kr/common/images/intro/logo-konjiam01.gif"
+    "logo_text": "KONJIAM"
   },
   {
     "id": "alpensia",
@@ -676,7 +674,6 @@
     ],
     "source": "공식 웹캠 페이지에서 실시간 설원 전경 제공 안내 확인.",
     "webcam_count": 1,
-    "logo_text": "O₂ RESORT",
-    "logo_url": "https://www.o2resort.com/common/images/company/ci_top_img.jpg"
+    "logo_text": "O₂ RESORT"
   }
 ]
