@@ -388,6 +388,246 @@
       ],
       "roadCameras": [],
       "cameraStatus": "official-live-webcam"
+    },
+    {
+      "id": "daehodanyang",
+      "name": "대호단양CC",
+      "region": "충청북도",
+      "city": "단양군",
+      "provider": "대호단양CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "royalforet",
+      "name": "로얄포레CC",
+      "region": "충청북도",
+      "city": "충주시",
+      "provider": "로얄포레CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "sailcc",
+      "name": "세일CC",
+      "region": "충청북도",
+      "city": "충주시",
+      "provider": "세일CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "ananticentral",
+      "name": "아난티 중앙GC",
+      "region": "충청북도",
+      "city": "진천군",
+      "provider": "아난티 중앙GC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "evendale",
+      "name": "이븐데일CC",
+      "region": "충청북도",
+      "city": "청주시",
+      "provider": "이븐데일CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "elevencc",
+      "name": "일레븐CC",
+      "region": "충청북도",
+      "city": "충주시",
+      "provider": "일레븐CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "kingsdale",
+      "name": "킹스데일GC",
+      "region": "충청북도",
+      "city": "충주시",
+      "provider": "킹스데일GC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "chunryong",
+      "name": "천룡CC",
+      "region": "충청북도",
+      "city": "진천군",
+      "provider": "천룡CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "grandcc",
+      "name": "그랜드CC",
+      "region": "충청북도",
+      "city": "청주시",
+      "provider": "그랜드CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "goldnine",
+      "name": "골드나인CC",
+      "region": "충청북도",
+      "city": "청주시",
+      "provider": "골드나인CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "dongchon",
+      "name": "동촌GC",
+      "region": "충청북도",
+      "city": "충주시",
+      "provider": "동촌GC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "jinyangvalley",
+      "name": "진양밸리CC",
+      "region": "충청북도",
+      "city": "음성군",
+      "provider": "진양밸리CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "seosansu",
+      "name": "서산수CC",
+      "region": "충청남도",
+      "city": "서산시",
+      "provider": "서산수CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "solago",
+      "name": "솔라고CC",
+      "region": "충청남도",
+      "city": "태안군",
+      "provider": "솔라고CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "goldenbay",
+      "name": "골든베이 골프&리조트",
+      "region": "충청남도",
+      "city": "태안군",
+      "provider": "골든베이 골프&리조트",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "woojunghills",
+      "name": "우정힐스CC",
+      "region": "충청남도",
+      "city": "천안시",
+      "provider": "우정힐스CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "cheonan-sangrok",
+      "name": "천안상록CC",
+      "region": "충청남도",
+      "city": "천안시",
+      "provider": "천안상록CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "baekje",
+      "name": "백제CC",
+      "region": "충청남도",
+      "city": "부여군",
+      "provider": "백제CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "pinestone",
+      "name": "파인스톤CC",
+      "region": "충청남도",
+      "city": "당진시",
+      "provider": "파인스톤CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "princess",
+      "name": "프린세스GC",
+      "region": "충청남도",
+      "city": "공주시",
+      "provider": "프린세스GC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "boryeongbase",
+      "name": "보령베이스CC",
+      "region": "충청남도",
+      "city": "보령시",
+      "provider": "보령베이스CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "maron",
+      "name": "마론CC",
+      "region": "충청남도",
+      "city": "천안시",
+      "provider": "마론CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "arista",
+      "name": "아리스타CC",
+      "region": "충청남도",
+      "city": "논산시",
+      "provider": "아리스타CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "stonebeach",
+      "name": "스톤비치CC",
+      "region": "충청남도",
+      "city": "태안군",
+      "provider": "스톤비치CC",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
     }
   ]
 }
