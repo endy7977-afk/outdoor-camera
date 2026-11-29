@@ -31,11 +31,13 @@
         {
           "name": "크리크 코스 1·7·8번 홀",
           "type": "official-page",
-          "url": "https://www.pinecreek.co.kr/html_creek/webcam.asp"
+          "url": "https://www.tyleisure.co.kr/html_creek/webcam.asp",
+          "sourceLabel": "골프장 공식 웹캠 · 24시간 운영",
+          "linkLabel": "파인크리크 공식 실시간 웹캠 열기 ↗"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-page"
+      "cameraStatus": "official-live-webcam"
     },
     {
       "id": "shinwon",
@@ -274,9 +276,30 @@
       "address": "경기 포천시 화현면 달인동로 35",
       "provider": "베어크리크 골프클럽",
       "officialUrl": "https://www.bearcreek.co.kr/",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "official-camera-not-confirmed"
+      "webcams": [
+        {
+          "name": "베어크리크 인근 국도37호선 CCTV (4개 채널)",
+          "type": "external-page",
+          "url": "https://www.teeweather.com/golf/bear-creek-gc",
+          "sourceLabel": "인근 도로 CCTV · 골프장 외부",
+          "linkLabel": "인근 도로 CCTV 4개 채널 확인 ↗"
+        }
+      ],
+      "roadCameras": [
+        {
+          "name": "국도37호선 포천 SK셀프주유소 부근 (약 1.2km)",
+          "type": "external-page",
+          "url": "https://www.teeweather.com/golf/bear-creek-gc",
+          "sourceLabel": "인근 도로 CCTV"
+        },
+        {
+          "name": "국도37호선 포천 화현교차로 (약 1.8km)",
+          "type": "external-page",
+          "url": "https://www.teeweather.com/golf/bear-creek-gc",
+          "sourceLabel": "인근 도로 CCTV"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv-page"
     },
     {
       "id": "rexfield",
