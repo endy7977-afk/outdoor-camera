@@ -304,10 +304,11 @@
       },
       {
         "name": "설천봉 정상",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=07",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=07"
       },
       {
         "name": "모차르트·미뉴에트",
