@@ -105,9 +105,12 @@ function renderMountainPanel(){
  if(c.stream_url){
    stream='<div class="ski-video-frame"><video class="ski-hls-video" controls muted playsinline preload="metadata" data-stream="'+esc(resolveStreamUrl(c.stream_url))+'" aria-label="'+esc(c.name)+' 웹캠"></video><p class="ski-player-status" data-player-status hidden></p><button type="button" class="ski-play-button" data-play-stream hidden>다시 시도</button></div>';
    status="직접 영상 연결";
+ }else if(c.external_only){
+   status="공식 사이트에서 재생";
+   stream='<div class="mountain-external-only"><span>📹</span><strong>한라산 공식 CCTV는 별도 영상 창에서 재생됩니다.</strong><p>제주도 운영 페이지의 팝업 방식 때문에 이 화면 안에 넣으면 영상이 중복되거나 로딩이 멈출 수 있습니다.</p><a class="mountain-open-source" href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">공식 CCTV 새 창으로 열기 ↗</a></div>';
  }else if(c.embed_url){
-   stream='<div class="mountain-embed-frame"><iframe src="'+esc(c.embed_url)+'" title="'+esc(c.name)+' 공식 실시간 CCTV" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><p class="mountain-embed-note">운영기관 공식 영상 페이지를 화면에 표시합니다. 임베드가 차단되면 아래 공식 페이지 링크를 눌러 확인해 주세요.</p>';
-   status="공식 영상 표시 시도";
+   stream='<div class="mountain-embed-frame"><iframe src="'+esc(c.embed_url)+'" title="'+esc(c.name)+' 공식 실시간 CCTV" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><p class="mountain-embed-note">운영기관 공식 영상 페이지를 표시합니다. 재생이 되지 않으면 아래 공식 페이지 링크를 이용해 주세요.</p>';
+   status="공식 영상 연결";
  }else{
    const maintenance=c.connection_status==="maintenance";
    status=maintenance?"점검 중":"공식 페이지 연결";
