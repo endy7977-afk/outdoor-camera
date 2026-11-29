@@ -305,16 +305,9 @@
 .mountain-map-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .mountain-map-heading h2{font-size:19px;margin:5px 0 0}
 .mountain-count{background:#eaf1eb;color:var(--green);border-radius:30px;padding:7px 11px;font-size:11px;font-weight:700;white-space:nowrap}
-.mountain-map{position:relative;width:min(100%,570px);height:660px;margin:6px auto 0}
-.korea-outline{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.korea-land{fill:#e6eee7;stroke:#9db6a5;stroke-width:2.4;stroke-linejoin:round}
-.korea-island{fill:#e6eee7;stroke:#789b85;stroke-width:2.2;stroke-linejoin:round}
-.jeju-island{stroke-width:2.4}
-.ulleungdo-island{stroke-width:2.2}
-.dokdo-island{fill:#d5e4d8;stroke:#567e65;stroke-width:1.8}
-.island-leader{fill:none;stroke:#789b85;stroke-width:1.2;stroke-dasharray:3 2}
-.island-label{font:700 10px 'Noto Sans KR',sans-serif;fill:#315c49;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
-.jeju-label{font-size:10px}
+.mountain-map{position:relative;width:min(100%,570px);height:auto;aspect-ratio:800 / 759;margin:6px auto 0}
+.korea-outline{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;overflow:visible;filter:drop-shadow(0 0 1.2px #789b85)}
+
 .mountain-pin-layer{position:absolute;inset:0}
 .mountain-pin{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:5px;border:0;background:transparent;padding:3px 5px;cursor:pointer;white-space:nowrap;z-index:1;color:#244b3d}
 .mountain-pin-dot{width:11px;height:11px;flex:0 0 11px;border-radius:50%;background:#43856b;border:2px solid white;box-shadow:0 0 0 1px #43856b,0 2px 5px #173b2b35}
@@ -340,7 +333,7 @@
 @media(max-width:700px){
  .mountain-map-card{padding:13px 10px 12px;border-radius:12px}
  .mountain-map-heading h2{font-size:16px}
- .mountain-map{height:520px;width:100%;margin-top:4px}
+ .mountain-map{height:auto;width:100%;aspect-ratio:800 / 759;margin-top:4px}
  .mountain-pin{gap:3px;padding:2px}
  .mountain-pin-dot{width:9px;height:9px;flex-basis:9px}
  .mountain-pin-label{font-size:8px;padding:2px 3px;border-radius:4px}
