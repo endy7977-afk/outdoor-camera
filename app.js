@@ -68,8 +68,11 @@ const categories=[{id:"ski",name:"스키장",icon:"⛷️"},{id:"mountain",name:
 const mountainMapShape='<img class="korea-outline" src="assets/korea-outline.svg" alt="대한민국 지도 윤곽">';
 function renderMountainMap(){
  const map=$("#mountainMap"),panel=$("#mountainWebcamPanel");if(!map||!panel)return;
- const pins=mountainCameras.map(c=>'<button type="button" class="mountain-pin '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" style="left:'+c.x+'%;top:'+c.y+'%" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span><span class="mountain-pin-label">'+esc(c.name)+'</span></button>').join("");
- map.innerHTML=mountainMapShape+'<div class="mountain-pin-layer">'+pins+'</div>';
+ const mainland=mountainCameras.filter(c=>c.mountain!=="한라산");
+ const halla=mountainCameras.filter(c=>c.mountain==="한라산");
+ const pins=mainland.map(c=>'<button type="button" class="mountain-pin '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" style="left:'+c.x+'%;top:'+c.y+'%" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span><span class="mountain-pin-label">'+esc(c.name)+'</span></button>').join("");
+ const hallaList=halla.map(c=>'<button type="button" class="mountain-halla-item '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span>'+esc(c.name.replace("한라산 ",""))+'</button>').join("");
+ map.innerHTML=mountainMapShape+'<div class="mountain-pin-layer">'+pins+'</div><div class="mountain-halla-list" aria-label="한라산 카메라 지점">'+hallaList+'</div>';
  map.querySelectorAll("[data-mountain]").forEach(b=>b.addEventListener("click",()=>{selectedMountainId=b.dataset.mountain;renderMountainMap();renderMountainPanel();if(window.matchMedia("(max-width:700px)").matches)panel.scrollIntoView({behavior:"smooth",block:"start"});}));
  $("#mountainCount").textContent=mountainCameras.length+"개 지점";
  renderMountainPanel();
