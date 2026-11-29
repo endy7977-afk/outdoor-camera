@@ -25,6 +25,31 @@ function allowedTarget(raw) {
   return url;
 }
 
+async function resolveMujuTarget(cam) {
+  if (!/^0[1-9]|1[01]$/.test(cam)) return null;
+  const pageUrl = "https://m.mdysresort.com/webcam/webcam_via.asp?cam_num=" + cam;
+  let response;
+  try {
+    response = await fetch(pageUrl, {
+      method: "GET",
+      headers: {
+        "User-Agent": "Mozilla/5.0 OutdoorCameraStreamProxy",
+        "Referer": "https://m.mdysresort.com/webcam/webcam_20151124.asp"
+      },
+      redirect: "manual"
+    });
+  } catch {
+    return null;
+  }
+  if (response.status < 300 || response.status >= 400) return null;
+  const location = response.headers.get("Location");
+  if (!location) return null;
+  const target = allowedTarget(new URL(location, pageUrl).toString());
+  if (!target || !/^\/mujuresort\/_definst_\/cam(?:0[1-9]|1[01])\.stream\/playlist\.m3u8$/i.test(target.pathname)) return null;
+  if (!target.pathname.includes("/cam" + cam + ".stream/")) return null;
+  return target;
+}
+
 function proxiedUrl(target) {
   return "/?url=" + encodeURIComponent(target.toString());
 }
@@ -61,8 +86,9 @@ export default {
     }
 
     const incoming = new URL(request.url);
-    const target = allowedTarget(incoming.searchParams.get("url") || "");
-    if (!target) return new Response("Target not allowed", { status: 403, headers: CORS });
+    const mujuCam = incoming.searchParams.get("muju");
+    const target = mujuCam ? await resolveMujuTarget(mujuCam) : allowedTarget(incoming.searchParams.get("url") || "");
+    if (!target) return new Response(mujuCam ? "Muju stream redirect unavailable" : "Target not allowed", { status: 403, headers: CORS });
 
     const headers = new Headers();
     const range = request.headers.get("Range");
