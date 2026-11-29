@@ -350,3 +350,16 @@
 .mountain-halla-item.is-selected{background:#1d594b;border-color:#1d594b;color:#fff}
 .mountain-halla-item.is-selected .mountain-pin-dot{background:#d97732}
 @media(max-width:700px){.mountain-halla-list{left:34%;top:88%;gap:2px;max-width:40%}.mountain-halla-item{font-size:8px;padding:2px 4px;gap:3px}}
+
+/* Keep paired camera labels readable without changing their geographic pin positions. */
+.mountain-jiri-list{position:absolute;left:55%;top:61%;z-index:5;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.mountain-jiri-list .mountain-halla-item{font-size:9px}
+.pin-bukhansan-jokduribong .mountain-pin-label{transform:translateY(-12px)}
+.pin-bukhansan-sapaesan .mountain-pin-label{transform:translateY(12px)}
+.pin-seorak-ulsanbawi .mountain-pin-label,.pin-odaesan-duro .mountain-pin-label{transform:translateY(-2px)}
+.pin-chiaksan-sangwonsa .mountain-pin-label{transform:translate(-12px,10px)}
+.pin-taebaeksan-cheonjedan .mountain-pin-label{transform:translateX(-8px)}
+.pin-sobaeksan-yeonhwabong .mountain-pin-label{transform:translateY(10px)}
+.pin-gyeryongsan-sinseonbong .mountain-pin-label{transform:translateY(10px)}
+.pin-juwangsan-giam .mountain-pin-label{transform:translateX(-8px)}
+@media(max-width:700px){.mountain-jiri-list{left:55%;top:61%;gap:2px}.mountain-jiri-list .mountain-halla-item{font-size:8px}}
