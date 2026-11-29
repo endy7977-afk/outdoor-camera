@@ -87,18 +87,18 @@
       "city": "포천시",
       "address": "경기 포천시 신북면 포천로 2499",
       "provider": "아도니스 컨트리클럽",
-      "officialUrl": "https://www.aonecc.co.kr/customer/notice",
+      "officialUrl": "https://aonecc.net/public/live-cam",
       "webcams": [
         {
           "name": "아도니스CC 실시간 웹캠",
           "type": "official-page",
-          "url": "https://www.aonecc.co.kr/customer/notice",
-          "sourceLabel": "골프장 공식 공지 · 2023년 웹캠 오픈 안내",
-          "linkLabel": "공식 웹캠 안내 확인 ↗"
+          "url": "https://aonecc.net/public/live-cam",
+          "sourceLabel": "골프장 공식 실시간 영상 안내 · 24시간 운영",
+          "linkLabel": "아도니스CC 실시간 영상 열기 ↗"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-webcam-announced"
+      "cameraStatus": "official-live-webcam"
     },
     {
       "id": "sophia-green",
@@ -1013,14 +1013,14 @@
       "city": "청주시",
       "address": "충북 청주시 청원구 오창읍 두릉유리로 846",
       "provider": "오창에딘버러 컨트리클럽",
-      "officialUrl": "https://www.ochangedincc.com/?type=pc",
+      "officialUrl": "https://ochangedincc.com/",
       "webcams": [
         {
           "name": "오창에딘버러CC 실시간 영상",
           "type": "official-page",
-          "url": "https://www.ochangedincc.com/?type=pc",
+          "url": "https://ochangedincc.com/",
           "sourceLabel": "골프장 공식 홈페이지 · 실시간 영상 메뉴",
-          "linkLabel": "공식 실시간 영상 열기 ↗"
+          "linkLabel": "공식 홈페이지에서 실시간 영상 열기 ↗"
         }
       ],
       "roadCameras": [],
