@@ -427,14 +427,14 @@
         "playback": "external"
       },
       {
-        "name": "I 슬로프 전경",
+        "name": "플라워 정상",
         "url": "https://oakvalley.co.kr/ski/introduction/realtime",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "G 슬로프 전경",
+        "name": "I 슬로프 전경",
         "url": "https://oakvalley.co.kr/ski/introduction/realtime",
         "embed_allowed": false,
         "source_type": "official_page",
@@ -448,14 +448,14 @@
         "playback": "external"
       },
       {
-        "name": "플라워 정상",
+        "name": "G 슬로프 전경",
         "url": "https://oakvalley.co.kr/ski/introduction/realtime",
         "embed_allowed": false,
         "source_type": "official_page",
         "playback": "external"
       }
     ],
-    "source": "오크밸리 공식 최신 웹캠 페이지 및 공개 HLS 경로를 대조. 2026-11-21 점검에서 공식 CDN의 5개 영상 주소가 모두 HTTP 502로 확인되어 직접 재생은 보류하고 공식 페이지로 연결.",
+    "source": "오크밸리 공식 최신 웹캠 페이지에 표시된 5개 카메라 순서로 갱신. 공식 CDN의 HLS 주소는 2026-11-21 점검에서 5개 모두 HTTP 502로 확인되어 사이트 내 직접 재생은 보류하고 공식 페이지로 연결.",
     "webcam_count": 5,
     "official_url": "https://oakvalley.co.kr/ski/introduction/realtime"
   },
