@@ -71,9 +71,27 @@ function renderMountainMap(){
  const mainland=mountainCameras.filter(c=>c.mountain!=="한라산"&&c.mountain!=="지리산");
  const halla=mountainCameras.filter(c=>c.mountain==="한라산");
  const jiri=mountainCameras.filter(c=>c.mountain==="지리산");
- const pins=mainland.map(c=>'<button type="button" class="mountain-pin '+(c.id===selectedMountainId?'is-selected':'')+' pin-'+esc(c.id)+'" data-mountain="'+esc(c.id)+'" style="left:'+c.x+'%;top:'+c.y+'%" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span><span class="mountain-pin-label">'+esc(c.name)+'</span></button>').join("");
- const makeList=(items,cls,aria)=>items.map(c=>'<button type="button" class="mountain-halla-item '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span>'+esc(c.name.replace(c.mountain+" ",""))+'</button>').join("");
- map.innerHTML=mountainMapShape+'<div class="mountain-pin-layer">'+pins+'</div><div class="mountain-halla-list" aria-label="한라산 카메라 지점">'+makeList(halla,'mountain-halla-item','한라산')+'</div><div class="mountain-jiri-list" aria-label="지리산 카메라 지점">'+makeList(jiri,'mountain-jiri-item','지리산')+'</div>';
+ const groups=[];
+ mainland.forEach(c=>{
+   let group=groups.find(g=>g.some(p=>Math.abs(p.x-c.x)<=8.5&&Math.abs(p.y-c.y)<=8));
+   if(!group){group=[];groups.push(group);}
+   group.push(c);
+ });
+ const pins=[],stacks=[];
+ groups.forEach(group=>{
+   if(group.length===1){
+     const c=group[0];
+     pins.push('<button type="button" class="mountain-pin '+(c.id===selectedMountainId?'is-selected':'')+' pin-'+esc(c.id)+'" data-mountain="'+esc(c.id)+'" style="left:'+c.x+'%;top:'+c.y+'%" aria-label="'+esc(c.name)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span><span class="mountain-pin-label">'+esc(c.name)+'</span></button>');
+     return;
+   }
+   const cx=group.reduce((n,c)=>n+c.x,0)/group.length;
+   const cy=group.reduce((n,c)=>n+c.y,0)/group.length;
+   group.forEach(c=>pins.push('<button type="button" class="mountain-pin mountain-pin-dot-only '+(c.id===selectedMountainId?'is-selected':'')+' pin-'+esc(c.id)+'" data-mountain="'+esc(c.id)+'" style="left:'+c.x+'%;top:'+c.y+'%" aria-label="'+esc(c.name)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span></button>'));
+   const items=group.map(c=>'<button type="button" class="mountain-cluster-item '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span>'+esc(c.name)+'</button>').join("");
+   stacks.push('<div class="mountain-cluster-list" style="left:'+Math.min(84,cx+1.5)+'%;top:'+Math.max(2,cy-(group.length*2.2))+'%">'+items+'</div>');
+ });
+ const makeList=items=>items.map(c=>'<button type="button" class="mountain-halla-item '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span>'+esc(c.name.replace(c.mountain+" ",""))+'</button>').join("");
+ map.innerHTML=mountainMapShape+'<div class="mountain-pin-layer">'+pins.join("")+'</div>'+stacks.join("")+'<div class="mountain-halla-list" aria-label="한라산 카메라 지점">'+makeList(halla)+'</div><div class="mountain-jiri-list" aria-label="지리산 카메라 지점">'+makeList(jiri)+'</div>';
  map.querySelectorAll("[data-mountain]").forEach(b=>b.addEventListener("click",()=>{selectedMountainId=b.dataset.mountain;renderMountainMap();renderMountainPanel();if(window.matchMedia("(max-width:700px)").matches)panel.scrollIntoView({behavior:"smooth",block:"start"});}));
  $("#mountainCount").textContent=mountainCameras.length+"개 지점";
  renderMountainPanel();
