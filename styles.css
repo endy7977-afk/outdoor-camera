@@ -342,3 +342,11 @@
  .mountain-selected-heading h2{font-size:16px}
  .mountain-video-pending{min-height:160px}
 }
+
+/* Mountain map refinements: keep Halla labels in a dedicated vertical rail beside Jeju. */
+.mountain-halla-list{position:absolute;left:34%;top:88%;z-index:5;display:flex;flex-direction:column;align-items:flex-start;gap:3px;max-width:34%}
+.mountain-halla-item{display:flex;align-items:center;gap:4px;border:1px solid #dce7dd;border-radius:5px;background:#fff;padding:3px 6px;color:#244b3d;font:700 9px/1.25 'Noto Sans KR',sans-serif;white-space:nowrap;cursor:pointer;box-shadow:0 1px 4px #1c392012}
+.mountain-halla-item .mountain-pin-dot{width:8px;height:8px;flex-basis:8px}
+.mountain-halla-item.is-selected{background:#1d594b;border-color:#1d594b;color:#fff}
+.mountain-halla-item.is-selected .mountain-pin-dot{background:#d97732}
+@media(max-width:700px){.mountain-halla-list{left:34%;top:88%;gap:2px;max-width:40%}.mountain-halla-item{font-size:8px;padding:2px 4px;gap:3px}}
