@@ -26,7 +26,7 @@ function allowedTarget(raw) {
 }
 
 async function resolveMujuTarget(cam) {
-  if (!/^0[1-9]|1[01]$/.test(cam)) return null;
+  if (!/^(?:0[1-9]|1[01])$/.test(cam)) return null;
   const pageUrl = "https://m.mdysresort.com/webcam/webcam_via.asp?cam_num=" + cam;
   let response;
   try {
