@@ -62,7 +62,8 @@
     ],
     "source": "모나용평 공식 HD 웹캠 페이지의 5개 스트림 링크를 확인해 HLS 주소를 등록. 나머지 2개 카메라는 공식 페이지 링크만 제공.",
     "webcam_count": 7,
-    "official_url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do"
+    "official_url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
+    "logo_text": "MONA"
   },
   {
     "id": "high1",
@@ -129,7 +130,275 @@
     ],
     "official_url": "https://www.high1.com/ski/index.do",
     "source": "하이원 공개 HLS 경로를 무료 와일드카드 DNS 호스트명으로 변환해 Cloudflare Worker 중계 연결을 시험합니다. 실제 재생 여부는 현장 테스트 필요.",
-    "webcam_count": 7
+    "webcam_count": 7,
+    "logo_text": "HIGH1"
+  },
+  {
+    "id": "muju",
+    "name": "무주 덕유산",
+    "icon": "🏔️",
+    "region": "전북 무주",
+    "webcams": [
+      {
+        "name": "만선하우스",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=01"
+      },
+      {
+        "name": "만선봉 정상",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=02"
+      },
+      {
+        "name": "하이디하우스",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=03"
+      },
+      {
+        "name": "서역기행·썬다운",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=04"
+      },
+      {
+        "name": "설천하우스",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=05"
+      },
+      {
+        "name": "설천 상단 슬로프",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=06"
+      },
+      {
+        "name": "설천봉 정상",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=07"
+      },
+      {
+        "name": "모차르트·미뉴에트",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=08"
+      },
+      {
+        "name": "폴카",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=09"
+      },
+      {
+        "name": "실크로드·미뉴에트 하단",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=10"
+      },
+      {
+        "name": "커넥션",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=11"
+      }
+    ],
+    "source": "무주덕유산리조트 공식 모바일 웹캠 페이지의 카메라별 동적 리다이렉트 주소를 Cloudflare Worker에서 조회해 HLS로 연결. 카메라별 실제 재생은 사이트에서 확인 필요.",
+    "webcam_count": 11,
+    "logo_text": "MUJU"
+  },
+  {
+    "id": "phoenix",
+    "name": "휘닉스 평창",
+    "icon": "🏔️",
+    "region": "강원 평창",
+    "webcams": [
+      {
+        "name": "호크 / 스패로우",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/yh_02_02.m3u8"
+      },
+      {
+        "name": "도도",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/sp_01_01.m3u8"
+      },
+      {
+        "name": "불새마루",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/ht_01_01.m3u8"
+      },
+      {
+        "name": "베이스",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/bc_02_01.m3u8"
+      },
+      {
+        "name": "루지랜드",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/bc_01.m3u8"
+      },
+      {
+        "name": "스노우 빌리지",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/yh_01_01.m3u8"
+      },
+      {
+        "name": "몽블랑 정상",
+        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/mb_03_02.m3u8"
+      }
+    ],
+    "official_url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
+    "source": "휘닉스 파크 공식 무비 스케치 페이지를 원본으로 사용. 공식 스트림 도메인의 카메라별 HLS 주소를 등록했으며, 몽블랑 외 6개는 사이트에서 재생 테스트 필요.",
+    "webcam_count": 7,
+    "logo_text": "PHOENIX",
+    "logo_url": "https://phoenixhnr.co.kr/images/ko/company/identity-bi2.jpg"
+  },
+  {
+    "id": "wellihilli",
+    "name": "웰리힐리파크",
+    "icon": "⛷️",
+    "region": "강원 횡성",
+    "webcams": [
+      {
+        "name": "알파",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam02.stream/playlist.m3u8",
+        "embed_allowed": false
+      },
+      {
+        "name": "베이스",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam03.stream/playlist.m3u8",
+        "embed_allowed": false
+      },
+      {
+        "name": "슬로프 광장 / 전경",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam04.stream/playlist.m3u8",
+        "embed_allowed": false
+      },
+      {
+        "name": "정상 광장",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "embed_allowed": false,
+        "playback": "external"
+      },
+      {
+        "name": "고카트 / MTB파크",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam06.stream/playlist.m3u8",
+        "embed_allowed": false
+      },
+      {
+        "name": "워터플래닛",
+        "url": "https://www.wellihillipark.com/home/customer/webcam",
+        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam07.stream/playlist.m3u8",
+        "embed_allowed": false
+      }
+    ],
+    "source": "공식 실시간 HD 웹캠 페이지. 6개 CAM 명칭은 공개된 공식 페이지 안내를 바탕으로 정리.",
+    "webcam_count": 6,
+    "logo_text": "WELLI HILLI"
+  },
+  {
+    "id": "jisan",
+    "name": "지산 포레스트",
+    "icon": "🌲",
+    "region": "경기 이천",
+    "webcams": [
+      {
+        "name": "레몬 탑승장",
+        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan1.m3u8"
+      },
+      {
+        "name": "오렌지 / 뉴오렌지 탑승장",
+        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan2.m3u8"
+      },
+      {
+        "name": "5번 / 6번 슬로프",
+        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan3.m3u8"
+      },
+      {
+        "name": "블루 탑승장",
+        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan4.m3u8"
+      },
+      {
+        "name": "실버 탑승장",
+        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
+        "embed_allowed": false,
+        "source_type": "official_page",
+        "playback": "hls",
+        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan5.m3u8"
+      }
+    ],
+    "official_url": "https://www.jisanresort.co.kr/",
+    "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
+    "webcam_count": 5,
+    "logo_text": "JISAN"
   },
   {
     "id": "vivaldi",
@@ -252,172 +521,8 @@
     ],
     "official_url": "https://www.sonohotelsresorts.com/daemyung.vp.ski.02_01",
     "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
-    "webcam_count": 16
-  },
-  {
-    "id": "muju",
-    "name": "무주 덕유산",
-    "icon": "🏔️",
-    "region": "전북 무주",
-    "webcams": [
-      {
-        "name": "만선하우스",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=01"
-      },
-      {
-        "name": "만선봉 정상",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=02"
-      },
-      {
-        "name": "하이디하우스",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=03"
-      },
-      {
-        "name": "서역기행·썬다운",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=04"
-      },
-      {
-        "name": "설천하우스",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=05"
-      },
-      {
-        "name": "설천 상단 슬로프",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=06"
-      },
-      {
-        "name": "설천봉 정상",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=07"
-      },
-      {
-        "name": "모차르트·미뉴에트",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=08"
-      },
-      {
-        "name": "폴카",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=09"
-      },
-      {
-        "name": "실크로드·미뉴에트 하단",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=10"
-      },
-      {
-        "name": "커넥션",
-        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=11"
-      }
-    ],
-    "source": "무주덕유산리조트 공식 모바일 웹캠 페이지의 카메라별 동적 리다이렉트 주소를 Cloudflare Worker에서 조회해 HLS로 연결. 카메라별 실제 재생은 사이트에서 확인 필요.",
-    "webcam_count": 11
-  },
-  {
-    "id": "phoenix",
-    "name": "휘닉스 평창",
-    "icon": "🏔️",
-    "region": "강원 평창",
-    "webcams": [
-      {
-        "name": "호크 / 스패로우",
-        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/yh_02_02.m3u8"
-      },
-      {
-        "name": "도도",
-        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/sp_01_01.m3u8"
-      },
-      {
-        "name": "불새마루",
-        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/ht_01_01.m3u8"
-      },
-      {
-        "name": "베이스",
-        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/bc_02_01.m3u8"
-      },
-      {
-        "name": "루지랜드",
-        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/bc_01.m3u8"
-      },
-      {
-        "name": "스노우 빌리지",
-        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/yh_01_01.m3u8"
-      },
-      {
-        "name": "몽블랑 정상",
-        "url": "https://phoenixhnr.co.kr/page/pyeongchang/guide/operation/sketchMovie",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://streaming.phoenixhnr.co.kr/hls/mb_03_02.m3u8"
-      }
-    ],
-    "official_url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
-    "source": "휘닉스 파크 공식 무비 스케치 페이지를 원본으로 사용. 공식 스트림 도메인의 카메라별 HLS 주소를 등록했으며, 몽블랑 외 6개는 사이트에서 재생 테스트 필요.",
-    "webcam_count": 7
+    "webcam_count": 16,
+    "logo_text": "VIVALDI"
   },
   {
     "id": "oakvalley",
@@ -463,53 +568,8 @@
     ],
     "source": "오크밸리 공식 최신 웹캠 페이지에 표시된 5개 카메라 순서로 갱신. 공식 CDN의 HLS 주소는 2026-11-21 점검에서 5개 모두 HTTP 502로 확인되어 사이트 내 직접 재생은 보류하고 공식 페이지로 연결.",
     "webcam_count": 5,
-    "official_url": "https://oakvalley.co.kr/ski/introduction/realtime"
-  },
-  {
-    "id": "wellihilli",
-    "name": "웰리힐리파크",
-    "icon": "⛷️",
-    "region": "강원 횡성",
-    "webcams": [
-      {
-        "name": "알파",
-        "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam02.stream/playlist.m3u8",
-        "embed_allowed": false
-      },
-      {
-        "name": "베이스",
-        "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam03.stream/playlist.m3u8",
-        "embed_allowed": false
-      },
-      {
-        "name": "슬로프 광장 / 전경",
-        "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam04.stream/playlist.m3u8",
-        "embed_allowed": false
-      },
-      {
-        "name": "정상 광장",
-        "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "embed_allowed": false,
-        "playback": "external"
-      },
-      {
-        "name": "고카트 / MTB파크",
-        "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam06.stream/playlist.m3u8",
-        "embed_allowed": false
-      },
-      {
-        "name": "워터플래닛",
-        "url": "https://www.wellihillipark.com/home/customer/webcam",
-        "stream_url": "https://live.wellihillipark.com/wellihillipark/_definst_/cam07.stream/playlist.m3u8",
-        "embed_allowed": false
-      }
-    ],
-    "source": "공식 실시간 HD 웹캠 페이지. 6개 CAM 명칭은 공개된 공식 페이지 안내를 바탕으로 정리.",
-    "webcam_count": 6
+    "official_url": "https://oakvalley.co.kr/ski/introduction/realtime",
+    "logo_text": "OAK VALLEY"
   },
   {
     "id": "konjiam",
@@ -560,58 +620,9 @@
     ],
     "official_url": "https://www.konjiamresort.co.kr/",
     "source": "공개 스트림 디렉터리에 등록된 5개 HLS 경로를 Cloudflare Worker 경유로 연결. 실제 재생 여부는 현장 테스트 필요.",
-    "webcam_count": 5
-  },
-  {
-    "id": "jisan",
-    "name": "지산 포레스트",
-    "icon": "🌲",
-    "region": "경기 이천",
-    "webcams": [
-      {
-        "name": "레몬 탑승장",
-        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan1.m3u8"
-      },
-      {
-        "name": "오렌지 / 뉴오렌지 탑승장",
-        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan2.m3u8"
-      },
-      {
-        "name": "5번 / 6번 슬로프",
-        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan3.m3u8"
-      },
-      {
-        "name": "블루 탑승장",
-        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan4.m3u8"
-      },
-      {
-        "name": "실버 탑승장",
-        "url": "https://www.jisanresort.co.kr/m/ski/slopes/webcam.asp",
-        "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://ant.livecity.co.kr:5443/jisancam/streams/jisan5.m3u8"
-      }
-    ],
-    "official_url": "https://www.jisanresort.co.kr/",
-    "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
-    "webcam_count": 5
+    "webcam_count": 5,
+    "logo_text": "KONJIAM",
+    "logo_url": "https://m.konjiamresort.co.kr/common/images/intro/logo-konjiam01.gif"
   },
   {
     "id": "alpensia",
@@ -628,7 +639,8 @@
       }
     ],
     "source": "공식 웹캠 페이지 링크 제공. 기존 YouTube 임베드 영상은 사용자 확인 결과 재생 불가하여 임베드 비활성화.",
-    "webcam_count": 1
+    "webcam_count": 1,
+    "logo_text": "ALPENSIA"
   },
   {
     "id": "elysian",
@@ -645,7 +657,8 @@
       }
     ],
     "source": "공식 스키장 안내 페이지에 슬로프 웹캠 메뉴 존재 확인. 실제 재생 및 카메라 수는 미확인.",
-    "webcam_count": 1
+    "webcam_count": 1,
+    "logo_text": "ELYSIAN"
   },
   {
     "id": "oto",
@@ -662,6 +675,8 @@
       }
     ],
     "source": "공식 웹캠 페이지에서 실시간 설원 전경 제공 안내 확인.",
-    "webcam_count": 1
+    "webcam_count": 1,
+    "logo_text": "O₂ RESORT",
+    "logo_url": "https://www.o2resort.com/common/images/company/ci_top_img.jpg"
   }
 ]
