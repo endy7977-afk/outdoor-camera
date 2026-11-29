@@ -420,44 +420,44 @@
     "region": "강원 원주",
     "webcams": [
       {
-        "name": "I 슬로프 (Ch.2)",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "name": "스노우파크 옥탑",
+        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
         "embed_allowed": false,
+        "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "마운틴 정상 (Ch.4)",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "name": "I 슬로프 전경",
+        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
         "embed_allowed": false,
+        "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "A 슬로프 (Ch.5)",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "name": "G 슬로프 전경",
+        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
         "embed_allowed": false,
+        "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "H 슬로프 (Ch.6)",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "name": "F 슬로프 전경",
+        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
         "embed_allowed": false,
+        "source_type": "official_page",
         "playback": "external"
       },
       {
-        "name": "G 슬로프 (Ch.7)",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
+        "name": "플라워 정상",
+        "url": "https://oakvalley.co.kr/ski/introduction/realtime",
         "embed_allowed": false,
-        "playback": "external"
-      },
-      {
-        "name": "스키장 입구 (Ch.9)",
-        "url": "https://app.oakvalley.co.kr/mobileapp/reserve/ski/webcam.do",
-        "embed_allowed": false,
+        "source_type": "official_page",
         "playback": "external"
       }
     ],
-    "source": "공식 웹캠 페이지에 명시된 6개 채널.",
-    "webcam_count": 6
+    "source": "오크밸리 공식 최신 웹캠 페이지 및 공개 HLS 경로를 대조. 2026-11-21 점검에서 공식 CDN의 5개 영상 주소가 모두 HTTP 502로 확인되어 직접 재생은 보류하고 공식 페이지로 연결.",
+    "webcam_count": 5,
+    "official_url": "https://oakvalley.co.kr/ski/introduction/realtime"
   },
   {
     "id": "wellihilli",
