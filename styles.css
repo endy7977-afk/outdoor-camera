@@ -227,3 +227,73 @@
 
 .ski-player-status[data-player-status]{margin:8px 0;padding:8px 10px;border-radius:8px;background:#fff4e5;color:#8a4b08;font-size:12px;line-height:1.45;}
 .ski-player-status[hidden]{display:none;}
+
+
+/* Final ski selector refinement: compact tiles, readable resort wordmarks */
+#skiResortPicker.ski-resort-picker{
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:7px;
+  padding:3px 0 10px;
+}
+#skiResortPicker .ski-resort{
+  height:60px;
+  min-height:60px;
+  padding:4px 3px;
+  gap:3px;
+  border-radius:9px;
+}
+#skiResortPicker .ski-logo{
+  height:27px;
+  min-height:27px;
+  width:100%;
+  background:transparent;
+  border-radius:4px;
+}
+#skiResortPicker .ski-logo img{
+  max-width:92%;
+  max-height:26px;
+  object-fit:contain;
+}
+#skiResortPicker .ski-logo-wordmark{
+  font-size:clamp(9px,1.1vw,13px);
+  font-weight:800;
+  line-height:1;
+  letter-spacing:-.45px;
+  color:#245849;
+  white-space:nowrap;
+}
+#skiResortPicker .ski-resort strong{
+  font-size:11px;
+  line-height:1.1;
+  max-width:100%;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+@media(max-width:700px){
+  #skiResortPicker.ski-resort-picker{
+    grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+    gap:6px !important;
+    padding:3px 0 9px !important;
+  }
+  #skiResortPicker .ski-resort{
+    height:58px;
+    min-height:58px;
+    padding:3px 2px;
+    gap:3px;
+  }
+  #skiResortPicker .ski-logo{
+    height:25px;
+    min-height:25px;
+  }
+  #skiResortPicker .ski-logo img{max-height:24px;}
+  #skiResortPicker .ski-logo-wordmark{font-size:11px;}
+  #skiResortPicker .ski-resort strong{
+    font-size:11px;
+    line-height:1.1;
+    white-space:normal;
+    overflow:visible;
+    text-overflow:clip;
+    text-align:center;
+  }
+}
