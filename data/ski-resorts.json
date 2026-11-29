@@ -63,7 +63,8 @@
     "source": "모나용평 공식 HD 웹캠 페이지의 5개 스트림 링크를 확인해 HLS 주소를 등록. 나머지 2개 카메라는 공식 페이지 링크만 제공.",
     "webcam_count": 7,
     "official_url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
-    "logo_text": "MONA"
+    "logo_text": "MONA",
+    "logo_url": "https://www.brandb.net/_next/image?q=75&url=https%3A%2F%2Fapi.brandb.net%2Fapi%2Fv2%2Fcommon%2Fimage%3FfileId%3D11068&w=1920"
   },
   {
     "id": "high1",
@@ -131,7 +132,8 @@
     "official_url": "https://www.high1.com/ski/index.do",
     "source": "하이원 공개 HLS 경로를 무료 와일드카드 DNS 호스트명으로 변환해 Cloudflare Worker 중계 연결을 시험합니다. 실제 재생 여부는 현장 테스트 필요.",
     "webcam_count": 7,
-    "logo_text": "HIGH1"
+    "logo_text": "HIGH1",
+    "logo_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/f7/83/2ff78355-9d16-022a-366e-469febc99a00/AppIcon-0-0-1x_U007emarketing-0-0-0-4-0-0-sRGB-85-220.png/1200x630wa.png"
   },
   {
     "id": "muju",
@@ -230,7 +232,8 @@
     ],
     "source": "무주덕유산리조트 공식 모바일 웹캠 페이지의 카메라별 동적 리다이렉트 주소를 Cloudflare Worker에서 조회해 HLS로 연결. 카메라별 실제 재생은 사이트에서 확인 필요.",
     "webcam_count": 11,
-    "logo_text": "MUJU"
+    "logo_text": "MUJU",
+    "logo_url": "https://dnyjvzj5aqor7.cloudfront.net/logos/8587c6cb-6b83-e2d4-9787-7f1634f39108/qYjmPnsYMHBasokr5adIu3sCHescytAeNHnvpm60.png"
   },
   {
     "id": "phoenix",
@@ -298,7 +301,8 @@
     "official_url": "https://phoenixhnr.co.kr/page/main/pyeongchang",
     "source": "휘닉스 파크 공식 무비 스케치 페이지를 원본으로 사용. 공식 스트림 도메인의 카메라별 HLS 주소를 등록했으며, 몽블랑 외 6개는 사이트에서 재생 테스트 필요.",
     "webcam_count": 7,
-    "logo_text": "PHOENIX"
+    "logo_text": "PHOENIX",
+    "logo_url": "https://image6.yanolja.com/leisure/GowXkLFVIW1zy8I6"
   },
   {
     "id": "wellihilli",
@@ -345,7 +349,8 @@
     ],
     "source": "공식 실시간 HD 웹캠 페이지. 6개 CAM 명칭은 공개된 공식 페이지 안내를 바탕으로 정리.",
     "webcam_count": 6,
-    "logo_text": "WELLI HILLI"
+    "logo_text": "WELLI HILLI",
+    "logo_url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20360%20100%22%3E%3Crect%20width%3D%22360%22%20height%3D%22100%22%20fill%3D%22white%22%2F%3E%3Ctext%20x%3D%22180%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2242%22%20font-weight%3D%22700%22%20letter-spacing%3D%221%22%20fill%3D%22%23163d73%22%3EWELLI%20HILLI%3C%2Ftext%3E%3Ctext%20x%3D%22180%22%20y%3D%2282%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20letter-spacing%3D%224%22%20fill%3D%22%2371817b%22%3EPARK%3C%2Ftext%3E%3C%2Fsvg%3E"
   },
   {
     "id": "jisan",
@@ -397,7 +402,8 @@
     "official_url": "https://www.jisanresort.co.kr/",
     "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
     "webcam_count": 5,
-    "logo_text": "JISAN"
+    "logo_text": "JISAN",
+    "logo_url": "https://pbs.twimg.com/profile_images/1190279278/phpSUiTSg_400x400"
   },
   {
     "id": "vivaldi",
@@ -521,7 +527,8 @@
     "official_url": "https://www.sonohotelsresorts.com/daemyung.vp.ski.02_01",
     "source": "공개 웹캠 디렉터리에서 카메라 이름과 개수를 확인. 영상 직접 재생 주소 및 임베딩 권한은 미확인.",
     "webcam_count": 16,
-    "logo_text": "VIVALDI"
+    "logo_text": "VIVALDI",
+    "logo_url": "https://image6.yanolja.com/leisure/5OpLavLZyNgPcwMg"
   },
   {
     "id": "oakvalley",
@@ -568,7 +575,8 @@
     "source": "오크밸리 공식 최신 웹캠 페이지에 표시된 5개 카메라 순서로 갱신. 공식 CDN의 HLS 주소는 2026-11-21 점검에서 5개 모두 HTTP 502로 확인되어 사이트 내 직접 재생은 보류하고 공식 페이지로 연결.",
     "webcam_count": 5,
     "official_url": "https://oakvalley.co.kr/ski/introduction/realtime",
-    "logo_text": "OAK VALLEY"
+    "logo_text": "OAK VALLEY",
+    "logo_url": "https://www.canopytent.co.kr/data/file/sub01_05/3554155727_YkRtz5Hx_373b45749a157bd9c8641902f04f23ee87b5cfc2.gif"
   },
   {
     "id": "konjiam",
@@ -620,7 +628,8 @@
     "official_url": "https://www.konjiamresort.co.kr/",
     "source": "공개 스트림 디렉터리에 등록된 5개 HLS 경로를 Cloudflare Worker 경유로 연결. 실제 재생 여부는 현장 테스트 필요.",
     "webcam_count": 5,
-    "logo_text": "KONJIAM"
+    "logo_text": "KONJIAM",
+    "logo_url": "https://m.konjiamresort.co.kr/common/images/intro/logo-konjiam02.gif"
   },
   {
     "id": "alpensia",
@@ -638,7 +647,8 @@
     ],
     "source": "공식 웹캠 페이지 링크 제공. 기존 YouTube 임베드 영상은 사용자 확인 결과 재생 불가하여 임베드 비활성화.",
     "webcam_count": 1,
-    "logo_text": "ALPENSIA"
+    "logo_text": "ALPENSIA",
+    "logo_url": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20360%20100%22%3E%3Crect%20width%3D%22360%22%20height%3D%22100%22%20fill%3D%22white%22%2F%3E%3Ctext%20x%3D%22180%22%20y%3D%2256%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2242%22%20font-weight%3D%22700%22%20letter-spacing%3D%221%22%20fill%3D%22%2317649a%22%3EALPENSIA%3C%2Ftext%3E%3Ctext%20x%3D%22180%22%20y%3D%2282%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2213%22%20letter-spacing%3D%224%22%20fill%3D%22%2371817b%22%3ESKI%20700%20RESORT%3C%2Ftext%3E%3C%2Fsvg%3E"
   },
   {
     "id": "elysian",
@@ -656,7 +666,8 @@
     ],
     "source": "공식 스키장 안내 페이지에 슬로프 웹캠 메뉴 존재 확인. 실제 재생 및 카메라 수는 미확인.",
     "webcam_count": 1,
-    "logo_text": "ELYSIAN"
+    "logo_text": "ELYSIAN",
+    "logo_url": "https://file.namu.moe/file/25485d289e82a36abe7b4d80abe798fcb3a8ecef4cea841073c1cc1d684de7a2369b0bbad67d53d2b477d7b2bd2bf345"
   },
   {
     "id": "oto",
@@ -674,6 +685,7 @@
     ],
     "source": "공식 웹캠 페이지에서 실시간 설원 전경 제공 안내 확인.",
     "webcam_count": 1,
-    "logo_text": "O₂ RESORT"
+    "logo_text": "O₂ RESORT",
+    "logo_url": "https://dnyjvzj5aqor7.cloudfront.net/logos/0ff2aac8-cde0-4600-8093-7b0b68430b95/xWD1aUv9GKtuuvf8hEixqfcWy1oxsBwq7E232sqV.png"
   }
 ]
