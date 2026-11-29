@@ -10,8 +10,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 32.5,
-    "y": 19.5
+    "x": 37.28,
+    "y": 19.83,
+    "latitude": 37.61115,
+    "longitude": 126.93033
   },
   {
     "id": "bukhansan-sapaesan",
@@ -24,8 +26,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 34.5,
-    "y": 15.5
+    "x": 38.93,
+    "y": 17.66,
+    "latitude": 37.72,
+    "longitude": 127.02
   },
   {
     "id": "seorak-ulsanbawi",
@@ -38,8 +42,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 58.5,
-    "y": 10.5
+    "x": 65.77,
+    "y": 8.23,
+    "latitude": 38.1935,
+    "longitude": 128.4757
   },
   {
     "id": "odaesan-duro",
@@ -52,8 +58,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 55,
-    "y": 22
+    "x": 67.55,
+    "y": 15.86,
+    "latitude": 37.8108,
+    "longitude": 128.5724
   },
   {
     "id": "chiaksan-sangwonsa",
@@ -66,8 +74,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 49,
-    "y": 30
+    "x": 58.03,
+    "y": 24.73,
+    "latitude": 37.365167,
+    "longitude": 128.055611
   },
   {
     "id": "taebaeksan-cheonjedan",
@@ -80,8 +90,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 60,
-    "y": 42
+    "x": 73.89,
+    "y": 30.09,
+    "latitude": 37.0964,
+    "longitude": 128.9161
   },
   {
     "id": "sobaeksan-yeonhwabong",
@@ -94,8 +106,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 50,
-    "y": 48
+    "x": 65.49,
+    "y": 33.32,
+    "latitude": 36.93424,
+    "longitude": 128.46071
   },
   {
     "id": "gyeryongsan-sinseonbong",
@@ -108,8 +122,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 38,
-    "y": 43
+    "x": 43.08,
+    "y": 44.66,
+    "latitude": 36.365,
+    "longitude": 127.245
   },
   {
     "id": "juwangsan-giam",
@@ -122,8 +138,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 66,
-    "y": 37
+    "x": 78.44,
+    "y": 44.17,
+    "latitude": 36.3895,
+    "longitude": 129.1627
   },
   {
     "id": "deogyusan-seolcheonbong",
@@ -136,8 +154,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 45,
-    "y": 59
+    "x": 52.32,
+    "y": 54.72,
+    "latitude": 35.859883,
+    "longitude": 127.746321
   },
   {
     "id": "jirisan-cheonwangbong",
@@ -150,8 +170,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 53,
-    "y": 69
+    "x": 52.04,
+    "y": 65.14,
+    "latitude": 35.33701,
+    "longitude": 127.73074
   },
   {
     "id": "jirisan-jangteomok",
@@ -164,8 +186,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 56,
-    "y": 66
+    "x": 51.77,
+    "y": 65.24,
+    "latitude": 35.33222,
+    "longitude": 127.71639
   },
   {
     "id": "mudeungsan-jangbuljae",
@@ -178,8 +202,10 @@
     "mode": "official-page-link",
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
-    "x": 33,
-    "y": 64
+    "x": 38.54,
+    "y": 69.54,
+    "latitude": 35.1164,
+    "longitude": 126.9987
   },
   {
     "id": "halla-baengnokdam",
@@ -193,7 +219,9 @@
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
     "x": 25,
-    "y": 94
+    "y": 94,
+    "latitude": 33.361,
+    "longitude": 126.5356
   },
   {
     "id": "halla-wanggwanreung",
@@ -207,7 +235,9 @@
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
     "x": 28,
-    "y": 92
+    "y": 92,
+    "latitude": 33.367,
+    "longitude": 126.55
   },
   {
     "id": "halla-witseoreum",
@@ -221,7 +251,9 @@
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
     "x": 22,
-    "y": 92
+    "y": 92,
+    "latitude": 33.36,
+    "longitude": 126.51
   },
   {
     "id": "halla-eoseungsaengak",
@@ -235,6 +267,8 @@
     "rights_status": "commercial_embedding_not_verified",
     "connection_status": "pending",
     "x": 20,
-    "y": 89
+    "y": 89,
+    "latitude": 33.393,
+    "longitude": 126.495
   }
 ]
