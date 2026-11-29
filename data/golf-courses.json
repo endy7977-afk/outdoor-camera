@@ -87,23 +87,18 @@
       "city": "포천시",
       "address": "경기 포천시 신북면 포천로 2499",
       "provider": "아도니스 컨트리클럽",
-      "officialUrl": "https://www.adoniscc.co.kr/live-cam",
+      "officialUrl": "https://www.aonecc.co.kr/customer/notice",
       "webcams": [
         {
-          "name": "아도니스CC 실시간 영상",
-          "type": "official",
-          "url": "https://www.adoniscc.co.kr/live-cam"
-        },
-        {
-          "name": "아도니스 골프장 현장 라이브캠",
-          "type": "external-page",
-          "url": "https://www.cctv-world.kr/domestic/gyeonggi/adonis-country-club",
-          "sourceLabel": "외부 CCTV 서비스",
-          "linkLabel": "외부 실시간 CCTV 열기 ↗"
+          "name": "아도니스CC 실시간 웹캠",
+          "type": "official-page",
+          "url": "https://www.aonecc.co.kr/customer/notice",
+          "sourceLabel": "골프장 공식 공지 · 2023년 웹캠 오픈 안내",
+          "linkLabel": "공식 웹캠 안내 확인 ↗"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official"
+      "cameraStatus": "official-webcam-announced"
     },
     {
       "id": "sophia-green",
@@ -1010,6 +1005,26 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending"
+    },
+    {
+      "id": "ochang-edinburgh",
+      "name": "오창에딘버러CC",
+      "region": "충청북도",
+      "city": "청주시",
+      "address": "충북 청주시 청원구 오창읍 두릉유리로 846",
+      "provider": "오창에딘버러 컨트리클럽",
+      "officialUrl": "https://www.ochangedincc.com/?type=pc",
+      "webcams": [
+        {
+          "name": "오창에딘버러CC 실시간 영상",
+          "type": "official-page",
+          "url": "https://www.ochangedincc.com/?type=pc",
+          "sourceLabel": "골프장 공식 홈페이지 · 실시간 영상 메뉴",
+          "linkLabel": "공식 실시간 영상 열기 ↗"
+        }
+      ],
+      "roadCameras": [],
+      "cameraStatus": "official-live-webcam"
     }
   ]
 }
