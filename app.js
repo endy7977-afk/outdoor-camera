@@ -90,8 +90,8 @@ function renderMountainMap(){
    const items=group.map(c=>'<button type="button" class="mountain-cluster-item '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span>'+esc(c.name)+'</button>').join("");
    stacks.push('<div class="mountain-cluster-list" style="left:'+Math.min(84,cx+1.5)+'%;top:'+Math.max(2,cy-(group.length*2.2))+'%">'+items+'</div>');
  });
- const makeList=items=>items.map(c=>'<button type="button" class="mountain-halla-item '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span>'+esc(c.name.replace(c.mountain+" ",""))+'</button>').join("");
- map.innerHTML=mountainMapShape+'<div class="mountain-pin-layer">'+pins.join("")+'</div>'+stacks.join("")+'<div class="mountain-halla-list" aria-label="한라산 카메라 지점">'+makeList(halla)+'</div><div class="mountain-jiri-list" aria-label="지리산 카메라 지점">'+makeList(jiri)+'</div>';
+ const makeList=(items,showMountain=false)=>items.map(c=>'<button type="button" class="mountain-halla-item '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span>'+esc(showMountain?c.name:c.name.replace(c.mountain+" ",""))+'</button>').join("");
+ map.innerHTML=mountainMapShape+'<div class="mountain-pin-layer">'+pins.join("")+'</div>'+stacks.join("")+'<div class="mountain-halla-list" aria-label="한라산 카메라 지점">'+makeList(halla)+'</div><div class="mountain-jiri-list" aria-label="지리산 카메라 지점">'+makeList(jiri,true)+'</div>';
  map.querySelectorAll("[data-mountain]").forEach(b=>b.addEventListener("click",()=>{selectedMountainId=b.dataset.mountain;renderMountainMap();renderMountainPanel();if(window.matchMedia("(max-width:700px)").matches)panel.scrollIntoView({behavior:"smooth",block:"start"});}));
  $("#mountainCount").textContent=mountainCameras.length+"개 지점";
  renderMountainPanel();
