@@ -29,12 +29,23 @@
       "officialUrl": "https://www.tyleisure.co.kr/html_creek/webcam.asp",
       "webcams": [
         {
-          "name": "크리크 코스 1·7·8번 홀",
+          "name": "크리크 코스 1번 홀",
+          "type": "official",
+          "url": "https://www.tyleisure.co.kr/html_creek/webcam.asp"
+        },
+        {
+          "name": "크리크 코스 7번 홀",
+          "type": "official",
+          "url": "https://www.tyleisure.co.kr/html_creek/webcam.asp"
+        },
+        {
+          "name": "크리크 코스 8번 홀",
           "type": "official",
           "url": "https://www.tyleisure.co.kr/html_creek/webcam.asp"
         }
       ],
-      "roadCameras": []
+      "roadCameras": [],
+      "cameraStatus": "official"
     },
     {
       "id": "shinwon",
@@ -51,7 +62,8 @@
           "url": "https://www.swcc.co.kr/swp/webCam"
         }
       ],
-      "roadCameras": []
+      "roadCameras": [],
+      "cameraStatus": "official"
     },
     {
       "id": "ildonglakes",
@@ -73,7 +85,44 @@
           "url": "https://m.ildonglakes.co.kr/weather/video"
         }
       ],
-      "roadCameras": []
+      "roadCameras": [],
+      "cameraStatus": "official"
+    },
+    {
+      "id": "adonis",
+      "name": "아도니스CC",
+      "region": "경기도",
+      "city": "포천시",
+      "address": "경기 포천시 신북면 포천로 2499",
+      "provider": "아도니스 컨트리클럽",
+      "officialUrl": "https://www.adoniscc.co.kr/live-cam",
+      "webcams": [
+        {
+          "name": "아도니스CC 실시간 영상",
+          "type": "official",
+          "url": "https://www.adoniscc.co.kr/live-cam"
+        }
+      ],
+      "roadCameras": [],
+      "cameraStatus": "official"
+    },
+    {
+      "id": "sophia-green",
+      "name": "소피아그린CC",
+      "region": "경기도",
+      "city": "여주시",
+      "address": "경기 여주시 점동면 소피아그린길 84",
+      "provider": "소피아그린 컨트리클럽",
+      "officialUrl": "https://sophiagreen.co.kr/board/weather",
+      "webcams": [
+        {
+          "name": "황학코스 1·2번 홀",
+          "type": "official",
+          "url": "https://sophiagreen.co.kr/board/weather"
+        }
+      ],
+      "roadCameras": [],
+      "cameraStatus": "legacy-browser-limited"
     }
   ]
 }
