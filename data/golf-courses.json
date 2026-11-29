@@ -91,6 +91,13 @@
           "name": "아도니스CC 실시간 영상",
           "type": "official",
           "url": "https://www.adoniscc.co.kr/live-cam"
+        },
+        {
+          "name": "아도니스 골프장 현장 라이브캠",
+          "type": "external-page",
+          "url": "https://www.cctv-world.kr/domestic/gyeonggi/adonis-country-club",
+          "sourceLabel": "외부 CCTV 서비스",
+          "linkLabel": "외부 실시간 CCTV 열기 ↗"
         }
       ],
       "roadCameras": [],
@@ -246,6 +253,66 @@
       ],
       "roadCameras": [],
       "cameraStatus": "official-weather-page"
+    },
+    {
+      "id": "88cc",
+      "name": "88CC",
+      "region": "경기도",
+      "city": "용인시",
+      "address": "경기 용인시 기흥구 석성로 521번길 169",
+      "provider": "88컨트리클럽",
+      "officialUrl": "https://www.88countryclub.co.kr/",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "official-camera-not-confirmed"
+    },
+    {
+      "id": "bearcreek-pocheon",
+      "name": "베어크리크GC 포천",
+      "region": "경기도",
+      "city": "포천시",
+      "address": "경기 포천시 화현면 달인동로 35",
+      "provider": "베어크리크 골프클럽",
+      "officialUrl": "https://www.bearcreek.co.kr/",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "official-camera-not-confirmed"
+    },
+    {
+      "id": "rexfield",
+      "name": "렉스필드CC",
+      "region": "경기도",
+      "city": "여주시",
+      "address": "경기 여주시 산북면 광여로 1115",
+      "provider": "렉스필드 컨트리클럽",
+      "officialUrl": "https://www.rexfield.com/",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "official-camera-not-confirmed"
+    },
+    {
+      "id": "namchon",
+      "name": "남촌CC",
+      "region": "경기도",
+      "city": "광주시",
+      "address": "경기 광주시 곤지암읍 부항길 135-38",
+      "provider": "남촌컨트리클럽",
+      "officialUrl": "https://www.namchoncc.co.kr/",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "official-camera-not-confirmed"
+    },
+    {
+      "id": "lakeside",
+      "name": "레이크사이드CC",
+      "region": "경기도",
+      "city": "용인시",
+      "address": "경기 용인시 처인구 모현읍 능원로 181",
+      "provider": "레이크사이드 컨트리클럽",
+      "officialUrl": "https://www.lakeside.kr/",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "official-camera-not-confirmed"
     }
   ]
 }
