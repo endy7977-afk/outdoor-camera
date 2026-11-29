@@ -380,3 +380,12 @@
 .mountain-embed-note{margin:7px 2px 0;color:#819088;font-size:10px;line-height:1.5}
 .mountain-open-source{display:inline-block;margin-top:10px;padding:8px 12px;border-radius:7px;background:#1d594b;color:#fff!important;font-size:11px;font-weight:700;text-decoration:none}
 @media(max-width:700px){.mountain-embed-frame,.mountain-embed-frame iframe{min-height:190px}}
+
+/* Correct aspect ratio for the Seoraksan official video page */
+.mountain-embed-frame{position:relative;width:100%;aspect-ratio:16/9;height:auto;min-height:0;overflow:hidden;border-radius:9px;background:#101714}
+.mountain-embed-frame iframe{position:absolute;inset:0;display:block;width:100%;height:100%;min-height:0;border:0;background:#101714}
+.mountain-external-only{aspect-ratio:16/9;min-height:190px;border-radius:9px;background:linear-gradient(145deg,#e4ede5,#cbdacf);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;color:#244b3d}
+.mountain-external-only>span{font-size:29px;margin-bottom:9px}
+.mountain-external-only strong{font-size:14px}
+.mountain-external-only p{max-width:420px;font-size:11px;line-height:1.65;color:#60796b;margin:7px 0 0}
+@media(max-width:700px){.mountain-external-only{min-height:160px}}
