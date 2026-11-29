@@ -262,45 +262,51 @@
     "webcams": [
       {
         "name": "만선하우스",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=01",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=01"
       },
       {
         "name": "만선봉 정상",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=02",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=02"
       },
       {
         "name": "하이디하우스",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=03",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=03"
       },
       {
         "name": "서역기행·썬다운",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=04",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=04"
       },
       {
         "name": "설천하우스",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=05",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=05"
       },
       {
         "name": "설천 상단 슬로프",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=06",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=06"
       },
       {
         "name": "설천봉 정상",
@@ -312,34 +318,38 @@
       },
       {
         "name": "모차르트·미뉴에트",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=08",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=08"
       },
       {
         "name": "폴카",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=09",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=09"
       },
       {
         "name": "실크로드·미뉴에트 하단",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=10",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=10"
       },
       {
         "name": "커넥션",
-        "url": "https://www.mdysresort.com/guide/webcam_popup_jh.asp?cam_num=11",
+        "url": "https://m.mdysresort.com/webcam/webcam_20151124.asp",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "external"
+        "playback": "hls",
+        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?muju=11"
       }
     ],
-    "source": "공식 덕유산 실시간보기 페이지. 카메라 선택형이며 공식 안내상 카메라 이용시간은 1분.",
+    "source": "무주덕유산리조트 공식 모바일 웹캠 페이지의 카메라별 동적 리다이렉트 주소를 Cloudflare Worker에서 조회해 HLS로 연결. 카메라별 실제 재생은 사이트에서 확인 필요.",
     "webcam_count": 11
   },
   {
