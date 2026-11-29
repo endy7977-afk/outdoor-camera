@@ -40,15 +40,15 @@
     "mountain": "설악산",
     "region": "강원",
     "provider": "강원지방기상청 / 국립공원공단",
-    "url": "https://m.knps.or.kr/live/seorak.do",
-    "mode": "official-page-embed",
+    "url": "https://knps.or.kr/common/cctv/cctv3.do",
+    "mode": "official-video-page-embed",
     "rights_status": "commercial_embedding_not_verified",
-    "connection_status": "embed-attempt",
+    "connection_status": "embed-retry",
     "x": 65.77,
     "y": 8.23,
     "latitude": 38.1935,
     "longitude": 128.4757,
-    "embed_url": "https://m.knps.or.kr/live/seorak.do"
+    "embed_url": "https://knps.or.kr/common/cctv/cctv3.do"
   },
   {
     "id": "odaesan-duro",
@@ -228,14 +228,14 @@
     "region": "제주",
     "provider": "한라산국립공원관리소",
     "url": "https://www.jeju.go.kr/tool/halla/cctv_01.html",
-    "mode": "official-page-embed",
+    "mode": "official-popup-page",
     "rights_status": "commercial_embedding_not_verified",
-    "connection_status": "embed-attempt",
+    "connection_status": "external-popup",
     "x": 25,
     "y": 94,
     "latitude": 33.361,
     "longitude": 126.5356,
-    "embed_url": "https://www.jeju.go.kr/tool/halla/cctv_01.html"
+    "external_only": true
   },
   {
     "id": "halla-wanggwanreung",
@@ -244,15 +244,15 @@
     "mountain": "한라산",
     "region": "제주",
     "provider": "한라산국립공원관리소",
-    "url": "https://www.jeju.go.kr/tool/halla/cctv_02.html",
-    "mode": "official-page-embed",
+    "url": "https://www.jeju.go.kr/tool/halla/cctv_01.html",
+    "mode": "official-popup-page",
     "rights_status": "commercial_embedding_not_verified",
-    "connection_status": "embed-attempt",
+    "connection_status": "external-popup",
     "x": 28,
     "y": 92,
     "latitude": 33.367,
     "longitude": 126.55,
-    "embed_url": "https://www.jeju.go.kr/tool/halla/cctv_02.html"
+    "external_only": true
   },
   {
     "id": "halla-witseoreum",
@@ -261,15 +261,15 @@
     "mountain": "한라산",
     "region": "제주",
     "provider": "한라산국립공원관리소",
-    "url": "https://www.jeju.go.kr/tool/halla/cctv_03.html",
-    "mode": "official-page-embed",
+    "url": "https://www.jeju.go.kr/tool/halla/cctv_01.html",
+    "mode": "official-popup-page",
     "rights_status": "commercial_embedding_not_verified",
-    "connection_status": "embed-attempt",
+    "connection_status": "external-popup",
     "x": 22,
     "y": 92,
     "latitude": 33.36,
     "longitude": 126.51,
-    "embed_url": "https://www.jeju.go.kr/tool/halla/cctv_03.html"
+    "external_only": true
   },
   {
     "id": "halla-eoseungsaengak",
@@ -278,14 +278,14 @@
     "mountain": "한라산",
     "region": "제주",
     "provider": "한라산국립공원관리소",
-    "url": "https://www.jeju.go.kr/tool/halla/cctv_04.html",
-    "mode": "official-page-embed",
+    "url": "https://www.jeju.go.kr/tool/halla/cctv_01.html",
+    "mode": "official-popup-page",
     "rights_status": "commercial_embedding_not_verified",
-    "connection_status": "embed-attempt",
+    "connection_status": "external-popup",
     "x": 20,
     "y": 89,
     "latitude": 33.393,
     "longitude": 126.495,
-    "embed_url": "https://www.jeju.go.kr/tool/halla/cctv_04.html"
+    "external_only": true
   }
 ]
