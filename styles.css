@@ -423,3 +423,12 @@
 .golf-source-note{margin-top:12px;font-size:10px;line-height:1.5;color:#819088}
 .golf-empty{border:1px dashed #cbd6cb;border-radius:10px;background:#fff;padding:18px;text-align:center;color:#71817b;font-size:11px}
 @media(max-width:700px){.golf-region-picker{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.golf-region{min-height:49px;font-size:11px}.golf-course{padding:9px 10px}.golf-webcam-panel{padding:10px}.golf-course-heading h2{font-size:16px}.golf-cam-grid{grid-template-columns:1fr;gap:9px}.golf-cam-title small{font-size:9px}.golf-cam-view{aspect-ratio:16/9}}
+
+/* Distinguish golf region selection from course selection */
+.golf-selection-block{background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px 14px 10px;margin-bottom:0}
+.golf-step-heading{display:flex;align-items:center;gap:8px;margin-bottom:10px;color:#294b3d;font-size:13px;font-weight:800}
+.golf-step-heading span{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#e8f0e9;color:#1d594b;font-size:10px}
+.golf-region-picker{margin-bottom:0}
+.golf-selection-divider{display:flex;align-items:center;gap:12px;margin:10px 2px;color:#829088;font-size:10px;text-align:center}
+.golf-selection-divider:before,.golf-selection-divider:after{content:"";height:1px;background:#dce5dd;flex:1}
+.golf-live-video{display:block;width:100%;height:100%;aspect-ratio:16/9;object-fit:contain;background:#101714}
