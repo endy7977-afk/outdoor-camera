@@ -49,11 +49,11 @@
       "officialUrl": "https://www.swcc.co.kr/swp/webCam",
       "webcams": [
         {
-          "name": "신원CC 잔디광장 웹캠",
+          "name": "신원CC 잔디광장",
           "type": "official-page",
           "url": "https://www.swcc.co.kr/swp/webCam",
           "sourceLabel": "골프장 공식 웹캠 · 24시간 연속촬영",
-          "linkLabel": "신원CC 실시간 웹캠 열기 ↗"
+          "linkLabel": "신원CC 공식 실시간 영상 열기 ↗"
         }
       ],
       "roadCameras": [],
@@ -66,21 +66,21 @@
       "city": "포천시",
       "address": "경기 포천시 일동면",
       "provider": "일동레이크 골프클럽",
-      "officialUrl": "https://m.ildonglakes.co.kr/weather/video",
+      "officialUrl": "https://www.ildonglakes.co.kr/weather/video",
       "webcams": [
         {
           "name": "드라이빙레인지",
           "type": "official-page",
           "url": "https://www.ildonglakes.co.kr/weather/video",
           "sourceLabel": "골프장 공식 웹캠 · 24시간 연속촬영",
-          "linkLabel": "일동레이크 실시간 영상 열기 ↗"
+          "linkLabel": "일동레이크 공식 실시간 영상 열기 ↗"
         },
         {
           "name": "힐코스 9번 홀",
           "type": "official-page",
           "url": "https://www.ildonglakes.co.kr/weather/video",
           "sourceLabel": "골프장 공식 웹캠 · 24시간 연속촬영",
-          "linkLabel": "일동레이크 실시간 영상 열기 ↗"
+          "linkLabel": "일동레이크 공식 실시간 영상 열기 ↗"
         }
       ],
       "roadCameras": [],
@@ -93,25 +93,18 @@
       "city": "포천시",
       "address": "경기 포천시 신북면 포천로 2499",
       "provider": "아도니스 컨트리클럽",
-      "officialUrl": "https://www.aonecc.co.kr/customer/notice",
+      "officialUrl": "https://www.adoniscc.co.kr/live-cam",
       "webcams": [
         {
-          "name": "아도니스CC 실시간 라이브캠",
-          "type": "external-page",
-          "url": "https://www.cctv-world.kr/domestic/gyeonggi/adonis-country-club",
-          "sourceLabel": "외부 실시간 CCTV 서비스 · 골프장 라이브캠",
-          "linkLabel": "아도니스CC 실시간 라이브캠 열기 ↗"
-        },
-        {
-          "name": "아도니스CC 공식 웹캠 오픈 안내",
+          "name": "아도니스CC 실시간 웹캠",
           "type": "official-page",
-          "url": "https://www.aonecc.co.kr/customer/notice",
-          "sourceLabel": "골프장 공식 공지 · 2023년 웹캠 오픈 안내",
-          "linkLabel": "공식 웹캠 운영 공지 확인 ↗"
+          "url": "https://www.adoniscc.co.kr/live-cam",
+          "sourceLabel": "골프장 공식 웹캠 · 24시간 연속촬영",
+          "linkLabel": "아도니스CC 공식 실시간 영상 열기 ↗"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "external-live-page-and-official-notice"
+      "cameraStatus": "official-live-page"
     },
     {
       "id": "sophia-green",
