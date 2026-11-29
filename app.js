@@ -100,8 +100,20 @@ function renderMountainPanel(){
  const panel=$("#mountainWebcamPanel");if(!panel)return;
  const c=mountainCameras.find(x=>x.id===selectedMountainId);
  if(!c){panel.innerHTML='<div class="mountain-empty">지도에서 산 이름을 선택하면 웹캠이 여기에 표시됩니다.</div>';return;}
- const stream=c.stream_url?'<div class="ski-video-frame"><video class="ski-hls-video" controls muted playsinline preload="metadata" data-stream="'+esc(resolveStreamUrl(c.stream_url))+'" aria-label="'+esc(c.name)+' 웹캠"></video><p class="ski-player-status" data-player-status hidden></p><button type="button" class="ski-play-button" data-play-stream hidden>다시 시도</button></div>':'<div class="mountain-video-pending"><span>📹</span><strong>영상 연결 준비 중</strong><p>이 지점은 후보 목록에 포함되어 있으며, 원본 영상 주소와 임베딩 가능 여부를 확인하고 있습니다.</p></div>';
- panel.innerHTML='<article class="mountain-selected-camera"><div class="mountain-selected-heading"><div><span class="eyebrow">'+esc(c.region)+' · '+esc(c.mountain)+'</span><h2>'+esc(c.name)+'</h2></div><span class="mountain-status">연결 확인 중</span></div>'+stream+'<div class="mountain-source-row"><span>제공기관: '+esc(c.provider)+'</span><a href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">공식 영상 페이지 ↗</a></div></article>';
+ let stream="";
+ let status="공식 페이지 연결";
+ if(c.stream_url){
+   stream='<div class="ski-video-frame"><video class="ski-hls-video" controls muted playsinline preload="metadata" data-stream="'+esc(resolveStreamUrl(c.stream_url))+'" aria-label="'+esc(c.name)+' 웹캠"></video><p class="ski-player-status" data-player-status hidden></p><button type="button" class="ski-play-button" data-play-stream hidden>다시 시도</button></div>';
+   status="직접 영상 연결";
+ }else if(c.embed_url){
+   stream='<div class="mountain-embed-frame"><iframe src="'+esc(c.embed_url)+'" title="'+esc(c.name)+' 공식 실시간 CCTV" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><p class="mountain-embed-note">운영기관 공식 영상 페이지를 화면에 표시합니다. 임베드가 차단되면 아래 공식 페이지 링크를 눌러 확인해 주세요.</p>';
+   status="공식 영상 표시 시도";
+ }else{
+   const maintenance=c.connection_status==="maintenance";
+   status=maintenance?"점검 중":"공식 페이지 연결";
+   stream='<div class="mountain-video-pending"><span>📹</span><strong>'+(maintenance?"운영기관 점검 표시":"공식 영상 페이지에서 보기")+'</strong><p>'+(maintenance?"국립공원공단 목록에서 점검 중으로 표시된 지점입니다. 점검이 끝나면 영상 연결을 다시 확인하겠습니다.":"국립공원공단 공식 영상 목록으로 연결합니다. 페이지에서 해당 산의 카메라를 선택하면 원본 영상을 볼 수 있습니다.")+'</p><a class="mountain-open-source" href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">공식 영상 목록 열기 ↗</a></div>';
+ }
+ panel.innerHTML='<article class="mountain-selected-camera"><div class="mountain-selected-heading"><div><span class="eyebrow">'+esc(c.region)+' · '+esc(c.mountain)+'</span><h2>'+esc(c.name)+'</h2></div><span class="mountain-status">'+status+'</span></div>'+stream+'<div class="mountain-source-row"><span>제공기관: '+esc(c.provider)+'</span><a href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">공식 영상 페이지 ↗</a></div></article>';
  if(c.stream_url)initHlsPlayers(panel);
 }
 
