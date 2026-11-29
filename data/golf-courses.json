@@ -87,14 +87,14 @@
       "city": "포천시",
       "address": "경기 포천시 신북면 포천로 2499",
       "provider": "아도니스 컨트리클럽",
-      "officialUrl": "https://aonecc.net/public/live-cam",
+      "officialUrl": "https://www.adoniscc.co.kr/live-cam",
       "webcams": [
         {
           "name": "아도니스CC 실시간 웹캠",
           "type": "official-page",
-          "url": "https://aonecc.net/public/live-cam",
-          "sourceLabel": "골프장 공식 실시간 영상 안내 · 24시간 운영",
-          "linkLabel": "아도니스CC 실시간 영상 열기 ↗"
+          "url": "https://www.adoniscc.co.kr/live-cam",
+          "sourceLabel": "골프장 공식 웹캠 · 24시간 운영",
+          "linkLabel": "아도니스CC 공식 실시간 영상 열기 ↗"
         }
       ],
       "roadCameras": [],
@@ -1013,18 +1013,30 @@
       "city": "청주시",
       "address": "충북 청주시 청원구 오창읍 두릉유리로 846",
       "provider": "오창에딘버러 컨트리클럽",
-      "officialUrl": "https://ochangedincc.com/",
+      "officialUrl": "https://www.ochangedincc.com/",
       "webcams": [
         {
           "name": "오창에딘버러CC 실시간 영상",
           "type": "official-page",
-          "url": "https://ochangedincc.com/",
-          "sourceLabel": "골프장 공식 홈페이지 · 실시간 영상 메뉴",
-          "linkLabel": "공식 홈페이지에서 실시간 영상 열기 ↗"
+          "url": "https://www.ochangedincc.com/",
+          "sourceLabel": "골프장 공식 홈페이지 · 실시간 영상은 외부 Camtour 서비스",
+          "linkLabel": "공식 홈페이지 실시간 영상 메뉴 열기 ↗"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-webcam"
+      "cameraStatus": "official-external-stream-page"
+    },
+    {
+      "id": "flamingo",
+      "name": "플라밍고CC",
+      "region": "충청남도",
+      "city": "당진시",
+      "address": "충남 당진시 석문면 산단8로 299",
+      "provider": "플라밍고 컨트리클럽",
+      "officialUrl": "https://flamingocc.co.kr/",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending"
     }
   ]
 }
