@@ -163,11 +163,6 @@
           "name": "휘닉스CC 라이브 캠",
           "type": "hls",
           "url": "https://streaming.phoenixhnr.co.kr/hls/bc_02_01.m3u8"
-        },
-        {
-          "name": "태기산 나인CC 라이브 캠",
-          "type": "hls",
-          "url": "https://streaming.phoenixhnr.co.kr/hls/yh_01_01.m3u8"
         }
       ],
       "roadCameras": [],
