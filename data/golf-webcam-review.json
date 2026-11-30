@@ -5412,6 +5412,22 @@
         "https://www.data.go.kr/data/3068943/openapi.do"
       ],
       "outcome": "실제 카메라별 공개 영상 URL과 좌표가 확인되지 않은 조회 페이지를 CCTV로 오인하지 않도록 데이터 정정. API 인증키는 코드/도구에서 읽을 수 없으므로 임의로 우회하지 않음."
+    },
+    {
+      "date": "2026-11-30",
+      "scope": "도로 CCTV 우선 연결 준비도 재점검",
+      "findings": [
+        "경기도 getCctvInfoList는 CCTV명, 경도·위도, 도로명, liveUrl, vodUrl, cctvType를 제공한다.",
+        "UTIC는 전국 지자체 교통관제 CCTV를 제공하지만 신청 인증키와 IP 인증이 필요하고 영상은 기관 사정에 따라 중단될 수 있다.",
+        "국토교통부 교통CCTV 위치 API는 위치·설치정보용이며 영상 URL은 CCTV 화상자료 API와 별도 대조해야 한다."
+      ],
+      "sources": [
+        "https://openapigits.gg.go.kr/api/jsp/manual_getCctvInfoList.jsp",
+        "https://www.utic.go.kr/guide/utisRefCctv.do",
+        "https://www.data.go.kr/data/3068943/openapi.do",
+        "https://www.data.go.kr/data/15040466/openapi.do"
+      ],
+      "outcome": "실제 좌표와 영상 URL이 확인된 카메라만 등록하도록 조사 기준 보완. 인증키가 확인되지 않아 카메라와 거리를 추정 등록하지 않음."
     }
   ],
   "addressAudit": {
@@ -10594,6 +10610,8 @@
         "방범·시설 내부용 카메라 제외",
         "좌표 미확인 시 거리 임의 표기 금지"
       ]
-    }
+    },
+    "preferredImplementation": "경기도는 getCctvInfoList의 CCTV 좌표와 liveUrl을 우선 사용. 타 지역은 국토부 CCTV 위치자료와 CCTV 화상자료를 별도 대조하고, UTIC는 인증키/IP 승인 후 보조 원천으로 사용.",
+    "matchingRule": "골프장 정문/클럽하우스 대표좌표와 카메라 좌표 간 직선거리 계산 후 3km 이내 우선, 부족하면 5km까지 확대. 도로 촬영 및 영상 URL이 확인된 카메라만 최대 3개 등록."
   }
 }
