@@ -2518,9 +2518,17 @@
       "city": "용인시 처인구 백암면",
       "address": "경기도 용인시 처인구 백암면",
       "provider": "써닝포인트",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "써닝포인트CC 코스 웹캠",
+          "type": "official-page",
+          "url": "https://www.sunningpoint.com/",
+          "sourceLabel": "골프장 공식 홈페이지 · 골프장 설치 웹캠 운영 정보 외부 카메라 디렉터리에서 확인",
+          "linkLabel": "써닝포인트CC 공식 웹사이트 열기 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "cameraStatus": "official-camera-browser-check",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
@@ -3270,9 +3278,17 @@
       "city": "",
       "address": "",
       "provider": "서경타니",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "서경타니CC 실시간 CCTV",
+          "type": "official-page",
+          "url": "https://www.tanicc.co.kr/mobile/?bct=01&mct=07",
+          "sourceLabel": "골프장 공식 실시간날씨 페이지 · CCTV 운영시간 07:00~18:00",
+          "linkLabel": "서경타니CC 공식 실시간 영상 열기 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "cameraStatus": "official-camera-browser-check",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified"
     },
