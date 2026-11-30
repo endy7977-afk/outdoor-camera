@@ -2,7 +2,7 @@
   "updatedAt": "2026-11-30",
   "scope": "전국 골프장 전체",
   "totalCourses": 628,
-  "browserCheckCount": 31,
+  "browserCheckCount": 20,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -115,18 +115,6 @@
       "status": "대기"
     },
     {
-      "courseId": "suwoncc",
-      "courseName": "수원CC",
-      "region": "경기도",
-      "address": "경기도 용인시 기흥구 중부대로 495",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "수원CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/1ipphhg",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
-    },
-    {
       "courseId": "namboo",
       "courseName": "남부CC",
       "region": "경기도",
@@ -135,18 +123,6 @@
       "cameraName": "남부CC 공식 날씨안내",
       "url": "https://www.namboocc.co.kr/",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "namboo",
-      "courseName": "남부CC",
-      "region": "경기도",
-      "address": "경기도 용인시 기흥구 사은로 163",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "남부CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/18ssc7j",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
       "status": "대기"
     },
     {
@@ -161,18 +137,6 @@
       "status": "대기"
     },
     {
-      "courseId": "88cc",
-      "courseName": "88CC",
-      "region": "경기도",
-      "address": "경기 용인시 기흥구 석성로 521번길 169",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "88CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/16qbvn1",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
-    },
-    {
       "courseId": "bearcreek-pocheon",
       "courseName": "베어크리크 골프클럽 포천",
       "region": "경기도",
@@ -181,18 +145,6 @@
       "cameraName": "베어크리크 포천 인근 도로 CCTV 조회",
       "url": "https://www.teeweather.com/golf/bear-creek-gc",
       "source": "티웨더 · 골프장 주변 CCTV 4개 채널 안내 · 브라우저 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "lakeside",
-      "courseName": "레이크사이드CC",
-      "region": "경기도",
-      "address": "경기 용인시 처인구 모현읍 능원로 181",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "레이크사이드CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/npwwfo",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
       "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
       "status": "대기"
     },
@@ -273,93 +225,9 @@
       "url": "https://www.ochangedincc.com/",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
       "status": "대기"
-    },
-    {
-      "courseId": "kgba-3-07",
-      "courseName": "이스트밸리CC",
-      "region": "경기도",
-      "address": "경기 광주시",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "이스트밸리CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/fmo1a3",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "kgba-3-32",
-      "courseName": "강남300CC",
-      "region": "경기도",
-      "address": "경기 광주시",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "강남300CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/1r1ahg2",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "kgba-4-09",
-      "courseName": "코리아CC",
-      "region": "경기도",
-      "address": "경기 용인시",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "코리아CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/1djs8gy",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "kgba-4-28",
-      "courseName": "골드CC",
-      "region": "경기도",
-      "address": "경기 용인시 기흥구 고매동",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "골드CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/a3abk0",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "kgba-8-03",
-      "courseName": "핀크스CC",
-      "region": "제주특별자치도",
-      "address": "제주 서귀포시 안덕면",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "핀크스CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/1tbvyus",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "kgba-8-14",
-      "courseName": "나인브릿지CC",
-      "region": "제주특별자치도",
-      "address": "제주 서귀포시 안덕면",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "나인브릿지CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/glpxvk",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "directory-473",
-      "courseName": "해솔리아CC",
-      "region": "경기도",
-      "address": "경기 용인시 처인구 이동면",
-      "kind": "주변 도로 CCTV 조회 페이지",
-      "cameraName": "해솔리아CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/oqnycr",
-      "source": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기",
-      "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
     }
   ],
-  "researchBacklogCount": 601,
+  "researchBacklogCount": 611,
   "researchBacklog": [
     {
       "courseId": "taekwang",
@@ -367,6 +235,22 @@
       "region": "경기도",
       "city": "용인시",
       "address": "경기도 용인시 기흥구 흥덕4로 77",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
+      "courseId": "suwoncc",
+      "courseName": "수원CC",
+      "region": "경기도",
+      "city": "용인시",
+      "address": "경기도 용인시 기흥구 중부대로 495",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
+      "courseId": "88cc",
+      "courseName": "88CC",
+      "region": "경기도",
+      "city": "용인시",
+      "address": "경기 용인시 기흥구 석성로 521번길 169",
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
@@ -383,6 +267,14 @@
       "region": "경기도",
       "city": "광주시",
       "address": "경기 광주시 곤지암읍 부항길 135-38",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
+      "courseId": "lakeside",
+      "courseName": "레이크사이드CC",
+      "region": "경기도",
+      "city": "용인시",
+      "address": "경기 용인시 처인구 모현읍 능원로 181",
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
@@ -1274,6 +1166,14 @@
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
+      "courseId": "kgba-3-07",
+      "courseName": "이스트밸리CC",
+      "region": "경기도",
+      "city": "경기 광주시",
+      "address": "경기 광주시",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
       "courseId": "kgba-3-08",
       "courseName": "웰링턴CC",
       "region": "경기도",
@@ -1426,6 +1326,14 @@
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
+      "courseId": "kgba-3-32",
+      "courseName": "강남300CC",
+      "region": "경기도",
+      "city": "경기 광주시",
+      "address": "경기 광주시",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
       "courseId": "kgba-4-01",
       "courseName": "화성상록CC",
       "region": "경기도",
@@ -1463,6 +1371,14 @@
       "region": "경기도",
       "city": "용인시 처인구",
       "address": "경기도 용인시 처인구",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
+      "courseId": "kgba-4-09",
+      "courseName": "코리아CC",
+      "region": "경기도",
+      "city": "경기 용인시",
+      "address": "경기 용인시",
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
@@ -1575,6 +1491,14 @@
       "region": "경기도",
       "city": "안성시 보개면",
       "address": "경기도 안성시 보개면",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
+      "courseId": "kgba-4-28",
+      "courseName": "골드CC",
+      "region": "경기도",
+      "city": "경기 용인시 기흥구 고매동",
+      "address": "경기 용인시 기흥구 고매동",
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
@@ -2106,6 +2030,14 @@
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
+      "courseId": "kgba-8-03",
+      "courseName": "핀크스CC",
+      "region": "제주특별자치도",
+      "city": "제주 서귀포시 안덕면",
+      "address": "제주 서귀포시 안덕면",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
       "courseId": "kgba-8-04",
       "courseName": "테디밸리CC",
       "region": "제주특별자치도",
@@ -2183,6 +2115,14 @@
       "region": "제주특별자치도",
       "city": "서귀포시",
       "address": "제주특별자치도 서귀포시 상예로 530",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
+      "courseId": "kgba-8-14",
+      "courseName": "나인브릿지CC",
+      "region": "제주특별자치도",
+      "city": "제주 서귀포시 안덕면",
+      "address": "제주 서귀포시 안덕면",
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
@@ -4706,6 +4646,14 @@
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
+      "courseId": "directory-473",
+      "courseName": "해솔리아CC",
+      "region": "경기도",
+      "city": "경기 용인시 처인구 이동면",
+      "address": "경기 용인시 처인구 이동면",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
       "courseId": "directory-478",
       "courseName": "태영CC",
       "region": "경기도",
@@ -5171,9 +5119,8 @@
     }
   ],
   "notes": [
-    "공식 웹캠을 우선 등록하고, 공식 카메라가 없을 때 골프장 주소 기준 인근 도로 CCTV 페이지를 대체로 연결합니다.",
-    "외부 CCTV 조회 페이지는 실제 CCTV 영상이 매번 제공된다는 보장이 없으므로 브라우저 확인 전까지 대기 상태입니다.",
-    "실제 카메라 위치/거리 확인이 안 된 페이지는 임의로 개별 CCTV 지점이라고 표시하지 않습니다.",
+    "검증 가능한 공식 웹캠 또는 골프장별 외부 CCTV URL만 등록합니다.",
+    "주소/좌표에 대응하는 개별 CCTV 위치를 확인하지 못한 곳은 CCTV 링크를 임의로 만들지 않고 조사 대기로 둡니다.",
     "브라우저에서 재생을 확인하지 않은 영상은 정상 재생으로 표시하지 않습니다."
   ]
 }
