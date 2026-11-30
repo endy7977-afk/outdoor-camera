@@ -5315,6 +5315,13 @@
       "task": "전국 628개 골프장 주소 상세도 전수 분류 및 CCTV 공공데이터 조사 경로 정리",
       "result": "상세 주소 임시 분류 70곳, 주소 보완 대상 558곳. 지역별 주소 보완 현황과 전체 대상 ID 목록 저장. 국토부 위치 API는 CCTV 위치정보만 제공하고 영상은 별도 API 필요함을 기록.",
       "next": "골프장별 정식 주소/좌표 확보 후 경기도 CCTV API 및 전국 UTIC/국토부 데이터의 좌표를 대조. 설치목적과 촬영방향 검증 후 3개 이내 등록."
+    },
+    {
+      "date": "2026-11-30",
+      "task": "도로 CCTV 원천데이터 경로 재점검 및 실제 영상/위치 데이터 분리",
+      "result": "국토교통부 교통CCTV 위치 API는 위치·설치정보만 제공하며 영상은 별도 API가 필요함을 재확인. 국토부 CCTV 화상자료, 경찰청 UTIC 영상정보, 행정안전부 전국 CCTV 설치·좌표정보를 후보 원천으로 명시. 558곳 주소 보완 분류는 주소 문자열에 숫자 포함 여부를 이용한 임시 휴리스틱이므로 좌표 확보 완료 수로 오해하지 않도록 정의 추가.",
+      "blocker": "이 대화에서 저장소/연결된 도구를 통해 API 키를 읽을 수 없고, GitHub Secrets도 조회 불가. 인증키가 확인되지 않아 전국 API 응답을 받았다고 주장하거나 카메라를 임의 등록하지 않음.",
+      "next": "API 인증키가 연결된 실행 환경에서 지역 bbox 단위로 CCTV 데이터를 수집하고, 좌표·설치목적·영상 URL을 검증해 골프장별 근거리 3대까지 반영."
     }
   ],
   "addressAudit": {
@@ -10427,28 +10434,46 @@
   "roadCctvMethod": {
     "sources": [
       {
-        "name": "국토교통부 교통CCTV 위치정보",
+        "name": "국토교통부 교통CCTV 위치",
         "url": "https://www.data.go.kr/data/3068943/openapi.do",
-        "purpose": "교통 CCTV 위치 및 설치정보. 영상은 별도 소스 필요."
+        "provides": "CCTV 위치·설치정보만 제공. 영상 URL은 포함되지 않음.",
+        "status": "공공데이터 활용신청 필요 여부 및 실제 응답 필드 확인 대상"
       },
       {
-        "name": "경기도 교통정보센터 CCTV API",
-        "url": "https://openapigits.gg.go.kr/api/jsp/manual_getCctvInfoList.jsp",
-        "purpose": "경기도 CCTV 위치·이름·위경도·영상 URL 조회."
+        "name": "국토교통부 CCTV 화상자료",
+        "url": "https://www.data.go.kr/data/15040466/openapi.do",
+        "provides": "전국 고속도로·주요 간선도로 CCTV 실시간 영상정보.",
+        "status": "골프장 주변 영역 검색 및 영상 URL 확인 대상"
       },
       {
-        "name": "경찰청 UTIC 교통 CCTV 개방데이터",
-        "url": "https://www.utic.go.kr/guide/utisRefCctv.do",
-        "purpose": "지자체 교통관제 CCTV 영상 목록."
+        "name": "경찰청 교통 CCTV 영상 정보",
+        "url": "https://www.data.go.kr/data/15148511/openapi.do",
+        "provides": "UTIC 실시간 교통관제 CCTV 영상 URL.",
+        "status": "UTIC 개방데이터 인증키 신청 필요"
       },
       {
         "name": "행정안전부 CCTV정보 조회서비스",
         "url": "https://www.data.go.kr/data/15155042/openapi.do",
-        "purpose": "전국 공공 CCTV 위치·주소·위경도·촬영방향 정보. 모든 장비가 교통/공개영상인 것은 아니므로 목적 분류 필수."
+        "provides": "전국 공공 CCTV 설치목적·주소·좌표·촬영방향.",
+        "status": "교통 목적/도로 촬영 카메라만 필터링. 영상 공개 여부 별도 확인"
+      },
+      {
+        "name": "UTIC CCTV 영상정보 레퍼런스",
+        "url": "https://www.utic.go.kr/guide/utisRefCctv.do",
+        "provides": "교통관제용 실시간 CCTV 영상 URL 안내.",
+        "status": "인증키·IP 허용 및 영상 제공 기관 제한 확인"
       }
     ],
-    "requiredCredentials": "API 원천데이터를 전국 일괄 조회하려면 각 서비스 활용신청 및 인증키가 필요할 수 있음. 현재 저장소에서 해당 인증키 사용 가능 여부는 확인되지 않았으므로 키 없이 영상/좌표 데이터를 추정해 등록하지 않음.",
-    "distanceRule": "골프장 대표 출입구/클럽하우스 좌표와 CCTV 좌표 간 직선거리(km)로 표기. 카메라 방향·도로 촬영 여부 확인 후 최종 등록. 3개 이내, 거리순.",
-    "status": "공개 API 문서 및 주소 보완 대상 전수 목록 작성. 개별 전국 CCTV 좌표·영상 데이터 대조는 API 인증 및 주소 좌표 확보 후 진행."
+    "requiredCredentials": "현재 GitHub 저장소 파일과 공개 웹 자료에서는 KIS 등 기존 프로젝트 키 외에 국토부 ITS/경찰청 UTIC/행정안전부 CCTV API 인증키가 연결됐는지 확인할 수 없음. GitHub Secrets 값은 보안상 조회할 수 없으므로 존재한다고 가정하지 않음. API를 실제 호출하려면 해당 API 키를 GitHub Actions 또는 Cloudflare Worker secret으로 사용자 측에서 등록해야 함.",
+    "distanceRule": "골프장 대표 출입구/클럽하우스 좌표와 CCTV 좌표 사이의 직선거리. 1km 미만은 m, 1km 이상은 소수 첫째 자리 km. 후보는 가까운 순으로 최대 3개.",
+    "status": "공공데이터 출처와 필요한 인증 조건을 조사 기록에 구체화. 공개 문서에 따르면 국토부 교통CCTV 위치 데이터는 영상정보를 포함하지 않으며, 실시간 영상은 국토부 CCTV 화상자료 또는 경찰청 UTIC 데이터로 별도 확보해야 함.",
+    "workflow": [
+      "골프장별 대표 좌표(클럽하우스/정문) 확보",
+      "골프장 좌표 기준 반경 3km 우선, 부족하면 5km까지 도로 CCTV 후보 검색",
+      "CCTV 좌표와 골프장 대표 좌표의 직선거리 계산",
+      "설치목적·도로명·촬영방향으로 도로 촬영 여부 필터링",
+      "실시간 영상 URL이 공개된 카메라만 roadCameras에 최대 3개 등록",
+      "거리 미확인·영상 비공개·방범용 CCTV는 등록하지 않고 브라우저 확인 목록에 기록"
+    ]
   }
 }
