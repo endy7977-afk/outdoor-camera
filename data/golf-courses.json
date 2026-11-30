@@ -327,11 +327,11 @@
     },
     {
       "id": "bearcreek-pocheon",
-      "name": "베어크리크GC 포천",
+      "name": "베어크리크 골프클럽 포천",
       "region": "경기도",
-      "city": "포천시",
-      "address": "경기 포천시 화현면 달인동로 35",
-      "provider": "베어크리크 골프클럽",
+      "city": "포천시 화현면",
+      "address": "경기도 포천시 화현면 달인동로 35",
+      "provider": "베어크리크 골프클럽 포천",
       "officialUrl": "https://www.bearcreek.co.kr/",
       "webcams": [
         {
@@ -343,7 +343,14 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "nearby-road-cctv-page"
+      "cameraStatus": "nearby-road-cctv-page",
+      "bookingPlatforms": [
+        "골팡"
+      ],
+      "aliases": [
+        "베어크리크GC 포천",
+        "베어크리크GC"
+      ]
     },
     {
       "id": "rexfield",
@@ -1243,11 +1250,11 @@
     },
     {
       "id": "kgba-1-02",
-      "name": "라비에벨 듄스CC",
+      "name": "라비에벨 듄스코스",
       "region": "강원도",
-      "city": "",
-      "address": "",
-      "provider": "라비에벨 듄스",
+      "city": "강원 춘천시",
+      "address": "강원 춘천시",
+      "provider": "라비에벨 듄스코스",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
@@ -1255,6 +1262,9 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
+      ],
+      "aliases": [
+        "라비에벨 듄스CC"
       ]
     },
     {
@@ -1333,11 +1343,11 @@
     },
     {
       "id": "kgba-1-09",
-      "name": "제이드팰리스CC",
+      "name": "제이드팰리스 골프클럽",
       "region": "강원도",
-      "city": "경기 용인시",
-      "address": "경기 용인시",
-      "provider": "제이드팰리스",
+      "city": "춘천시 남산면",
+      "address": "강원특별자치도 춘천시 남산면 경춘로 212-30",
+      "provider": "제이드팰리스 골프클럽",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
@@ -1345,7 +1355,12 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "aliases": [
+        "제이드팰리스CC",
+        "제이드팰리스GC 춘천"
+      ],
+      "officialUrl": "https://www.jadepalacegc.com/kr/"
     },
     {
       "id": "kgba-1-10",
@@ -1579,11 +1594,11 @@
     },
     {
       "id": "kgba-1-25",
-      "name": "라비에벨 올드CC",
+      "name": "라비에벨 올드코스",
       "region": "강원도",
-      "city": "",
-      "address": "",
-      "provider": "라비에벨 올드",
+      "city": "강원 춘천시",
+      "address": "강원 춘천시",
+      "provider": "라비에벨 올드코스",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
@@ -1591,6 +1606,9 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
+      ],
+      "aliases": [
+        "라비에벨 올드CC"
       ]
     },
     {
@@ -1734,22 +1752,6 @@
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "kgba-2-10",
-      "name": "잭니클라우스CC",
-      "region": "경기도",
-      "city": "",
-      "address": "",
-      "provider": "잭니클라우스",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified",
-      "bookingPlatforms": [
-        "골팡"
-      ]
     },
     {
       "id": "kgba-2-12",
@@ -3560,16 +3562,22 @@
     },
     {
       "id": "kgba-8-01",
-      "name": "아난티클럽제주",
+      "name": "아난티 클럽 제주",
       "region": "제주특별자치도",
-      "city": "",
-      "address": "",
-      "provider": "아난티클럽제주",
+      "city": "제주시 구좌읍",
+      "address": "제주특별자치도 제주시 구좌읍 선유로 445-55",
+      "provider": "아난티 클럽 제주",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [],
+      "aliases": [
+        "아난티클럽제주",
+        "아난티 클럽 제주(구 세인트포)"
+      ],
+      "officialUrl": "https://ananti.kr/ko/jeju"
     },
     {
       "id": "kgba-8-02",
@@ -3618,16 +3626,22 @@
     },
     {
       "id": "kgba-8-05",
-      "name": "크라운CC",
+      "name": "크라운컨트리클럽 골프 & 빌리지",
       "region": "제주특별자치도",
-      "city": "",
-      "address": "",
-      "provider": "크라운",
+      "city": "제주시 조천읍",
+      "address": "제주특별자치도 제주시 조천읍 북선로 125",
+      "provider": "크라운컨트리클럽 골프 & 빌리지",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [],
+      "aliases": [
+        "크라운CC",
+        "크라운CC 제주"
+      ],
+      "officialUrl": "https://www.jejucrowncc.co.kr/"
     },
     {
       "id": "kgba-8-06",
@@ -3644,16 +3658,21 @@
     },
     {
       "id": "kgba-8-07",
-      "name": "중문CC",
+      "name": "중문골프장",
       "region": "제주특별자치도",
-      "city": "",
-      "address": "",
-      "provider": "중문",
+      "city": "서귀포시 중문",
+      "address": "제주특별자치도 서귀포시 중문관광로72번길 60",
+      "provider": "중문골프장",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [],
+      "aliases": [
+        "중문CC",
+        "중문GC 제주"
+      ]
     },
     {
       "id": "kgba-8-08",
@@ -3673,11 +3692,11 @@
     },
     {
       "id": "kgba-8-09",
-      "name": "에버리스CC",
+      "name": "에버리스 골프리조트",
       "region": "제주특별자치도",
-      "city": "",
-      "address": "",
-      "provider": "에버리스",
+      "city": "제주시 애월읍",
+      "address": "제주특별자치도 제주시 애월읍 평화로 1693-75",
+      "provider": "에버리스 골프리조트",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
@@ -3685,33 +3704,50 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "aliases": [
+        "에버리스CC",
+        "에버리스GC 제주"
+      ],
+      "officialUrl": "https://www.everis.co.kr/"
     },
     {
       "id": "kgba-8-10",
-      "name": "사이프러스CC",
+      "name": "사이프러스 골프 & 리조트",
       "region": "제주특별자치도",
-      "city": "",
-      "address": "",
-      "provider": "사이프러스",
+      "city": "서귀포시 표선면",
+      "address": "제주특별자치도 서귀포시 표선면 번영로 2300",
+      "provider": "사이프러스 골프 & 리조트",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [],
+      "aliases": [
+        "사이프러스CC",
+        "사이프러스GC 제주"
+      ],
+      "officialUrl": "https://www.cypress.co.kr/"
     },
     {
       "id": "kgba-8-11",
-      "name": "블랙스톤CC",
+      "name": "블랙스톤 제주",
       "region": "제주특별자치도",
-      "city": "",
-      "address": "",
-      "provider": "블랙스톤",
+      "city": "제주시 한림읍",
+      "address": "제주특별자치도 제주시 한림읍 한창로 925-122",
+      "provider": "블랙스톤 제주",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [],
+      "aliases": [
+        "블랙스톤CC",
+        "블랙스톤CC 제주"
+      ],
+      "officialUrl": "https://bsweb.bsgrcc.com/jj/"
     },
     {
       "id": "kgba-8-12",
@@ -3728,11 +3764,11 @@
     },
     {
       "id": "kgba-8-13",
-      "name": "롯데스카이힐 제주CC",
+      "name": "롯데스카이힐 제주 C.C",
       "region": "제주특별자치도",
-      "city": "",
-      "address": "",
-      "provider": "롯데스카이힐 제주",
+      "city": "서귀포시",
+      "address": "제주특별자치도 서귀포시 상예로 530",
+      "provider": "롯데스카이힐 제주 C.C",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
@@ -3740,7 +3776,12 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "aliases": [
+        "롯데스카이힐 제주CC",
+        "스카이힐 제주CC"
+      ],
+      "officialUrl": "https://www.lotteskyhill.co.kr/"
     },
     {
       "id": "kgba-8-14",
@@ -3773,10 +3814,10 @@
     },
     {
       "id": "kgba-8-16",
-      "name": "골프존카운티 오라CC",
+      "name": "골프존카운티 오라",
       "region": "제주특별자치도",
-      "city": "",
-      "address": "",
+      "city": "제주시 오라동",
+      "address": "제주특별자치도 제주시 오라남로 130-16",
       "provider": "골프존카운티 오라",
       "webcams": [],
       "roadCameras": [],
@@ -3785,7 +3826,12 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "aliases": [
+        "골프존카운티 오라CC",
+        "오라CC 제주"
+      ],
+      "officialUrl": "https://ora.golfzoncounty.com/"
     },
     {
       "id": "directory-001",
@@ -3853,19 +3899,6 @@
       "city": "경기 포천시",
       "address": "경기 포천시",
       "provider": "힐마루 포천",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "directory-017",
-      "name": "라비에벨 올드코스",
-      "region": "강원도",
-      "city": "강원 춘천시",
-      "address": "강원 춘천시",
-      "provider": "라비에벨 올드코스",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
@@ -4045,58 +4078,6 @@
       "directoryStatus": "candidate-unverified"
     },
     {
-      "id": "directory-041",
-      "name": "블랙스톤CC 제주",
-      "region": "제주특별자치도",
-      "city": "제주 서귀포시 표선면",
-      "address": "제주 서귀포시 표선면",
-      "provider": "블랙스톤CC 제주",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "directory-042",
-      "name": "아난티 클럽 제주(구 세인트포)",
-      "region": "제주특별자치도",
-      "city": "제주 서귀포시 안덕면",
-      "address": "제주 서귀포시 안덕면",
-      "provider": "아난티 클럽 제주(구 세인트포)",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "directory-044",
-      "name": "스카이힐 제주CC",
-      "region": "제주특별자치도",
-      "city": "제주 서귀포시",
-      "address": "제주 서귀포시",
-      "provider": "스카이힐 제주CC",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "directory-045",
-      "name": "잭니클라우스GC 코리아",
-      "region": "제주특별자치도",
-      "city": "제주 서귀포시",
-      "address": "제주 서귀포시",
-      "provider": "잭니클라우스GC 코리아",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
       "id": "directory-055",
       "name": "클럽72CC 하늘코스",
       "region": "인천광역시",
@@ -4198,16 +4179,25 @@
     },
     {
       "id": "directory-062",
-      "name": "잭니클라우스GC 인천",
+      "name": "잭 니클라우스 골프클럽 코리아",
       "region": "인천광역시",
       "city": "인천 연수구 송도동",
-      "address": "인천 연수구 송도동",
-      "provider": "잭니클라우스GC 인천",
+      "address": "인천광역시 연수구 아카데미로 209",
+      "provider": "잭 니클라우스 골프클럽 코리아",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ],
+      "aliases": [
+        "잭니클라우스GC 인천",
+        "잭니클라우스CC",
+        "잭니클라우스GC 코리아"
+      ],
+      "officialUrl": "https://jacknicklausgolfclubkorea.com/index.asp"
     },
     {
       "id": "directory-064",
@@ -4291,19 +4281,6 @@
       "city": "경기 용인시",
       "address": "경기 용인시",
       "provider": "코리아퍼블릭CC",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "directory-075",
-      "name": "라비에벨 듄스코스",
-      "region": "강원도",
-      "city": "강원 춘천시",
-      "address": "강원 춘천시",
-      "provider": "라비에벨 듄스코스",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
@@ -4654,19 +4631,6 @@
       "directoryStatus": "candidate-unverified"
     },
     {
-      "id": "directory-118",
-      "name": "사이프러스GC 제주",
-      "region": "제주특별자치도",
-      "city": "제주 서귀포시",
-      "address": "제주 서귀포시",
-      "provider": "사이프러스GC 제주",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
       "id": "directory-120",
       "name": "에코랜드CC 제주",
       "region": "제주특별자치도",
@@ -4732,32 +4696,6 @@
       "directoryStatus": "candidate-unverified"
     },
     {
-      "id": "directory-125",
-      "name": "에버리스GC 제주",
-      "region": "제주특별자치도",
-      "city": "제주 서귀포시",
-      "address": "제주 서귀포시",
-      "provider": "에버리스GC 제주",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "directory-126",
-      "name": "크라운CC 제주",
-      "region": "제주특별자치도",
-      "city": "제주 제주시",
-      "address": "제주 제주시",
-      "provider": "크라운CC 제주",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
       "id": "directory-127",
       "name": "타미우스CC 제주",
       "region": "제주특별자치도",
@@ -4787,51 +4725,12 @@
       "directoryStatus": "candidate-unverified"
     },
     {
-      "id": "directory-129",
-      "name": "오라CC 제주",
-      "region": "제주특별자치도",
-      "city": "제주 제주시",
-      "address": "제주 제주시",
-      "provider": "오라CC 제주",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "directory-130",
-      "name": "중문GC 제주",
-      "region": "제주특별자치도",
-      "city": "제주 서귀포시 중문관광단지",
-      "address": "제주 서귀포시 중문관광단지",
-      "provider": "중문GC 제주",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
       "id": "directory-132",
       "name": "한라산CC 제주",
       "region": "제주특별자치도",
       "city": "제주 제주시",
       "address": "제주 제주시",
       "provider": "한라산CC 제주",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "directory-133",
-      "name": "샤인빌CC 제주",
-      "region": "제주특별자치도",
-      "city": "제주 서귀포시",
-      "address": "제주 서귀포시",
-      "provider": "샤인빌CC 제주",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
@@ -6786,19 +6685,6 @@
       "directoryStatus": "candidate-unverified"
     },
     {
-      "id": "directory-329",
-      "name": "제이드팰리스GC 춘천",
-      "region": "강원도",
-      "city": "강원 춘천시 남산면",
-      "address": "강원 춘천시 남산면",
-      "provider": "제이드팰리스GC 춘천",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
       "id": "directory-331",
       "name": "오너스GC 춘천",
       "region": "강원도",
@@ -7226,22 +7112,6 @@
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
       "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "directory-391",
-      "name": "베어크리크GC",
-      "region": "경기도",
-      "city": "경기 광주시",
-      "address": "경기 광주시",
-      "provider": "베어크리크GC",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified",
-      "bookingPlatforms": [
-        "골팡"
-      ]
     },
     {
       "id": "directory-392",
@@ -8312,16 +8182,19 @@
       "id": "directory-484",
       "name": "한림안성CC",
       "region": "경기도",
-      "city": "경기 안성시 양성면",
-      "address": "경기 안성시 양성면",
+      "city": "안성시 양성면",
+      "address": "경기도 안성시 양성면 양성로 349-61",
       "provider": "한림안성CC",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified",
+      "directoryStatus": "booking-platform-listed",
       "bookingPlatforms": [
         "골프존 티스캐너"
+      ],
+      "aliases": [
+        "한림안성"
       ]
     },
     {
@@ -8811,23 +8684,6 @@
       ]
     },
     {
-      "id": "hallim-anseong",
-      "name": "한림안성",
-      "region": "경기도",
-      "city": "안성시",
-      "address": "경기도 안성시 양성면 양성로 349-61",
-      "provider": "한림안성",
-      "officialUrl": "",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "골프존 티스캐너 공식 제휴·입점 골프장 명단",
-      "directoryStatus": "booking-platform-listed",
-      "bookingPlatforms": [
-        "골프존 티스캐너"
-      ]
-    },
-    {
       "id": "golfzon-cheongtong",
       "name": "골프존카운티 청통",
       "region": "경상북도",
@@ -8916,10 +8772,10 @@
       "id": "shineville-park",
       "name": "샤인빌파크CC",
       "region": "제주특별자치도",
-      "city": "서귀포시",
-      "address": "제주특별자치도 서귀포시 표선면",
+      "city": "서귀포시 표선면",
+      "address": "제주특별자치도 서귀포시 표선면 가시로 384",
       "provider": "샤인빌파크CC",
-      "officialUrl": "",
+      "officialUrl": "https://www.shinevilleparkcc.com/",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
@@ -8927,6 +8783,9 @@
       "directoryStatus": "booking-platform-listed",
       "bookingPlatforms": [
         "골프존 티스캐너"
+      ],
+      "aliases": [
+        "샤인빌CC 제주"
       ]
     },
     {
@@ -9135,5 +8994,6 @@
       ],
       "note": "플랫폼 제휴/입점 명단은 특정 날짜의 실시간 티타임 판매 여부와 다릅니다. bookingPlatforms는 공개 명단에서 확인한 제휴·입점 근거이며, 실시간 예약 가능을 보장하지 않습니다."
     }
-  }
+  },
+  "updatedAt": "2026-11-30"
 }
