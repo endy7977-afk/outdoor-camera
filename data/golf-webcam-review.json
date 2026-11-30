@@ -2,7 +2,7 @@
   "updatedAt": "2026-11-30",
   "scope": "전국 골프장 전체",
   "totalCourses": 628,
-  "browserCheckCount": 21,
+  "browserCheckCount": 26,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -237,9 +237,69 @@
       "check": "브라우저에서 실제 영상 재생·촬영 위치·공식 웹캠 재송출 여부 확인. 공식 웹캠과 중복이면 별도 등록하지 않음",
       "status": "대기",
       "note": "검색 결과 페이지에 스트림 연결 중으로 표시됨. 실제 영상과 출처는 아직 확인하지 않음."
+    },
+    {
+      "courseId": "kgba-7-32",
+      "courseName": "경주신라CC",
+      "region": "경상북도",
+      "address": "경상북도 경주시 보문로 319(신평동)",
+      "kind": "공식 웹캠 재생 확인",
+      "cameraName": "경주신라CC 실시간 웹캠 라이브",
+      "url": "https://www.sillacc.co.kr/board/weather",
+      "check": "브라우저에서 영상 표시·재생 및 촬영 범위 확인",
+      "status": "대기",
+      "note": "공식 날씨 페이지에 '실시간 웹캠 라이브'가 표시됨. 실제 영상 재생 확인 필요."
+    },
+    {
+      "courseId": "suwoncc",
+      "courseName": "수원CC",
+      "region": "경기도",
+      "address": "경기 용인시 기흥구 중부대로 495",
+      "kind": "주변 도로 CCTV 조회",
+      "cameraName": "필드위의 신사 주변 CCTV",
+      "url": "https://fieldsinsa.com/g/1ipphhg",
+      "check": "CCTV 정보가 정상 로딩되는지, 카메라명·거리·영상 확인",
+      "status": "대기",
+      "note": "외부 페이지는 CCTV 정보를 불러오지 못했다고 표시함. 개별 카메라 자료는 아직 없음."
+    },
+    {
+      "courseId": "taekwang",
+      "courseName": "태광CC",
+      "region": "경기도",
+      "address": "경기도 용인시 기흥구 흥덕4로 77",
+      "kind": "주변 도로 CCTV 조회",
+      "cameraName": "필드위의 신사 주변 CCTV",
+      "url": "https://fieldsinsa.com/g/lbsvtk",
+      "check": "CCTV 정보가 정상 로딩되는지, 카메라명·거리·영상 확인",
+      "status": "대기",
+      "note": "외부 페이지는 CCTV 정보를 불러오지 못했다고 표시함. 개별 카메라 자료는 아직 없음."
+    },
+    {
+      "courseId": "lakeside",
+      "courseName": "레이크사이드CC",
+      "region": "경기도",
+      "address": "경기 용인시 처인구 모현읍 능원로 181",
+      "kind": "주변 도로 CCTV 조회",
+      "cameraName": "필드위의 신사 주변 CCTV",
+      "url": "https://fieldsinsa.com/g/npwwfo",
+      "check": "CCTV 정보가 정상 로딩되는지, 카메라명·거리·영상 확인",
+      "status": "대기",
+      "note": "외부 페이지는 CCTV 정보를 불러오지 못했다고 표시함. 인근 골프장 거리는 제시되나 CCTV 카메라 정보는 확인되지 않음."
+    },
+    {
+      "courseId": "88cc",
+      "courseName": "88CC",
+      "region": "경기도",
+      "address": "경기 용인시 기흥구 석성로 521번길 169",
+      "kind": "주변 도로 CCTV 조회",
+      "cameraName": "필드위의 신사 주변 CCTV",
+      "url": "https://fieldsinsa.com/g/16qbvn1",
+      "check": "브라우저에서 CCTV 목록 및 영상이 표시되는지 확인",
+      "status": "대기",
+      "note": "외부 골프장 날씨 페이지는 확인됐으나 검색 결과에 CCTV 영상 목록은 나타나지 않음."
     }
   ],
-  "researchBacklogCount": 611,
+  "researchBacklogCount": 610,
   "researchBacklog": [
     {
       "courseId": "taekwang",
@@ -1999,14 +2059,6 @@
       "region": "경상남도",
       "city": "경북 구미시",
       "address": "경북 구미시",
-      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
-    },
-    {
-      "courseId": "kgba-7-32",
-      "courseName": "경주신라CC",
-      "region": "경상남도",
-      "city": "경북 경주시",
-      "address": "경북 경주시",
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
@@ -5138,7 +5190,7 @@
   ],
   "researchLog": {
     "updatedAt": "2026-11-30",
-    "phase": "경기도 공식 웹캠 및 CCTV 후보 조사, 전국 권역 확장 준비",
+    "phase": "전국 골프장 공식 웹캠 조사 및 주소 기준 CCTV 연결",
     "confirmedOfficialSources": [
       {
         "courseId": "pinecreek",
@@ -5195,6 +5247,13 @@
         "region": "강원도",
         "url": "https://m.pineridge.co.kr/about/livecam.asp",
         "evidence": "공식 페이지에 실시간 웹캠 명시, iPhone/iPad 미지원 안내"
+      },
+      {
+        "courseId": "kgba-7-32",
+        "courseName": "경주신라CC",
+        "region": "경상북도",
+        "url": "https://www.sillacc.co.kr/board/weather",
+        "evidence": "공식 날씨 페이지에 '실시간 웹캠 라이브' 항목 확인"
       }
     ],
     "roadCctvFindings": [
@@ -5244,6 +5303,7 @@
       "강원·충청권 조사",
       "경상·전라·제주권 조사",
       "브라우저 확인 대기 항목 일괄 검증"
-    ]
+    ],
+    "notes": "경주신라CC는 경상남도가 아닌 경상북도 경주시 소재로 지역을 바로잡고 공식 실시간 웹캠 페이지를 등록함. 실제 영상 재생은 브라우저 확인 대기."
   }
 }
