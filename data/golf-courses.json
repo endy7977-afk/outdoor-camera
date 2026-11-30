@@ -24,12 +24,12 @@
       "city": "안성시",
       "address": "경기 안성시 안성맞춤대로 2417-13",
       "provider": "파인크리크CC",
-      "officialUrl": "https://www.tyleisure.co.kr/html_creek/webcam.asp",
+      "officialUrl": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
       "webcams": [
         {
           "name": "크리크 코스 1·7·8번 홀",
           "type": "official-page",
-          "url": "https://www.tyleisure.co.kr/html_creek/webcam.asp",
+          "url": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
           "sourceLabel": "골프장 공식 웹캠 · 24시간 운영",
           "linkLabel": "파인크리크 공식 실시간 웹캠 열기 ↗"
         }
@@ -1542,9 +1542,17 @@
       "city": "강원 춘천시",
       "address": "강원 춘천시",
       "provider": "베어크리크 춘천",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "베어크리크 춘천 공식 웹캠",
+          "type": "official-page",
+          "url": "https://www.bearcreek.co.kr/",
+          "sourceLabel": "골프장 공식 웹사이트 · 실시간 웹캠 서비스 제공 확인(외부 서비스 운영사 실적)",
+          "linkLabel": "베어크리크 춘천 공식 웹캠 확인 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "cameraStatus": "official-camera-browser-check",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified"
     },
@@ -2705,9 +2713,17 @@
       "city": "충남 금산군",
       "address": "충남 금산군",
       "provider": "에딘버러",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "에딘버러CC 실시간 영상",
+          "type": "official-page",
+          "url": "https://www.edinburgh.co.kr/",
+          "sourceLabel": "골프장 공식 웹사이트 · LiveCT 실시간영상 홈페이지 서비스 실적 확인",
+          "linkLabel": "에딘버러CC 공식 영상 확인 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "cameraStatus": "official-camera-browser-check",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
