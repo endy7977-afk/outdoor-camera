@@ -2787,32 +2787,6 @@
       ]
     },
     {
-      "id": "kgba-5-17",
-      "name": "세종필드CC",
-      "region": "충청남도",
-      "city": "세종특별자치시",
-      "address": "세종특별자치시",
-      "provider": "세종필드",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
-      "id": "kgba-5-18",
-      "name": "세종에머슨CC",
-      "region": "충청남도",
-      "city": "세종특별자치시",
-      "address": "세종특별자치시",
-      "provider": "세종에머슨",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
       "id": "kgba-5-25",
       "name": "골든베이CC",
       "region": "충청남도",
