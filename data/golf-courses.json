@@ -24,7 +24,7 @@
       "city": "안성시",
       "address": "경기 안성시 안성맞춤대로 2417-13",
       "provider": "파인크리크CC",
-      "officialUrl": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
+      "officialUrl": "https://www.pinecreek.co.kr/",
       "webcams": [
         {
           "name": "크리크 코스 1·7·8번 홀",
@@ -35,7 +35,12 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-webcam"
+      "cameraStatus": "official-camera-browser-check",
+      "officialWebcamEvidence": {
+        "source": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
+        "description": "파인크리크 공식 도메인의 웹캠 안내. 실시간 웹캠 운영, 24시간 연속촬영(비녹화), 크리크 코스 1·7·8번 홀 촬영범위 명시.",
+        "checkedDate": "2026-11-30"
+      }
     },
     {
       "id": "shinwon",
