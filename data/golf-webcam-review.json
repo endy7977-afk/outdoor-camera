@@ -57,7 +57,8 @@
       "cameraName": "아도니스CC 실시간 웹캠",
       "url": "https://www.adoniscc.co.kr/live-cam",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
+      "status": "대기",
+      "note": "아도니스CC 공식 공지(2023-02-03)에서 실시간 웹캠 오픈 안내 확인. 공식 기상정보 페이지에 24시간 연속촬영 및 실시간 영상 항목 확인. 실제 영상 표시·재생은 브라우저 검증 대기."
     },
     {
       "courseId": "sophia-green",
@@ -5331,6 +5332,16 @@
       "경상·전라·제주권 조사",
       "브라우저 확인 대기 항목 일괄 검증"
     ],
-    "notes": "파인크리크 공식 웹캠 주소를 현재 공식 도메인 pinecreek.co.kr로 교정. 베어크리크 춘천과 금산 에딘버러CC는 LiveCT 운영 실적에서 실시간 영상 서비스가 확인되어 공식 홈페이지 연결 후보 등록, 브라우저 메뉴·재생 확인 대기."
+    "notes": "파인크리크 공식 웹캠 주소를 현재 공식 도메인 pinecreek.co.kr로 교정. 베어크리크 춘천과 금산 에딘버러CC는 LiveCT 운영 실적에서 실시간 영상 서비스가 확인되어 공식 홈페이지 연결 후보 등록, 브라우저 메뉴·재생 확인 대기.",
+    "officialSourceVerifications": [
+      {
+        "courseId": "adonis",
+        "courseName": "아도니스CC",
+        "region": "경기도",
+        "url": "https://www.adoniscc.co.kr/live-cam",
+        "evidence": "골프장 공식 공지 '실시간 웹캠 영상 오픈 안내'(2023-02-03) 및 공식 기상정보 페이지에서 24시간 연속촬영·실시간 웹캠 확인",
+        "browserStatus": "실제 영상 재생 확인 대기"
+      }
+    ]
   }
 }
