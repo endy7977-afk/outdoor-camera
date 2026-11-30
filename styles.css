@@ -445,7 +445,7 @@
 .golf-cam-player-wrap .golf-live-state{position:absolute;left:8px;bottom:8px;border-radius:4px;background:#0009;color:#fff;padding:4px 7px;font-size:9px}
 \n.golf-platform-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.golf-platform-badge{display:inline-flex;align-items:center;padding:4px 8px;border-radius:999px;background:#e9f1ed;color:#245246;font-size:11px;font-weight:700;border:1px solid #cbded4}\n
 /* Gyeonggi-do regional quick filters */
-.golf-zone-picker{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid #edf1ed}
+.golf-zone-picker{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px;padding-top:14px;padding-top:10px;border-top:1px solid #edf1ed}
 .golf-zone-chip{display:inline-flex;align-items:center;gap:5px;border:1px solid #dce5dd;border-radius:20px;background:#f8faf8;color:#355348;padding:7px 11px;font-size:11px;font-weight:700;cursor:pointer}
 .golf-zone-chip small{font-size:9px;color:#819088;font-weight:500}
 .golf-zone-chip.is-selected{background:#1d594b;border-color:#1d594b;color:#fff}
