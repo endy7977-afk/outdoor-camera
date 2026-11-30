@@ -133,7 +133,7 @@ function renderGolfExperience(){
   {id:"west",name:"서부",cities:["고양","김포","시흥","안산","부천","광명"]}
  ];
  const courseCity=c=>[c.city,c.address,c.name].filter(Boolean).join(" ");
- const zoneFor=c=>{const place=courseCity(c);return gyeonggiZones.find(z=>z.cities.some(city=>place.includes(city)))?.id||"other";};
+ const zoneFor=c=>{const place=[c.city,c.address].filter(Boolean).join(" ");const byAddress=gyeonggiZones.find(z=>z.cities.some(city=>place.includes(city)));if(byAddress)return byAddress.id;const byName=gyeonggiZones.find(z=>z.cities.some(city=>String(c.name||"").includes(city)));return byName?.id||"other";};
  const activeZone=selectedGolfRegion==="경기도"?window.__golfZone||"all":"all";
  const regionCourses=activeZone==="all"?courses:courses.filter(c=>zoneFor(c)===activeZone);
 
@@ -144,7 +144,7 @@ function renderGolfExperience(){
  if(zonePicker){
   if(selectedGolfRegion==="경기도"){
    zonePicker.hidden=false;
-   zonePicker.innerHTML='<button type="button" class="golf-zone-chip '+(activeZone==="all"?"is-selected":"")+'" data-golf-zone="all">전체 <small>'+courses.length+'곳</small></button>'+gyeonggiZones.map(z=>'<button type="button" class="golf-zone-chip '+(activeZone===z.id?"is-selected":"")+'" data-golf-zone="'+z.id+'">'+z.name+' <small>'+courses.filter(c=>zoneFor(c)===z.id).length+'곳</small></button>').join("")+'<button type="button" class="golf-zone-chip '+(activeZone==="other"?"is-selected":"")+'" data-golf-zone="other">기타 <small>'+courses.filter(c=>zoneFor(c)==="other").length+'곳</small></button>';
+   zonePicker.innerHTML='<button type="button" class="golf-zone-chip '+(activeZone==="all"?"is-selected":"")+'" data-golf-zone="all">전체 <small>'+courses.length+'곳</small></button>'+gyeonggiZones.map(z=>'<button type="button" class="golf-zone-chip '+(activeZone===z.id?"is-selected":"")+'" data-golf-zone="'+z.id+'">'+z.name+' <small>'+courses.filter(c=>zoneFor(c)===z.id).length+'곳</small></button>').join("")+(courses.some(c=>zoneFor(c)==="other")?'<button type="button" class="golf-zone-chip '+(activeZone==="other"?"is-selected":"")+'" data-golf-zone="other">기타 <small>'+courses.filter(c=>zoneFor(c)==="other").length+'곳</small></button>':"");
    zonePicker.querySelectorAll("[data-golf-zone]").forEach(b=>b.addEventListener("click",()=>{window.__golfZone=b.dataset.golfZone;selectedGolfCourseId=null;renderGolfExperience();}));
   }else{zonePicker.hidden=true;zonePicker.innerHTML="";}
  }
