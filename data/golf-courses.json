@@ -406,22 +406,22 @@
       "officialUrl": "https://www.skyvalley.co.kr/skyvalley/board/middleWeather",
       "webcams": [
         {
-          "name": "공식 웹캠 1",
+          "name": "레이크 8번 홀",
           "type": "official-page",
           "url": "https://www.skyvalley.co.kr/skyvalley/board/middleWeather",
-          "sourceLabel": "골프장 공식 게시용 웹캠",
-          "linkLabel": "스카이밸리 공식 웹캠 페이지 열기 ↗"
+          "sourceLabel": "골프장 공식 웹캠 페이지 · 영상 직접 재생 확인 필요",
+          "linkLabel": "레이크 8번 홀 공식 페이지 열기 ↗"
         },
         {
-          "name": "공식 웹캠 2",
+          "name": "클럽하우스",
           "type": "official-page",
           "url": "https://www.skyvalley.co.kr/skyvalley/board/middleWeather",
-          "sourceLabel": "골프장 공식 게시용 웹캠",
-          "linkLabel": "스카이밸리 공식 웹캠 페이지 열기 ↗"
+          "sourceLabel": "골프장 공식 웹캠 페이지 · 영상 직접 재생 확인 필요",
+          "linkLabel": "클럽하우스 공식 페이지 열기 ↗"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-page"
+      "cameraStatus": "official-webcam-page-playback-unverified"
     },
     {
       "id": "daehodanyang",
