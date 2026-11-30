@@ -397,6 +397,33 @@
       "cameraStatus": "official-live-webcam-auto-stop"
     },
     {
+      "id": "skyvalley",
+      "name": "스카이밸리CC",
+      "region": "경기도",
+      "city": "여주시",
+      "address": "경기 여주시 북내면 운촌길 254",
+      "provider": "스카이밸리 컨트리클럽",
+      "officialUrl": "https://www.skyvalley.co.kr/skyvalley/board/middleWeather",
+      "webcams": [
+        {
+          "name": "레이크 8번 홀",
+          "type": "official-page",
+          "url": "https://www.skyvalley.co.kr/skyvalley/board/middleWeather",
+          "sourceLabel": "골프장 공식 실시간 웹캠",
+          "linkLabel": "레이크 8번 홀 공식 영상 열기 ↗"
+        },
+        {
+          "name": "클럽하우스",
+          "type": "official-page",
+          "url": "https://www.skyvalley.co.kr/skyvalley/board/middleWeather",
+          "sourceLabel": "골프장 공식 실시간 웹캠",
+          "linkLabel": "클럽하우스 공식 영상 열기 ↗"
+        }
+      ],
+      "roadCameras": [],
+      "cameraStatus": "official-live-page"
+    },
+    {
       "id": "daehodanyang",
       "name": "대호단양CC",
       "region": "충청북도",
