@@ -331,14 +331,7 @@
           "linkLabel": "베어크리크 포천 웹캠 열기 ↗"
         }
       ],
-      "roadCameras": [
-        {
-          "name": "국도37호선 포천 SK셀프주유소 부근 (주변 CCTV 채널)",
-          "url": "https://www.teeweather.com/golf/bear-creek-gc",
-          "distanceKm": 1.2,
-          "sourceLabel": "외부 주변 CCTV 조회 페이지 · 페이지에 표시된 골프장 기준 거리"
-        }
-      ],
+      "roadCameras": [],
       "cameraStatus": "official-camera-browser-check",
       "bookingPlatforms": [
         "골팡"
