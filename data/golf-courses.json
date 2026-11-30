@@ -94,14 +94,14 @@
       "city": "포천시",
       "address": "경기 포천시 신북면 포천로 2499",
       "provider": "아도니스 컨트리클럽",
-      "officialUrl": "https://www.adoniscc.co.kr/live-cam",
+      "officialUrl": "https://www.adoniscc.co.kr/",
       "webcams": [
         {
           "name": "아도니스CC 실시간 웹캠",
           "type": "official-page",
           "url": "https://www.adoniscc.co.kr/live-cam",
-          "sourceLabel": "골프장 공식 웹캠 · 24시간 연속촬영",
-          "linkLabel": "아도니스CC 공식 실시간 영상 열기 ↗"
+          "sourceLabel": "골프장 공식 실시간 영상 페이지 · 24시간 연속촬영 안내 확인",
+          "linkLabel": "아도니스CC 공식 실시간 웹캠 열기 ↗"
         }
       ],
       "roadCameras": [],
