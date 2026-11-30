@@ -2,7 +2,7 @@
   "updatedAt": "2026-11-30",
   "scope": "전국 골프장 전체",
   "totalCourses": 628,
-  "browserCheckCount": 20,
+  "browserCheckCount": 21,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -225,6 +225,18 @@
       "url": "https://www.ochangedincc.com/",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
       "status": "대기"
+    },
+    {
+      "courseId": "adonis",
+      "courseName": "아도니스CC",
+      "region": "경기도",
+      "address": "경기 포천시 신북면 포천로 2499",
+      "kind": "외부 중계 페이지 후보",
+      "cameraName": "아도니스 골프장 실시간 라이브캠",
+      "url": "https://www.cctv-world.kr/domestic/gyeonggi/adonis-country-club",
+      "check": "브라우저에서 실제 영상 재생·촬영 위치·공식 웹캠 재송출 여부 확인. 공식 웹캠과 중복이면 별도 등록하지 않음",
+      "status": "대기",
+      "note": "검색 결과 페이지에 스트림 연결 중으로 표시됨. 실제 영상과 출처는 아직 확인하지 않음."
     }
   ],
   "researchBacklogCount": 611,
@@ -5122,5 +5134,97 @@
     "검증 가능한 공식 웹캠 또는 골프장별 외부 CCTV URL만 등록합니다.",
     "주소/좌표에 대응하는 개별 CCTV 위치를 확인하지 못한 곳은 CCTV 링크를 임의로 만들지 않고 조사 대기로 둡니다.",
     "브라우저에서 재생을 확인하지 않은 영상은 정상 재생으로 표시하지 않습니다."
-  ]
+  ],
+  "researchLog": {
+    "updatedAt": "2026-11-30",
+    "phase": "경기도 공식 웹캠 및 CCTV 후보 조사, 전국 권역 확장 준비",
+    "confirmedOfficialSources": [
+      {
+        "courseId": "pinecreek",
+        "courseName": "파인크리크CC",
+        "region": "경기도",
+        "url": "https://www.tyleisure.co.kr/html_creek/webcam.asp",
+        "evidence": "공식 페이지에 24시간 웹캠, 크리크 1·7·8번 홀 명시"
+      },
+      {
+        "courseId": "shinwon",
+        "courseName": "신원CC",
+        "region": "경기도",
+        "url": "https://www.swcc.co.kr/swp/webCam",
+        "evidence": "공식 페이지에 잔디광장 웹캠, 24시간 운영 명시"
+      },
+      {
+        "courseId": "ildonglakes",
+        "courseName": "일동레이크GC",
+        "region": "경기도",
+        "url": "https://www.ildonglakes.co.kr/weather/video",
+        "evidence": "공식 페이지에 드라이빙레인지와 힐코스 9번 웹캠 명시"
+      },
+      {
+        "courseId": "sophia-green",
+        "courseName": "소피아그린CC",
+        "region": "경기도",
+        "url": "https://sophiagreen.co.kr/board/weather",
+        "evidence": "공식 페이지에 황학코스 1·2번 홀 웹캠 명시, Internet Explorer 전용 안내"
+      },
+      {
+        "courseId": "adonis",
+        "courseName": "아도니스CC",
+        "region": "경기도",
+        "url": "https://www.adoniscc.co.kr/live-cam",
+        "evidence": "공식 페이지에 24시간 웹캠 운영 명시"
+      },
+      {
+        "courseId": "namyeoju",
+        "courseName": "남여주GC",
+        "region": "경기도",
+        "url": "https://www.namyeoju.co.kr/main/cam_dual.html",
+        "evidence": "공식 페이지에 누리·마루 코스 실시간 상황중계 명시"
+      },
+      {
+        "courseId": "hilldeloci",
+        "courseName": "힐드로사이CC",
+        "region": "강원도",
+        "url": "https://hilldeloci.co.kr/about/weather",
+        "evidence": "공식 기상정보 페이지에 실시간 웹캠 서비스 명시"
+      },
+      {
+        "courseId": "pineridge",
+        "courseName": "파인리즈CC",
+        "region": "강원도",
+        "url": "https://m.pineridge.co.kr/about/livecam.asp",
+        "evidence": "공식 페이지에 실시간 웹캠 명시, iPhone/iPad 미지원 안내"
+      }
+    ],
+    "roadCctvFindings": [
+      {
+        "courseId": "bearcreek-pocheon",
+        "courseName": "베어크리크 골프클럽 포천",
+        "url": "https://www.teeweather.com/golf/bear-creek-gc",
+        "status": "브라우저 확인 대기",
+        "note": "현재 페이지에는 주변 CCTV 조회 대기만 표시됨. 개별 카메라명·거리·재생 URL 확인 전에는 거리값을 입력하지 않음"
+      },
+      {
+        "courseId": "goldnine",
+        "courseName": "골드나인CC",
+        "url": "https://fieldsinsa.com/g/fxzbfq",
+        "status": "브라우저 확인 대기",
+        "note": "페이지에서 CCTV 정보를 불러오지 못했다는 표시가 확인됨. 카메라 미확인 상태 유지"
+      }
+    ],
+    "excludedCandidates": [
+      {
+        "courseId": "adonis",
+        "candidate": "아도니스 주변 한탄강댐·차탄천·하송우리 CCTV",
+        "reason": "골프장과 11.8km 이상 떨어져 있고 일반 도로 CCTV인지 불명확하여 인근 도로 CCTV로 등록하지 않음"
+      }
+    ],
+    "nextOrder": [
+      "경기도 골프장 공식 웹캠 추가 조사",
+      "경기도 골프장 주소 기준 도로 CCTV 및 거리 확인",
+      "강원·충청권 조사",
+      "경상·전라·제주권 조사",
+      "브라우저 확인 대기 항목 일괄 검증"
+    ]
+  }
 }
