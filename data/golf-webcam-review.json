@@ -2,7 +2,7 @@
   "updatedAt": "2026-11-30",
   "scope": "전국 골프장 전체",
   "totalCourses": 628,
-  "browserCheckCount": 27,
+  "browserCheckCount": 21,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -11,7 +11,7 @@
       "address": "경기 안성시 안성맞춤대로 2417-13",
       "kind": "official-page",
       "cameraName": "크리크 코스 1·7·8번 홀",
-      "url": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
+      "url": "https://www.tyleisure.co.kr/html_creek/webcam.asp",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
       "status": "대기"
     },
@@ -57,17 +57,6 @@
       "cameraName": "아도니스CC 실시간 웹캠",
       "url": "https://www.adoniscc.co.kr/live-cam",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "adonis",
-      "courseName": "아도니스CC",
-      "region": "경기도",
-      "address": "경기 포천시 신북면 포천로 2499",
-      "kind": "주소 기준 주변 도로 CCTV 외부 페이지",
-      "cameraName": "포천 아도니스CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/gwluqs",
-      "check": "브라우저에서 골프장과의 위치·거리 및 실제 CCTV 재생 확인",
       "status": "대기"
     },
     {
@@ -159,28 +148,6 @@
       "status": "대기"
     },
     {
-      "courseId": "bearcreek-pocheon",
-      "courseName": "베어크리크 골프클럽 포천",
-      "region": "경기도",
-      "address": "경기도 포천시 화현면 달인동로 35",
-      "kind": "주소 기준 주변 도로 CCTV 외부 페이지",
-      "cameraName": "베어크리크 포천 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/yjmbyg",
-      "check": "브라우저에서 골프장과의 위치·거리 및 실제 CCTV 재생 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "lakeside",
-      "courseName": "레이크사이드CC",
-      "region": "경기도",
-      "address": "경기 용인시 처인구 모현읍 능원로 181",
-      "kind": "주소 기준 주변 도로 CCTV 외부 페이지",
-      "cameraName": "레이크사이드CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/npwwfo",
-      "check": "브라우저에서 골프장과의 위치·거리 및 실제 CCTV 재생 확인",
-      "status": "대기"
-    },
-    {
       "courseId": "namyeoju",
       "courseName": "남여주GC",
       "region": "경기도",
@@ -267,42 +234,9 @@
       "url": "https://www.ochangedincc.com/",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
       "status": "대기"
-    },
-    {
-      "courseId": "kgba-8-03",
-      "courseName": "핀크스CC",
-      "region": "제주특별자치도",
-      "address": "제주 서귀포시 안덕면",
-      "kind": "주소 기준 주변 도로 CCTV 외부 페이지",
-      "cameraName": "핀크스CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/1tbvyus",
-      "check": "브라우저에서 골프장과의 위치·거리 및 실제 CCTV 재생 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "kgba-8-11",
-      "courseName": "블랙스톤 제주",
-      "region": "제주특별자치도",
-      "address": "제주특별자치도 제주시 한림읍 한창로 925-122",
-      "kind": "주소 기준 주변 도로 CCTV 외부 페이지",
-      "cameraName": "블랙스톤 제주 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/pzrpro",
-      "check": "브라우저에서 골프장과의 위치·거리 및 실제 CCTV 재생 확인",
-      "status": "대기"
-    },
-    {
-      "courseId": "kgba-8-14",
-      "courseName": "나인브릿지CC",
-      "region": "제주특별자치도",
-      "address": "제주 서귀포시 안덕면",
-      "kind": "주소 기준 주변 도로 CCTV 외부 페이지",
-      "cameraName": "나인브릿지CC 주변 도로 CCTV",
-      "url": "https://fieldsinsa.com/g/glpxvk",
-      "check": "브라우저에서 골프장과의 위치·거리 및 실제 CCTV 재생 확인",
-      "status": "대기"
     }
   ],
-  "remainingResearchCount": 607,
+  "researchBacklogCount": 611,
   "researchBacklog": [
     {
       "courseId": "taekwang",
@@ -342,6 +276,14 @@
       "region": "경기도",
       "city": "광주시",
       "address": "경기 광주시 곤지암읍 부항길 135-38",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
+      "courseId": "lakeside",
+      "courseName": "레이크사이드CC",
+      "region": "경기도",
+      "city": "용인시",
+      "address": "경기 용인시 처인구 모현읍 능원로 181",
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
@@ -2097,6 +2039,14 @@
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
+      "courseId": "kgba-8-03",
+      "courseName": "핀크스CC",
+      "region": "제주특별자치도",
+      "city": "제주 서귀포시 안덕면",
+      "address": "제주 서귀포시 안덕면",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
       "courseId": "kgba-8-04",
       "courseName": "테디밸리CC",
       "region": "제주특별자치도",
@@ -2153,6 +2103,14 @@
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
+      "courseId": "kgba-8-11",
+      "courseName": "블랙스톤 제주",
+      "region": "제주특별자치도",
+      "city": "제주시 한림읍",
+      "address": "제주특별자치도 제주시 한림읍 한창로 925-122",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
       "courseId": "kgba-8-12",
       "courseName": "볼카노CC",
       "region": "제주특별자치도",
@@ -2166,6 +2124,14 @@
       "region": "제주특별자치도",
       "city": "서귀포시",
       "address": "제주특별자치도 서귀포시 상예로 530",
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+    },
+    {
+      "courseId": "kgba-8-14",
+      "courseName": "나인브릿지CC",
+      "region": "제주특별자치도",
+      "city": "제주 서귀포시 안덕면",
+      "address": "제주 서귀포시 안덕면",
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
@@ -5162,60 +5128,10 @@
     }
   ],
   "notes": [
+    "확인되지 않은 URL은 생성하지 않습니다.",
     "브라우저에서 재생을 확인하지 않은 영상은 정상 재생으로 표시하지 않습니다.",
-    "도로 CCTV는 골프장 주소/좌표 기준으로 가장 가까운 실제 카메라를 우선합니다.",
+    "도로 CCTV는 골프장 주소/좌표 기준으로 가장 가까운 실제 카메라를 확인한 경우에만 등록합니다.",
     "시·군 단위 일반 CCTV 지도는 개별 카메라로 등록하지 않습니다.",
     "외부 페이지 링크와 사이트 내부 직접 재생은 구분합니다."
-  ],
-  "newRoadCameraCandidates": [
-    {
-      "courseId": "lakeside",
-      "courseName": "레이크사이드CC",
-      "address": "경기 용인시 처인구 모현읍 능원로 181",
-      "url": "https://fieldsinsa.com/g/npwwfo",
-      "reason": "골프장별 주소/위치 페이지 확인; CCTV 응답은 브라우저에서 재확인"
-    },
-    {
-      "courseId": "adonis",
-      "courseName": "아도니스CC",
-      "address": "경기 포천시 신북면 포천로 2499",
-      "url": "https://fieldsinsa.com/g/gwluqs",
-      "reason": "골프장별 주소/위치 페이지 확인; CCTV 응답은 브라우저에서 재확인"
-    },
-    {
-      "courseId": "bearcreek-pocheon",
-      "courseName": "베어크리크 골프클럽 포천",
-      "address": "경기도 포천시 화현면 달인동로 35",
-      "url": "https://fieldsinsa.com/g/yjmbyg",
-      "reason": "골프장별 주소/위치 페이지 확인; CCTV 응답은 브라우저에서 재확인"
-    },
-    {
-      "courseId": "goldnine",
-      "courseName": "골드나인CC",
-      "address": "",
-      "url": "https://fieldsinsa.com/g/fxzbfq",
-      "reason": "기존 등록된 골프장별 외부 CCTV 페이지"
-    },
-    {
-      "courseId": "kgba-8-11",
-      "courseName": "블랙스톤 제주",
-      "address": "제주특별자치도 제주시 한림읍 한창로 925-122",
-      "url": "https://fieldsinsa.com/g/pzrpro",
-      "reason": "골프장별 외부 페이지; 브라우저 재생 확인 대기"
-    },
-    {
-      "courseId": "kgba-8-03",
-      "courseName": "핀크스CC",
-      "address": "제주 서귀포시 안덕면",
-      "url": "https://fieldsinsa.com/g/1tbvyus",
-      "reason": "골프장별 외부 페이지; 브라우저 재생 확인 대기"
-    },
-    {
-      "courseId": "kgba-8-14",
-      "courseName": "나인브릿지CC",
-      "address": "제주 서귀포시 안덕면",
-      "url": "https://fieldsinsa.com/g/glpxvk",
-      "reason": "골프장별 외부 페이지; 브라우저 재생 확인 대기"
-    }
   ]
 }
