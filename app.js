@@ -120,14 +120,35 @@ function renderGolfExperience(){
  golfHlsPlayers.forEach(p=>{try{p.destroy();}catch(e){}});golfHlsPlayers=[];
  const regionPicker=$("#golfRegionPicker"),coursePicker=$("#golfCoursePicker"),panel=$("#golfWebcamPanel");
  if(!regionPicker||!coursePicker||!panel)return;
- const regions=["경기도","강원도","충청북도","충청남도","경상북도","경상남도","전북특별자치도","전라남도","제주특별자치도","서울특별시","인천광역시","대전광역시","세종특별자치시","광주광역시","대구광역시","부산광역시","울산광역시"];
+ const regions=["경기도","강원도","충청북도","충청남도","경상북도","경상남도","전북특별자치도","전라남도","제주특별자치도","서울특별시","인천광역시","광주광역시","대구광역시","부산광역시","울산광역시"];
  const courses=golfCourses.filter(c=>c.region===selectedGolfRegion);
+ const gyeonggiZones=[
+  {id:"north",name:"북부",cities:["포천","파주","양주","동두천","연천"]},
+  {id:"northeast",name:"동북부",cities:["가평","남양주","구리"]},
+  {id:"east",name:"동부",cities:["여주","이천","양평","광주","하남"]},
+  {id:"central",name:"중부",cities:["성남","용인","수원","안양","군포","의왕","과천"]},
+  {id:"south",name:"남부",cities:["안성","평택","오산","화성"]},
+  {id:"west",name:"서부",cities:["고양","김포","시흥","안산","부천","광명"]}
+ ];
+ const courseCity=c=>(c.city||c.address||"").replace(/^경기\\s*/,"").replace(/^경기도\\s*/,"");
+ const zoneFor=c=>{const place=courseCity(c);return gyeonggiZones.find(z=>z.cities.some(city=>place.includes(city)))?.id||"other";};
+ const activeZone=selectedGolfRegion==="경기도"?window.__golfZone||"all":"all";
+ const regionCourses=activeZone==="all"?courses:courses.filter(c=>zoneFor(c)===activeZone);
+
  if(!courses.some(c=>c.id===selectedGolfCourseId))selectedGolfCourseId=courses[0]?.id||null;
  regionPicker.innerHTML=regions.map(r=>'<button type="button" class="golf-region '+(r===selectedGolfRegion?'is-selected':'')+'" data-golf-region="'+esc(r)+'" aria-pressed="'+(r===selectedGolfRegion)+'">'+esc(r)+'<small>'+golfCourses.filter(c=>c.region===r).length+'곳</small></button>').join("");
- regionPicker.querySelectorAll("[data-golf-region]").forEach(b=>b.addEventListener("click",()=>{selectedGolfRegion=b.dataset.golfRegion;selectedGolfCourseId=null;renderGolfExperience();}));
+ regionPicker.querySelectorAll("[data-golf-region]").forEach(b=>b.addEventListener("click",()=>{selectedGolfRegion=b.dataset.golfRegion;selectedGolfCourseId=null;window.__golfZone="all";renderGolfExperience();}));
+ const zonePicker=$("#golfZonePicker");
+ if(zonePicker){
+  if(selectedGolfRegion==="경기도"){
+   zonePicker.hidden=false;
+   zonePicker.innerHTML='<button type="button" class="golf-zone-chip '+(activeZone==="all"?"is-selected":"")+'" data-golf-zone="all">전체 <small>'+courses.length+'곳</small></button>'+gyeonggiZones.map(z=>'<button type="button" class="golf-zone-chip '+(activeZone===z.id?"is-selected":"")+'" data-golf-zone="'+z.id+'">'+z.name+' <small>'+courses.filter(c=>zoneFor(c)===z.id).length+'곳</small></button>').join("")+'<button type="button" class="golf-zone-chip '+(activeZone==="other"?"is-selected":"")+'" data-golf-zone="other">기타 <small>'+courses.filter(c=>zoneFor(c)==="other").length+'곳</small></button>';
+   zonePicker.querySelectorAll("[data-golf-zone]").forEach(b=>b.addEventListener("click",()=>{window.__golfZone=b.dataset.golfZone;selectedGolfCourseId=null;renderGolfExperience();}));
+  }else{zonePicker.hidden=true;zonePicker.innerHTML="";}
+ }
  const searchBox=$("#golfCourseSearch"),filters=[...document.querySelectorAll("[data-golf-filter]")],recentBox=$("#golfRecentCourses");
  if(searchBox&&searchBox.value!==golfSearch)searchBox.value=golfSearch;
- const visible=courses.filter(c=>{const q=golfSearch.trim().toLocaleLowerCase(),match=!q||[c.name,c.city,c.address].filter(Boolean).join(" ").toLocaleLowerCase().includes(q),hasCam=(c.webcams||[]).length||(c.roadCameras||[]).length;return match&&(golfFilter==="all"||(golfFilter==="favorites"&&golfFavorites.includes(c.id))||(golfFilter==="cameras"&&hasCam));});
+ const visible=regionCourses.filter(c=>{const q=golfSearch.trim().toLocaleLowerCase(),match=!q||[c.name,c.city,c.address].filter(Boolean).join(" ").toLocaleLowerCase().includes(q),hasCam=(c.webcams||[]).length||(c.roadCameras||[]).length;return match&&(golfFilter==="all"||(golfFilter==="favorites"&&golfFavorites.includes(c.id))||(golfFilter==="cameras"&&hasCam));});
  filters.forEach(b=>{b.classList.toggle("is-selected",b.dataset.golfFilter===golfFilter);b.setAttribute("aria-pressed",String(b.dataset.golfFilter===golfFilter));});
  coursePicker.innerHTML=visible.length?visible.map(c=>'<div class="golf-course-item"><button type="button" class="golf-course '+(c.id===selectedGolfCourseId?'is-selected':'')+'" data-golf-course="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedGolfCourseId)+'"><strong>'+esc(c.name)+'</strong><small>'+esc(c.city||"")+'</small></button><button type="button" class="golf-course-favorite '+(golfFavorites.includes(c.id)?'is-favorite':'')+'" data-golf-favorite="'+esc(c.id)+'" aria-label="즐겨찾기 '+(golfFavorites.includes(c.id)?'해제':'추가')+'">'+(golfFavorites.includes(c.id)?'★':'☆')+'</button></div>').join(""):'<div class="golf-empty">조건에 맞는 골프장이 없습니다.</div>';
  coursePicker.querySelectorAll("[data-golf-course]").forEach(b=>b.addEventListener("click",()=>{selectedGolfCourseId=b.dataset.golfCourse;golfRecents=[selectedGolfCourseId,...golfRecents.filter(x=>x!==selectedGolfCourseId)].slice(0,3);writeGolfStore(GOLF_RECENTS_KEY,golfRecents);renderGolfExperience();}));
