@@ -424,6 +424,26 @@
       "cameraStatus": "official-webcam-page-playback-unverified"
     },
     {
+      "id": "ferrum-club",
+      "name": "페럼클럽",
+      "region": "경기도",
+      "city": "여주시",
+      "address": "경기 여주시 점동면 점동로 181",
+      "provider": "페럼클럽",
+      "officialUrl": "https://www.ferrumclub.com/",
+      "webcams": [
+        {
+          "name": "페럼클럽 실시간 날씨 카메라",
+          "type": "official-page",
+          "url": "https://www.ferrumclub.com/",
+          "sourceLabel": "골프장 공식 실시간 카메라 서비스 확인 · 홈페이지에서 웹캠 메뉴 확인",
+          "linkLabel": "페럼클럽 공식 웹사이트 열기 ↗"
+        }
+      ],
+      "roadCameras": [],
+      "cameraStatus": "official-live-service-homepage-navigation"
+    },
+    {
       "id": "daehodanyang",
       "name": "대호단양CC",
       "region": "충청북도",
