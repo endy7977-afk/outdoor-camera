@@ -2,7 +2,7 @@
   "updatedAt": "2026-11-30",
   "scope": "전국 골프장 전체",
   "totalCourses": 628,
-  "browserCheckCount": 28,
+  "browserCheckCount": 30,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -321,9 +321,33 @@
       "check": "브라우저에서 공식 홈페이지의 실시간영상보기 메뉴가 실제 재생되는지 확인",
       "status": "대기",
       "note": "공식 홈페이지 검색 결과에 실시간영상보기 메뉴가 표시됨. 홈페이지 직접 접근은 403으로 재생 확인 불가."
+    },
+    {
+      "courseId": "kgba-1-24",
+      "courseName": "베어크리크 춘천CC",
+      "region": "강원도",
+      "address": "강원 춘천시 신동면 김유정로 730",
+      "kind": "공식 웹캠 메뉴 및 재생 확인",
+      "cameraName": "베어크리크 춘천 공식 웹캠",
+      "url": "https://www.bearcreek.co.kr/",
+      "check": "공식 홈페이지 또는 통합 웹캠 서비스에서 춘천 카메라 선택 및 실제 영상 확인",
+      "status": "대기",
+      "note": "웹캠 운영사 LiveCT 주요 실적에 베어크리크 포천·춘천 날씨카메라 실시간 스트리밍 운영이 명시됨. 포천 카메라와 같은 주소인지 불명확해 개별 선택 확인 필요."
+    },
+    {
+      "courseId": "kgba-5-13",
+      "courseName": "에딘버러CC",
+      "region": "충청남도",
+      "address": "충남 금산군 진산면 살구정길 167",
+      "kind": "공식 웹캠 메뉴 및 재생 확인",
+      "cameraName": "에딘버러CC 실시간 영상",
+      "url": "https://www.edinburgh.co.kr/",
+      "check": "공식 홈페이지의 실시간영상 메뉴와 실제 영상 재생 확인",
+      "status": "대기",
+      "note": "LiveCT 주요 실적에 에딘버러CC 실시간영상 홈페이지 서비스가 명시됨. 현재 공식 홈페이지 메뉴 및 재생 경로 확인 필요."
     }
   ],
-  "researchBacklogCount": 609,
+  "researchBacklogCount": 607,
   "researchBacklog": [
     {
       "courseId": "taekwang",
@@ -1006,14 +1030,6 @@
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
-      "courseId": "kgba-1-24",
-      "courseName": "베어크리크 춘천CC",
-      "region": "강원도",
-      "city": "강원 춘천시",
-      "address": "강원 춘천시",
-      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
-    },
-    {
       "courseId": "kgba-1-25",
       "courseName": "라비에벨 올드코스",
       "region": "강원도",
@@ -1643,14 +1659,6 @@
       "region": "충청남도",
       "city": "",
       "address": "",
-      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
-    },
-    {
-      "courseId": "kgba-5-13",
-      "courseName": "에딘버러CC",
-      "region": "충청남도",
-      "city": "충남 금산군",
-      "address": "충남 금산군",
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
@@ -5284,6 +5292,20 @@
         "region": "경상북도",
         "url": "https://www.kyongjugolf.co.kr/",
         "evidence": "공식 홈페이지 검색 결과에 실시간영상보기 메뉴 확인. 브라우저 직접 접근 403으로 재생은 대기"
+      },
+      {
+        "courseId": "kgba-1-24",
+        "courseName": "베어크리크 춘천CC",
+        "region": "강원도",
+        "url": "https://www.bearcreek.co.kr/",
+        "evidence": "LiveCT 공식 실적 페이지에 베어크리크 포천·춘천 날씨카메라 실시간 스트리밍 운영 명시"
+      },
+      {
+        "courseId": "kgba-5-13",
+        "courseName": "에딘버러CC",
+        "region": "충청남도",
+        "url": "https://www.edinburgh.co.kr/",
+        "evidence": "LiveCT 공식 실적 페이지에 에딘버러CC 실시간영상 홈페이지 서비스 명시"
       }
     ],
     "roadCctvFindings": [
@@ -5309,6 +5331,6 @@
       "경상·전라·제주권 조사",
       "브라우저 확인 대기 항목 일괄 검증"
     ],
-    "notes": "베어크리크 포천은 골프장 내부 설치 웹캠이 확인되어 기존 도로 CCTV 후보 3개를 제거하고 공식 웹캠으로 교체함. 경주CC는 공식 홈페이지의 실시간영상보기 메뉴를 확인해 링크 등록함. 두 영상 모두 브라우저 재생 검증 대기."
+    "notes": "파인크리크 공식 웹캠 주소를 현재 공식 도메인 pinecreek.co.kr로 교정. 베어크리크 춘천과 금산 에딘버러CC는 LiveCT 운영 실적에서 실시간 영상 서비스가 확인되어 공식 홈페이지 연결 후보 등록, 브라우저 메뉴·재생 확인 대기."
   }
 }
