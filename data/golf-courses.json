@@ -37,7 +37,10 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-webcam"
+      "cameraStatus": "official-live-webcam",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "shinwon",
@@ -57,7 +60,10 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-page"
+      "cameraStatus": "official-live-page",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "ildonglakes",
@@ -84,7 +90,11 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-page"
+      "cameraStatus": "official-live-page",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "adonis",
@@ -104,7 +114,10 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-page"
+      "cameraStatus": "official-live-page",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "sophia-green",
@@ -124,7 +137,11 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "legacy-browser-limited"
+      "cameraStatus": "legacy-browser-limited",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "hilldeloci",
@@ -144,7 +161,11 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-page"
+      "cameraStatus": "official-live-page",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "pineridge",
@@ -164,7 +185,11 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-page-device-limited"
+      "cameraStatus": "official-live-page-device-limited",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "phoenixcc",
@@ -182,7 +207,10 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "hls-playback-pending"
+      "cameraStatus": "hls-playback-pending",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "taegisan-nine",
@@ -221,7 +249,10 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "municipal-cctv-map"
+      "cameraStatus": "municipal-cctv-map",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "suwoncc",
@@ -241,7 +272,11 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "municipal-cctv-map"
+      "cameraStatus": "municipal-cctv-map",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "namboo",
@@ -259,7 +294,10 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-weather-page"
+      "cameraStatus": "official-weather-page",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "hwasan",
@@ -277,7 +315,10 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-weather-page"
+      "cameraStatus": "official-weather-page",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "88cc",
@@ -297,7 +338,10 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "municipal-cctv-map"
+      "cameraStatus": "municipal-cctv-map",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "bearcreek-pocheon",
@@ -317,7 +361,10 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "nearby-road-cctv-page"
+      "cameraStatus": "nearby-road-cctv-page",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "rexfield",
@@ -337,7 +384,10 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "municipal-cctv-map"
+      "cameraStatus": "municipal-cctv-map",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "namchon",
@@ -349,7 +399,11 @@
       "officialUrl": "https://www.namchoncc.co.kr/",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "official-camera-not-confirmed"
+      "cameraStatus": "official-camera-not-confirmed",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "lakeside",
@@ -369,7 +423,11 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "municipal-cctv-map"
+      "cameraStatus": "municipal-cctv-map",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "namyeoju",
@@ -394,7 +452,11 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-webcam-auto-stop"
+      "cameraStatus": "official-live-webcam-auto-stop",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "skyvalley",
@@ -421,7 +483,11 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-webcam-page-playback-unverified"
+      "cameraStatus": "official-webcam-page-playback-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "ferrum-club",
@@ -441,7 +507,11 @@
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-service-homepage-navigation"
+      "cameraStatus": "official-live-service-homepage-navigation",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "daehodanyang",
@@ -452,7 +522,11 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충북 단양군"
+      "address": "충북 단양군",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "royalforet",
@@ -463,7 +537,11 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충북 충주시 신니면"
+      "address": "충북 충주시 신니면",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "sailcc",
@@ -474,7 +552,10 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충북 충주시 신니면"
+      "address": "충북 충주시 신니면",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "ananticentral",
@@ -496,7 +577,11 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충북 청주시"
+      "address": "충북 청주시",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "elevencc",
@@ -506,7 +591,10 @@
       "provider": "일레븐CC",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending"
+      "cameraStatus": "camera-research-pending",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kingsdale",
@@ -517,7 +605,10 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충북 충주시"
+      "address": "충북 충주시",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "chunryong",
@@ -528,7 +619,11 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충북 진천군"
+      "address": "충북 진천군",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "grandcc",
@@ -589,7 +684,10 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충남 서산시"
+      "address": "충남 서산시",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "solago",
@@ -600,7 +698,10 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충남 태안군"
+      "address": "충남 태안군",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "goldenbay",
@@ -621,7 +722,10 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충남 천안시"
+      "address": "충남 천안시",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "cheonan-sangrok",
@@ -632,7 +736,11 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충남 천안시"
+      "address": "충남 천안시",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "baekje",
@@ -643,7 +751,10 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충남 부여군"
+      "address": "충남 부여군",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "pinestone",
@@ -654,7 +765,10 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "address": "충남 당진시"
+      "address": "충남 당진시",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "princess",
@@ -719,7 +833,10 @@
       "provider": "대영베이스CC",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending"
+      "cameraStatus": "camera-research-pending",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "daeyeong-hills",
@@ -730,7 +847,10 @@
       "provider": "대영힐스CC",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending"
+      "cameraStatus": "camera-research-pending",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "geumgang-centerium",
@@ -807,7 +927,11 @@
       "provider": "레인보우힐스CC",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending"
+      "cameraStatus": "camera-research-pending",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "tjb",
@@ -884,7 +1008,10 @@
       "provider": "골프존카운티 진천",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending"
+      "cameraStatus": "camera-research-pending",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "hiddenvalley",
@@ -972,7 +1099,10 @@
       "provider": "롯데스카이힐 부여CC",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending"
+      "cameraStatus": "camera-research-pending",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "maron-newday",
@@ -1127,7 +1257,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-1-04",
@@ -1140,7 +1274,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-1-05",
@@ -1166,7 +1303,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-1-07",
@@ -1205,7 +1345,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-1-10",
@@ -1218,7 +1362,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-1-11",
@@ -1231,7 +1378,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-1-12",
@@ -1257,7 +1407,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-1-14",
@@ -1270,7 +1423,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-1-15",
@@ -1283,7 +1439,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-1-16",
@@ -1296,7 +1455,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-1-17",
@@ -1309,7 +1471,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-1-18",
@@ -1348,7 +1513,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-1-21",
@@ -1361,7 +1529,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-1-22",
@@ -1374,7 +1546,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-1-23",
@@ -1413,7 +1588,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-1-26",
@@ -1426,7 +1605,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-1-27",
@@ -1530,7 +1713,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-2-09",
@@ -1556,7 +1742,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-2-12",
@@ -1582,7 +1771,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-2-14",
@@ -1595,7 +1787,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-2-15",
@@ -1621,7 +1816,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-2-17",
@@ -1634,7 +1832,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-2-18",
@@ -1647,7 +1849,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-2-19",
@@ -1673,7 +1878,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-2-21",
@@ -1686,7 +1894,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-2-22",
@@ -1699,7 +1910,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-2-23",
@@ -1751,7 +1965,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-3-01",
@@ -1829,7 +2046,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-3-08",
@@ -1881,7 +2101,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-3-12",
@@ -1907,7 +2130,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-3-16",
@@ -1920,7 +2146,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-3-17",
@@ -1933,7 +2162,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-3-18",
@@ -1946,7 +2178,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-3-19",
@@ -1959,7 +2194,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-3-20",
@@ -1972,7 +2210,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-3-21",
@@ -2011,7 +2252,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-3-25",
@@ -2024,7 +2268,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-3-28",
@@ -2037,7 +2284,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-3-29",
@@ -2076,7 +2327,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-3-32",
@@ -2115,7 +2369,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-4-04",
@@ -2180,7 +2437,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-4-11",
@@ -2245,7 +2505,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-4-16",
@@ -2258,7 +2521,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-4-17",
@@ -2284,7 +2551,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-4-21",
@@ -2297,7 +2567,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-4-22",
@@ -2349,7 +2622,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-4-28",
@@ -2453,7 +2729,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-5-15",
@@ -2479,7 +2758,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-5-17",
@@ -2609,7 +2891,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-6-07",
@@ -2622,7 +2907,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-6-08",
@@ -2648,7 +2937,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-6-10",
@@ -2674,7 +2967,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-6-12",
@@ -2687,7 +2983,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-6-13",
@@ -2713,7 +3012,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-6-15",
@@ -2726,7 +3028,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-6-16",
@@ -2752,7 +3057,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-6-18",
@@ -2765,7 +3073,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-6-19",
@@ -2999,7 +3310,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-7-18",
@@ -3051,7 +3365,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-7-22",
@@ -3064,7 +3381,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-7-23",
@@ -3090,7 +3410,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-7-25",
@@ -3103,7 +3427,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-7-26",
@@ -3116,7 +3443,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-7-27",
@@ -3181,7 +3511,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-7-32",
@@ -3246,7 +3579,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-8-03",
@@ -3259,7 +3595,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-8-04",
@@ -3389,7 +3729,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "kgba-8-14",
@@ -3402,7 +3746,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "kgba-8-15",
@@ -3467,7 +3814,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-004",
@@ -3480,7 +3830,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "directory-011",
@@ -3740,7 +4094,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-056",
@@ -3753,7 +4110,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-057",
@@ -3883,7 +4243,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-071",
@@ -4065,7 +4428,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-099",
@@ -4117,7 +4483,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-105",
@@ -4156,7 +4525,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-110",
@@ -4169,7 +4541,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-111",
@@ -4182,7 +4557,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-113",
@@ -4572,7 +4950,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-154",
@@ -5014,7 +5395,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-204",
@@ -5352,7 +5736,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-234",
@@ -5365,7 +5752,11 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡",
+        "골프존 티스캐너"
+      ]
     },
     {
       "id": "directory-235",
@@ -5378,7 +5769,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-236",
@@ -5703,7 +6097,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-273",
@@ -5716,7 +6113,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-274",
@@ -5729,7 +6129,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-275",
@@ -5820,7 +6223,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-282",
@@ -6314,7 +6720,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-333",
@@ -6327,7 +6736,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-334",
@@ -6613,7 +7025,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-368",
@@ -6717,7 +7132,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     },
     {
       "id": "directory-392",
@@ -8225,7 +8643,10 @@
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "bookingPlatforms": [
+        "골팡"
+      ]
     }
   ],
   "registryMetadata": {
@@ -8235,6 +8656,37 @@
     "officialOperatingCourses": 527,
     "officialUnderConstruction": 11,
     "officialNotStarted": 8,
-    "note": "현재 앱 등록 수는 후보 목록을 포함한 데이터 행 수이며, 운영 중인 고유 골프장 수와 동일하지 않습니다. 후보 항목은 협회 공식 명단 및 영업 상태 대조가 필요합니다."
+    "note": "현재 앱 등록 수는 후보 목록을 포함한 데이터 행 수이며, 운영 중인 고유 골프장 수와 동일하지 않습니다. 후보 항목은 협회 공식 명단 및 영업 상태 대조가 필요합니다.",
+    "bookingPlatforms": {
+      "checkedAt": "2026-11-30",
+      "sources": [
+        {
+          "name": "골프존 티스캐너",
+          "url": "https://www.teescanner.com/setting/terms/partner",
+          "type": "공식 제휴·입점 골프장 명단",
+          "status": "공개된 공식 명단에서 확인된 골프장에만 태그"
+        },
+        {
+          "name": "골팡",
+          "url": "https://www.golfpang.com/web/customer/pr.do",
+          "type": "공식 홈페이지 골프장 제휴리스트",
+          "status": "공개 제휴리스트에서 이름이 확인된 골프장에만 태그",
+          "caution": "페이지 내 개인정보처리방침 적용일이 2013년으로 표시되어 있어 현행 부킹 가능 여부는 별도 확인 필요"
+        },
+        {
+          "name": "골프몬",
+          "url": "https://www.golfmon.kr/",
+          "type": "예약·조인 플랫폼",
+          "status": "개별 골프장 전체 공개 명단 미확보; 실시간 부킹 노출 목록 확인 필요"
+        },
+        {
+          "name": "카카오골프예약",
+          "url": "https://play.google.com/store/apps/details?id=com.kaovx.tf1.golfaround",
+          "type": "실시간 예약 플랫폼",
+          "status": "개별 골프장 전체 공개 명단 미확보; 실시간 부킹 노출 목록 확인 필요"
+        }
+      ],
+      "note": "플랫폼 제휴/입점 명단과 특정 날짜에 실제 예약 가능한 티타임은 다릅니다. bookingPlatforms 표시는 공개된 명단에서 확인된 제휴·입점 근거이며, 실시간 부킹 가능 상태를 보장하지 않습니다."
+    }
   }
 }
