@@ -307,28 +307,17 @@
       "address": "경기도 포천시 화현면 달인동로 35",
       "provider": "베어크리크 골프클럽 포천",
       "officialUrl": "https://www.bearcreek.co.kr/",
-      "webcams": [],
-      "roadCameras": [
+      "webcams": [
         {
-          "name": "국도37호선 포천 SK셀프주유소 부근",
-          "distanceKm": 1.2,
-          "url": "https://www.teeweather.com/golf/bear-creek-gc",
-          "sourceLabel": "국토교통부 ITS CCTV · 티웨더 경유 · 카메라 선택은 외부 페이지에서"
-        },
-        {
-          "name": "국도37호선 포천 화현교차로(2)",
-          "distanceKm": 1.79,
-          "url": "https://www.teeweather.com/golf/bear-creek-gc",
-          "sourceLabel": "국토교통부 ITS CCTV · 티웨더 경유 · 카메라 선택은 외부 페이지에서"
-        },
-        {
-          "name": "국도37호선 포천 유동리",
-          "distanceKm": 2.04,
-          "url": "https://www.teeweather.com/golf/bear-creek-gc",
-          "sourceLabel": "국토교통부 ITS CCTV · 티웨더 경유 · 카메라 선택은 외부 페이지에서"
+          "name": "베어크리크 포천 공식 웹캠",
+          "type": "official-page",
+          "url": "http://webcam.bearcreek.co.kr/",
+          "sourceLabel": "골프장 내부 설치 웹캠 · 외부 웹캠 디렉터리에서 골프장 설치 카메라로 확인",
+          "linkLabel": "베어크리크 포천 웹캠 열기 ↗"
         }
       ],
-      "cameraStatus": "road-cctv-distance-listed-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "official-camera-browser-check",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -3980,13 +3969,22 @@
       "name": "경주CC",
       "region": "경상북도",
       "city": "경북 경주시",
-      "address": "경북 경주시",
+      "address": "경상북도 경주시 보문로 182-98",
       "provider": "경주CC",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "경주CC 실시간 영상",
+          "type": "official-page",
+          "url": "https://www.kyongjugolf.co.kr/",
+          "sourceLabel": "골프장 공식 홈페이지 · 실시간영상보기 메뉴",
+          "linkLabel": "경주CC 공식 실시간 영상 열기 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "cameraStatus": "official-camera-browser-check",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "officialUrl": "https://www.kyongjugolf.co.kr/"
     },
     {
       "id": "directory-032",
