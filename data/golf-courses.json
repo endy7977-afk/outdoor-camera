@@ -239,14 +239,8 @@
       "provider": "수원컨트리클럽",
       "officialUrl": "https://www.suwoncc.co.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "수원CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/1ipphhg",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "bookingPlatforms": [
         "골팡"
       ]
@@ -266,14 +260,8 @@
           "url": "https://www.namboocc.co.kr/"
         }
       ],
-      "roadCameras": [
-        {
-          "name": "남부CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/18ssc7j",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "official-weather-page-browser-check",
       "bookingPlatforms": [
         "골팡"
       ]
@@ -305,14 +293,8 @@
       "provider": "88컨트리클럽",
       "officialUrl": "https://www.88countryclub.co.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "88CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/16qbvn1",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "bookingPlatforms": [
         "골팡"
       ]
@@ -378,14 +360,8 @@
       "provider": "레이크사이드 컨트리클럽",
       "officialUrl": "https://www.lakeside.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "레이크사이드CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/npwwfo",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "bookingPlatforms": [
         "골팡"
       ]
@@ -2029,14 +2005,8 @@
       "address": "경기 광주시",
       "provider": "이스트밸리",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "이스트밸리CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/fmo1a3",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
@@ -2332,14 +2302,8 @@
       "address": "경기 광주시",
       "provider": "강남300",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "강남300CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/1r1ahg2",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified"
     },
@@ -2425,14 +2389,8 @@
       "address": "경기 용인시",
       "provider": "코리아",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "코리아CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/1djs8gy",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
@@ -2655,14 +2613,8 @@
       "address": "경기 용인시 기흥구 고매동",
       "provider": "골드",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "골드CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/a3abk0",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified"
     },
@@ -3605,14 +3557,8 @@
       "address": "제주 서귀포시 안덕면",
       "provider": "핀크스",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "핀크스CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/1tbvyus",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
@@ -3799,14 +3745,8 @@
       "address": "제주 서귀포시 안덕면",
       "provider": "나인브릿지",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "나인브릿지CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/glpxvk",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
@@ -8106,14 +8046,8 @@
       "address": "경기 용인시 처인구 이동면",
       "provider": "해솔리아CC",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "해솔리아CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/oqnycr",
-          "sourceLabel": "필드위의 신사 골프장별 CCTV 페이지 · 골프장 주소 기준 주변 도로 CCTV · 실제 카메라/재생 확인 대기"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
