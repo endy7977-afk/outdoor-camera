@@ -316,7 +316,14 @@
           "linkLabel": "베어크리크 포천 웹캠 열기 ↗"
         }
       ],
-      "roadCameras": [],
+      "roadCameras": [
+        {
+          "name": "국도37호선 포천 SK셀프주유소 부근 (주변 CCTV 채널)",
+          "url": "https://www.teeweather.com/golf/bear-creek-gc",
+          "distanceKm": 1.2,
+          "sourceLabel": "외부 주변 CCTV 조회 페이지 · 페이지에 표시된 골프장 기준 거리"
+        }
+      ],
       "cameraStatus": "official-camera-browser-check",
       "bookingPlatforms": [
         "골팡"
@@ -573,13 +580,7 @@
       "city": "청주시",
       "provider": "골드나인CC",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "골드나인CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/fxzbfq",
-          "sourceLabel": "골프장 주소 기준 주변 도로 CCTV · 외부 서비스"
-        }
-      ],
+      "roadCameras": [],
       "cameraStatus": "road-cctv-browser-check"
     },
     {
@@ -9000,5 +9001,91 @@
       "note": "플랫폼 제휴/입점 명단은 특정 날짜의 실시간 티타임 판매 여부와 다릅니다. bookingPlatforms는 공개 명단에서 확인한 제휴·입점 근거이며, 실시간 예약 가능을 보장하지 않습니다."
     }
   },
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-11-30",
+  "researchLog": {
+    "roadCctvAudit": {
+      "date": "2026-11-30",
+      "finding": "현재 데이터 전체 점검 결과 roadCameras 배열이 존재하는 골프장은 기존 1곳뿐이며, 그 항목도 개별 카메라가 아니라 CCTV 조회 페이지 단일 링크였음. 베어크리크 포천 주변 조회 페이지는 개별 채널명과 거리 표시가 확인되어 1개 외부 조회 항목으로 정리. 골드나인CC는 CCTV 목록 로딩 실패 상태이므로 등록 해제하고 브라우저 확인 대기 유지.",
+      "addressCoverage": "주소에 번지·건물번호 등 숫자 정보가 있는지 기준으로 계산한 지역별 주소 보완 현황",
+      "byRegion": {
+        "경기도": {
+          "total": 226,
+          "streetAddress": 27,
+          "needsAddress": 199
+        },
+        "강원도": {
+          "total": 66,
+          "streetAddress": 1,
+          "needsAddress": 65
+        },
+        "충청북도": {
+          "total": 45,
+          "streetAddress": 19,
+          "needsAddress": 26
+        },
+        "충청남도": {
+          "total": 55,
+          "streetAddress": 4,
+          "needsAddress": 51
+        },
+        "인천광역시": {
+          "total": 12,
+          "streetAddress": 2,
+          "needsAddress": 10
+        },
+        "전라남도": {
+          "total": 56,
+          "streetAddress": 0,
+          "needsAddress": 56
+        },
+        "경상남도": {
+          "total": 71,
+          "streetAddress": 2,
+          "needsAddress": 69
+        },
+        "경상북도": {
+          "total": 39,
+          "streetAddress": 4,
+          "needsAddress": 35
+        },
+        "제주특별자치도": {
+          "total": 29,
+          "streetAddress": 10,
+          "needsAddress": 19
+        },
+        "대구광역시": {
+          "total": 3,
+          "streetAddress": 0,
+          "needsAddress": 3
+        },
+        "부산광역시": {
+          "total": 3,
+          "streetAddress": 0,
+          "needsAddress": 3
+        },
+        "전북특별자치도": {
+          "total": 17,
+          "streetAddress": 0,
+          "needsAddress": 17
+        },
+        "광주광역시": {
+          "total": 3,
+          "streetAddress": 0,
+          "needsAddress": 3
+        },
+        "서울특별시": {
+          "total": 1,
+          "streetAddress": 0,
+          "needsAddress": 1
+        },
+        "울산광역시": {
+          "total": 2,
+          "streetAddress": 1,
+          "needsAddress": 1
+        }
+      },
+      "rule": "실제 카메라 좌표/설치 위치 또는 검증된 외부 페이지에 골프장 기준 거리값이 표시되는 경우만 등록. CCTV가 존재한다는 일반 보안정책, 지자체 CCTV 지도 전체 링크, 로딩 실패 페이지는 개별 도로 CCTV로 등록하지 않음."
+    }
+  },
+  "notes": "\n2026-11-30 데이터 전수 점검: roadCameras는 실질적으로 1개 골프장에만 존재했고 골드나인CC 링크는 CCTV 로딩 실패라 등록 해제. 베어크리크 포천은 외부 조회 페이지에서 국도37호선 포천 SK셀프주유소 부근 1.2km 채널 확인되어 거리 포함 등록. 주소의 상세도 부족으로 전국 골프장 주소 보완이 선행되어야 함."
 }
