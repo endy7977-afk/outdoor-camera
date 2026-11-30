@@ -443,3 +443,4 @@
 .golf-live-video{display:block;width:100%;height:100%;aspect-ratio:16/9;object-fit:contain;background:#101714}
 .golf-cam-player-wrap{position:relative;width:100%;height:100%;background:#101714}
 .golf-cam-player-wrap .golf-live-state{position:absolute;left:8px;bottom:8px;border-radius:4px;background:#0009;color:#fff;padding:4px 7px;font-size:9px}
+\n.golf-platform-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.golf-platform-badge{display:inline-flex;align-items:center;padding:4px 8px;border-radius:999px;background:#e9f1ed;color:#245246;font-size:11px;font-weight:700;border:1px solid #cbded4}\n
