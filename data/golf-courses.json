@@ -5796,19 +5796,6 @@
       ]
     },
     {
-      "id": "directory-242",
-      "name": "클럽디 거창",
-      "region": "경상남도",
-      "city": "경남 거창군 신원면",
-      "address": "경남 거창군 신원면",
-      "provider": "클럽디 거창",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
       "id": "directory-245",
       "name": "영천오펠GC",
       "region": "경상북도",
@@ -8824,11 +8811,11 @@
     },
     {
       "id": "clubd-geochang",
-      "name": "클럽D 거창",
+      "name": "클럽디 거창",
       "region": "경상남도",
       "city": "거창군",
       "address": "경상남도 거창군 신원면 감악산로 398",
-      "provider": "클럽D 거창",
+      "provider": "클럽디 거창",
       "officialUrl": "",
       "webcams": [],
       "roadCameras": [],
@@ -8837,6 +8824,10 @@
       "directoryStatus": "booking-platform-listed",
       "bookingPlatforms": [
         "골프존 티스캐너"
+      ],
+      "aliases": [
+        "클럽D 거창",
+        "클럽디 거창"
       ]
     },
     {
