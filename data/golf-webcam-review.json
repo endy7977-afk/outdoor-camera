@@ -2,7 +2,7 @@
   "updatedAt": "2026-11-30",
   "scope": "전국 골프장 전체",
   "totalCourses": 628,
-  "browserCheckCount": 26,
+  "browserCheckCount": 28,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -297,9 +297,33 @@
       "check": "브라우저에서 CCTV 목록 및 영상이 표시되는지 확인",
       "status": "대기",
       "note": "외부 골프장 날씨 페이지는 확인됐으나 검색 결과에 CCTV 영상 목록은 나타나지 않음."
+    },
+    {
+      "courseId": "bearcreek-pocheon",
+      "courseName": "베어크리크 골프클럽 포천",
+      "region": "경기도",
+      "address": "경기도 포천시 화현면 달인동로 35",
+      "kind": "공식 웹캠 재생 확인",
+      "cameraName": "베어크리크 포천 공식 웹캠",
+      "url": "http://webcam.bearcreek.co.kr/",
+      "check": "브라우저에서 실제 영상 재생과 촬영 구역 확인",
+      "status": "대기",
+      "note": "외부 웹캠 디렉터리가 골프장 내부 설치 카메라로 소개하고 공식 공급자 사이트를 연결함. 기존 주변 도로 CCTV로 잘못 분류된 3건은 삭제."
+    },
+    {
+      "courseId": "directory-031",
+      "courseName": "경주CC",
+      "region": "경상북도",
+      "address": "경상북도 경주시 보문로 182-98",
+      "kind": "공식 웹캠 재생 확인",
+      "cameraName": "경주CC 실시간 영상",
+      "url": "https://www.kyongjugolf.co.kr/",
+      "check": "브라우저에서 공식 홈페이지의 실시간영상보기 메뉴가 실제 재생되는지 확인",
+      "status": "대기",
+      "note": "공식 홈페이지 검색 결과에 실시간영상보기 메뉴가 표시됨. 홈페이지 직접 접근은 403으로 재생 확인 불가."
     }
   ],
-  "researchBacklogCount": 610,
+  "researchBacklogCount": 609,
   "researchBacklog": [
     {
       "courseId": "taekwang",
@@ -2299,14 +2323,6 @@
       "region": "경상남도",
       "city": "경남 합천군",
       "address": "경남 합천군",
-      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
-    },
-    {
-      "courseId": "directory-031",
-      "courseName": "경주CC",
-      "region": "경상북도",
-      "city": "경북 경주시",
-      "address": "경북 경주시",
       "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
     },
     {
@@ -5254,34 +5270,23 @@
         "region": "경상북도",
         "url": "https://www.sillacc.co.kr/board/weather",
         "evidence": "공식 날씨 페이지에 '실시간 웹캠 라이브' 항목 확인"
-      }
-    ],
-    "roadCctvFindings": [
+      },
       {
         "courseId": "bearcreek-pocheon",
         "courseName": "베어크리크 골프클럽 포천",
-        "url": "https://www.teeweather.com/golf/bear-creek-gc",
-        "status": "카메라명·거리 자료 반영, 브라우저 확인 대기",
-        "cameras": [
-          {
-            "name": "국도37호선 포천 SK셀프주유소 부근",
-            "distanceKm": 1.2
-          },
-          {
-            "name": "국도37호선 포천 화현교차로(2)",
-            "distanceKm": 1.79
-          },
-          {
-            "name": "국도37호선 포천 유동리",
-            "distanceKm": 2.04
-          },
-          {
-            "name": "국도37호선 포천 화현교차로",
-            "distanceKm": 2.19
-          }
-        ],
-        "note": "페이지에 표시된 4개 채널 중 가까운 3개를 골프장 화면에 표시. 실제 재생은 외부 페이지에서 확인 필요."
+        "region": "경기도",
+        "url": "http://webcam.bearcreek.co.kr/",
+        "evidence": "외부 웹캠 디렉터리에 골프장 내 설치 카메라로 등재되고 공식 공급자 웹캠 주소가 확인됨"
       },
+      {
+        "courseId": "directory-031",
+        "courseName": "경주CC",
+        "region": "경상북도",
+        "url": "https://www.kyongjugolf.co.kr/",
+        "evidence": "공식 홈페이지 검색 결과에 실시간영상보기 메뉴 확인. 브라우저 직접 접근 403으로 재생은 대기"
+      }
+    ],
+    "roadCctvFindings": [
       {
         "courseId": "goldnine",
         "courseName": "골드나인CC",
@@ -5304,6 +5309,6 @@
       "경상·전라·제주권 조사",
       "브라우저 확인 대기 항목 일괄 검증"
     ],
-    "notes": "경주신라CC는 경상남도가 아닌 경상북도 경주시 소재로 지역을 바로잡고 공식 실시간 웹캠 페이지를 등록함. 실제 영상 재생은 브라우저 확인 대기."
+    "notes": "베어크리크 포천은 골프장 내부 설치 웹캠이 확인되어 기존 도로 CCTV 후보 3개를 제거하고 공식 웹캠으로 교체함. 경주CC는 공식 홈페이지의 실시간영상보기 메뉴를 확인해 링크 등록함. 두 영상 모두 브라우저 재생 검증 대기."
   }
 }
