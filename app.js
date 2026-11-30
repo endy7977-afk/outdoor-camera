@@ -125,14 +125,14 @@ function renderGolfExperience(){
  const regions=["경기도","강원도","충청북도","충청남도","경상북도","경상남도","전북특별자치도","전라남도","제주특별자치도","서울특별시","인천광역시","광주광역시","대구광역시","부산광역시","울산광역시"];
  const courses=golfCourses.filter(c=>c.region===selectedGolfRegion);
  const gyeonggiZones=[
-  {id:"north",name:"북부",cities:["포천","파주","양주","동두천","연천"]},
+  {id:"north",name:"북부",cities:["포천","파주","양주","동두천","연천","의정부"]},
   {id:"northeast",name:"동북부",cities:["가평","남양주","구리"]},
   {id:"east",name:"동부",cities:["여주","이천","양평","광주","하남"]},
   {id:"central",name:"중부",cities:["성남","용인","수원","안양","군포","의왕","과천"]},
   {id:"south",name:"남부",cities:["안성","평택","오산","화성"]},
   {id:"west",name:"서부",cities:["고양","김포","시흥","안산","부천","광명"]}
  ];
- const courseCity=c=>(c.city||c.address||"").replace(/^경기\\s*/,"").replace(/^경기도\\s*/,"");
+ const courseCity=c=>[c.city,c.address,c.name].filter(Boolean).join(" ");
  const zoneFor=c=>{const place=courseCity(c);return gyeonggiZones.find(z=>z.cities.some(city=>place.includes(city)))?.id||"other";};
  const activeZone=selectedGolfRegion==="경기도"?window.__golfZone||"all":"all";
  const regionCourses=activeZone==="all"?courses:courses.filter(c=>zoneFor(c)===activeZone);
