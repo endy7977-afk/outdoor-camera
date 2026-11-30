@@ -1609,7 +1609,7 @@
       "name": "샴발라CC",
       "region": "경기도",
       "city": "포천시 군내면",
-      "address": "경기도 포천시 군내면",
+      "address": "경기도 포천시 군내면 청군로 2856-93",
       "provider": "샴발라",
       "webcams": [],
       "roadCameras": [],
@@ -1618,46 +1618,54 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "officialUrl": "https://shambhalacc.co.kr/",
+      "locationSource": "골프장 공식 홈페이지 오시는길"
     },
     {
       "id": "kgba-2-02",
       "name": "비전힐스CC",
       "region": "경기도",
       "city": "남양주시 화도읍",
-      "address": "경기도 남양주시 화도읍",
+      "address": "경기도 남양주시 화도읍 마치로 226-220",
       "provider": "비전힐스",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "officialUrl": "https://www.visionhillscc.co.kr/",
+      "locationSource": "골프장 공식 홈페이지"
     },
     {
       "id": "kgba-2-03",
       "name": "해비치(서울)CC",
       "region": "경기도",
       "city": "남양주시 화도읍",
-      "address": "경기도 남양주시 화도읍",
+      "address": "경기도 남양주시 화도읍 재재기로 190번길 160",
       "provider": "해비치(서울)",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "officialUrl": "https://www.haevichi.com/ccseoul/ko",
+      "locationSource": "골프장 공식 홈페이지"
     },
     {
       "id": "kgba-2-04",
       "name": "한양CC",
       "region": "경기도",
-      "city": "고양시 덕양구",
-      "address": "경기도 고양시 덕양구",
+      "city": "고양시 덕양구 원당동",
+      "address": "경기도 고양시 덕양구 고양대로 1643번길 164",
       "provider": "한양",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "officialUrl": "https://www.hanyangcc.com/",
+      "locationSource": "골프장 공식 홈페이지"
     },
     {
       "id": "kgba-2-05",
