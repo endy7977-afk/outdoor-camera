@@ -129,7 +129,12 @@
       "bookingPlatforms": [
         "골팡",
         "골프존 티스캐너"
-      ]
+      ],
+      "officialWebcamEvidence": {
+        "source": "https://sophiagreen.co.kr/board/weather",
+        "description": "공식 날씨안내에서 실시간 웹캠 설치·운영, 황학코스 1·2번 홀 촬영, 24시간 연속촬영 안내 확인. 구형 브라우저에서만 재생된다는 안내가 있어 호환성 점검 필요.",
+        "checkedDate": "2026-11-30"
+      }
     },
     {
       "id": "hilldeloci",
@@ -153,7 +158,12 @@
       "bookingPlatforms": [
         "골팡",
         "골프존 티스캐너"
-      ]
+      ],
+      "officialWebcamEvidence": {
+        "source": "https://hilldeloci.co.kr/about/weather",
+        "description": "공식 기상정보 페이지에 실시간 웹캠 서비스 운영 안내 확인. 영상 직접 재생 및 촬영 지점은 브라우저 확인 필요.",
+        "checkedDate": "2026-11-30"
+      }
     },
     {
       "id": "pineridge",
