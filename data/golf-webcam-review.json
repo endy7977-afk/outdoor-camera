@@ -5329,6 +5329,12 @@
       "result": "행정안전부 전국 CCTV 표준데이터(2026-04-22 수정, 353,263행)를 위치 후보 원천으로 추가. 국토부 위치정보와 국토부/UTIC 영상정보를 별도 단계로 분리. golf-courses.json에 전국 검증 위경도 필드가 없음을 확인해 주소 문자열만으로 거리 생성하지 않도록 매칭 선행조건을 명시.",
       "blocker": "골프장 대표좌표 전수 확보 및 실시간 영상 API 인증/응답 미확보.",
       "next": "공식 주소 기반 골프장 좌표 데이터 확보 후 전국 CCTV 좌표와 공간 매칭. 영상 URL이 교통 카메라와 일치하는 경우에만 roadCameras 등록."
+    },
+    {
+      "date": "2026-11-30",
+      "task": "도로 CCTV 우선 적용 정책 확정",
+      "result": "골프장 날씨 확인 목적에 따라 도로 CCTV를 공식 골프장 웹캠보다 우선 탐색하도록 우선순위 변경. 국토부 고속도로·국도 영상, UTIC/지자체 교통관제 영상, 경기도 교통정보센터 순으로 검색하고 공식 골프장 웹캠은 보완 수단으로 유지.",
+      "next": "전국 골프장 좌표를 확보하고 반경 3km 우선, 최대 5km 내 도로 CCTV 중 실시간 영상 URL이 공개된 카메라를 골프장당 최대 3개 연결."
     }
   ],
   "addressAudit": {
@@ -10488,6 +10494,29 @@
       "3km 이내 우선, 부족할 때 5km까지; 최대 3개를 거리순 등록",
       "영상 URL 확인 불가·거리 미확인 항목은 브라우저 확인 대기 목록에만 기록"
     ],
-    "coordinateDependency": "현재 golf-courses.json의 골프장 필드는 id/name/region/city/address/provider/officialUrl/webcams/roadCameras/cameraStatus이며, 전국 모든 골프장의 검증된 위도·경도 필드는 아직 없음. 주소 문자열만으로 CCTV와의 정확한 거리 계산을 하지 않음. 먼저 골프장 정문 또는 클럽하우스 좌표를 확보해야 함."
+    "coordinateDependency": "현재 golf-courses.json의 골프장 필드는 id/name/region/city/address/provider/officialUrl/webcams/roadCameras/cameraStatus이며, 전국 모든 골프장의 검증된 위도·경도 필드는 아직 없음. 주소 문자열만으로 CCTV와의 정확한 거리 계산을 하지 않음. 먼저 골프장 정문 또는 클럽하우스 좌표를 확보해야 함.",
+    "priorityPolicy": {
+      "priority": "도로 CCTV 우선 적용",
+      "order": [
+        "국토교통부 국가교통정보센터 고속도로·국도 CCTV 실시간 영상",
+        "경찰청 UTIC 및 지자체 교통관제 CCTV 실시간 영상",
+        "경기도 교통정보센터 CCTV",
+        "골프장 공식 웹캠"
+      ],
+      "note": "도로 CCTV는 골프장 날씨 확인 목적에 맞게 주변 도로의 하늘·강수·안개·노면 상태를 확인할 수 있는 카메라를 먼저 선택. 방범용·시설 내부용 CCTV는 제외.",
+      "radiusKm": {
+        "preferred": 3,
+        "maximum": 5
+      },
+      "maxPerCourse": 3,
+      "display": "도로 CCTV · 850m / 약 1.2km",
+      "distance": "골프장 클럽하우스 또는 정문 좌표와 CCTV 좌표 간 직선거리",
+      "qualityRules": [
+        "영상 URL이 공개된 실시간 카메라만 직접 연결",
+        "정지영상/녹화영상은 실시간 웹캠과 구분",
+        "촬영 방향이 도로·주변 기상 확인에 적합한지 확인",
+        "좌표가 없으면 거리 표시 생략 및 브라우저 확인 대기"
+      ]
+    }
   }
 }
