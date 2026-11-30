@@ -395,8 +395,17 @@
       "status": "대기"
     }
   ],
-  "researchBacklogCount": 615,
+  "researchBacklogCount": 616,
   "researchBacklog": [
+    {
+      "courseId": "bearcreek-pocheon",
+      "courseName": "베어크리크 골프클럽 포천",
+      "region": "경기도",
+      "city": "포천시 화현면",
+      "address": "경기도 포천시 화현면 달인동로 35",
+      "status": "주변 CCTV 개별 영상 URL·좌표 확인 필요",
+      "note": "기존 teeweather 링크는 개별 카메라 URL이 아닌 조회 페이지이므로 실제 도로 CCTV 등록에서 제외. 1.2km는 좌표 대조값으로 검증되지 않아 확정 거리로 사용하지 않음."
+    },
     {
       "courseId": "taekwang",
       "courseName": "태광CC",
@@ -5384,6 +5393,25 @@
       "task": "파인크리크 공식 웹캠 도메인 정정 및 브라우저 확인 대기 등록",
       "result": "공식 웹캠 안내가 파인크리크 공식 도메인 pinecreek.co.kr에서 제공됨을 확인. 기존 데이터의 외부 레저 도메인 주소를 공식 도메인으로 교체하고 24시간 운영·촬영 범위 근거를 추가.",
       "next": "다른 지역 공식 웹캠 링크도 골프장 공식 도메인과 대조해 구형·외부 링크를 정리하고 브라우저 재생 확인 목록에 누적."
+    },
+    {
+      "date": "2026-11-30",
+      "scope": "전국 골프장 주변 도로 CCTV 연결 방식 재검증",
+      "findings": [
+        "경기도 교통정보센터 getCctvInfoList는 serviceKey가 필수이며 CCTV명·경도·위도·도로명·liveUrl·vodUrl 등을 반환한다.",
+        "경기도 교통정보센터 getCctvKtictInfo는 serviceKey와 좌표 bounding box가 필수이며 HLS/MP4/JPEG 유형, CCTV명, 위경도, 서비스 URL을 반환한다.",
+        "UTIC는 교통관제용 전국 CCTV 영상 URL을 제공하지만 키값 및 IP 인증이 필요하고 영상은 지자체 운영 상황에 따라 중단될 수 있다.",
+        "국토교통부 CCTV 화상자료는 전국 고속도로 및 주요 간선도로 실시간 영상 원천이며, 교통CCTV 위치정보 API는 위치·설치정보만 제공하므로 영상 API와 별도 대조해야 한다.",
+        "베어크리크 포천의 기존 teeweather 링크는 개별 카메라 스트림이 아니라 주변 CCTV 조회 페이지이므로 roadCameras에서 제외. 1.2km 표기도 개별 좌표로 검증되지 않아 확정 거리로 노출하지 않음."
+      ],
+      "sources": [
+        "https://openapigits.gg.go.kr/api/jsp/manual_getCctvInfoList.jsp",
+        "https://openapigits.gg.go.kr/api/jsp/manual_getCctvKtictInfo.jsp",
+        "https://www.utic.go.kr/guide/utisRefCctv.do",
+        "https://www.data.go.kr/data/15040466/openapi.do",
+        "https://www.data.go.kr/data/3068943/openapi.do"
+      ],
+      "outcome": "실제 카메라별 공개 영상 URL과 좌표가 확인되지 않은 조회 페이지를 CCTV로 오인하지 않도록 데이터 정정. API 인증키는 코드/도구에서 읽을 수 없으므로 임의로 우회하지 않음."
     }
   ],
   "addressAudit": {
@@ -10531,9 +10559,9 @@
         "status": "경기도 우선 연결 원천"
       }
     ],
-    "requiredCredentials": "공개 문서만으로는 인증키를 우회할 수 없음. 경기도 API 및 UTIC는 인증키가 명시적으로 필요. GitHub Secrets는 도구에서 읽을 수 없으므로 실제 존재 여부 확인 불가. 인증키가 없는 경우 공개 표준 CSV로 카메라 위치 후보는 만들 수 있지만, 공개 영상 URL이 확인되지 않은 카메라는 웹캠으로 등록하지 않음.",
+    "requiredCredentials": "경기도 교통정보센터 API는 serviceKey 필수. UTIC는 키값 및 IP 인증. 국토부 공공데이터포털 API는 활용신청/서비스키 조건 확인 필요. GitHub Secrets 값은 외부에서 읽을 수 없으므로 사용 가능 여부 확인 불가.",
     "distanceRule": "골프장 대표 출입구/클럽하우스 좌표와 CCTV 좌표 사이의 직선거리. 1km 미만은 m, 1km 이상은 소수 첫째 자리 km. 후보는 가까운 순으로 최대 3개.",
-    "status": "원천 데이터와 필터링 조건 정리 완료. 실제 전국 자동 매칭은 골프장 좌표와 API 응답 확보가 선행되어야 함. 행정안전부 표준데이터는 카메라 위치 후보를 제공하지만, 그 자체로 실시간 도로 영상 URL을 보장하지 않음.",
+    "status": "API별 필수 인증과 응답 필드를 확인. 실제 전국 매칭은 서비스키/API 응답과 골프장 대표 좌표가 필요하며, 개별 영상 URL·좌표가 확인된 카메라만 roadCameras에 등록.",
     "workflow": [
       "골프장 공식 주소를 도로명주소 및 대표 출입구 좌표로 정규화",
       "행정안전부 전국 CCTV 표준데이터에서 WGS84 좌표와 설치목적을 확보",
