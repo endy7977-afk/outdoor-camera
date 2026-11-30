@@ -24,13 +24,13 @@
       "city": "안성시",
       "address": "경기 안성시 안성맞춤대로 2417-13",
       "provider": "파인크리크CC",
-      "officialUrl": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
+      "officialUrl": "https://www.tyleisure.co.kr/html_creek/webcam.asp",
       "webcams": [
         {
           "name": "크리크 코스 1·7·8번 홀",
           "type": "official-page",
-          "url": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
-          "sourceLabel": "골프장 공식 웹캠 · 24시간 운영 · 브라우저 재생 확인 대기",
+          "url": "https://www.tyleisure.co.kr/html_creek/webcam.asp",
+          "sourceLabel": "골프장 공식 웹캠 · 24시간 운영",
           "linkLabel": "파인크리크 공식 실시간 웹캠 열기 ↗"
         }
       ],
@@ -104,14 +104,8 @@
           "linkLabel": "아도니스CC 공식 실시간 영상 열기 ↗"
         }
       ],
-      "roadCameras": [
-        {
-          "name": "포천 아도니스CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/gwluqs",
-          "sourceLabel": "골프장 주소 기준 주변 도로 CCTV · 외부 서비스"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check"
+      "roadCameras": [],
+      "cameraStatus": "official-camera-browser-check"
     },
     {
       "id": "sophia-green",
@@ -322,14 +316,8 @@
           "linkLabel": "인근 CCTV 4개 채널 확인 ↗"
         }
       ],
-      "roadCameras": [
-        {
-          "name": "베어크리크 포천 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/yjmbyg",
-          "sourceLabel": "골프장 주소 기준 주변 도로 CCTV · 외부 서비스"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "official-camera-browser-check",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -374,14 +362,8 @@
       "provider": "레이크사이드 컨트리클럽",
       "officialUrl": "https://www.lakeside.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "레이크사이드CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/npwwfo",
-          "sourceLabel": "골프장 주소 기준 주변 도로 CCTV · 외부 서비스"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "bookingPlatforms": [
         "골팡"
       ]
@@ -3585,14 +3567,8 @@
       "address": "제주 서귀포시 안덕면",
       "provider": "핀크스",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "핀크스CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/1tbvyus",
-          "sourceLabel": "골프장 주소 기준 주변 도로 CCTV · 외부 서비스"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
@@ -3726,14 +3702,8 @@
       "address": "제주특별자치도 제주시 한림읍 한창로 925-122",
       "provider": "블랙스톤 제주",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "블랙스톤 제주 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/pzrpro",
-          "sourceLabel": "골프장 주소 기준 주변 도로 CCTV · 외부 서비스"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [],
@@ -3785,14 +3755,8 @@
       "address": "제주 서귀포시 안덕면",
       "provider": "나인브릿지",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "나인브릿지CC 주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/glpxvk",
-          "sourceLabel": "골프장 주소 기준 주변 도로 CCTV · 외부 서비스"
-        }
-      ],
-      "cameraStatus": "road-cctv-browser-check",
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
