@@ -3491,15 +3491,24 @@
     {
       "id": "kgba-7-32",
       "name": "경주신라CC",
-      "region": "경상남도",
-      "city": "경북 경주시",
-      "address": "경북 경주시",
-      "provider": "경주신라",
-      "webcams": [],
+      "region": "경상북도",
+      "city": "경주시",
+      "address": "경상북도 경주시 보문로 319(신평동)",
+      "provider": "경주신라컨트리클럽",
+      "webcams": [
+        {
+          "name": "경주신라CC 실시간 웹캠 라이브",
+          "type": "official-page",
+          "url": "https://www.sillacc.co.kr/board/weather",
+          "sourceLabel": "골프장 공식 날씨 페이지 · 실시간 웹캠 라이브",
+          "linkLabel": "경주신라CC 공식 실시간 웹캠 열기 ↗"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "cameraStatus": "official-camera-browser-check",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "officialUrl": "https://www.sillacc.co.kr/board/weather"
     },
     {
       "id": "kgba-7-33",
