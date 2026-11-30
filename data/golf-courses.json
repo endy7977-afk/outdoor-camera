@@ -158,11 +158,13 @@
         {
           "name": "파인리즈 실시간 웹캠",
           "type": "official-page",
-          "url": "https://m.pineridge.co.kr/about/livecam.asp"
+          "url": "https://m.pineridge.co.kr/about/livecam.asp",
+          "sourceLabel": "골프장 공식 웹캠 · 모바일 기기 일부 미지원",
+          "linkLabel": "파인리즈 공식 실시간 웹캠 열기 ↗"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-page"
+      "cameraStatus": "official-live-page-device-limited"
     },
     {
       "id": "phoenixcc",
@@ -382,17 +384,17 @@
           "name": "누리코스 실시간 상황중계",
           "type": "official-page",
           "url": "https://www.namyeoju.co.kr/main/cam_dual.html",
-          "sourceLabel": "골프장 공식 웹캠"
+          "sourceLabel": "골프장 공식 웹캠 · 15초 후 자동 종료"
         },
         {
           "name": "마루코스 실시간 상황중계",
           "type": "official-page",
           "url": "https://www.namyeoju.co.kr/main/cam_dual.html",
-          "sourceLabel": "골프장 공식 웹캠"
+          "sourceLabel": "골프장 공식 웹캠 · 15초 후 자동 종료"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-webcam"
+      "cameraStatus": "official-live-webcam-auto-stop"
     },
     {
       "id": "daehodanyang",
