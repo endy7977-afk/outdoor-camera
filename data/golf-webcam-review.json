@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-11-30",
-  "scope": "전국 골프장 전체",
+  "scope": "전국 628개 골프장 주소 보완 → 공개 도로 CCTV 위치 대조 → 거리 계산 → 개별 영상 링크 등록. 공식 웹캠은 우선 유지.",
   "totalCourses": 628,
   "browserCheckCount": 32,
   "browserCheck": [
@@ -5309,259 +5309,5146 @@
     }
   ],
   "notes": "검증 가능한 공식 웹캠 또는 골프장별 외부 CCTV URL만 등록합니다.,주소/좌표에 대응하는 개별 CCTV 위치를 확인하지 못한 곳은 CCTV 링크를 임의로 만들지 않고 조사 대기로 둡니다.,브라우저에서 재생을 확인하지 않은 영상은 정상 재생으로 표시하지 않습니다.,베어크리크 포천 주변 도로 CCTV 3개 채널의 카메라명과 거리값을 외부 페이지 표시 기준으로 등록했습니다. 영상 재생 검증은 브라우저 확인 대기입니다.\n2026-11-30: 태광CC·수원CC·88CC 주변 CCTV 페이지 및 렉스필드·남촌·레이크사이드 공식 웹캠 후보를 확인 대기 조사 목록에 추가. 보안용 CCTV 또는 녹화 전경 영상은 공개 실시간 웹캠으로 오인해 등록하지 않음.",
-  "researchLog": {
-    "updatedAt": "2026-11-30",
-    "phase": "전국 골프장 공식 웹캠 조사 및 주소 기준 CCTV 연결",
-    "confirmedOfficialSources": [
-      {
-        "courseId": "pinecreek",
-        "courseName": "파인크리크CC",
-        "region": "경기도",
-        "url": "https://www.tyleisure.co.kr/html_creek/webcam.asp",
-        "evidence": "공식 페이지에 24시간 웹캠, 크리크 1·7·8번 홀 명시"
+  "researchLog": [
+    {
+      "date": "2026-11-30",
+      "task": "전국 628개 골프장 주소 상세도 전수 분류 및 CCTV 공공데이터 조사 경로 정리",
+      "result": "상세 주소 임시 분류 70곳, 주소 보완 대상 558곳. 지역별 주소 보완 현황과 전체 대상 ID 목록 저장. 국토부 위치 API는 CCTV 위치정보만 제공하고 영상은 별도 API 필요함을 기록.",
+      "next": "골프장별 정식 주소/좌표 확보 후 경기도 CCTV API 및 전국 UTIC/국토부 데이터의 좌표를 대조. 설치목적과 촬영방향 검증 후 3개 이내 등록."
+    }
+  ],
+  "addressAudit": {
+    "totalCourses": 628,
+    "detailedAddressCount": 70,
+    "addressNeedsWorkCount": 558,
+    "regionSummary": {
+      "경기도": {
+        "total": 226,
+        "detailAddress": 27,
+        "addressNeedsWork": 199
       },
-      {
-        "courseId": "shinwon",
-        "courseName": "신원CC",
-        "region": "경기도",
-        "url": "https://www.swcc.co.kr/swp/webCam",
-        "evidence": "공식 페이지에 잔디광장 웹캠, 24시간 운영 명시"
+      "강원도": {
+        "total": 66,
+        "detailAddress": 1,
+        "addressNeedsWork": 65
       },
-      {
-        "courseId": "ildonglakes",
-        "courseName": "일동레이크GC",
-        "region": "경기도",
-        "url": "https://www.ildonglakes.co.kr/weather/video",
-        "evidence": "공식 페이지에 드라이빙레인지와 힐코스 9번 웹캠 명시"
+      "충청북도": {
+        "total": 45,
+        "detailAddress": 19,
+        "addressNeedsWork": 26
       },
-      {
-        "courseId": "sophia-green",
-        "courseName": "소피아그린CC",
-        "region": "경기도",
-        "url": "https://sophiagreen.co.kr/board/weather",
-        "evidence": "공식 페이지에 황학코스 1·2번 홀 웹캠 명시, Internet Explorer 전용 안내"
+      "충청남도": {
+        "total": 55,
+        "detailAddress": 4,
+        "addressNeedsWork": 51
       },
-      {
-        "courseId": "adonis",
-        "courseName": "아도니스CC",
-        "region": "경기도",
-        "url": "https://www.adoniscc.co.kr/live-cam",
-        "evidence": "공식 페이지에 24시간 웹캠 운영 명시"
+      "경상북도": {
+        "total": 39,
+        "detailAddress": 4,
+        "addressNeedsWork": 35
       },
-      {
-        "courseId": "namyeoju",
-        "courseName": "남여주GC",
-        "region": "경기도",
-        "url": "https://www.namyeoju.co.kr/main/cam_dual.html",
-        "evidence": "공식 페이지에 누리·마루 코스 실시간 상황중계 명시"
+      "경상남도": {
+        "total": 71,
+        "detailAddress": 2,
+        "addressNeedsWork": 69
       },
-      {
-        "courseId": "hilldeloci",
-        "courseName": "힐드로사이CC",
-        "region": "강원도",
-        "url": "https://hilldeloci.co.kr/about/weather",
-        "evidence": "공식 기상정보 페이지에 실시간 웹캠 서비스 명시"
+      "전북특별자치도": {
+        "total": 17,
+        "detailAddress": 0,
+        "addressNeedsWork": 17
       },
-      {
-        "courseId": "pineridge",
-        "courseName": "파인리즈CC",
-        "region": "강원도",
-        "url": "https://m.pineridge.co.kr/about/livecam.asp",
-        "evidence": "공식 페이지에 실시간 웹캠 명시, iPhone/iPad 미지원 안내"
+      "전라남도": {
+        "total": 56,
+        "detailAddress": 0,
+        "addressNeedsWork": 56
       },
-      {
-        "courseId": "kgba-7-32",
-        "courseName": "경주신라CC",
-        "region": "경상북도",
-        "url": "https://www.sillacc.co.kr/board/weather",
-        "evidence": "공식 날씨 페이지에 '실시간 웹캠 라이브' 항목 확인"
+      "제주특별자치도": {
+        "total": 29,
+        "detailAddress": 10,
+        "addressNeedsWork": 19
       },
-      {
-        "courseId": "bearcreek-pocheon",
-        "courseName": "베어크리크 골프클럽 포천",
-        "region": "경기도",
-        "url": "http://webcam.bearcreek.co.kr/",
-        "evidence": "외부 웹캠 디렉터리에 골프장 내 설치 카메라로 등재되고 공식 공급자 웹캠 주소가 확인됨"
+      "인천광역시": {
+        "total": 12,
+        "detailAddress": 2,
+        "addressNeedsWork": 10
       },
-      {
-        "courseId": "directory-031",
-        "courseName": "경주CC",
-        "region": "경상북도",
-        "url": "https://www.kyongjugolf.co.kr/",
-        "evidence": "공식 홈페이지 검색 결과에 실시간영상보기 메뉴 확인. 브라우저 직접 접근 403으로 재생은 대기"
+      "서울특별시": {
+        "total": 1,
+        "detailAddress": 0,
+        "addressNeedsWork": 1
       },
-      {
-        "courseId": "kgba-1-24",
-        "courseName": "베어크리크 춘천CC",
-        "region": "강원도",
-        "url": "https://www.bearcreek.co.kr/",
-        "evidence": "LiveCT 공식 실적 페이지에 베어크리크 포천·춘천 날씨카메라 실시간 스트리밍 운영 명시"
+      "광주광역시": {
+        "total": 3,
+        "detailAddress": 0,
+        "addressNeedsWork": 3
       },
-      {
-        "courseId": "kgba-5-13",
-        "courseName": "에딘버러CC",
-        "region": "충청남도",
-        "url": "https://www.edinburgh.co.kr/",
-        "evidence": "LiveCT 공식 실적 페이지에 에딘버러CC 실시간영상 홈페이지 서비스 명시"
+      "대구광역시": {
+        "total": 3,
+        "detailAddress": 0,
+        "addressNeedsWork": 3
+      },
+      "부산광역시": {
+        "total": 3,
+        "detailAddress": 0,
+        "addressNeedsWork": 3
+      },
+      "울산광역시": {
+        "total": 2,
+        "detailAddress": 1,
+        "addressNeedsWork": 1
       }
-    ],
-    "roadCctvFindings": [
+    },
+    "definition": "주소 문자열에 번지/건물번호 숫자가 포함된 경우만 상세 주소로 임시 분류. 이는 주소 정확성 검증 완료를 뜻하지 않으며, 실제 지오코딩/골프장 입구 좌표 확인이 추가로 필요함.",
+    "backlog": [
       {
-        "courseId": "goldnine",
-        "courseName": "골드나인CC",
-        "url": "https://fieldsinsa.com/g/fxzbfq",
-        "status": "브라우저 확인 대기",
-        "note": "현재 검색 페이지에서 CCTV 정보 로딩 실패. 카메라명·거리값 확인 전 등록하지 않음"
-      }
-    ],
-    "excludedCandidates": [
-      {
-        "courseId": "adonis",
-        "candidate": "아도니스 주변 한탄강댐·차탄천·하송우리 CCTV",
-        "reason": "골프장과 11.8km 이상 떨어져 있고 일반 도로 CCTV인지 불명확하여 인근 도로 CCTV로 등록하지 않음"
-      }
-    ],
-    "nextOrder": [
-      "경기도 골프장 공식 웹캠 추가 조사",
-      "경기도 골프장 주소 기준 도로 CCTV 및 거리 확인",
-      "강원·충청권 조사",
-      "경상·전라·제주권 조사",
-      "브라우저 확인 대기 항목 일괄 검증"
-    ],
-    "notes": "파인크리크 공식 웹캠 주소를 현재 공식 도메인 pinecreek.co.kr로 교정. 베어크리크 춘천과 금산 에딘버러CC는 LiveCT 운영 실적에서 실시간 영상 서비스가 확인되어 공식 홈페이지 연결 후보 등록, 브라우저 메뉴·재생 확인 대기.",
-    "officialSourceVerifications": [
-      {
-        "courseId": "adonis",
-        "courseName": "아도니스CC",
+        "courseId": "directory-438",
+        "name": "가나CC",
         "region": "경기도",
-        "url": "https://www.adoniscc.co.kr/live-cam",
-        "evidence": "골프장 공식 공지 '실시간 웹캠 영상 오픈 안내'(2023-02-03) 및 공식 기상정보 페이지에서 24시간 연속촬영·실시간 웹캠 확인",
-        "browserStatus": "실제 영상 재생 확인 대기"
+        "city": "경기 파주시 광탄면",
+        "knownAddress": "경기 파주시 광탄면",
+        "status": "주소 보완 필요",
+        "priority": 0
       },
       {
-        "courseId": "kgba-7-16",
-        "courseName": "서경타니CC",
-        "region": "경상남도",
-        "url": "https://www.tanicc.co.kr/mobile/?bct=01&mct=07",
-        "evidence": "공식 실시간날씨 페이지에 CCTV iframe 및 가동시간 07:00~18:00 명시",
-        "browserStatus": "실제 재생 확인 대기"
+        "courseId": "directory-449",
+        "name": "가산CC",
+        "region": "경기도",
+        "city": "경기 포천시 가산면",
+        "knownAddress": "경기 포천시 가산면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-26",
+        "name": "가평베네스트CC",
+        "region": "경기도",
+        "city": "경기 가평군",
+        "knownAddress": "경기 가평군",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-504",
+        "name": "가평CC",
+        "region": "경기도",
+        "city": "경기 가평군 가평읍",
+        "knownAddress": "경기 가평군 가평읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-32",
+        "name": "강남300CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-318",
+        "name": "개나리CC",
+        "region": "경기도",
+        "city": "경기 양주시",
+        "knownAddress": "경기 양주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-466",
+        "name": "경기CC",
+        "region": "경기도",
+        "city": "경기 성남시 수정구",
+        "knownAddress": "경기 성남시 수정구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-31",
+        "name": "곤지암CC",
+        "region": "경기도",
+        "city": "경기 광주시 곤지암",
+        "knownAddress": "경기 광주시 곤지암",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-28",
+        "name": "골드CC",
+        "region": "경기도",
+        "city": "경기 용인시 기흥구 고매동",
+        "knownAddress": "경기 용인시 기흥구 고매동",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-27",
+        "name": "골프존카운티 안성HCC",
+        "region": "경기도",
+        "city": "안성시 보개면",
+        "knownAddress": "경기도 안성시 보개면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-486",
+        "name": "골프클럽안성Q",
+        "region": "경기도",
+        "city": "경기 안성시 죽산면",
+        "knownAddress": "경기 안성시 죽산면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-26",
+        "name": "골프클럽Q",
+        "region": "경기도",
+        "city": "안성시 죽산면",
+        "knownAddress": "경기도 안성시 죽산면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-315",
+        "name": "관악CC",
+        "region": "경기도",
+        "city": "경기 안양시",
+        "knownAddress": "경기 안양시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-514",
+        "name": "광주CC 퍼블릭",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-502",
+        "name": "구리CC",
+        "region": "경기도",
+        "city": "경기 구리시",
+        "knownAddress": "경기 구리시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-30",
+        "name": "그린힐CC",
+        "region": "경기도",
+        "city": "경기 광주시 곤지암읍",
+        "knownAddress": "경기 광주시 곤지암읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-479",
+        "name": "글렌로스GC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 포곡읍",
+        "knownAddress": "경기 용인시 처인구 포곡읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-441",
+        "name": "글로리아골프리조트",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-29",
+        "name": "금강CC",
+        "region": "경기도",
+        "city": "여주시 가남읍",
+        "knownAddress": "경기도 여주시 가남읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-25",
+        "name": "기흥CC",
+        "region": "경기도",
+        "city": "용인시 기흥구",
+        "knownAddress": "경기도 용인시 기흥구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-25",
+        "name": "김포씨사이드CC",
+        "region": "경기도",
+        "city": "김포시 월곶면",
+        "knownAddress": "경기도 김포시 월곶면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-313",
+        "name": "김포CC",
+        "region": "경기도",
+        "city": "경기 김포시",
+        "knownAddress": "경기 김포시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-28",
+        "name": "남서울CC",
+        "region": "경기도",
+        "city": "경기 성남시 분당구",
+        "knownAddress": "경기 성남시 분당구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-404",
+        "name": "남양주CC",
+        "region": "경기도",
+        "city": "경기 남양주시",
+        "knownAddress": "경기 남양주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-431",
+        "name": "남한산성CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-426",
+        "name": "노블레스GC",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-24",
+        "name": "노스팜CC",
+        "region": "경기도",
+        "city": "경기 파주시 광탄면",
+        "knownAddress": "경기 파주시 광탄면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-25",
+        "name": "뉴서울CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-24",
+        "name": "뉴스프링빌CC",
+        "region": "경기도",
+        "city": "이천시 모가면",
+        "knownAddress": "경기도 이천시 모가면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-23",
+        "name": "뉴코리아CC",
+        "region": "경기도",
+        "city": "고양시 덕양구",
+        "knownAddress": "경기도 고양시 덕양구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-01",
+        "name": "더 시에나 서울CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-23",
+        "name": "더스타휴CC",
+        "region": "경기도",
+        "city": "양평군 양동면",
+        "knownAddress": "경기도 양평군 양동면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-143",
+        "name": "더스타휴GC 양평",
+        "region": "경기도",
+        "city": "경기 양평군",
+        "knownAddress": "경기 양평군",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "the-crossby",
+        "name": "더크로스비CC",
+        "region": "경기도",
+        "city": "이천시",
+        "knownAddress": "경기도 이천시 호법면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-409",
+        "name": "더클래식CC 용인",
+        "region": "경기도",
+        "city": "경기 용인시 처인구",
+        "knownAddress": "경기 용인시 처인구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-455",
+        "name": "더헤븐CC",
+        "region": "경기도",
+        "city": "경기 안산시 단원구 대부도",
+        "knownAddress": "경기 안산시 단원구 대부도",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-471",
+        "name": "덕평CC",
+        "region": "경기도",
+        "city": "경기 이천시 호법면",
+        "knownAddress": "경기 이천시 호법면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-501",
+        "name": "동두천CC",
+        "region": "경기도",
+        "city": "경기 동두천시 하봉암동",
+        "knownAddress": "경기 동두천시 하봉암동",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-405",
+        "name": "동부CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 백암면",
+        "knownAddress": "경기 용인시 처인구 백암면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-417",
+        "name": "동원파인힐CC",
+        "region": "경기도",
+        "city": "경기 화성시 동탄면",
+        "knownAddress": "경기 화성시 동탄면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-22",
+        "name": "레이크우드CC",
+        "region": "경기도",
+        "city": "경기 화성시",
+        "knownAddress": "경기 화성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-411",
+        "name": "레이크힐스CC 용인",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 남사면",
+        "knownAddress": "경기 용인시 처인구 남사면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-138",
+        "name": "로제비앙CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-402",
+        "name": "롯데스카이힐화성CC",
+        "region": "경기도",
+        "city": "경기 화성시",
+        "knownAddress": "경기 화성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-425",
+        "name": "리버사이드CC 이천",
+        "region": "경기도",
+        "city": "경기 이천시 부발읍",
+        "knownAddress": "경기 이천시 부발읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-22",
+        "name": "리베라CC",
+        "region": "경기도",
+        "city": "화성시",
+        "knownAddress": "경기도 화성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-442",
+        "name": "마스터즈CC",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-20",
+        "name": "마이다스레이크 이천CC",
+        "region": "경기도",
+        "city": "경기 이천시",
+        "knownAddress": "경기 이천시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-21",
+        "name": "마이다스밸리 청평CC",
+        "region": "경기도",
+        "city": "가평군 설악면",
+        "knownAddress": "경기도 가평군 설악면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-428",
+        "name": "명지CC",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-20",
+        "name": "몽베르CC",
+        "region": "경기도",
+        "city": "포천시 영북면",
+        "knownAddress": "경기도 포천시 영북면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-433",
+        "name": "뮤즈파크GC",
+        "region": "경기도",
+        "city": "경기 파주시 탄현면",
+        "knownAddress": "경기 파주시 탄현면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-443",
+        "name": "미리내CC",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-454",
+        "name": "반월CC",
+        "region": "경기도",
+        "city": "경기 안산시 상록구",
+        "knownAddress": "경기 안산시 상록구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-21",
+        "name": "발리오스CC",
+        "region": "경기도",
+        "city": "화성시 팔탄면",
+        "knownAddress": "경기도 화성시 팔탄면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-19",
+        "name": "베뉴지CC",
+        "region": "경기도",
+        "city": "가평군 가평읍",
+        "knownAddress": "경기도 가평군 가평읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-491",
+        "name": "베스트밸리GC",
+        "region": "경기도",
+        "city": "경기 파주시 광탄면",
+        "knownAddress": "경기 파주시 광탄면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-398",
+        "name": "베어파인GC",
+        "region": "경기도",
+        "city": "경기 포천시",
+        "knownAddress": "경기 포천시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-487",
+        "name": "보개CC",
+        "region": "경기도",
+        "city": "경기 안성시 보개면",
+        "knownAddress": "경기 안성시 보개면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-457",
+        "name": "분당CC",
+        "region": "경기도",
+        "city": "경기 성남시 분당구",
+        "knownAddress": "경기 성남시 분당구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-19",
+        "name": "블랙스톤 이천CC",
+        "region": "경기도",
+        "city": "이천시 장호원읍",
+        "knownAddress": "경기도 이천시 장호원읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-413",
+        "name": "블루버드GC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 원삼면",
+        "knownAddress": "경기 용인시 처인구 원삼면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-20",
+        "name": "블루원용인CC",
+        "region": "경기도",
+        "city": "경기 용인시",
+        "knownAddress": "경기 용인시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-18",
+        "name": "블루헤런CC",
+        "region": "경기도",
+        "city": "여주시 대신면",
+        "knownAddress": "경기도 여주시 대신면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-512",
+        "name": "블루헤런CC 여주",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-17",
+        "name": "비에이비스타CC",
+        "region": "경기도",
+        "city": "경기 이천시 모가면",
+        "knownAddress": "경기 이천시 모가면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-16",
+        "name": "사우스스프링스CC",
+        "region": "경기도",
+        "city": "경기 이천시",
+        "knownAddress": "경기 이천시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-419",
+        "name": "상록CC 이천",
+        "region": "경기도",
+        "city": "경기 이천시 설성면",
+        "knownAddress": "경기 이천시 설성면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-18",
+        "name": "서서울CC",
+        "region": "경기도",
+        "city": "경기 파주시",
+        "knownAddress": "경기 파주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-492",
+        "name": "서울레이크CC",
+        "region": "경기도",
+        "city": "경기 파주시 적성면",
+        "knownAddress": "경기 파주시 적성면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-17",
+        "name": "서원밸리CC",
+        "region": "경기도",
+        "city": "경기 파주시",
+        "knownAddress": "경기 파주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-004",
+        "name": "서원힐스CC",
+        "region": "경기도",
+        "city": "경기 파주시",
+        "knownAddress": "경기 파주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-480",
+        "name": "석천GC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 백암면",
+        "knownAddress": "경기 용인시 처인구 백암면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-493",
+        "name": "성남CC",
+        "region": "경기도",
+        "city": "경기 성남시 수정구",
+        "knownAddress": "경기 성남시 수정구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-389",
+        "name": "세라지오GC",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-435",
+        "name": "세레나CC",
+        "region": "경기도",
+        "city": "경기 파주시 광탄면",
+        "knownAddress": "경기 파주시 광탄면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-392",
+        "name": "세인트포CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-472",
+        "name": "세현CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 이동읍",
+        "knownAddress": "경기 용인시 처인구 이동읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-14",
+        "name": "솔모로CC",
+        "region": "경기도",
+        "city": "여주시 가남읍",
+        "knownAddress": "경기도 여주시 가남읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-407",
+        "name": "솔모루CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구",
+        "knownAddress": "경기 용인시 처인구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-460",
+        "name": "솔빛GC",
+        "region": "경기도",
+        "city": "경기 양평군 양평읍",
+        "knownAddress": "경기 양평군 양평읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-16",
+        "name": "송추CC",
+        "region": "경기도",
+        "city": "경기 양주시",
+        "knownAddress": "경기 양주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-481",
+        "name": "수지CC",
+        "region": "경기도",
+        "city": "경기 용인시 수지구",
+        "knownAddress": "경기 용인시 수지구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-463",
+        "name": "스타힐스CC",
+        "region": "경기도",
+        "city": "경기 안성시 양성면",
+        "knownAddress": "경기 안성시 양성면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-444",
+        "name": "스프링밸리GC",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-497",
+        "name": "스프링필드CC",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-314",
+        "name": "시흥CC",
+        "region": "경기도",
+        "city": "경기 시흥시",
+        "knownAddress": "경기 시흥시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-509",
+        "name": "신둔CC",
+        "region": "경기도",
+        "city": "경기 이천시 신둔면",
+        "knownAddress": "경기 이천시 신둔면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-12",
+        "name": "신안CC",
+        "region": "경기도",
+        "city": "안성시 고삼면",
+        "knownAddress": "경기도 안성시 고삼면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-467",
+        "name": "신원CC 양평",
+        "region": "경기도",
+        "city": "경기 양평군 지평면",
+        "knownAddress": "경기 양평군 지평면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-436",
+        "name": "신원CC 파주",
+        "region": "경기도",
+        "city": "경기 파주시 파평면",
+        "knownAddress": "경기 파주시 파평면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-510",
+        "name": "쌍리CC",
+        "region": "경기도",
+        "city": "경기 이천시 율면",
+        "knownAddress": "경기 이천시 율면",
+        "status": "주소 보완 필요",
+        "priority": 0
       },
       {
         "courseId": "kgba-4-17",
-        "courseName": "써닝포인트CC",
+        "name": "써닝포인트CC",
         "region": "경기도",
-        "url": "https://www.sunningpoint.com/",
-        "evidence": "외부 카메라 디렉터리가 골프장 내부 설치 카메라로 안내하고 제공자 홈페이지 연결",
-        "browserStatus": "공식 메뉴 및 재생 확인 대기"
-      }
-    ],
-    "addressVerifications": [
-      {
-        "courseId": "kgba-2-01",
-        "courseName": "샴발라CC",
-        "region": "경기도",
-        "address": "경기도 포천시 군내면 청군로 2856-93",
-        "source": "골프장 공식 홈페이지 오시는길",
-        "status": "공식 주소 반영"
+        "city": "용인시 처인구 백암면",
+        "knownAddress": "경기도 용인시 처인구 백암면",
+        "status": "주소 보완 필요",
+        "priority": 0
       },
       {
-        "courseId": "kgba-2-02",
-        "courseName": "비전힐스CC",
+        "courseId": "kgba-2-15",
+        "name": "썬힐CC",
         "region": "경기도",
-        "address": "경기도 남양주시 화도읍 마치로 226-220",
-        "source": "골프장 공식 홈페이지",
-        "status": "공식 주소 반영"
+        "city": "가평군 조종면",
+        "knownAddress": "경기도 가평군 조종면",
+        "status": "주소 보완 필요",
+        "priority": 0
       },
       {
-        "courseId": "kgba-2-03",
-        "courseName": "해비치(서울)CC",
+        "courseId": "kgba-2-14",
+        "name": "아난티클럽서울",
         "region": "경기도",
-        "address": "경기도 남양주시 화도읍 재재기로 190번길 160",
-        "source": "골프장 공식 홈페이지",
-        "status": "공식 주소 반영"
+        "city": "가평군 설악면",
+        "knownAddress": "경기도 가평군 설악면",
+        "status": "주소 보완 필요",
+        "priority": 0
       },
       {
-        "courseId": "kgba-2-04",
-        "courseName": "한양CC",
+        "courseId": "directory-452",
+        "name": "아덴힐CC",
         "region": "경기도",
-        "address": "경기도 고양시 덕양구 고양대로 1643번길 164",
-        "source": "골프장 공식 홈페이지",
-        "status": "공식 주소 반영"
-      }
-    ],
-    "latestBatch": {
-      "date": "2026-11-30",
-      "region": "경기도",
-      "courses": [
-        {
-          "courseId": "taekwang",
-          "courseName": "태광CC",
-          "task": "주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/lbsvtk",
-          "status": "확인 대기",
-          "note": "페이지에서 CCTV 메뉴는 확인되나 CCTV 정보를 불러오지 못함. 개별 카메라·거리 확인 전 등록 금지."
-        },
-        {
-          "courseId": "suwoncc",
-          "courseName": "수원CC",
-          "task": "주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/1ipphhg",
-          "status": "확인 대기",
-          "note": "주변 CCTV 조회 페이지 확인. 카메라 목록과 실제 영상, 골프장 주소 기준 거리 확인 필요."
-        },
-        {
-          "courseId": "88cc",
-          "courseName": "88CC",
-          "task": "주변 도로 CCTV",
-          "url": "https://fieldsinsa.com/g/16qbvn1",
-          "status": "확인 대기",
-          "note": "외부 골프장 CCTV 조회 페이지 브라우저 검증 필요."
-        },
-        {
-          "courseId": "rexfield",
-          "courseName": "렉스필드CC",
-          "task": "공식 영상 구분",
-          "url": "https://www.rexfield.com/board/notice",
-          "status": "확인 대기",
-          "note": "공식 공지에 '렉스필드 전경 영상'은 확인되나 실시간 웹캠인지 별도 확인 필요."
-        },
-        {
-          "courseId": "namchon",
-          "courseName": "남촌CC",
-          "task": "공식 웹캠 조사",
-          "url": "https://www.namchoncc.co.kr/",
-          "status": "확인 대기",
-          "note": "공식 홈페이지에서 실시간 웹캠 메뉴 및 외부 영상 서비스 확인 필요."
-        },
-        {
-          "courseId": "lakeside",
-          "courseName": "레이크사이드CC",
-          "task": "공식 웹캠 조사",
-          "url": "https://www.lakeside.kr/",
-          "status": "확인 대기",
-          "note": "개인영상정보 처리방침은 24시간 CCTV 운영을 밝히지만 보안용 CCTV와 공개 웹캠은 구분해야 함."
-        }
-      ]
-    },
-    "latestEvidence": [
-      {
-        "courseId": "taekwang",
-        "source": "https://fieldsinsa.com/g/lbsvtk",
-        "finding": "CCTV 데이터 로딩 실패; 개별 카메라·거리 확인 불가",
-        "action": "등록 보류"
+        "city": "경기 남양주시",
+        "knownAddress": "경기 남양주시",
+        "status": "주소 보완 필요",
+        "priority": 0
       },
       {
-        "courseId": "lakeside",
-        "source": "https://fieldsinsa.com/g/npwwfo",
-        "finding": "CCTV 데이터 로딩 실패; 개별 카메라·거리 확인 불가",
-        "action": "등록 보류"
+        "courseId": "kgba-4-16",
+        "name": "아시아나CC",
+        "region": "경기도",
+        "city": "경기 용인시",
+        "knownAddress": "경기 용인시",
+        "status": "주소 보완 필요",
+        "priority": 0
       },
       {
-        "courseId": "88cc",
-        "source": "https://www.88countryclub.co.kr/Footer/Privacy_02.aspx",
-        "finding": "골프장 보안용 CCTV 40대, 기타 시설 33대 등 공개 웹캠 아님",
-        "action": "공개 카메라로 등록하지 않음"
+        "courseId": "directory-508",
+        "name": "아이파크CC 평택",
+        "region": "경기도",
+        "city": "경기 평택시",
+        "knownAddress": "경기 평택시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-446",
+        "name": "아이파크GC",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-11",
+        "name": "안성베네스트CC",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-516",
+        "name": "안성팜랜드GC",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-15",
+        "name": "안성CC",
+        "region": "경기도",
+        "city": "경기 안성시 죽산면",
+        "knownAddress": "경기 안성시 죽산면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-14",
+        "name": "안양CC",
+        "region": "경기도",
+        "city": "군포시",
+        "knownAddress": "경기도 군포시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-399",
+        "name": "알파인GC",
+        "region": "경기도",
+        "city": "경기 양평군",
+        "knownAddress": "경기 양평군",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-13",
+        "name": "양주CC",
+        "region": "경기도",
+        "city": "경기 남양주시 화도읍",
+        "knownAddress": "경기 남양주시 화도읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-385",
+        "name": "양지파인리조트GC",
+        "region": "경기도",
+        "city": "경기 용인시",
+        "knownAddress": "경기 용인시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-13",
+        "name": "양지파인CC",
+        "region": "경기도",
+        "city": "용인시 처인구 양지면",
+        "knownAddress": "경기도 용인시 처인구 양지면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-507",
+        "name": "양평힐CC",
+        "region": "경기도",
+        "city": "경기 양평군 강상면",
+        "knownAddress": "경기 양평군 강상면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-506",
+        "name": "양평CC",
+        "region": "경기도",
+        "city": "경기 양평군 옥천면",
+        "knownAddress": "경기 양평군 옥천면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-469",
+        "name": "에버랜드CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 포곡읍",
+        "knownAddress": "경기 용인시 처인구 포곡읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-427",
+        "name": "에버리치GC",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-459",
+        "name": "에이블GC",
+        "region": "경기도",
+        "city": "경기 가평군 설악면",
+        "knownAddress": "경기 가평군 설악면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-434",
+        "name": "에코랜드GC",
+        "region": "경기도",
+        "city": "경기 파주시 조리읍",
+        "knownAddress": "경기 파주시 조리읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-465",
+        "name": "엘리시안GC",
+        "region": "경기도",
+        "city": "경기 화성시 남양읍",
+        "knownAddress": "경기 화성시 남양읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-511",
+        "name": "여주솔라CC",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-470",
+        "name": "여주솔모루GC",
+        "region": "경기도",
+        "city": "경기 여주시 가남읍",
+        "knownAddress": "경기 여주시 가남읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-071",
+        "name": "여주신라CC",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-09",
+        "name": "여주클래식CC",
+        "region": "경기도",
+        "city": "여주시",
+        "knownAddress": "경기도 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-388",
+        "name": "여주CC",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-453",
+        "name": "연천CC",
+        "region": "경기도",
+        "city": "경기 연천군 전곡읍",
+        "knownAddress": "경기 연천군 전곡읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-311",
+        "name": "오리CC",
+        "region": "경기도",
+        "city": "경기 용인시",
+        "knownAddress": "경기 용인시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-496",
+        "name": "오산CC",
+        "region": "경기도",
+        "city": "경기 오산시",
+        "knownAddress": "경기 오산시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-319",
+        "name": "오색뜰CC",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-420",
+        "name": "오성CC",
+        "region": "경기도",
+        "city": "경기 이천시 율면",
+        "knownAddress": "경기 이천시 율면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-488",
+        "name": "올림픽CC",
+        "region": "경기도",
+        "city": "경기 고양시 덕양구 벽제동",
+        "knownAddress": "경기 고양시 덕양구 벽제동",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-440",
+        "name": "와이드앵글GC",
+        "region": "경기도",
+        "city": "경기 고양시 덕양구",
+        "knownAddress": "경기 고양시 덕양구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-140",
+        "name": "용인플라자CC",
+        "region": "경기도",
+        "city": "경기 용인시",
+        "knownAddress": "경기 용인시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-141",
+        "name": "용인CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구",
+        "knownAddress": "경기 용인시 처인구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-450",
+        "name": "운악CC",
+        "region": "경기도",
+        "city": "경기 포천시 화현면",
+        "knownAddress": "경기 포천시 화현면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-489",
+        "name": "원더클럽",
+        "region": "경기도",
+        "city": "경기 파주시 법원읍",
+        "knownAddress": "경기 파주시 법원읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-394",
+        "name": "원더클럽 파주CC",
+        "region": "경기도",
+        "city": "경기 파주시 법원읍",
+        "knownAddress": "경기 파주시 법원읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-406",
+        "name": "웨스턴CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구",
+        "knownAddress": "경기 용인시 처인구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-08",
+        "name": "웰링턴CC",
+        "region": "경기도",
+        "city": "이천시 모가면",
+        "knownAddress": "경기도 이천시 모가면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-12",
+        "name": "은화삼CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 남동",
+        "knownAddress": "경기 용인시 처인구 남동",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-513",
+        "name": "이글우드CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-07",
+        "name": "이스트밸리CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-499",
+        "name": "이천베어스베스트CC",
+        "region": "경기도",
+        "city": "경기 이천시 모가면",
+        "knownAddress": "경기 이천시 모가면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-418",
+        "name": "이천블루헤런CC",
+        "region": "경기도",
+        "city": "경기 이천시 마장면",
+        "knownAddress": "경기 이천시 마장면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-147",
+        "name": "이천CC",
+        "region": "경기도",
+        "city": "경기 이천시",
+        "knownAddress": "경기 이천시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-06",
+        "name": "이포CC",
+        "region": "경기도",
+        "city": "여주시 금사면",
+        "knownAddress": "경기도 여주시 금사면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-448",
+        "name": "인터CC 평택",
+        "region": "경기도",
+        "city": "경기 평택시",
+        "knownAddress": "경기 평택시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "ildonglakes",
+        "name": "일동레이크GC",
+        "region": "경기도",
+        "city": "포천시",
+        "knownAddress": "경기 포천시 일동면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-410",
+        "name": "자동차CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구",
+        "knownAddress": "경기 용인시 처인구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-505",
+        "name": "자라섬CC",
+        "region": "경기도",
+        "city": "경기 가평군 가평읍",
+        "knownAddress": "경기 가평군 가평읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-421",
+        "name": "자연과GC",
+        "region": "경기도",
+        "city": "경기 이천시 대월면",
+        "knownAddress": "경기 이천시 대월면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-04",
+        "name": "자유CC",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-422",
+        "name": "장호원CC",
+        "region": "경기도",
+        "city": "경기 이천시 장호원읍",
+        "knownAddress": "경기 이천시 장호원읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-416",
+        "name": "제왕CC",
+        "region": "경기도",
+        "city": "경기 화성시 우정읍",
+        "knownAddress": "경기 화성시 우정읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-11",
+        "name": "제일CC",
+        "region": "경기도",
+        "city": "경기 안산시 상록구 태마당로",
+        "knownAddress": "경기 안산시 상록구 태마당로",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-069",
+        "name": "중부CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-10",
+        "name": "지산CC",
+        "region": "경기도",
+        "city": "경기 용인시",
+        "knownAddress": "경기 용인시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-430",
+        "name": "청계CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-401",
+        "name": "청평CC",
+        "region": "경기도",
+        "city": "경기 가평군",
+        "knownAddress": "경기 가평군",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-414",
+        "name": "초당리GC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구",
+        "knownAddress": "경기 용인시 처인구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-03",
+        "name": "캐슬렉스CC",
+        "region": "경기도",
+        "city": "하남시",
+        "knownAddress": "경기도 하남시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-393",
+        "name": "캐슬파인GC",
+        "region": "경기도",
+        "city": "경기 여주시 강천면",
+        "knownAddress": "경기 여주시 강천면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-073",
+        "name": "코리아퍼블릭CC",
+        "region": "경기도",
+        "city": "경기 용인시",
+        "knownAddress": "경기 용인시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-09",
+        "name": "코리아CC",
+        "region": "경기도",
+        "city": "경기 용인시",
+        "knownAddress": "경기 용인시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-423",
+        "name": "코오롱하늘GC",
+        "region": "경기도",
+        "city": "경기 이천시 호법면",
+        "knownAddress": "경기 이천시 호법면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-05",
+        "name": "크리스밸리CC",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-09",
+        "name": "크리스탈밸리CC",
+        "region": "경기도",
+        "city": "가평군 상면",
+        "knownAddress": "경기도 가평군 상면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-462",
+        "name": "클럽D비전힐스",
+        "region": "경기도",
+        "city": "경기 남양주시 화도읍",
+        "knownAddress": "경기 남양주시 화도읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-482",
+        "name": "태광대중GC",
+        "region": "경기도",
+        "city": "경기 용인시 기흥구",
+        "knownAddress": "경기 용인시 기흥구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-478",
+        "name": "태영CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 원삼면",
+        "knownAddress": "경기 용인시 처인구 원삼면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-08",
+        "name": "티클라우드CC",
+        "region": "경기도",
+        "city": "동두천시 하봉암동",
+        "knownAddress": "경기도 동두천시 하봉암동",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-461",
+        "name": "파인앤서드CC",
+        "region": "경기도",
+        "city": "경기 가평군 조종면",
+        "knownAddress": "경기 가평군 조종면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-458",
+        "name": "파주골드CC",
+        "region": "경기도",
+        "city": "경기 파주시 월롱면",
+        "knownAddress": "경기 파주시 월롱면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-439",
+        "name": "파주렉스필드CC",
+        "region": "경기도",
+        "city": "경기 파주시 탄현면",
+        "knownAddress": "경기 파주시 탄현면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-001",
+        "name": "파주CC",
+        "region": "경기도",
+        "city": "경기 파주시",
+        "knownAddress": "경기 파주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-390",
+        "name": "파크뷰CC",
+        "region": "경기도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-146",
+        "name": "평택CC",
+        "region": "경기도",
+        "city": "경기 평택시",
+        "knownAddress": "경기 평택시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-397",
+        "name": "포천일동레이크GC",
+        "region": "경기도",
+        "city": "경기 포천시",
+        "knownAddress": "경기 포천시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-070",
+        "name": "포천힐스CC",
+        "region": "경기도",
+        "city": "경기 포천시",
+        "knownAddress": "경기 포천시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-503",
+        "name": "포천FC CC",
+        "region": "경기도",
+        "city": "경기 포천시 신북면",
+        "knownAddress": "경기 포천시 신북면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-06",
+        "name": "푸른솔포천CC",
+        "region": "경기도",
+        "city": "경기 포천시 가산면",
+        "knownAddress": "경기 포천시 가산면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-2-05",
+        "name": "프리스틴밸리CC",
+        "region": "경기도",
+        "city": "가평군 설악면",
+        "knownAddress": "경기도 가평군 설악면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-06",
+        "name": "플라자CC 용인",
+        "region": "경기도",
+        "city": "용인시 처인구",
+        "knownAddress": "경기도 용인시 처인구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-437",
+        "name": "하나CC",
+        "region": "경기도",
+        "city": "경기 파주시 법원읍",
+        "knownAddress": "경기 파주시 법원읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-412",
+        "name": "하이포인트CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구",
+        "knownAddress": "경기 용인시 처인구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-432",
+        "name": "한강CC",
+        "region": "경기도",
+        "city": "경기 하남시",
+        "knownAddress": "경기 하남시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-403",
+        "name": "한림광릉CC",
+        "region": "경기도",
+        "city": "경기 남양주시 진접읍",
+        "knownAddress": "경기 남양주시 진접읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-408",
+        "name": "한마음CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구",
+        "knownAddress": "경기 용인시 처인구",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-05",
+        "name": "한성CC",
+        "region": "경기도",
+        "city": "경기 용인시",
+        "knownAddress": "경기 용인시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-445",
+        "name": "한솔CC",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-515",
+        "name": "한원안성CC",
+        "region": "경기도",
+        "city": "경기 안성시",
+        "knownAddress": "경기 안성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-04",
+        "name": "한원CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 남사면",
+        "knownAddress": "경기 용인시 처인구 남사면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-424",
+        "name": "해밀CC",
+        "region": "경기도",
+        "city": "경기 이천시 백사면",
+        "knownAddress": "경기 이천시 백사면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-473",
+        "name": "해솔리아CC",
+        "region": "경기도",
+        "city": "경기 용인시 처인구 이동면",
+        "knownAddress": "경기 용인시 처인구 이동면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-03",
+        "name": "해슬리나인브릿지CC",
+        "region": "경기도",
+        "city": "경기 여주시 여주읍",
+        "knownAddress": "경기 여주시 여주읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-400",
+        "name": "현대성우리조트CC",
+        "region": "경기도",
+        "city": "경기 가평군",
+        "knownAddress": "경기 가평군",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-415",
+        "name": "협곡CC",
+        "region": "경기도",
+        "city": "경기 화성시 팔탄면",
+        "knownAddress": "경기 화성시 팔탄면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-464",
+        "name": "화성레이크CC",
+        "region": "경기도",
+        "city": "경기 화성시 향남읍",
+        "knownAddress": "경기 화성시 향남읍",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-4-01",
+        "name": "화성상록CC",
+        "region": "경기도",
+        "city": "화성시 동탄면",
+        "knownAddress": "경기도 화성시 동탄면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-145",
+        "name": "화성CC",
+        "region": "경기도",
+        "city": "경기 화성시",
+        "knownAddress": "경기 화성시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-011",
+        "name": "힐마루 포천",
+        "region": "경기도",
+        "city": "경기 포천시",
+        "knownAddress": "경기 포천시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-10",
+        "name": "H1 CLUBCC",
+        "region": "경기도",
+        "city": "이천시 호법면",
+        "knownAddress": "경기도 이천시 호법면",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "kgba-3-21",
+        "name": "ROUTE52CC",
+        "region": "경기도",
+        "city": "여주시",
+        "knownAddress": "경기도 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-429",
+        "name": "SKY72 여주GC",
+        "region": "경기도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-144",
+        "name": "TPC 골프클럽 양평",
+        "region": "경기도",
+        "city": "경기 양평군",
+        "knownAddress": "경기 양평군",
+        "status": "주소 보완 필요",
+        "priority": 0
+      },
+      {
+        "courseId": "directory-078",
+        "name": "남춘천CC",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-332",
+        "name": "더플레이어스GC",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-27",
+        "name": "동원썬밸리CC",
+        "region": "강원도",
+        "city": "강원 횡성군 서원면",
+        "knownAddress": "강원 횡성군 서원면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-26",
+        "name": "라데나CC",
+        "region": "강원도",
+        "city": "강원 춘천시 신동면",
+        "knownAddress": "강원 춘천시 신동면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-02",
+        "name": "라비에벨 듄스코스",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-25",
+        "name": "라비에벨 올드코스",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-333",
+        "name": "로드힐스GC",
+        "region": "강원도",
+        "city": "강원 춘천시 동산면",
+        "knownAddress": "강원 춘천시 동산면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-343",
+        "name": "메이플비치CC",
+        "region": "강원도",
+        "city": "강원 강릉시 강동면",
+        "knownAddress": "강원 강릉시 강동면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-24",
+        "name": "베어크리크 춘천CC",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-342",
+        "name": "벨라45 마스터스클럽",
+        "region": "강원도",
+        "city": "강원 횡성군 서원면",
+        "knownAddress": "강원 횡성군 서원면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-23",
+        "name": "벨라45오너스클럽",
+        "region": "강원도",
+        "city": "강원 횡성군 서원면",
+        "knownAddress": "강원 횡성군 서원면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-22",
+        "name": "블랙밸리CC",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-019",
+        "name": "블루마운틴CC 원주",
+        "region": "강원도",
+        "city": "강원 원주시",
+        "knownAddress": "강원 원주시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-21",
+        "name": "샌드파인CC",
+        "region": "강원도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-154",
+        "name": "샌드파인GC 강릉",
+        "region": "강원도",
+        "city": "강원 강릉시",
+        "knownAddress": "강원 강릉시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-336",
+        "name": "샤인데일CC",
+        "region": "강원도",
+        "city": "강원 홍천군 서면",
+        "knownAddress": "강원 홍천군 서면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-153",
+        "name": "설악썬밸리CC",
+        "region": "강원도",
+        "city": "강원 인제군",
+        "knownAddress": "강원 인제군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-345",
+        "name": "설악플라자CC",
+        "region": "강원도",
+        "city": "강원 속초시",
+        "knownAddress": "강원 속초시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-20",
+        "name": "설해원CC",
+        "region": "강원도",
+        "city": "강원 평창군",
+        "knownAddress": "강원 평창군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-082",
+        "name": "성문안CC",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-076",
+        "name": "세레니티 강촌CC",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-19",
+        "name": "세이지우드 홍천CC",
+        "region": "강원도",
+        "city": "강원 홍천군",
+        "knownAddress": "강원 홍천군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-18",
+        "name": "센추리21CC",
+        "region": "강원도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-17",
+        "name": "소노펠리체CC",
+        "region": "강원도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-344",
+        "name": "소노펠리체CC 델피노",
+        "region": "강원도",
+        "city": "강원 고성군",
+        "knownAddress": "강원 고성군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-077",
+        "name": "소노펠리체CC 비발디파크",
+        "region": "강원도",
+        "city": "강원 홍천군",
+        "knownAddress": "강원 홍천군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-337",
+        "name": "소노펠리체CC 비발디파크 WEST",
+        "region": "강원도",
+        "city": "강원 홍천군 서면",
+        "knownAddress": "강원 홍천군 서면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-156",
+        "name": "쏠리치 리조트GC",
+        "region": "강원도",
+        "city": "강원 강원 속초·양양",
+        "knownAddress": "강원 강원 속초·양양",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-521",
+        "name": "알펜시아700GC",
+        "region": "강원도",
+        "city": "강원 평창군 대관령면",
+        "knownAddress": "강원 평창군 대관령면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-16",
+        "name": "알펜시아CC",
+        "region": "강원도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-520",
+        "name": "알펜시아CC 트룬",
+        "region": "강원도",
+        "city": "강원 평창군 대관령면",
+        "knownAddress": "강원 평창군 대관령면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-155",
+        "name": "알프스대영CC 원주",
+        "region": "강원도",
+        "city": "강원 원주시",
+        "knownAddress": "강원 원주시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-325",
+        "name": "양구CC",
+        "region": "강원도",
+        "city": "강원 양구군",
+        "knownAddress": "강원 양구군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-15",
+        "name": "엘리시안강촌CC",
+        "region": "강원도",
+        "city": "강원 춘천시 남산면",
+        "knownAddress": "강원 춘천시 남산면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-331",
+        "name": "오너스GC 춘천",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-083",
+        "name": "오로라골프앤리조트",
+        "region": "강원도",
+        "city": "강원 강원",
+        "knownAddress": "강원 강원",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-14",
+        "name": "오크밸리CC",
+        "region": "강원도",
+        "city": "경기 여주시",
+        "knownAddress": "경기 여주시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-021",
+        "name": "오크밸리CC 원주",
+        "region": "강원도",
+        "city": "강원 원주시",
+        "knownAddress": "강원 원주시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-13",
+        "name": "오크힐스CC",
+        "region": "강원도",
+        "city": "강원 원주시 지정면",
+        "knownAddress": "강원 원주시 지정면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-12",
+        "name": "올데이 옥스필드CC",
+        "region": "강원도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-519",
+        "name": "용평버치힐CC",
+        "region": "강원도",
+        "city": "강원 평창군 도암면",
+        "knownAddress": "강원 평창군 도암면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-11",
+        "name": "용평CC",
+        "region": "강원도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-339",
+        "name": "월송리CC",
+        "region": "강원도",
+        "city": "강원 원주시 지정면",
+        "knownAddress": "강원 원주시 지정면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-10",
+        "name": "웰리힐리CC",
+        "region": "강원도",
+        "city": "강원 횡성군 둔내면",
+        "knownAddress": "강원 횡성군 둔내면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-324",
+        "name": "인제CC",
+        "region": "강원도",
+        "city": "강원 인제군",
+        "knownAddress": "강원 인제군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-323",
+        "name": "철원CC",
+        "region": "강원도",
+        "city": "강원 철원군",
+        "knownAddress": "강원 철원군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-320",
+        "name": "춘천CC",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-08",
+        "name": "카스카디아CC",
+        "region": "강원도",
+        "city": "강원 춘천시",
+        "knownAddress": "강원 춘천시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-079",
+        "name": "클럽모우GC",
+        "region": "강원도",
+        "city": "강원 홍천군",
+        "knownAddress": "강원 홍천군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "taegisan-nine",
+        "name": "태기산 나인CC",
+        "region": "강원도",
+        "city": "평창군",
+        "knownAddress": "강원 평창군 봉평면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-334",
+        "name": "파가니카CC",
+        "region": "강원도",
+        "city": "강원 춘천시 남면",
+        "knownAddress": "강원 춘천시 남면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "pineridge",
+        "name": "파인리즈CC",
+        "region": "강원도",
+        "city": "고성군",
+        "knownAddress": "강원 고성군 토성면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-150",
+        "name": "파인밸리CC 삼척",
+        "region": "강원도",
+        "city": "강원 삼척시",
+        "knownAddress": "강원 삼척시",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-340",
+        "name": "파크밸리GC",
+        "region": "강원도",
+        "city": "강원 원주시 소초면",
+        "knownAddress": "강원 원주시 소초면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-07",
+        "name": "플라자CC 설악",
+        "region": "강원도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-020",
+        "name": "피닉스파크GC 평창",
+        "region": "강원도",
+        "city": "강원 평창군",
+        "knownAddress": "강원 평창군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-06",
+        "name": "하이원CC",
+        "region": "강원도",
+        "city": "강원 정선군",
+        "knownAddress": "강원 정선군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-522",
+        "name": "한탄강CC",
+        "region": "강원도",
+        "city": "강원 철원군",
+        "knownAddress": "강원 철원군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-321",
+        "name": "홍천CC",
+        "region": "강원도",
+        "city": "강원 홍천군",
+        "knownAddress": "강원 홍천군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-326",
+        "name": "화천CC",
+        "region": "강원도",
+        "city": "강원 화천군",
+        "knownAddress": "강원 화천군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "directory-322",
+        "name": "횡성CC",
+        "region": "강원도",
+        "city": "강원 횡성군",
+        "knownAddress": "강원 횡성군",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-05",
+        "name": "휘닉스평창CC",
+        "region": "강원도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "phoenixcc",
+        "name": "휘닉스CC",
+        "region": "강원도",
+        "city": "평창군",
+        "knownAddress": "강원 평창군 봉평면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "kgba-1-04",
+        "name": "휘슬링락CC",
+        "region": "강원도",
+        "city": "강원 춘천시 남산면",
+        "knownAddress": "강원 춘천시 남산면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "hilldeloci",
+        "name": "힐드로사이CC",
+        "region": "강원도",
+        "city": "홍천군",
+        "knownAddress": "강원 홍천군 남면",
+        "status": "주소 보완 필요",
+        "priority": 1
+      },
+      {
+        "courseId": "gamgok",
+        "name": "감곡CC",
+        "region": "충청북도",
+        "city": "음성군",
+        "knownAddress": "충북 음성군 감곡면",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "goldnine",
+        "name": "골드나인CC",
+        "region": "충청북도",
+        "city": "청주시",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "grandcc",
+        "name": "그랜드CC",
+        "region": "충청북도",
+        "city": "청주시",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "directory-095",
+        "name": "그랜드CC 청주",
+        "region": "충청북도",
+        "city": "충북 청주시",
+        "knownAddress": "충북 청주시",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "daehodanyang",
+        "name": "대호단양CC",
+        "region": "충청북도",
+        "city": "단양군",
+        "knownAddress": "충북 단양군",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "dongchon",
+        "name": "동촌GC",
+        "region": "충청북도",
+        "city": "충주시",
+        "knownAddress": "충북 충주시 노은면",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "royalforet",
+        "name": "로얄포레CC",
+        "region": "충청북도",
+        "city": "충주시",
+        "knownAddress": "충북 충주시 신니면",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "monarch",
+        "name": "모나크CC",
+        "region": "충청북도",
+        "city": "음성군",
+        "knownAddress": "충북 음성군",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "seoul-serenity",
+        "name": "세레니티CC",
+        "region": "충청북도",
+        "city": "청주시",
+        "knownAddress": "충북 청주시 서원구 남이면",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "directory-370",
+        "name": "세레니티CC 청주",
+        "region": "충청북도",
+        "city": "충북 청주시",
+        "knownAddress": "충북 청주시",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "sailcc",
+        "name": "세일CC",
+        "region": "충청북도",
+        "city": "충주시",
+        "knownAddress": "충북 충주시 신니면",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "directory-160",
+        "name": "썬밸리CC 음성",
+        "region": "충청북도",
+        "city": "충북 음성군",
+        "knownAddress": "충북 음성군",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "ananticentral",
+        "name": "아난티 중앙GC",
+        "region": "충청북도",
+        "city": "진천군",
+        "knownAddress": "충북 진천군 백곡면",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "directory-368",
+        "name": "에버힐CC",
+        "region": "충청북도",
+        "city": "충북 청주시",
+        "knownAddress": "충북 청주시",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "evendale",
+        "name": "이븐데일CC",
+        "region": "충청북도",
+        "city": "청주시",
+        "knownAddress": "충북 청주시",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "directory-384",
+        "name": "일라이트CC",
+        "region": "충청북도",
+        "city": "충북 영동군 영동읍",
+        "knownAddress": "충북 영동군 영동읍",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "elevencc",
+        "name": "일레븐CC",
+        "region": "충청북도",
+        "city": "충주시",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "directory-091",
+        "name": "일죽썬밸리CC",
+        "region": "충청북도",
+        "city": "충북 음성군",
+        "knownAddress": "충북 음성군",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "directory-161",
+        "name": "젠스필드CC",
+        "region": "충청북도",
+        "city": "충북 음성군",
+        "knownAddress": "충북 음성군",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "jinyangvalley",
+        "name": "진양밸리CC",
+        "region": "충청북도",
+        "city": "음성군",
+        "knownAddress": "충북 음성군",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "directory-354",
+        "name": "진천CC",
+        "region": "충청북도",
+        "city": "충북 진천군",
+        "knownAddress": "충북 진천군",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "chunryong",
+        "name": "천룡CC",
+        "region": "충청북도",
+        "city": "진천군",
+        "knownAddress": "충북 진천군",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "directory-026",
+        "name": "충주골프클럽",
+        "region": "충청북도",
+        "city": "충북 충주시",
+        "knownAddress": "충북 충주시",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "clubd-boeun",
+        "name": "클럽디보은",
+        "region": "충청북도",
+        "city": "보은군",
+        "knownAddress": "충북 보은군",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "kingsdale",
+        "name": "킹스데일GC",
+        "region": "충청북도",
+        "city": "충주시",
+        "knownAddress": "충북 충주시",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "directory-094",
+        "name": "힐데스하임CC",
+        "region": "충청북도",
+        "city": "충북 음성군",
+        "knownAddress": "충북 음성군",
+        "status": "주소 보완 필요",
+        "priority": 2
+      },
+      {
+        "courseId": "kgba-5-26",
+        "name": "계룡대CC",
+        "region": "충청남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "goldriver",
+        "name": "골드리버CC",
+        "region": "충청남도",
+        "city": "당진시",
+        "knownAddress": "충남 당진시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "goldenbay",
+        "name": "골든베이 골프&리조트",
+        "region": "충청남도",
+        "city": "태안군",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "kgba-5-25",
+        "name": "골든베이CC",
+        "region": "충청남도",
+        "city": "충남 태안군",
+        "knownAddress": "충남 태안군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-367",
+        "name": "골프존카운티 천안",
+        "region": "충청남도",
+        "city": "충남 천안시",
+        "knownAddress": "충남 천안시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-157",
+        "name": "공주CC",
+        "region": "충청남도",
+        "city": "충남 공주시",
+        "knownAddress": "충남 공주시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "gu-ryongdae",
+        "name": "구룡대CC",
+        "region": "충청남도",
+        "city": "계룡시",
+        "knownAddress": "충남 계룡시 신도안면",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-351",
+        "name": "금산CC",
+        "region": "충청남도",
+        "city": "충남 금산군",
+        "knownAddress": "충남 금산군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-346",
+        "name": "논산CC",
+        "region": "충청남도",
+        "city": "충남 논산시",
+        "knownAddress": "충남 논산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "thehill",
+        "name": "더힐CC",
+        "region": "충청남도",
+        "city": "논산시",
+        "knownAddress": "충남 논산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "dogo",
+        "name": "도고CC",
+        "region": "충청남도",
+        "city": "아산시",
+        "knownAddress": "충남 아산시 도고면",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-362",
+        "name": "로얄링스CC",
+        "region": "충청남도",
+        "city": "충남 태안군",
+        "knownAddress": "충남 태안군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "royalhills",
+        "name": "로얄힐스CC",
+        "region": "충청남도",
+        "city": "태안군",
+        "knownAddress": "충남 태안군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "maron",
+        "name": "마론CC",
+        "region": "충청남도",
+        "city": "천안시",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "baekje",
+        "name": "백제CC",
+        "region": "충청남도",
+        "city": "부여군",
+        "knownAddress": "충남 부여군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "bearriver",
+        "name": "베어리버골프리조트",
+        "region": "충청남도",
+        "city": "공주시",
+        "knownAddress": "충남 공주시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "boryeongbase",
+        "name": "보령베이스CC",
+        "region": "충청남도",
+        "city": "보령시",
+        "knownAddress": "충남 보령시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-353",
+        "name": "보령CC",
+        "region": "충청남도",
+        "city": "충남 보령시",
+        "knownAddress": "충남 보령시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-349",
+        "name": "부여CC",
+        "region": "충청남도",
+        "city": "충남 부여군",
+        "knownAddress": "충남 부여군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "seosan-thehill",
+        "name": "서산더힐CC",
+        "region": "충청남도",
+        "city": "서산시",
+        "knownAddress": "충남 서산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "seosansu",
+        "name": "서산수CC",
+        "region": "충청남도",
+        "city": "서산시",
+        "knownAddress": "충남 서산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-352",
+        "name": "서산CC",
+        "region": "충청남도",
+        "city": "충남 서산시",
+        "knownAddress": "충남 서산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "kgba-5-16",
+        "name": "센테리움CC",
+        "region": "충청남도",
+        "city": "충북 충주시 노은면",
+        "knownAddress": "충북 충주시 노은면",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "solago",
+        "name": "솔라고CC",
+        "region": "충청남도",
+        "city": "태안군",
+        "knownAddress": "충남 태안군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "stonebeach",
+        "name": "스톤비치CC",
+        "region": "충청남도",
+        "city": "태안군",
+        "knownAddress": "충남 태안군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "kgba-5-15",
+        "name": "썬밸리CC",
+        "region": "충청남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-085",
+        "name": "아름다운CC 아산",
+        "region": "충청남도",
+        "city": "충남 아산시",
+        "knownAddress": "충남 아산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "arista",
+        "name": "아리스타CC",
+        "region": "충청남도",
+        "city": "논산시",
+        "knownAddress": "경남 창원시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-356",
+        "name": "아리스타CC 논산",
+        "region": "충청남도",
+        "city": "충남 논산시",
+        "knownAddress": "충남 논산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-025",
+        "name": "아산파인스CC",
+        "region": "충청남도",
+        "city": "충남 아산시",
+        "knownAddress": "충남 아산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-357",
+        "name": "아산CC",
+        "region": "충청남도",
+        "city": "충남 아산시",
+        "knownAddress": "충남 아산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "kgba-5-13",
+        "name": "에딘버러CC",
+        "region": "충청남도",
+        "city": "충남 금산군",
+        "knownAddress": "충남 금산군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "sn-golf",
+        "name": "에스앤골프리조트",
+        "region": "충청남도",
+        "city": "보령시",
+        "knownAddress": "충남 보령시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "kgba-5-01",
+        "name": "예미지CC",
+        "region": "충청남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-348",
+        "name": "예산CC",
+        "region": "충청남도",
+        "city": "충남 예산군",
+        "knownAddress": "충남 예산군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "kgba-5-11",
+        "name": "올데이 로얄포레CC",
+        "region": "충청남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "kgba-5-10",
+        "name": "올데이 임페리얼레이크CC",
+        "region": "충청남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "woojunghills",
+        "name": "우정힐스CC",
+        "region": "충청남도",
+        "city": "천안시",
+        "knownAddress": "충남 천안시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "winchester",
+        "name": "윈체스트CC",
+        "region": "충청남도",
+        "city": "서산시",
+        "knownAddress": "충남 서산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "kgba-5-08",
+        "name": "유성CC",
+        "region": "충청남도",
+        "city": "경기 평택시",
+        "knownAddress": "경기 평택시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "cheonan-sangrok",
+        "name": "천안상록CC",
+        "region": "충청남도",
+        "city": "천안시",
+        "knownAddress": "충남 천안시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "kgba-5-05",
+        "name": "코스카CC",
+        "region": "충청남도",
+        "city": "충북 음성군 음성읍",
+        "knownAddress": "충북 음성군 음성읍",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "taeanbeach",
+        "name": "태안비치CC",
+        "region": "충청남도",
+        "city": "태안군",
+        "knownAddress": "충남 태안군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-350",
+        "name": "태안CC",
+        "region": "충청남도",
+        "city": "충남 태안군",
+        "knownAddress": "충남 태안군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-159",
+        "name": "파나시아GC 당진",
+        "region": "충청남도",
+        "city": "충남 당진시",
+        "knownAddress": "충남 당진시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "pinestone",
+        "name": "파인스톤CC",
+        "region": "충청남도",
+        "city": "당진시",
+        "knownAddress": "충남 당진시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "pinehurst",
+        "name": "파인허스트골프클럽",
+        "region": "충청남도",
+        "city": "아산시",
+        "knownAddress": "충남 아산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "kgba-5-02",
+        "name": "포웰CC 프린세스",
+        "region": "충청남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "princess",
+        "name": "프린세스GC",
+        "region": "충청남도",
+        "city": "공주시",
+        "knownAddress": "충남 공주시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-347",
+        "name": "홍성CC",
+        "region": "충청남도",
+        "city": "충남 홍성군",
+        "knownAddress": "충남 홍성군",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "sg-beautiful",
+        "name": "SG아름다운CC",
+        "region": "충청남도",
+        "city": "아산시",
+        "knownAddress": "충남 아산시",
+        "status": "주소 보완 필요",
+        "priority": 3
+      },
+      {
+        "courseId": "directory-525",
+        "name": "가산CC 칠곡",
+        "region": "경상북도",
+        "city": "경북 칠곡군 가산면",
+        "knownAddress": "경북 칠곡군 가산면",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-220",
+        "name": "경산CC",
+        "region": "경상북도",
+        "city": "경북 경산시",
+        "knownAddress": "경북 경산시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-217",
+        "name": "고령CC",
+        "region": "경상북도",
+        "city": "경북 고령군",
+        "knownAddress": "경북 고령군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-234",
+        "name": "골프존카운티 감포",
+        "region": "경상북도",
+        "city": "경북 경주시",
+        "knownAddress": "경북 경주시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-526",
+        "name": "골프존카운티 구미",
+        "region": "경상북도",
+        "city": "경북 구미시",
+        "knownAddress": "경북 구미시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-248",
+        "name": "구니CC",
+        "region": "경상북도",
+        "city": "경북 군위군",
+        "knownAddress": "경북 군위군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-250",
+        "name": "그레이스CC",
+        "region": "경상북도",
+        "city": "경북 청도군 이서면",
+        "knownAddress": "경북 청도군 이서면",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-225",
+        "name": "김천CC",
+        "region": "경상북도",
+        "city": "경북 김천시",
+        "knownAddress": "경북 김천시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-524",
+        "name": "남안동CC",
+        "region": "경상북도",
+        "city": "경북 안동시 일직면",
+        "knownAddress": "경북 안동시 일직면",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-251",
+        "name": "뉴스프링빌2CC",
+        "region": "경상북도",
+        "city": "경북 상주시 모서면",
+        "knownAddress": "경북 상주시 모서면",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-232",
+        "name": "보문CC",
+        "region": "경상북도",
+        "city": "경북 경주시",
+        "knownAddress": "경북 경주시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-223",
+        "name": "봉화CC",
+        "region": "경상북도",
+        "city": "경북 봉화군",
+        "knownAddress": "경북 봉화군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-255",
+        "name": "블루원 디아너스",
+        "region": "경상북도",
+        "city": "경북 경주시",
+        "knownAddress": "경북 경주시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-231",
+        "name": "삼삼CC",
+        "region": "경상북도",
+        "city": "경북 경주시",
+        "knownAddress": "경북 경주시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-224",
+        "name": "상주CC",
+        "region": "경상북도",
+        "city": "경북 상주시",
+        "knownAddress": "경북 상주시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-189",
+        "name": "서라벌GC",
+        "region": "경상북도",
+        "city": "경북 경주시",
+        "knownAddress": "경북 경주시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-218",
+        "name": "성주CC",
+        "region": "경상북도",
+        "city": "경북 성주군",
+        "knownAddress": "경북 성주군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-230",
+        "name": "안동레이크GC",
+        "region": "경상북도",
+        "city": "경북 안동시",
+        "knownAddress": "경북 안동시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-170",
+        "name": "안동CC",
+        "region": "경상북도",
+        "city": "경북 안동시",
+        "knownAddress": "경북 안동시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "applevalley",
+        "name": "애플밸리CC",
+        "region": "경상북도",
+        "city": "칠곡군",
+        "knownAddress": "경상북도 칠곡군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-227",
+        "name": "영덕CC",
+        "region": "경상북도",
+        "city": "경북 영덕군",
+        "knownAddress": "경북 영덕군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-245",
+        "name": "영천오펠GC",
+        "region": "경상북도",
+        "city": "경북 영천시 고경면",
+        "knownAddress": "경북 영천시 고경면",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-222",
+        "name": "예천CC",
+        "region": "경상북도",
+        "city": "경북 예천군",
+        "knownAddress": "경북 예천군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-247",
+        "name": "오션비치CC",
+        "region": "경상북도",
+        "city": "경북 영덕군 강구면",
+        "knownAddress": "경북 영덕군 강구면",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-246",
+        "name": "오션힐스 영천",
+        "region": "경상북도",
+        "city": "경북 영천시 임고면",
+        "knownAddress": "경북 영천시 임고면",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-253",
+        "name": "오션힐스 청도",
+        "region": "경상북도",
+        "city": "경북 청도군 매전면",
+        "knownAddress": "경북 청도군 매전면",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-228",
+        "name": "울진마린CC",
+        "region": "경상북도",
+        "city": "경북 울진군",
+        "knownAddress": "경북 울진군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-226",
+        "name": "의성CC",
+        "region": "경상북도",
+        "city": "경북 의성군",
+        "knownAddress": "경북 의성군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-102",
+        "name": "이스턴CC 포항",
+        "region": "경상북도",
+        "city": "경북 포항시",
+        "knownAddress": "경북 포항시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-219",
+        "name": "청도CC",
+        "region": "경상북도",
+        "city": "경북 청도군",
+        "knownAddress": "경북 청도군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-221",
+        "name": "칠곡CC",
+        "region": "경상북도",
+        "city": "경북 칠곡군",
+        "knownAddress": "경북 칠곡군",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-105",
+        "name": "코오롱가든GC 경주",
+        "region": "경상북도",
+        "city": "경북 경주시",
+        "knownAddress": "경북 경주시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-229",
+        "name": "포도CC",
+        "region": "경상북도",
+        "city": "경북 경주시",
+        "knownAddress": "경북 경주시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-191",
+        "name": "포항영일만CC",
+        "region": "경상북도",
+        "city": "경북 포항시",
+        "knownAddress": "경북 포항시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "directory-190",
+        "name": "포항CC",
+        "region": "경상북도",
+        "city": "경북 포항시",
+        "knownAddress": "경북 포항시",
+        "status": "주소 보완 필요",
+        "priority": 4
+      },
+      {
+        "courseId": "kgba-7-03",
+        "name": "4WELLCC",
+        "region": "경상남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-34",
+        "name": "가야CC",
+        "region": "경상남도",
+        "city": "경남 김해시",
+        "knownAddress": "경남 김해시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-33",
+        "name": "강동 디아너스CC",
+        "region": "경상남도",
+        "city": "경남 양산시",
+        "knownAddress": "경남 양산시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-523",
+        "name": "거제뷰CC",
+        "region": "경상남도",
+        "city": "경남 거제시 거제면",
+        "knownAddress": "경남 거제시 거제면",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-172",
+        "name": "거제CC",
+        "region": "경상남도",
+        "city": "경남 거제시",
+        "knownAddress": "경남 거제시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-196",
+        "name": "고성노벨CC",
+        "region": "경상남도",
+        "city": "경남 고성군",
+        "knownAddress": "경남 고성군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-235",
+        "name": "골프존카운티 사천",
+        "region": "경상남도",
+        "city": "경남 사천시",
+        "knownAddress": "경남 사천시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-31",
+        "name": "골프존카운티 선산CC",
+        "region": "경상남도",
+        "city": "경북 구미시",
+        "knownAddress": "경북 구미시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-30",
+        "name": "구미CC",
+        "region": "경상남도",
+        "city": "경북 구미시",
+        "knownAddress": "경북 구미시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-29",
+        "name": "김해상록CC",
+        "region": "경상남도",
+        "city": "경남 김해시",
+        "knownAddress": "경남 김해시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-199",
+        "name": "남해골프CC",
+        "region": "경상남도",
+        "city": "경남 남해군",
+        "knownAddress": "경남 남해군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-28",
+        "name": "노벨CC",
+        "region": "경상남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-168",
+        "name": "다이아몬드CC",
+        "region": "경상남도",
+        "city": "경남 양산시",
+        "knownAddress": "경남 양산시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-27",
+        "name": "대구CC",
+        "region": "경상남도",
+        "city": "경북 경산시 진량읍",
+        "knownAddress": "경북 경산시 진량읍",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-26",
+        "name": "동래베네스트CC",
+        "region": "경상남도",
+        "city": "부산 금정구",
+        "knownAddress": "부산 금정구",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-25",
+        "name": "동부산CC",
+        "region": "경상남도",
+        "city": "부산 기장군",
+        "knownAddress": "부산 기장군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-24",
+        "name": "드비치CC",
+        "region": "경상남도",
+        "city": "경남 거제시 장목면",
+        "knownAddress": "경남 거제시 장목면",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-214",
+        "name": "레이크힐스경남CC",
+        "region": "경상남도",
+        "city": "경남 함양군",
+        "knownAddress": "경남 함양군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-104",
+        "name": "루나엑스CC",
+        "region": "경상남도",
+        "city": "경남 거창군",
+        "knownAddress": "경남 거창군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-23",
+        "name": "마우나오션CC",
+        "region": "경상남도",
+        "city": "경북 경주시",
+        "knownAddress": "경북 경주시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-22",
+        "name": "문경CC",
+        "region": "경상남도",
+        "city": "경북 문경시 마성면",
+        "knownAddress": "경북 문경시 마성면",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-236",
+        "name": "밀양에스파크CC",
+        "region": "경상남도",
+        "city": "경남 밀양시 단장면",
+        "knownAddress": "경남 밀양시 단장면",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-21",
+        "name": "베이사이드CC",
+        "region": "경상남도",
+        "city": "경남 창원시",
+        "knownAddress": "경남 창원시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-20",
+        "name": "보라CC",
+        "region": "경상남도",
+        "city": "부산 기장군",
+        "knownAddress": "부산 기장군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-19",
+        "name": "부곡CC",
+        "region": "경상남도",
+        "city": "경기 수원시 권선구",
+        "knownAddress": "경기 수원시 권선구",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-18",
+        "name": "부산CC",
+        "region": "경상남도",
+        "city": "부산 금정구",
+        "knownAddress": "부산 금정구",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-17",
+        "name": "블루원상주CC",
+        "region": "경상남도",
+        "city": "경북 상주시",
+        "knownAddress": "경북 상주시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-096",
+        "name": "사우스케이프CC",
+        "region": "경상남도",
+        "city": "경남 남해군",
+        "knownAddress": "경남 남해군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-197",
+        "name": "사천CC",
+        "region": "경상남도",
+        "city": "경남 사천시",
+        "knownAddress": "경남 사천시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-207",
+        "name": "산청CC",
+        "region": "경상남도",
+        "city": "경남 산청군",
+        "knownAddress": "경남 산청군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-16",
+        "name": "서경타니CC",
+        "region": "경상남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-02",
+        "name": "세븐밸리CC",
+        "region": "경상남도",
+        "city": "경북 칠곡군",
+        "knownAddress": "경북 칠곡군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-029",
+        "name": "스카이뷰CC",
+        "region": "경상남도",
+        "city": "경남 함양군",
+        "knownAddress": "경남 함양군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-167",
+        "name": "스톤게이트CC",
+        "region": "경상남도",
+        "city": "경남 창원시",
+        "knownAddress": "경남 창원시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-099",
+        "name": "아난티 남해CC",
+        "region": "경상남도",
+        "city": "경남 남해군",
+        "knownAddress": "경남 남해군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-030",
+        "name": "아델스코트CC",
+        "region": "경상남도",
+        "city": "경남 합천군",
+        "knownAddress": "경남 합천군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-201",
+        "name": "양산동원로얄CC",
+        "region": "경상남도",
+        "city": "경남 양산시",
+        "knownAddress": "경남 양산시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-15",
+        "name": "양산에덴밸리CC",
+        "region": "경상남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-200",
+        "name": "양산CC",
+        "region": "경상남도",
+        "city": "경남 양산시",
+        "knownAddress": "경남 양산시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-241",
+        "name": "에덴밸리CC",
+        "region": "경상남도",
+        "city": "경남 양산시 원동면",
+        "knownAddress": "경남 양산시 원동면",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-14",
+        "name": "에이원CC",
+        "region": "경상남도",
+        "city": "경남 양산시",
+        "knownAddress": "경남 양산시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-195",
+        "name": "오션힐스CC",
+        "region": "경상남도",
+        "city": "경남 남해군",
+        "knownAddress": "경남 남해군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-13",
+        "name": "오펠CC",
+        "region": "경상남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-213",
+        "name": "용원CC",
+        "region": "경상남도",
+        "city": "경남 창원시 진해구",
+        "knownAddress": "경남 창원시 진해구",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-12",
+        "name": "울산CC",
+        "region": "경상남도",
+        "city": "울산 울주군",
+        "knownAddress": "울산 울주군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-206",
+        "name": "의령리온CC",
+        "region": "경상남도",
+        "city": "경남 의령군",
+        "knownAddress": "경남 의령군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-11",
+        "name": "이지스카이CC",
+        "region": "경상남도",
+        "city": "경북 군위군",
+        "knownAddress": "경북 군위군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-10",
+        "name": "정산CC",
+        "region": "경상남도",
+        "city": "경남 김해시 주촌면",
+        "knownAddress": "경남 김해시 주촌면",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-194",
+        "name": "제이스CC",
+        "region": "경상남도",
+        "city": "경남 진주시",
+        "knownAddress": "경남 진주시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-193",
+        "name": "진주CC",
+        "region": "경상남도",
+        "city": "경남 진주시",
+        "knownAddress": "경남 진주시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-237",
+        "name": "진해신항CC",
+        "region": "경상남도",
+        "city": "경남 창원시 진해구",
+        "knownAddress": "경남 창원시 진해구",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-171",
+        "name": "진해CC",
+        "region": "경상남도",
+        "city": "경남 창원시 진해구",
+        "knownAddress": "경남 창원시 진해구",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-204",
+        "name": "창녕CC",
+        "region": "경상남도",
+        "city": "경남 창녕군",
+        "knownAddress": "경남 창녕군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-09",
+        "name": "창원CC",
+        "region": "경상남도",
+        "city": "경남 창원시",
+        "knownAddress": "경남 창원시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-165",
+        "name": "통도파인이스트CC",
+        "region": "경상남도",
+        "city": "경남 양산시",
+        "knownAddress": "경남 양산시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-173",
+        "name": "통영CC",
+        "region": "경상남도",
+        "city": "경남 통영시",
+        "knownAddress": "경남 통영시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-211",
+        "name": "파라지오CC",
+        "region": "경상남도",
+        "city": "경남 하동군",
+        "knownAddress": "경남 하동군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-08",
+        "name": "파미힐스CC",
+        "region": "경상남도",
+        "city": "경남 거창군",
+        "knownAddress": "경남 거창군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-07",
+        "name": "팔공CC",
+        "region": "경상남도",
+        "city": "대구 동구",
+        "knownAddress": "대구 동구",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-238",
+        "name": "포웰CC",
+        "region": "경상남도",
+        "city": "경남 김해시",
+        "knownAddress": "경남 김해시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-198",
+        "name": "하동CC",
+        "region": "경상남도",
+        "city": "경남 하동군",
+        "knownAddress": "경남 하동군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-205",
+        "name": "함안CC",
+        "region": "경상남도",
+        "city": "경남 함안군",
+        "knownAddress": "경남 함안군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-209",
+        "name": "함양CC",
+        "region": "경상남도",
+        "city": "경남 함양군",
+        "knownAddress": "경남 함양군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-208",
+        "name": "합천CC",
+        "region": "경상남도",
+        "city": "경남 합천군",
+        "knownAddress": "경남 합천군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-06",
+        "name": "해내다CC",
+        "region": "경상남도",
+        "city": "경북 경산시",
+        "knownAddress": "경북 경산시",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-04",
+        "name": "해운대비치CC",
+        "region": "경상남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-05",
+        "name": "해운대CC",
+        "region": "경상남도",
+        "city": "부산 기장군",
+        "knownAddress": "부산 기장군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "kgba-7-01",
+        "name": "힐마루 골프앤리조트 창녕CC",
+        "region": "경상남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-203",
+        "name": "힐마루CC",
+        "region": "경상남도",
+        "city": "경남 창녕군",
+        "knownAddress": "경남 창녕군",
+        "status": "주소 보완 필요",
+        "priority": 5
+      },
+      {
+        "courseId": "directory-110",
+        "name": "골프존카운티 드래곤",
+        "region": "전북특별자치도",
+        "city": "전북 남원시",
+        "knownAddress": "전북 남원시",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-271",
+        "name": "골프존카운티 무주",
+        "region": "전북특별자치도",
+        "city": "전북 무주군",
+        "knownAddress": "전북 무주군",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-108",
+        "name": "군산CC",
+        "region": "전북특별자치도",
+        "city": "전북 군산시",
+        "knownAddress": "전북 군산시",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-260",
+        "name": "내장산CC",
+        "region": "전북특별자치도",
+        "city": "전북 정읍시",
+        "knownAddress": "전북 정읍시",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-302",
+        "name": "베어리버CC",
+        "region": "전북특별자치도",
+        "city": "전북 완주군",
+        "knownAddress": "전북 완주군",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-297",
+        "name": "순창CC",
+        "region": "전북특별자치도",
+        "city": "전북 순창군",
+        "knownAddress": "전북 순창군",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-115",
+        "name": "웅포CC",
+        "region": "전북특별자치도",
+        "city": "전북 익산시",
+        "knownAddress": "전북 익산시",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-107",
+        "name": "익산CC",
+        "region": "전북특별자치도",
+        "city": "전북 익산시",
+        "knownAddress": "전북 익산시",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-298",
+        "name": "임실CC",
+        "region": "전북특별자치도",
+        "city": "전북 임실군",
+        "knownAddress": "전북 임실군",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-269",
+        "name": "장수골프리조트",
+        "region": "전북특별자치도",
+        "city": "전북 장수군",
+        "knownAddress": "전북 장수군",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-174",
+        "name": "전북대CC",
+        "region": "전북특별자치도",
+        "city": "전북 전주시",
+        "knownAddress": "전북 전주시",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-303",
+        "name": "전주샹그릴라CC",
+        "region": "전북특별자치도",
+        "city": "전북 임실군 신덕면",
+        "knownAddress": "전북 임실군 신덕면",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-035",
+        "name": "전주CC",
+        "region": "전북특별자치도",
+        "city": "전북 전주시",
+        "knownAddress": "전북 전주시",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-299",
+        "name": "진안CC",
+        "region": "전북특별자치도",
+        "city": "전북 진안군",
+        "knownAddress": "전북 진안군",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-270",
+        "name": "케이밸리CC",
+        "region": "전북특별자치도",
+        "city": "전북 장수군",
+        "knownAddress": "전북 장수군",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-300",
+        "name": "코스모스링스CC",
+        "region": "전북특별자치도",
+        "city": "전북 완주군",
+        "knownAddress": "전북 완주군",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-301",
+        "name": "태인CC",
+        "region": "전북특별자치도",
+        "city": "전북 정읍시",
+        "knownAddress": "전북 정읍시",
+        "status": "주소 보완 필요",
+        "priority": 6
+      },
+      {
+        "courseId": "directory-294",
+        "name": "강진CC",
+        "region": "전라남도",
+        "city": "전남 강진군",
+        "knownAddress": "전남 강진군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-19",
+        "name": "고창CC",
+        "region": "전라남도",
+        "city": "전북 고창군",
+        "knownAddress": "전북 고창군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-288",
+        "name": "고흥CC",
+        "region": "전라남도",
+        "city": "전남 고흥군",
+        "knownAddress": "전남 고흥군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-18",
+        "name": "골드레이크CC",
+        "region": "전라남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-114",
+        "name": "골드레이크CC 나주",
+        "region": "전라남도",
+        "city": "전남 나주시",
+        "knownAddress": "전남 나주시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-17",
+        "name": "골프존카운티 선운CC",
+        "region": "전라남도",
+        "city": "전북 고창군",
+        "knownAddress": "전북 고창군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-274",
+        "name": "골프존카운티 순천",
+        "region": "전라남도",
+        "city": "전남 순천시",
+        "knownAddress": "전남 순천시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-273",
+        "name": "골프존카운티 영암45",
+        "region": "전라남도",
+        "city": "전남 영암군",
+        "knownAddress": "전남 영암군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-296",
+        "name": "광양CC",
+        "region": "전라남도",
+        "city": "전남 광양시",
+        "knownAddress": "전남 광양시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-16",
+        "name": "광주CC",
+        "region": "전라남도",
+        "city": "경기 광주시",
+        "knownAddress": "경기 광주시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-305",
+        "name": "광주CC 곡성",
+        "region": "전라남도",
+        "city": "전남 곡성군 옥과면",
+        "knownAddress": "전남 곡성군 옥과면",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-295",
+        "name": "구례CC",
+        "region": "전라남도",
+        "city": "전남 구례군",
+        "knownAddress": "전남 구례군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-285",
+        "name": "나주호골프리조트",
+        "region": "전라남도",
+        "city": "전남 나주시",
+        "knownAddress": "전남 나주시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-258",
+        "name": "나주힐스CC",
+        "region": "전라남도",
+        "city": "전남 나주시",
+        "knownAddress": "전남 나주시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-15",
+        "name": "남원상록CC",
+        "region": "전라남도",
+        "city": "전북 남원시",
+        "knownAddress": "전북 남원시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-14",
+        "name": "다산베아채CC",
+        "region": "전라남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-13",
+        "name": "담양레이나CC",
+        "region": "전라남도",
+        "city": "전남 담양군",
+        "knownAddress": "전남 담양군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-267",
+        "name": "담양CC",
+        "region": "전라남도",
+        "city": "전남 담양군",
+        "knownAddress": "전남 담양군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-261",
+        "name": "디오션CC",
+        "region": "전라남도",
+        "city": "전남 해남군",
+        "knownAddress": "전남 해남군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-275",
+        "name": "레이크힐스 순천CC",
+        "region": "전라남도",
+        "city": "전남 순천시",
+        "knownAddress": "전남 순천시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-02",
+        "name": "르오네뜨CC",
+        "region": "전라남도",
+        "city": "전남 영암군",
+        "knownAddress": "전남 영암군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-175",
+        "name": "목포CC",
+        "region": "전라남도",
+        "city": "전남 목포시",
+        "knownAddress": "전남 목포시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-12",
+        "name": "무등산CC",
+        "region": "전라남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-281",
+        "name": "무안CC",
+        "region": "전라남도",
+        "city": "전남 무안군",
+        "knownAddress": "전남 무안군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-11",
+        "name": "무주덕유산CC",
+        "region": "전라남도",
+        "city": "전북 무주군",
+        "knownAddress": "전북 무주군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-290",
+        "name": "베르힐CC",
+        "region": "전라남도",
+        "city": "전남 영암군",
+        "knownAddress": "전남 영암군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-280",
+        "name": "보성CC",
+        "region": "전라남도",
+        "city": "전남 보성군",
+        "knownAddress": "전남 보성군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-10",
+        "name": "석정힐CC",
+        "region": "전라남도",
+        "city": "전북 정읍시",
+        "knownAddress": "전북 정읍시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-09",
+        "name": "세이지우드 여수경도CC",
+        "region": "전라남도",
+        "city": "전남 여수시",
+        "knownAddress": "전남 여수시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-262",
+        "name": "솔라시도CC",
+        "region": "전라남도",
+        "city": "전남 해남군",
+        "knownAddress": "전남 해남군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-037",
+        "name": "순천만CC",
+        "region": "전라남도",
+        "city": "전남 순천시",
+        "knownAddress": "전남 순천시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-277",
+        "name": "순천부영CC",
+        "region": "전라남도",
+        "city": "전남 순천시",
+        "knownAddress": "전남 순천시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-279",
+        "name": "순천CC",
+        "region": "전라남도",
+        "city": "전남 순천시 별량면",
+        "knownAddress": "전남 순천시 별량면",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-278",
+        "name": "승주CC",
+        "region": "전라남도",
+        "city": "전남 순천시",
+        "knownAddress": "전남 순천시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-286",
+        "name": "아크로CC",
+        "region": "전라남도",
+        "city": "전남 광양시",
+        "knownAddress": "전남 광양시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-08",
+        "name": "어등산CC",
+        "region": "전라남도",
+        "city": "광주 북구",
+        "knownAddress": "광주 북구",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-259",
+        "name": "에콜리안 영광CC",
+        "region": "전라남도",
+        "city": "전남 영광군",
+        "knownAddress": "전남 영광군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-264",
+        "name": "여수시티파크CC",
+        "region": "전라남도",
+        "city": "전남 여수시",
+        "knownAddress": "전남 여수시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-176",
+        "name": "여수CC",
+        "region": "전라남도",
+        "city": "전남 여수시",
+        "knownAddress": "전남 여수시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-292",
+        "name": "영암CC",
+        "region": "전라남도",
+        "city": "전남 영암군",
+        "knownAddress": "전남 영암군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-289",
+        "name": "옥과기안CC",
+        "region": "전라남도",
+        "city": "전남 곡성군",
+        "knownAddress": "전남 곡성군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-282",
+        "name": "웨스트오션CC",
+        "region": "전라남도",
+        "city": "전남 무안군",
+        "knownAddress": "전남 무안군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-287",
+        "name": "정남진CC",
+        "region": "전라남도",
+        "city": "전남 장흥군",
+        "knownAddress": "전남 장흥군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-178",
+        "name": "진도CC",
+        "region": "전라남도",
+        "city": "전남 진도군",
+        "knownAddress": "전남 진도군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-07",
+        "name": "파인비치CC",
+        "region": "전라남도",
+        "city": "전남 진도군",
+        "knownAddress": "전남 진도군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-276",
+        "name": "파인힐스CC",
+        "region": "전라남도",
+        "city": "전남 순천시",
+        "knownAddress": "전남 순천시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-06",
+        "name": "포라이즌(구.승주)CC",
+        "region": "전라남도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-111",
+        "name": "포라이즌CC",
+        "region": "전라남도",
+        "city": "전남 순천시",
+        "knownAddress": "전남 순천시",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-01",
+        "name": "포세븐금강CC",
+        "region": "전라남도",
+        "city": "전북 익산시 웅포면",
+        "knownAddress": "전북 익산시 웅포면",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-05",
+        "name": "푸른솔장성CC",
+        "region": "전라남도",
+        "city": "전남 장성군 동화면",
+        "knownAddress": "전남 장성군 동화면",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-284",
+        "name": "함평나비CC",
+        "region": "전라남도",
+        "city": "전남 함평군",
+        "knownAddress": "전남 함평군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-283",
+        "name": "함평엘리체CC",
+        "region": "전라남도",
+        "city": "전남 함평군",
+        "knownAddress": "전남 함평군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-293",
+        "name": "해남CC",
+        "region": "전라남도",
+        "city": "전남 해남군",
+        "knownAddress": "전남 해남군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-04",
+        "name": "해피니스CC",
+        "region": "전라남도",
+        "city": "전남 나주시 다도면",
+        "knownAddress": "전남 나주시 다도면",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "directory-268",
+        "name": "화순엘리체CC",
+        "region": "전라남도",
+        "city": "전남 화순군",
+        "knownAddress": "전남 화순군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-6-03",
+        "name": "화순CC",
+        "region": "전라남도",
+        "city": "전남 화순군",
+        "knownAddress": "전남 화순군",
+        "status": "주소 보완 필요",
+        "priority": 7
+      },
+      {
+        "courseId": "kgba-8-15",
+        "name": "그린필드CC",
+        "region": "제주특별자치도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "kgba-8-14",
+        "name": "나인브릿지CC",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시 안덕면",
+        "knownAddress": "제주 서귀포시 안덕면",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-116",
+        "name": "더클래식GC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시",
+        "knownAddress": "제주 서귀포시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-117",
+        "name": "라온GC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시",
+        "knownAddress": "제주 서귀포시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-134",
+        "name": "라헨느GC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시",
+        "knownAddress": "제주 서귀포시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-122",
+        "name": "레이크힐스CC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시",
+        "knownAddress": "제주 서귀포시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "kgba-8-12",
+        "name": "볼카노CC",
+        "region": "제주특별자치도",
+        "city": "",
+        "knownAddress": "",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-121",
+        "name": "부영CC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시",
+        "knownAddress": "제주 서귀포시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-123",
+        "name": "스프링데일GC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시",
+        "knownAddress": "제주 서귀포시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-124",
+        "name": "아덴힐CC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시",
+        "knownAddress": "제주 서귀포시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-120",
+        "name": "에코랜드CC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 제주시 조천읍",
+        "knownAddress": "제주 제주시 조천읍",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "kgba-8-08",
+        "name": "엘리시안제주CC",
+        "region": "제주특별자치도",
+        "city": "제주 제주시 한림읍",
+        "knownAddress": "제주 제주시 한림읍",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "kgba-8-06",
+        "name": "캐슬렉스제주CC",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시",
+        "knownAddress": "제주 서귀포시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-127",
+        "name": "타미우스CC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시",
+        "knownAddress": "제주 서귀포시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "kgba-8-04",
+        "name": "테디밸리CC",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시 안덕면",
+        "knownAddress": "제주 서귀포시 안덕면",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "kgba-8-03",
+        "name": "핀크스CC",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시 안덕면",
+        "knownAddress": "제주 서귀포시 안덕면",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-132",
+        "name": "한라산CC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 제주시",
+        "knownAddress": "제주 제주시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-128",
+        "name": "한화프라자GC 제주",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시",
+        "knownAddress": "제주 서귀포시",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "kgba-8-02",
+        "name": "해비치(제주)CC",
+        "region": "제주특별자치도",
+        "city": "제주 서귀포시 표선면",
+        "knownAddress": "제주 서귀포시 표선면",
+        "status": "주소 보완 필요",
+        "priority": 8
+      },
+      {
+        "courseId": "directory-060",
+        "name": "드림파크CC",
+        "region": "인천광역시",
+        "city": "인천 서구 검단동",
+        "knownAddress": "인천 서구 검단동",
+        "status": "주소 보완 필요",
+        "priority": 9
+      },
+      {
+        "courseId": "directory-003",
+        "name": "베어즈베스트 청라GC",
+        "region": "인천광역시",
+        "city": "인천 서구 청라",
+        "knownAddress": "인천 서구 청라",
+        "status": "주소 보완 필요",
+        "priority": 9
+      },
+      {
+        "courseId": "directory-059",
+        "name": "오렌지듄스 송도GC",
+        "region": "인천광역시",
+        "city": "인천 연수구 동춘동",
+        "knownAddress": "인천 연수구 동춘동",
+        "status": "주소 보완 필요",
+        "priority": 9
+      },
+      {
+        "courseId": "directory-002",
+        "name": "오렌지듄스 영종GC",
+        "region": "인천광역시",
+        "city": "인천 중구 영종도",
+        "knownAddress": "인천 중구 영종도",
+        "status": "주소 보완 필요",
+        "priority": 9
+      },
+      {
+        "courseId": "directory-064",
+        "name": "유니아일랜드CC",
+        "region": "인천광역시",
+        "city": "인천 강화군 삼산면 석모도",
+        "knownAddress": "인천 강화군 삼산면 석모도",
+        "status": "주소 보완 필요",
+        "priority": 9
+      },
+      {
+        "courseId": "directory-061",
+        "name": "인천그랜드CC",
+        "region": "인천광역시",
+        "city": "인천 서구 원창동",
+        "knownAddress": "인천 서구 원창동",
+        "status": "주소 보완 필요",
+        "priority": 9
+      },
+      {
+        "courseId": "directory-057",
+        "name": "클럽72CC 레이크코스",
+        "region": "인천광역시",
+        "city": "인천 중구 영종도",
+        "knownAddress": "인천 중구 영종도",
+        "status": "주소 보완 필요",
+        "priority": 9
+      },
+      {
+        "courseId": "directory-056",
+        "name": "클럽72CC 오션코스",
+        "region": "인천광역시",
+        "city": "인천 중구 영종도",
+        "knownAddress": "인천 중구 영종도",
+        "status": "주소 보완 필요",
+        "priority": 9
+      },
+      {
+        "courseId": "directory-058",
+        "name": "클럽72CC 클래식코스",
+        "region": "인천광역시",
+        "city": "인천 중구 영종도",
+        "knownAddress": "인천 중구 영종도",
+        "status": "주소 보완 필요",
+        "priority": 9
+      },
+      {
+        "courseId": "directory-055",
+        "name": "클럽72CC 하늘코스",
+        "region": "인천광역시",
+        "city": "인천 중구 영종도",
+        "knownAddress": "인천 중구 영종도",
+        "status": "주소 보완 필요",
+        "priority": 9
+      },
+      {
+        "courseId": "directory-065",
+        "name": "인서울27골프클럽",
+        "region": "서울특별시",
+        "city": "서울 강서구 오쇠동",
+        "knownAddress": "서울 강서구 오쇠동",
+        "status": "주소 보완 필요",
+        "priority": 10
+      },
+      {
+        "courseId": "directory-257",
+        "name": "광산CC",
+        "region": "광주광역시",
+        "city": "광주 광산구",
+        "knownAddress": "광주 광산구",
+        "status": "주소 보완 필요",
+        "priority": 11
+      },
+      {
+        "courseId": "directory-036",
+        "name": "광주라온CC",
+        "region": "광주광역시",
+        "city": "광주 광산구",
+        "knownAddress": "광주 광산구",
+        "status": "주소 보완 필요",
+        "priority": 11
+      },
+      {
+        "courseId": "directory-113",
+        "name": "빛고을CC",
+        "region": "광주광역시",
+        "city": "광주 남구",
+        "knownAddress": "광주 남구",
+        "status": "주소 보완 필요",
+        "priority": 11
+      },
+      {
+        "courseId": "directory-032",
+        "name": "더클래식500CC 대구",
+        "region": "대구광역시",
+        "city": "대구 달성군",
+        "knownAddress": "대구 달성군",
+        "status": "주소 보완 필요",
+        "priority": 12
+      },
+      {
+        "courseId": "directory-103",
+        "name": "블루원 대구CC",
+        "region": "대구광역시",
+        "city": "대구 달성군",
+        "knownAddress": "대구 달성군",
+        "status": "주소 보완 필요",
+        "priority": 12
+      },
+      {
+        "courseId": "directory-187",
+        "name": "인터불고CC",
+        "region": "대구광역시",
+        "city": "대구 동구",
+        "knownAddress": "대구 동구",
+        "status": "주소 보완 필요",
+        "priority": 12
+      },
+      {
+        "courseId": "directory-184",
+        "name": "기장스톤게이트CC",
+        "region": "부산광역시",
+        "city": "부산 기장군",
+        "knownAddress": "부산 기장군",
+        "status": "주소 보완 필요",
+        "priority": 13
+      },
+      {
+        "courseId": "directory-033",
+        "name": "부산아시안골프CC",
+        "region": "부산광역시",
+        "city": "부산 기장군",
+        "knownAddress": "부산 기장군",
+        "status": "주소 보완 필요",
+        "priority": 13
+      },
+      {
+        "courseId": "directory-181",
+        "name": "아시아드CC",
+        "region": "부산광역시",
+        "city": "부산 북구",
+        "knownAddress": "부산 북구",
+        "status": "주소 보완 필요",
+        "priority": 13
+      },
+      {
+        "courseId": "directory-216",
+        "name": "울산오션힐CC",
+        "region": "울산광역시",
+        "city": "울산 동구",
+        "knownAddress": "울산 동구",
+        "status": "주소 보완 필요",
+        "priority": 14
       }
     ]
+  },
+  "roadCctvMethod": {
+    "sources": [
+      {
+        "name": "국토교통부 교통CCTV 위치정보",
+        "url": "https://www.data.go.kr/data/3068943/openapi.do",
+        "purpose": "교통 CCTV 위치 및 설치정보. 영상은 별도 소스 필요."
+      },
+      {
+        "name": "경기도 교통정보센터 CCTV API",
+        "url": "https://openapigits.gg.go.kr/api/jsp/manual_getCctvInfoList.jsp",
+        "purpose": "경기도 CCTV 위치·이름·위경도·영상 URL 조회."
+      },
+      {
+        "name": "경찰청 UTIC 교통 CCTV 개방데이터",
+        "url": "https://www.utic.go.kr/guide/utisRefCctv.do",
+        "purpose": "지자체 교통관제 CCTV 영상 목록."
+      },
+      {
+        "name": "행정안전부 CCTV정보 조회서비스",
+        "url": "https://www.data.go.kr/data/15155042/openapi.do",
+        "purpose": "전국 공공 CCTV 위치·주소·위경도·촬영방향 정보. 모든 장비가 교통/공개영상인 것은 아니므로 목적 분류 필수."
+      }
+    ],
+    "requiredCredentials": "API 원천데이터를 전국 일괄 조회하려면 각 서비스 활용신청 및 인증키가 필요할 수 있음. 현재 저장소에서 해당 인증키 사용 가능 여부는 확인되지 않았으므로 키 없이 영상/좌표 데이터를 추정해 등록하지 않음.",
+    "distanceRule": "골프장 대표 출입구/클럽하우스 좌표와 CCTV 좌표 간 직선거리(km)로 표기. 카메라 방향·도로 촬영 여부 확인 후 최종 등록. 3개 이내, 거리순.",
+    "status": "공개 API 문서 및 주소 보완 대상 전수 목록 작성. 개별 전국 CCTV 좌표·영상 데이터 대조는 API 인증 및 주소 좌표 확보 후 진행."
   }
 }
