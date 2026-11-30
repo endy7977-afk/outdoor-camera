@@ -378,7 +378,8 @@
       "region": "경기도",
       "city": "용인시",
       "address": "경기도 용인시 기흥구 흥덕4로 77",
-      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요",
+      "note": "외부 페이지(필드위의 신사)는 CCTV 버튼은 제공하지만 현재 'CCTV 정보를 불러오지 못했어요'라고 표시. 개별 카메라 ID·위치·거리 확인 불가. 확인 전 도로 CCTV 등록 금지."
     },
     {
       "courseId": "suwoncc",
@@ -394,7 +395,8 @@
       "region": "경기도",
       "city": "용인시",
       "address": "경기 용인시 기흥구 석성로 521번길 169",
-      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요",
+      "note": "88CC 개인정보처리방침상 골프장·클럽하우스·티하우스 40대, 주차장·관리동·경비실 33대 등은 보안·안전 목적의 비공개 CCTV. 공개 도로 CCTV와 혼동하지 않도록 공식 웹캠/도로 CCTV 연결에서 제외."
     },
     {
       "courseId": "rexfield",
@@ -418,7 +420,8 @@
       "region": "경기도",
       "city": "용인시",
       "address": "경기 용인시 처인구 모현읍 능원로 181",
-      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요"
+      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요",
+      "note": "외부 페이지는 'CCTV 정보를 불러오지 못했어요'라고 표시. 골프장 개인정보처리방침의 보안 CCTV는 일반 공개 웹캠으로 간주하지 않음."
     },
     {
       "courseId": "daehodanyang",
@@ -5539,6 +5542,26 @@
           "note": "개인영상정보 처리방침은 24시간 CCTV 운영을 밝히지만 보안용 CCTV와 공개 웹캠은 구분해야 함."
         }
       ]
-    }
+    },
+    "latestEvidence": [
+      {
+        "courseId": "taekwang",
+        "source": "https://fieldsinsa.com/g/lbsvtk",
+        "finding": "CCTV 데이터 로딩 실패; 개별 카메라·거리 확인 불가",
+        "action": "등록 보류"
+      },
+      {
+        "courseId": "lakeside",
+        "source": "https://fieldsinsa.com/g/npwwfo",
+        "finding": "CCTV 데이터 로딩 실패; 개별 카메라·거리 확인 불가",
+        "action": "등록 보류"
+      },
+      {
+        "courseId": "88cc",
+        "source": "https://www.88countryclub.co.kr/Footer/Privacy_02.aspx",
+        "finding": "골프장 보안용 CCTV 40대, 기타 시설 33대 등 공개 웹캠 아님",
+        "action": "공개 카메라로 등록하지 않음"
+      }
+    ]
   }
 }
