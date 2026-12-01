@@ -12,6 +12,74 @@ const CORS = {
   "Vary": "Origin"
 };
 
+
+const ITS_CCTV_API = "https://openapi.its.go.kr:9443/cctvInfo";
+
+function validBounds(params) {
+  const values = ["minX", "maxX", "minY", "maxY"].map(k => Number(params.get(k)));
+  if (values.some(v => !Number.isFinite(v))) return null;
+  const [minX, maxX, minY, maxY] = values;
+  if (minX < 124 || maxX > 132 || minY < 33 || maxY > 39.5 ||
+      minX >= maxX || minY >= maxY || maxX - minX > 2 || maxY - minY > 2) return null;
+  return { minX, maxX, minY, maxY };
+}
+
+async function getItsCctv(request, env) {
+  if (!env.ITS_CCTV_API_KEY) {
+    return new Response(JSON.stringify({ error: "ITS_CCTV_API_KEY secret is not configured" }), {
+      status: 503, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
+    });
+  }
+  const incoming = new URL(request.url);
+  const bounds = validBounds(incoming.searchParams);
+  if (!bounds) {
+    return new Response(JSON.stringify({
+      error: "Provide a valid bounding box: minX, maxX, minY, maxY",
+      example: "/cctv?minX=127.0&maxX=127.2&minY=37.3&maxY=37.5&type=all"
+    }), { status: 400, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
+  }
+  const type = incoming.searchParams.get("type") || "all";
+  if (!["all", "ex", "its"].includes(type)) {
+    return new Response(JSON.stringify({ error: "type must be all, ex, or its" }), {
+      status: 400, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
+    });
+  }
+  const upstreamUrl = new URL(ITS_CCTV_API);
+  upstreamUrl.search = new URLSearchParams({
+    apiKey: env.ITS_CCTV_API_KEY,
+    type,
+    cctvType: "1",
+    minX: String(bounds.minX),
+    maxX: String(bounds.maxX),
+    minY: String(bounds.minY),
+    maxY: String(bounds.maxY),
+    getType: "json"
+  }).toString();
+  let upstream;
+  try {
+    upstream = await fetch(upstreamUrl.toString(), {
+      headers: { "Accept": "application/json", "User-Agent": "OutdoorCamera/1.0" }
+    });
+  } catch {
+    return new Response(JSON.stringify({ error: "ITS CCTV upstream request failed" }), {
+      status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
+    });
+  }
+  const body = await upstream.text();
+  let data;
+  try { data = JSON.parse(body); } catch {
+    return new Response(JSON.stringify({
+      error: "ITS CCTV returned a non-JSON response",
+      upstreamStatus: upstream.status,
+      responsePreview: body.slice(0, 300)
+    }), { status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
+  }
+  return new Response(JSON.stringify(data), {
+    status: upstream.ok ? 200 : upstream.status,
+    headers: { ...CORS, "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=300" }
+  });
+}
+
 function allowedTarget(raw) {
   let url;
   try { url = new URL(raw); } catch { return null; }
@@ -73,7 +141,7 @@ function rewritePlaylist(text, baseUrl) {
 }
 
 export default {
-  async fetch(request) {
+  async fetch(request, env) {
     const origin = request.headers.get("Origin");
     if (origin && origin !== "https://endy7977-afk.github.io") {
       return new Response("Origin not allowed", { status: 403 });
