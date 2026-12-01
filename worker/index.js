@@ -39,14 +39,12 @@ async function getItsCctv(request, env) {
     }), { status: 400, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
   }
   const type = incoming.searchParams.get("type") || "all";
-  if (!["all", "ex", "its"].includes(type)) {
-    return new Response(JSON.stringify({ error: "type must be all, ex, or its" }), {
+  if (!["ex", "its"].includes(type)) {
+    return new Response(JSON.stringify({ error: "type must be ex (expressway) or its (national road)" }), {
       status: 400, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
     });
   }
-  const upstreamUrl = new URL(ITS_CCTV_API);
-  upstreamUrl.search = new URLSearchParams({
-    apiKey: env.ITS_CCTV_API_KEY,
+  const query = new URLSearchParams({
     type,
     cctvType: "1",
     minX: String(bounds.minX),
@@ -54,7 +52,14 @@ async function getItsCctv(request, env) {
     minY: String(bounds.minY),
     maxY: String(bounds.maxY),
     getType: "json"
-  }).toString();
+  });
+  const cacheKey = new Request(new URL("/__its_cctv_cache?" + query.toString(), request.url).toString(), { method: "GET" });
+  const cache = caches.default;
+  const cached = await cache.match(cacheKey);
+  if (cached) return new Response(cached.body, { status: cached.status, headers: cached.headers });
+
+  const upstreamUrl = new URL(ITS_CCTV_API);
+  upstreamUrl.search = new URLSearchParams({ apiKey: env.ITS_CCTV_API_KEY, ...Object.fromEntries(query) }).toString();
   let upstream;
   try {
     upstream = await fetch(upstreamUrl.toString(), {
@@ -74,10 +79,12 @@ async function getItsCctv(request, env) {
       responsePreview: body.slice(0, 300)
     }), { status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
   }
-  return new Response(JSON.stringify(data), {
+  const result = new Response(JSON.stringify(data), {
     status: upstream.ok ? 200 : upstream.status,
     headers: { ...CORS, "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=300" }
   });
+  if (upstream.ok) await cache.put(cacheKey, result.clone());
+  return result;
 }
 
 function allowedTarget(raw) {
