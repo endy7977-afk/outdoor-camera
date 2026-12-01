@@ -154,6 +154,7 @@ export default {
     }
 
     const incoming = new URL(request.url);
+    if (incoming.pathname === "/cctv") return getItsCctv(request, env);
     const mujuCam = incoming.searchParams.get("muju");
     const target = mujuCam ? await resolveMujuTarget(mujuCam) : allowedTarget(incoming.searchParams.get("url") || "");
     if (!target) return new Response(mujuCam ? "Muju stream redirect unavailable" : "Target not allowed", { status: 403, headers: CORS });
