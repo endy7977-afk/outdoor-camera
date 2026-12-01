@@ -60,13 +60,20 @@ async function getItsCctv(request, env) {
 
   const upstreamUrl = new URL(ITS_CCTV_API);
   upstreamUrl.search = new URLSearchParams({ apiKey: env.ITS_CCTV_API_KEY, ...Object.fromEntries(query) }).toString();
+  const startedAt = Date.now();
   let upstream;
   try {
     upstream = await fetch(upstreamUrl.toString(), {
-      headers: { "Accept": "application/json", "User-Agent": "OutdoorCamera/1.0" }
+      headers: { "Accept": "application/json", "User-Agent": "OutdoorCamera/1.0" },
+      signal: AbortSignal.timeout(12000)
     });
-  } catch {
-    return new Response(JSON.stringify({ error: "ITS CCTV upstream request failed" }), {
+  } catch (error) {
+    return new Response(JSON.stringify({
+      error: "ITS CCTV upstream connection failed",
+      endpoint: upstreamUrl.origin + upstreamUrl.pathname,
+      failureName: error && error.name ? error.name : "UnknownError",
+      elapsedMs: Date.now() - startedAt
+    }), {
       status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
     });
   }
@@ -75,7 +82,13 @@ async function getItsCctv(request, env) {
   try { data = JSON.parse(body); } catch {
     return new Response(JSON.stringify({
       error: "ITS CCTV returned a non-JSON response",
+      endpoint: upstreamUrl.origin + upstreamUrl.pathname,
       upstreamStatus: upstream.status,
+      upstreamStatusText: upstream.statusText,
+      upstreamContentType: upstream.headers.get("Content-Type"),
+      upstreamServer: upstream.headers.get("Server"),
+      upstreamCfRay: upstream.headers.get("CF-Ray"),
+      elapsedMs: Date.now() - startedAt,
       responsePreview: body.slice(0, 300)
     }), { status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
   }
