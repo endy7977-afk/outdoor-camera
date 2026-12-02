@@ -475,3 +475,9 @@
 .golf-live-state[data-state="ok"]{background:#145b3b;color:#fff}
 .golf-live-state[data-state="warn"]{background:#72551b;color:#fff}
 .golf-live-state[data-state="error"]{background:#8d2929;color:#fff}
+
+/* Independent per-camera retry control */
+
+.golf-camera-retry{display:block;margin:8px 0 0 auto;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}
+.golf-camera-retry[hidden]{display:none}
+.golf-live-state[data-state="info"]{background:#eef3f0;color:#52635b}
