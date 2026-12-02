@@ -162,24 +162,32 @@ function renderGolfExperience(){
  if(!course){panel.innerHTML='<div class="golf-empty">골프장을 선택하면 날씨 확인용 카메라가 표시됩니다.</div>';return;}
  const cams=(course.webcams||[]).slice(0,3),roads=(course.roadCameras||[]).slice().sort((x,y)=>{const dx=Number.isFinite(Number(x.distanceKm))?Number(x.distanceKm):Infinity,dy=Number.isFinite(Number(y.distanceKm))?Number(y.distanceKm):Infinity;return dx-dy;}).slice(0,Math.max(0,3-(course.webcams||[]).length));
  const cards=cams.map((cam,i)=>{
+  const savedStatus=cam.playbackStatus||"browser-check-required";
+  const statusText=savedStatus==="verified"?"최근 재생 확인 완료":savedStatus==="unavailable"?"영상 장애 확인":savedStatus==="url-expired-suspected"?"주소 만료 의심":savedStatus==="stream-responsive"?"영상 서버 응답 확인":"브라우저 재생 확인 필요";
   const view=cam.type==="hls"
-   ?'<div class="golf-cam-player-wrap"><video class="golf-live-video" id="golf-live-'+esc(course.id)+'-'+i+'" controls muted playsinline autoplay></video><span class="golf-live-state">영상 연결 중</span></div>'
-   :'<div class="golf-cam-placeholder"><span>⛳</span><b>'+esc(cam.name)+'</b><p>'+(cam.type==="external-page"?"외부 CCTV 서비스에서 현장 영상을 확인할 수 있습니다.":"공식 웹캠 안내 페이지에서 영상을 확인할 수 있습니다.")+'</p><a href="'+esc(cam.url)+'" target="_blank" rel="noopener noreferrer">'+esc(cam.linkLabel||(cam.type==="official-page"?"공식 안내 페이지 열기 ↗":cam.type==="external-page"?"외부 실시간 CCTV 열기 ↗":"공식 웹캠 열기 ↗"))+'</a></div>';
+   ?'<div class="golf-cam-player-wrap"><video class="golf-live-video" id="golf-live-'+esc(course.id)+'-'+i+'" controls muted playsinline autoplay></video><span class="golf-live-state" data-camera-state>'+statusText+'</span></div>'
+   :'<div class="golf-cam-placeholder"><span>⛳</span><b>'+esc(cam.name)+'</b><p>'+(cam.type==="external-page"?"외부 CCTV 서비스에서 현장 영상을 확인할 수 있습니다.":"공식 웹캠 안내 페이지에서 영상을 확인할 수 있습니다.")+'</p><a href="'+esc(cam.url)+'" target="_blank" rel="noopener noreferrer">'+esc(cam.linkLabel||(cam.type==="official-page"?"공식 안내 페이지 열기 ↗":cam.type==="external-page"?"외부 실시간 CCTV 열기 ↗":"공식 웹캠 열기 ↗"))+'</a><small class="golf-camera-status">'+statusText+'</small></div>';
   return '<article class="golf-cam-card"><div class="golf-cam-title"><span>'+(i+1)+'</span><strong>'+esc(cam.name)+'</strong><small>'+(cam.sourceLabel|| (cam.type==="official-page"?"공식 안내 페이지":cam.type==="external-page"?"외부 CCTV 서비스":"골프장 공식 웹캠")) +'</small></div><div class="golf-cam-view">'+view+'</div></article>';
  }).join("");
- const roadCards=roads.map((cam,i)=>{const km=Number(cam.distanceKm),distance=Number.isFinite(km)&&km>0?(km<1?Math.round(km*1000)+"m":"약 "+(Math.round(km*10)/10)+"km"):"거리 확인 필요",isHls=cam.type==="hls"||String(cam.cctvFormat||"").toUpperCase()==="HLS",videoId="golf-road-live-"+esc(course.id)+"-"+i;const view=isHls?'<div class="golf-cam-player-wrap"><video class="golf-live-video" id="'+videoId+'" controls muted playsinline autoplay preload="metadata"></video><span class="golf-live-state">영상 연결 중</span></div>':'<div class="golf-cam-placeholder"><span>🚗</span><b>'+esc(cam.name)+'</b><p>골프장 주변 도로 영상</p><a href="'+esc(cam.url)+'" target="_blank" rel="noopener noreferrer">도로 CCTV 열기 ↗</a></div>';return '<article class="golf-cam-card"><div class="golf-cam-title"><span>'+(cams.length+i+1)+'</span><strong>'+esc(cam.name)+'</strong><small>인근 도로 CCTV · '+distance+'</small></div><div class="golf-cam-view">'+view+'</div></article>';}).join("");
+ const roadCards=roads.map((cam,i)=>{const km=Number(cam.distanceKm),distance=Number.isFinite(km)&&km>0?(km<1?Math.round(km*1000)+"m":"약 "+(Math.round(km*10)/10)+"km"):"거리 확인 필요",isHls=cam.type==="hls"||String(cam.cctvFormat||"").toUpperCase()==="HLS",videoId="golf-road-live-"+esc(course.id)+"-"+i,savedStatus=cam.playbackStatus||"browser-check-required",statusText=savedStatus==="verified"?"최근 재생 확인 완료":savedStatus==="unavailable"?"영상 장애 확인":savedStatus==="url-expired-suspected"?"주소 만료 의심":savedStatus==="stream-responsive"?"영상 서버 응답 확인":"브라우저 재생 확인 필요";const view=isHls?'<div class="golf-cam-player-wrap"><video class="golf-live-video" id="'+videoId+'" controls muted playsinline autoplay preload="metadata"></video><span class="golf-live-state" data-camera-state>'+statusText+'</span></div>':'<div class="golf-cam-placeholder"><span>🚗</span><b>'+esc(cam.name)+'</b><p>골프장 주변 도로 영상</p><a href="'+esc(cam.url)+'" target="_blank" rel="noopener noreferrer">도로 CCTV 열기 ↗</a><small class="golf-camera-status">'+statusText+'</small></div>';return '<article class="golf-cam-card"><div class="golf-cam-title"><span>'+(cams.length+i+1)+'</span><strong>'+esc(cam.name)+'</strong><small>인근 도로 CCTV · '+distance+'</small></div><div class="golf-cam-view">'+view+'</div></article>';}).join("");
  const platformBadges=(course.bookingPlatforms||[]).map(p=>'<span class="golf-platform-badge">'+esc(p)+' 부킹</span>').join('');
 panel.innerHTML='<div class="golf-course-heading"><div><span class="eyebrow">'+esc(course.region)+' · '+esc(course.city||"")+'</span><h2>'+esc(course.name)+'</h2><p>'+esc(course.address||"")+'</p><div class="golf-platform-badges">'+platformBadges+'</div></div><span class="golf-cam-count">'+Math.min(3,cams.length+roads.length)+' / 최대 3개</span></div><div class="golf-cam-grid">'+cards+roadCards+'</div>'+(cams.length+roads.length===0?'<div class="golf-empty">공식 웹캠이 확인되지 않았습니다. 가까운 도로 CCTV를 조사해 추가할 예정입니다.</div>':"")+'<div class="golf-source-note">웹캠은 날씨·현장 상태 확인용 참고 영상입니다. 실제 코스 운영 판단은 골프장 공지를 우선해 주세요.</div>';
  const startGolfHls=(video,url)=>{
   if(!video||!url)return;
   const state=video.parentElement.querySelector(".golf-live-state");
-  if(video.canPlayType("application/vnd.apple.mpegurl")){video.src=url;video.play().then(()=>{if(state)state.textContent="실시간 영상"}).catch(()=>{if(state)state.textContent="재생 버튼을 눌러주세요"});return;}
+  const setState=(value,kind)=>{if(state){state.textContent=value;state.dataset.state=kind||"info";}};
+  video.addEventListener("playing",()=>setState("정상 재생 중","ok"));
+  video.addEventListener("waiting",()=>setState("영상 수신 대기 중","warn"));
+  video.addEventListener("stalled",()=>setState("영상 수신 지연 · 재시도 중","warn"));
+  video.addEventListener("error",()=>setState("개별 영상 재생 오류 · 확인 필요","error"));
+  video.addEventListener("ended",()=>setState("영상이 종료됨 · 다시 재생해 주세요","warn"));
+  if(video.canPlayType("application/vnd.apple.mpegurl")){video.src=url;video.play().catch(()=>setState("자동 재생 제한 · 재생 버튼을 눌러주세요","warn"));return;}
   if(window.Hls&&Hls.isSupported()){
    const player=new Hls({enableWorker:true,lowLatencyMode:false,backBufferLength:20,maxBufferLength:20,manifestLoadingMaxRetry:4,levelLoadingMaxRetry:4,fragLoadingMaxRetry:5});golfHlsPlayers.push(player);
    player.loadSource(url);player.attachMedia(video);
-   player.on(Hls.Events.MANIFEST_PARSED,()=>video.play().then(()=>{if(state)state.textContent="실시간 영상"}).catch(()=>{if(state)state.textContent="재생 버튼을 눌러주세요"}));
-   player.on(Hls.Events.ERROR,(_,info)=>{if(info.fatal){if(state)state.textContent="영상 연결 실패";player.destroy();}});
-  }else if(state)state.textContent="이 브라우저에서 재생을 지원하지 않습니다";
+   player.on(Hls.Events.MANIFEST_PARSED,()=>video.play().catch(()=>setState("자동 재생 제한 · 재생 버튼을 눌러주세요","warn")));
+   player.on(Hls.Events.ERROR,(_,info)=>{if(info.fatal){setState(info.type===Hls.ErrorTypes.NETWORK_ERROR?"영상 서버 연결 실패 · 해당 카메라 확인 필요":"영상 재생 오류 · 해당 카메라 확인 필요","error");player.destroy();}});
+  }else setState("이 브라우저에서 HLS 재생을 지원하지 않습니다","error");
  };
  cams.forEach((cam,i)=>{if(cam.type==="hls")startGolfHls(document.getElementById("golf-live-"+course.id+"-"+i),cam.url);});
  roads.forEach((cam,i)=>{if(cam.type==="hls"||String(cam.cctvFormat||"").toUpperCase()==="HLS")startGolfHls(document.getElementById("golf-road-live-"+course.id+"-"+i),cam.url);});
