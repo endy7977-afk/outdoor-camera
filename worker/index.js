@@ -1,7 +1,8 @@
 const ALLOWED = [
   { host: "59-30-12-195.sslip.io", protocol: "http:", prefix: "/live/_definst_/", port: "1935" },
   { host: "konjiam.live.cdn.cloudn.co.kr", protocol: "http:", prefix: "/konjiam/", port: "" },
-  { host: "muju.cache.cdn.cloudn.co.kr", protocol: "http:", prefix: "/mujuresort/", port: "" }
+  { host: "muju.cache.cdn.cloudn.co.kr", protocol: "http:", prefix: "/mujuresort/", port: "" },
+  { host: "cctvsec.ktict.co.kr", protocol: "http:", prefix: "/", port: "" }
 ];
 
 const CORS = {
