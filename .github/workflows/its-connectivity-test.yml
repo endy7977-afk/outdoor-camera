@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
-      - name: Diagnose ITS TLS negotiation
+      - name: Diagnose ITS HTTP and TLS protocols
         shell: bash
         run: |
           set +e
@@ -24,20 +24,24 @@ jobs:
           timeout 15 bash -c ":</dev/tcp/$HOST/$PORT"
           echo "TCP_EXIT=$?"
 
+          echo "=== PLAIN HTTP ON 9443 ==="
+          curl -v --connect-timeout 8 --max-time 15 "http://$HOST:$PORT/cctvInfo" -o /tmp/its-http.txt 2>&1 | tail -30
+          echo "HTTP_EXIT=${PIPESTATUS[0]}"
+          if [ -f /tmp/its-http.txt ]; then
+            echo "HTTP_BODY_PREVIEW:"
+            head -c 500 /tmp/its-http.txt
+            echo
+          fi
+
           echo "=== TLS 1.2 ==="
-          timeout 18 openssl s_client -connect "$HOST:$PORT" -servername "$HOST" -tls1_2 -brief < /dev/null 2>&1 | head -35
+          timeout 15 openssl s_client -connect "$HOST:$PORT" -servername "$HOST" -tls1_2 -brief < /dev/null 2>&1 | head -25
           echo "TLS12_PIPE_EXIT=${PIPESTATUS[*]}"
 
           echo "=== TLS 1.3 ==="
-          timeout 18 openssl s_client -connect "$HOST:$PORT" -servername "$HOST" -tls1_3 -brief < /dev/null 2>&1 | head -35
+          timeout 15 openssl s_client -connect "$HOST:$PORT" -servername "$HOST" -tls1_3 -brief < /dev/null 2>&1 | head -25
           echo "TLS13_PIPE_EXIT=${PIPESTATUS[*]}"
 
-          echo "=== CURL HTTPS ==="
-          curl -vk --connect-timeout 10 --max-time 20 "https://$HOST:$PORT/cctvInfo" -o /tmp/its-response.txt 2>&1 | tail -35
-          echo "CURL_EXIT=${PIPESTATUS[0]}"
-          if [ -f /tmp/its-response.txt ]; then
-            echo "=== RESPONSE PREVIEW ==="
-            head -c 500 /tmp/its-response.txt
-            echo
-          fi
-          echo "Diagnostic completed; inspect each protocol result above."
+          echo "=== HTTPS CURL ==="
+          curl -vk --connect-timeout 8 --max-time 15 "https://$HOST:$PORT/cctvInfo" -o /tmp/its-https.txt 2>&1 | tail -25
+          echo "HTTPS_EXIT=${PIPESTATUS[0]}"
+          echo "Diagnostic completed."
