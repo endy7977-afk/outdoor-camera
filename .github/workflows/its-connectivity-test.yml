@@ -9,53 +9,35 @@ permissions:
 jobs:
   connectivity:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 3
     steps:
-      - name: Test DNS, TCP and TLS to ITS API
+      - name: Diagnose ITS TLS negotiation
+        shell: bash
         run: |
-          python - <<'PY'
-          import socket
-          import ssl
-          import time
+          set +e
+          HOST="openapi.its.go.kr"
+          PORT="9443"
+          echo "=== DNS ==="
+          getent ahostsv4 "$HOST" | head -5
 
-          host = "openapi.its.go.kr"
-          port = 9443
+          echo "=== TCP ==="
+          timeout 15 bash -c ":</dev/tcp/$HOST/$PORT"
+          echo "TCP_EXIT=$?"
 
-          print(f"Target: {host}:{port}")
-          started = time.time()
+          echo "=== TLS 1.2 ==="
+          timeout 18 openssl s_client -connect "$HOST:$PORT" -servername "$HOST" -tls1_2 -brief < /dev/null 2>&1 | head -35
+          echo "TLS12_PIPE_EXIT=${PIPESTATUS[*]}"
 
-          try:
-              addresses = sorted({item[4][0] for item in socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)})
-              print("DNS_OK:", ", ".join(addresses))
-          except Exception as exc:
-              print("DNS_FAILED:", type(exc).__name__, str(exc))
-              raise SystemExit(1)
+          echo "=== TLS 1.3 ==="
+          timeout 18 openssl s_client -connect "$HOST:$PORT" -servername "$HOST" -tls1_3 -brief < /dev/null 2>&1 | head -35
+          echo "TLS13_PIPE_EXIT=${PIPESTATUS[*]}"
 
-          try:
-              raw = socket.create_connection((host, port), timeout=12)
-              print(f"TCP_OK: connected in {time.time() - started:.2f}s")
-          except Exception as exc:
-              print("TCP_FAILED:", type(exc).__name__, str(exc))
-              raise SystemExit(1)
-
-          try:
-              context = ssl.create_default_context()
-              with context.wrap_socket(raw, server_hostname=host) as secure:
-                  cert = secure.getpeercert()
-                  print("TLS_OK:", secure.version())
-                  print("CERT_SUBJECT:", cert.get("subject"))
-                  request = (
-                      "GET /cctvInfo HTTP/1.1\\r\\n"
-                      f"Host: {host}\\r\\n"
-                      "User-Agent: OutdoorCamera-Connectivity-Test/1.0\\r\\n"
-                      "Connection: close\\r\\n\\r\\n"
-                  )
-                  secure.sendall(request.encode("ascii"))
-                  response = secure.recv(1024)
-                  print("HTTP_RESPONSE:", response.split(b"\\r\\n", 1)[0].decode("latin1", "replace"))
-          except Exception as exc:
-              print("TLS_OR_HTTP_FAILED:", type(exc).__name__, str(exc))
-              raise SystemExit(1)
-
-          print(f"TOTAL_OK: {time.time() - started:.2f}s")
-          PY
+          echo "=== CURL HTTPS ==="
+          curl -vk --connect-timeout 10 --max-time 20 "https://$HOST:$PORT/cctvInfo" -o /tmp/its-response.txt 2>&1 | tail -35
+          echo "CURL_EXIT=${PIPESTATUS[0]}"
+          if [ -f /tmp/its-response.txt ]; then
+            echo "=== RESPONSE PREVIEW ==="
+            head -c 500 /tmp/its-response.txt
+            echo
+          fi
+          echo "Diagnostic completed; inspect each protocol result above."
