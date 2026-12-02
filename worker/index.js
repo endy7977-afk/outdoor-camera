@@ -186,18 +186,71 @@ export default {
     headers.set("User-Agent", "Mozilla/5.0 OutdoorCameraStreamProxy");
 
     let upstream;
+    let finalTarget = target;
+    const redirectTrace = [];
     try {
-      upstream = await fetch(target.toString(), {
-        method: request.method,
-        headers,
-        redirect: "manual"
-      });
-    } catch {
-      return new Response("Upstream connection failed", { status: 502, headers: CORS });
+      for (let hop = 0; hop <= 3; hop++) {
+        upstream = await fetch(finalTarget.toString(), {
+          method: request.method,
+          headers,
+          redirect: "manual"
+        });
+        if (upstream.status < 300 || upstream.status >= 400) break;
+
+        const location = upstream.headers.get("Location");
+        if (!location) {
+          return new Response(JSON.stringify({
+            error: "Upstream redirect has no Location header",
+            upstreamStatus: upstream.status,
+            sourceHost: finalTarget.hostname,
+            redirectHop: hop
+          }), { status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
+        }
+
+        let nextTarget;
+        try { nextTarget = new URL(location, finalTarget); } catch {
+          return new Response(JSON.stringify({ error: "Invalid upstream redirect URL", upstreamStatus: upstream.status }), {
+            status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
+          });
+        }
+        const approvedTarget = allowedTarget(nextTarget.toString());
+        redirectTrace.push({
+          fromHost: finalTarget.hostname,
+          toHost: nextTarget.hostname,
+          protocol: nextTarget.protocol,
+          port: nextTarget.port || "",
+          allowed: !!approvedTarget
+        });
+        if (!approvedTarget) {
+          return new Response(JSON.stringify({
+            error: "Upstream redirect destination is not allowlisted",
+            upstreamStatus: upstream.status,
+            redirectHost: nextTarget.hostname,
+            redirectProtocol: nextTarget.protocol,
+            redirectPort: nextTarget.port || "",
+            redirectPath: nextTarget.pathname.slice(0, 160),
+            redirectTrace
+          }), { status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
+        }
+        if (hop === 3) {
+          return new Response(JSON.stringify({ error: "Too many upstream redirects", redirectTrace }), {
+            status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
+          });
+        }
+        finalTarget = approvedTarget;
+      }
+    } catch (error) {
+      return new Response(JSON.stringify({
+        error: "Upstream connection failed",
+        failureName: error && error.name ? error.name : "UnknownError",
+        redirectTrace
+      }), { status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
     }
 
-    if (upstream.status >= 300 && upstream.status < 400) {
-      return new Response("Upstream redirect blocked", { status: 502, headers: CORS });
+    if (!upstream || (upstream.status >= 300 && upstream.status < 400)) {
+      return new Response(JSON.stringify({ error: "Upstream redirect could not be resolved", redirectTrace }), {
+        status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
+      });
     }
 
     const responseHeaders = new Headers(CORS);
@@ -213,7 +266,7 @@ export default {
     if (isPlaylist && request.method !== "HEAD" && upstream.ok) {
       const body = await upstream.text();
       responseHeaders.set("Content-Type", "application/vnd.apple.mpegurl; charset=utf-8");
-      return new Response(rewritePlaylist(body, target), {
+      return new Response(rewritePlaylist(body, finalTarget), {
         status: upstream.status,
         headers: responseHeaders
       });
