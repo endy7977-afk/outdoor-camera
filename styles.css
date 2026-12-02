@@ -469,3 +469,9 @@
 .golf-course-favorite.is-favorite{color:#d18b25}
 @media(max-width:900px){.golf-course-picker{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:700px){.golf-course-tools{grid-template-columns:1fr}.golf-course-filters{justify-content:flex-start}.golf-course-picker{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Per-camera playback health labels */
+.golf-camera-status{display:block;margin-top:8px;color:#71817b;font-size:10px;font-weight:700}
+.golf-live-state[data-state="ok"]{background:#145b3b;color:#fff}
+.golf-live-state[data-state="warn"]{background:#72551b;color:#fff}
+.golf-live-state[data-state="error"]{background:#8d2929;color:#fff}
