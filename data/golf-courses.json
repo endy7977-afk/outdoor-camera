@@ -384,7 +384,7 @@
           "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F71360%2FH7pv2dg96M9DJpVL%2FtNihbFq%2BIGOLFdKGk022plOgmD4IVM%2FifORFDmSRsPDs5T1sy6a%2FE6SHotfFPoeaGr8mVoKTZskkZ4tn5rR4fDxcus%3D",
           "sourceUrl": "http://cctvsec.ktict.co.kr/71360/H7pv2dg96M9DJpVL/tNihbFq+IGOLFdKGk022plOgmD4IVM/ifORFDmSRsPDs5T1sy6a/E6SHotfFPoeaGr8mVoKTZskkZ4tn5rR4fDxcus=",
           "sourceLabel": "국토교통부 ITS · 국도 43호선 실시간 CCTV",
-          "distanceKm": 1.631,
+          "distanceKm": 1.579,
           "coordinates": {
             "longitude": 127.168,
             "latitude": 37.3376
@@ -398,7 +398,7 @@
           "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F71363%2FtkYAOING4pbqA9MfSMhEzdEM5nISBUAWw32F0HxxINaXFVBtzSD13qya2gdHsa3f3Un9YxMpLs7k8EUeu%2BY860FwvY4W7YAqK3G%2Bv31Kt%2FU%3D",
           "sourceUrl": "http://cctvsec.ktict.co.kr/71363/tkYAOING4pbqA9MfSMhEzdEM5nISBUAWw32F0HxxINaXFVBtzSD13qya2gdHsa3f3Un9YxMpLs7k8EUeu+Y860FwvY4W7YAqK3G+v31Kt/U=",
           "sourceLabel": "국토교통부 ITS · 국도 43호선 실시간 CCTV",
-          "distanceKm": 1.651,
+          "distanceKm": 1.626,
           "coordinates": {
             "longitude": 127.159,
             "latitude": 37.3314
@@ -412,7 +412,7 @@
           "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F4214%2FiXkeWN7rFMt%2B4FFnH0DddxFs%2Bg%2F5kXzWJIRrsTH%2Fl3FaYCr7lvqBD3lsLzj8XSXAsmWrumed%2Fko7MvhpvdNQiKvt4jxOpQmU8XTQqEWfiDI%3D",
           "sourceUrl": "http://cctvsec.ktict.co.kr/4214/iXkeWN7rFMt+4FFnH0DddxFs+g/5kXzWJIRrsTH/l3FaYCr7lvqBD3lsLzj8XSXAsmWrumed/ko7MvhpvdNQiKvt4jxOpQmU8XTQqEWfiDI=",
           "sourceLabel": "국토교통부 ITS · 국도 43호선 실시간 CCTV",
-          "distanceKm": 1.945,
+          "distanceKm": 1.891,
           "coordinates": {
             "longitude": 127.185,
             "latitude": 37.3398
@@ -424,7 +424,8 @@
       "cameraStatus": "camera-research-pending",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "roadCameraDistanceBasis": "레이크사이드CC 주소 좌표 127.17531300516, 37.324642258523 기준 직선거리"
     },
     {
       "id": "namyeoju",
@@ -9143,5 +9144,5 @@
       "rule": "실제 카메라 좌표/설치 위치 또는 검증된 외부 페이지에 골프장 기준 거리값이 표시되는 경우만 등록. CCTV가 존재한다는 일반 보안정책, 지자체 CCTV 지도 전체 링크, 로딩 실패 페이지는 개별 도로 CCTV로 등록하지 않음."
     }
   },
-  "notes": "\n2026-11-30 데이터 전수 점검: roadCameras는 실질적으로 1개 골프장에만 존재했고 골드나인CC 링크는 CCTV 로딩 실패라 등록 해제. 베어크리크 포천은 외부 조회 페이지에서 국도37호선 포천 SK셀프주유소 부근 1.2km 채널 확인되어 거리 포함 등록. 주소의 상세도 부족으로 전국 골프장 주소 보완이 선행되어야 함.\n2026-12-02 ITS CCTV API 실응답 확인: 레이크사이드CC 주소 좌표(경도 127.1752676, 위도 37.3241162)를 기준으로 3km 이내 ITS 국도 CCTV 3대(능원1교 1.631km, 양촌교 1.651km, 동림리 1.945km)를 직선거리로 등록. 영상 재생은 Worker allowlist 배포 및 브라우저 재생 확인 후 최종 검증."
+  "notes": "\n2026-11-30 데이터 전수 점검: roadCameras는 실질적으로 1개 골프장에만 존재했고 골드나인CC 링크는 CCTV 로딩 실패라 등록 해제. 베어크리크 포천은 외부 조회 페이지에서 국도37호선 포천 SK셀프주유소 부근 1.2km 채널 확인되어 거리 포함 등록. 주소의 상세도 부족으로 전국 골프장 주소 보완이 선행되어야 함.\n2026-12-02 ITS CCTV API 실응답 확인: 레이크사이드CC 주소 좌표(경도 127.1752676, 위도 37.3241162)를 기준으로 3km 이내 ITS 국도 CCTV 3대(능원1교 1.631km, 양촌교 1.651km, 동림리 1.945km)를 직선거리로 등록. 영상 재생은 Worker allowlist 배포 및 브라우저 재생 확인 후 최종 검증.\n2026-12-02: 레이크사이드CC 주소 좌표를 주소 지오코딩 자료로 재확인하고 직선거리를 보정(능원1교 1.579km, 양촌교 1.626km, 동림리 1.891km)."
 }
