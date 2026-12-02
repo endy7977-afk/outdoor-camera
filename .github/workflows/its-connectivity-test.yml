@@ -1,0 +1,61 @@
+name: ITS API Connectivity Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  connectivity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Test DNS, TCP and TLS to ITS API
+        run: |
+          python - <<'PY'
+          import socket
+          import ssl
+          import time
+
+          host = "openapi.its.go.kr"
+          port = 9443
+
+          print(f"Target: {host}:{port}")
+          started = time.time()
+
+          try:
+              addresses = sorted({item[4][0] for item in socket.getaddrinfo(host, port, type=socket.SOCK_STREAM)})
+              print("DNS_OK:", ", ".join(addresses))
+          except Exception as exc:
+              print("DNS_FAILED:", type(exc).__name__, str(exc))
+              raise SystemExit(1)
+
+          try:
+              raw = socket.create_connection((host, port), timeout=12)
+              print(f"TCP_OK: connected in {time.time() - started:.2f}s")
+          except Exception as exc:
+              print("TCP_FAILED:", type(exc).__name__, str(exc))
+              raise SystemExit(1)
+
+          try:
+              context = ssl.create_default_context()
+              with context.wrap_socket(raw, server_hostname=host) as secure:
+                  cert = secure.getpeercert()
+                  print("TLS_OK:", secure.version())
+                  print("CERT_SUBJECT:", cert.get("subject"))
+                  request = (
+                      "GET /cctvInfo HTTP/1.1\\r\\n"
+                      f"Host: {host}\\r\\n"
+                      "User-Agent: OutdoorCamera-Connectivity-Test/1.0\\r\\n"
+                      "Connection: close\\r\\n\\r\\n"
+                  )
+                  secure.sendall(request.encode("ascii"))
+                  response = secure.recv(1024)
+                  print("HTTP_RESPONSE:", response.split(b"\\r\\n", 1)[0].decode("latin1", "replace"))
+          except Exception as exc:
+              print("TLS_OR_HTTP_FAILED:", type(exc).__name__, str(exc))
+              raise SystemExit(1)
+
+          print(f"TOTAL_OK: {time.time() - started:.2f}s")
+          PY
