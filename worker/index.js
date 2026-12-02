@@ -69,7 +69,7 @@ async function getItsCctv(request, env) {
   try {
     upstream = await fetch(upstreamUrl.toString(), {
       headers: { "Accept": "application/json", "User-Agent": "OutdoorCamera/1.0" },
-      signal: AbortSignal.timeout(12000)
+      signal: AbortSignal.timeout(25000)
     });
   } catch (error) {
     return new Response(JSON.stringify({
