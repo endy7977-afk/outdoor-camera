@@ -153,8 +153,8 @@
       ],
       "officialWebcamEvidence": {
         "source": "https://sophiagreen.co.kr/board/weather",
-        "description": "공식 날씨안내에서 실시간 웹캠 설치·운영, 황학코스 1·2번 홀 촬영, 24시간 연속촬영 안내 확인. 구형 브라우저에서만 재생된다는 안내가 있어 호환성 점검 필요.",
-        "checkedDate": "2026-11-30"
+        "description": "공식 날씨안내에서 실시간 웹캠 설치·운영, 황학코스 1·2번 홀 촬영, 24시간 연속촬영 안내를 재확인. 페이지에 Internet Explorer에서만 재생 가능하다고 안내하며, 현대 브라우저에서는 직접 스트림 주소 확인이 불가해 공식 페이지 링크만 유지.",
+        "checkedDate": "2026-12-03"
       }
     },
     {
