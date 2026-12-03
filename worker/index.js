@@ -4,6 +4,8 @@ const ALLOWED = [
   { host: "muju.cache.cdn.cloudn.co.kr", protocol: "http:", prefix: "/mujuresort/", port: "" },
   { host: "cctvsec.ktict.co.kr", protocol: "http:", prefix: "/", port: "" },
   { host: "cctvsec.ktict.co.kr", protocol: "https:", prefix: "/5609/", port: "" },
+  { host: "cctvsec.ktict.co.kr", protocol: "https:", prefix: "/71588/", port: "" },
+  { host: "cctvsec.ktict.co.kr", protocol: "https:", prefix: "/mstrm0502hls/", port: "8082" },
   { host: "cctvsec.ktict.co.kr", protocol: "https:", prefix: "/mstrm0701hls/", port: "8082" },
   { host: "cctvsec.ktict.co.kr", protocol: "http:", prefix: "/mstrm0502hls/", port: "8081" },
   { host: "cctvsec.ktict.co.kr", protocol: "http:", prefix: "/mstrm0201hls/", port: "8081" },
