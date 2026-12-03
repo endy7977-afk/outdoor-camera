@@ -90,7 +90,9 @@
       "url": "https://www.teeweather.com/golf/bear-creek-gc",
       "source": "티웨더 · 골프장 주변 CCTV 4개 채널 안내 · 브라우저 확인 대기",
       "check": "골프장 주소와 카메라 거리, 실제 카메라 목록 및 영상 재생 확인",
-      "status": "대기"
+      "status": "도로 CCTV 후보 재생 확인·직접주소 대기",
+      "checkedDate": "2026-12-03",
+      "note": "공식 웹캠 안내 페이지에서 포천 2개 코스·춘천 1개 영상 컨트롤 모두 0:00, video readyState 0으로 재생 불가. 주변 후보 포천 화현교차로(2)는 CCTV World 페이지에서 720×480, readyState 4, 재생시간 진행을 브라우저로 확인했고 티웨더가 1.79km로 안내. 그러나 해당 provider page가 노출하는 직접 원본 스트림 URL을 확인하지 못해 앱에 등록 보류. 직접 playable URL과 카메라 좌표를 추가 검증."
     },
     {
       "courseId": "namyeoju",
@@ -251,8 +253,9 @@
       "cameraName": "베어크리크 포천 공식 웹캠",
       "url": "http://webcam.bearcreek.co.kr/",
       "check": "브라우저에서 실제 영상 재생과 촬영 구역 확인",
-      "status": "대기",
-      "note": "외부 웹캠 디렉터리가 골프장 내부 설치 카메라로 소개하고 공식 공급자 사이트를 연결함. 기존 주변 도로 CCTV로 잘못 분류된 3건은 삭제."
+      "status": "도로 CCTV 후보 재생 확인·직접주소 대기",
+      "note": "공식 웹캠 안내 페이지에서 포천 2개 코스·춘천 1개 영상 컨트롤 모두 0:00, video readyState 0으로 재생 불가. 주변 후보 포천 화현교차로(2)는 CCTV World 페이지에서 720×480, readyState 4, 재생시간 진행을 브라우저로 확인했고 티웨더가 1.79km로 안내. 그러나 해당 provider page가 노출하는 직접 원본 스트림 URL을 확인하지 못해 앱에 등록 보류. 직접 playable URL과 카메라 좌표를 추가 검증.",
+      "checkedDate": "2026-12-03"
     },
     {
       "courseId": "directory-031",
