@@ -82,7 +82,7 @@
           "name": "일동레이크GC 실시간 웹캠",
           "type": "hls",
           "url": "https://www.ildonglakes.co.kr/livecam/cctv01.stream/playlist.m3u8",
-          "sourceLabel": "일동레이크 공식 웹캠 · 공식 안내에 드라이빙레인지·힐코스 9번 표기",
+          "sourceLabel": "일동레이크 공식 웹캠",
           "sourcePageUrl": "https://www.ildonglakes.co.kr/weather/video",
           "playbackStatus": "verified"
         }
