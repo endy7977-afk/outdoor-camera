@@ -25,22 +25,38 @@
       "address": "경기 안성시 안성맞춤대로 2417-13",
       "provider": "파인크리크CC",
       "officialUrl": "https://www.pinecreek.co.kr/",
-      "webcams": [
+      "webcams": [],
+      "roadCameras": [
         {
-          "name": "크리크 코스 1·7·8번 홀",
-          "type": "official-page",
-          "url": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
-          "sourceLabel": "골프장 공식 웹캠 · 24시간 운영",
-          "linkLabel": "파인크리크 공식 실시간 웹캠 열기 ↗"
+          "name": "[국도 45호선] 안성 양성교",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=https%3A%2F%2Fcctvsec.ktict.co.kr%2F5609%2F4QthKHhq8dwV5iLsLjOchkcfK0bIqnHRuzABaaR1SEanuQM3LeT7woLl%2FZS%2FZSze!hls",
+          "sourceUrl": "https://cctvsec.ktict.co.kr/5609/4QthKHhq8dwV5iLsLjOchkcfK0bIqnHRuzABaaR1SEanuQM3LeT7woLl/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS · 국도 45호선 실시간 CCTV",
+          "sourcePageUrl": "https://www.cctv-world.kr/national-roads/national-route-45/g45-anseong-yangseonggyo",
+          "distanceKm": 4.633,
+          "coordinates": {
+            "longitude": 127.200949,
+            "latitude": 37.071236
+          },
+          "coordinatesSource": "https://gtt.purpleo.kr/article/153",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-03",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
         }
       ],
-      "roadCameras": [],
-      "cameraStatus": "official-camera-browser-check",
+      "cameraStatus": "nearby-road-cctv",
       "officialWebcamEvidence": {
         "source": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
         "description": "파인크리크 공식 도메인의 웹캠 안내. 실시간 웹캠 운영, 24시간 연속촬영(비녹화), 크리크 코스 1·7·8번 홀 촬영범위 명시.",
         "checkedDate": "2026-11-30"
-      }
+      },
+      "coordinates": {
+        "latitude": 37.10351485,
+        "longitude": 127.233984
+      },
+      "coordinatesSource": "https://qai.purpleo.kr/article/10873"
     },
     {
       "id": "shinwon",
