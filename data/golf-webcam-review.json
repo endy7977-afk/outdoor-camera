@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-03",
   "scope": "전국 628개 골프장 주소 보완 → 공개 도로 CCTV 위치 대조 → 거리 계산 → 개별 영상 링크 등록. 공식 웹캠은 우선 유지.",
   "totalCourses": 628,
-  "browserCheckCount": 29,
+  "browserCheckCount": 30,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -103,9 +103,9 @@
       "cameraName": "누리코스 실시간 상황중계",
       "url": "https://www.namyeoju.co.kr/main/cam_dual.html",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "도로 CCTV 후보 재생 확인·직접주소 대기",
+      "status": "웹캠 미재생 · 주변 도로 CCTV 연결",
       "checkedDate": "2026-12-03",
-      "note": "공식 누리코스·마루코스 화면 모두 브라우저에서 ‘미디어를 재생할 수 없습니다’로 실패. 중부내륙고속도로 남여주 CCTV(37.249981,127.588173)는 CCTV World 페이지에서 720×480, readyState 4, 재생시간 진행을 브라우저로 확인. 남여주GC(37.22829692,127.630621492)부터 직선거리 4.465km. 후보 검색·재생 확인에 CCTV World를 사용했으며, 앱에 등록할 공식 ITS 직접 스트림 주소가 확인되지 않아 목록 등록 보류. 공식 ITS 원본 URL과 카메라 좌표를 확보한 뒤 재검토."
+      "note": "공식 누리·마루 코스 웹캠은 브라우저에서 재생되지 않음. 대체로 국토교통부 ITS의 [중부내륙선] 남여주 CCTV(ID 172222432)를 검색·선택해 720×480 영상 재생을 확인하고 4.482km 거리의 공식 선택 페이지 링크를 등록."
     },
     {
       "courseId": "namyeoju",
@@ -116,9 +116,9 @@
       "cameraName": "마루코스 실시간 상황중계",
       "url": "https://www.namyeoju.co.kr/main/cam_dual.html",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "도로 CCTV 후보 재생 확인·직접주소 대기",
+      "status": "웹캠 미재생 · 주변 도로 CCTV 연결",
       "checkedDate": "2026-12-03",
-      "note": "공식 누리코스·마루코스 화면 모두 브라우저에서 ‘미디어를 재생할 수 없습니다’로 실패. 중부내륙고속도로 남여주 CCTV(37.249981,127.588173)는 CCTV World 페이지에서 720×480, readyState 4, 재생시간 진행을 브라우저로 확인. 남여주GC(37.22829692,127.630621492)부터 직선거리 4.465km. 후보 검색·재생 확인에 CCTV World를 사용했으며, 앱에 등록할 공식 ITS 직접 스트림 주소가 확인되지 않아 목록 등록 보류. 공식 ITS 원본 URL과 카메라 좌표를 확보한 뒤 재검토."
+      "note": "공식 누리·마루 코스 웹캠은 브라우저에서 재생되지 않음. 대체로 국토교통부 ITS의 [중부내륙선] 남여주 CCTV(ID 172222432)를 검색·선택해 720×480 영상 재생을 확인하고 4.482km 거리의 공식 선택 페이지 링크를 등록."
     },
     {
       "courseId": "skyvalley",
@@ -341,10 +341,10 @@
       "address": "경기 여주시 가남읍 여주남로 541",
       "cameraName": "누리코스 / 마루코스",
       "url": "https://www.namyeoju.co.kr/main/cam_dual.html",
-      "note": "공식 누리코스·마루코스 화면 모두 브라우저에서 ‘미디어를 재생할 수 없습니다’로 실패. 중부내륙고속도로 남여주 CCTV(37.249981,127.588173)는 CCTV World 페이지에서 720×480, readyState 4, 재생시간 진행을 브라우저로 확인. 남여주GC(37.22829692,127.630621492)부터 직선거리 4.465km. 후보 검색·재생 확인에 CCTV World를 사용했으며, 앱에 등록할 공식 ITS 직접 스트림 주소가 확인되지 않아 목록 등록 보류. 공식 ITS 원본 URL과 카메라 좌표를 확보한 뒤 재검토.",
+      "note": "공식 누리·마루 코스 웹캠은 브라우저에서 재생되지 않음. 대체로 국토교통부 ITS의 [중부내륙선] 남여주 CCTV(ID 172222432)를 검색·선택해 720×480 영상 재생을 확인하고 4.482km 거리의 공식 선택 페이지 링크를 등록.",
       "kind": "official-page",
       "check": "실제 브라우저 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "도로 CCTV 후보 재생 확인·직접주소 대기",
+      "status": "웹캠 미재생 · 주변 도로 CCTV 연결",
       "checkedDate": "2026-12-03"
     },
     {
@@ -371,6 +371,20 @@
       "status": "확인 실패 · 주변 도로 CCTV 대기",
       "checkedDate": "2026-12-03",
       "note": "공식 안내는 Internet Explorer에서만 재생 가능하다고 표기. 현재 공식 날씨 페이지 접속 시 시스템 오류 화면이 표시되어 영상 재생 검증 불가. 검증되지 않은 카메라를 목록에서 제거하고 주변 도로 CCTV 조사 대기로 전환."
+    },
+    {
+      "courseId": "namyeoju",
+      "courseName": "남여주GC",
+      "region": "경기도",
+      "address": "경기 여주시 가남읍 여주남로 541",
+      "kind": "공식 교통 CCTV 재생 확인",
+      "cameraName": "[중부내륙선] 남여주",
+      "url": "https://www.its.go.kr/map/cctv",
+      "source": "국토교통부 국가교통정보센터 ITS 공식 CCTV; 좌표는 공개 CCTV 목록 자료",
+      "check": "카메라 ID 172222432 선택 후 실제 영상 재생 확인",
+      "status": "재생 확인 · 공식 ITS 선택 페이지 링크",
+      "checkedDate": "2026-12-03",
+      "note": "공식 ITS 지도에서 [중부내륙선] 남여주(ID 172222432)를 검색·선택해 720×480, readyState 4, paused=false, currentTime 14.07초 영상 확인. 직접 HLS URL과 자동선택 딥링크는 노출되지 않아 공식 페이지 링크형으로 등록. 공개 CCTV 좌표(37.250010, 127.587967)와 골프장 대표좌표 기준 직선거리 4.482km."
     }
   ],
   "researchBacklogCount": 616,
@@ -5757,6 +5771,24 @@
       ],
       "outcome": "재생 검증된 베어크리크 포천 인근 도로 CCTV를 국토교통부 ITS 공식 선택 페이지 링크로 등록. 직접 HLS 스트림으로 표기하지 않음.",
       "next": "남은 주변 도로 CCTV 대기 골프장의 공식 원본 영상과 위치를 계속 확인."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "남여주GC 인근 중부내륙선 공식 CCTV 연결",
+      "findings": [
+        "국토교통부 국가교통정보센터 ITS 목록에서 [중부내륙선] 남여주를 찾아 카메라 ID 172222432를 확인.",
+        "공식 ITS 지도에서 카메라를 선택해 720×480, readyState 4, paused=false, 재생시간 진행을 확인.",
+        "ITS 페이지는 직접 HLS URL과 카메라 자동선택 딥링크를 노출하지 않아 검색·선택형 공식 페이지 링크로 등록.",
+        "공개 CCTV 목록 좌표(37.250010, 127.587967)와 남여주GC 대표좌표 간 직선거리 4.482km."
+      ],
+      "sources": [
+        "https://www.its.go.kr/map/cctv",
+        "https://www.its.go.kr/map/cctv?roadId=0045&cctvId=172222432&kind=highway",
+        "https://kaienpolice.tistory.com/entry/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%A0%95%EB%B3%B4-%EC%9C%84%ED%97%98%EB%AC%BC%EC%A7%88%EC%9A%B4%EC%86%90%EC%95%88%EC%A0%84-%EA%B4%80%EB%A6%AC-CCTV%EB%AA%A9%EB%A1%9D",
+        "https://www.namyeoju.co.kr/main/cam_dual.html"
+      ],
+      "outcome": "실제 재생이 확인된 남여주GC 인근 도로 CCTV를 공식 ITS 선택 페이지 링크로 등록. 직접 스트림 URL로 분류하지 않음.",
+      "next": "나머지 주변 도로 CCTV 대기 골프장의 공식 원본 영상과 좌표를 계속 확인."
     }
   ],
   "addressAudit": {
