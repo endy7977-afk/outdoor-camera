@@ -309,12 +309,13 @@
       "courseId": "kgba-7-16",
       "courseName": "서경타니CC",
       "region": "경상남도",
-      "kind": "공식 CCTV 재생 확인",
+      "kind": "공식 CCTV HLS 재생 확인",
       "cameraName": "서경타니CC 실시간 CCTV",
       "url": "https://www.tanicc.co.kr/mobile/?bct=01&mct=07",
-      "check": "브라우저에서 CCTV iframe 실제 재생 및 카메라 촬영 범위 확인",
-      "status": "대기",
-      "note": "공식 실시간날씨 페이지 검색 결과에 CCTV iframe 및 가동시간 07:00~18:00 명시."
+      "check": "공식 HLS 주소 확인 후 브라우저 영상 재생 확인",
+      "status": "재생 확인",
+      "note": "공식 페이지에서 https://live.iscs.co.kr/tanicc/tanicc.sdp.stream/playlist.m3u8 확인. 재생 버튼 실행 후 1920×1080, readyState 4, vjs-playing 및 currentTime 증가 확인.",
+      "checkedDate": "2026-12-03"
     },
     {
       "courseId": "kgba-4-17",
@@ -5606,6 +5607,20 @@
       ],
       "outcome": "재생 확인된 공식 웹캠·주변 도로 CCTV가 없어 카메라 미등록 상태를 유지하고 조회 실패를 기록.",
       "next": "다음 후보를 조사하고 ITS 조회가 복구되면 수원CC 인근 도로 CCTV를 재검토."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "서경타니CC 공식 CCTV 재생 확인",
+      "findings": [
+        "공식 실시간날씨 페이지에서 https://live.iscs.co.kr/tanicc/tanicc.sdp.stream/playlist.m3u8 HLS 주소를 확인.",
+        "재생 버튼을 눌러 영상을 시작한 뒤 브라우저에서 1920×1080, readyState 4, 재생 중 상태와 currentTime 증가 확인."
+      ],
+      "sources": [
+        "https://www.tanicc.co.kr/mobile/?bct=01&mct=07",
+        "https://live.iscs.co.kr/tanicc/tanicc.sdp.stream/playlist.m3u8"
+      ],
+      "outcome": "서경타니CC 공식 HLS를 브라우저 재생 검증 후 등록.",
+      "next": "다음 공식 웹캠 후보 및 주변 도로 CCTV 후보를 계속 확인."
     }
   ],
   "addressAudit": {
