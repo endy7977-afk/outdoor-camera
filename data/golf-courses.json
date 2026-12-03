@@ -1322,16 +1322,24 @@
         {
           "name": "오창에딘버러CC 실시간 영상",
           "type": "official-page",
-          "url": "https://www.ochangedincc.com/",
-          "sourceLabel": "골프장 공식 홈페이지 · 실시간 영상은 외부 Camtour 서비스",
-          "linkLabel": "공식 홈페이지 실시간 영상 메뉴 열기 ↗"
+          "url": "https://edin.camtour.net/",
+          "sourceLabel": "공식 홈페이지 연결 · Camtour 라이브",
+          "sourcePageUrl": "https://www.ochangedincc.com/",
+          "linkLabel": "실시간 영상 열기 ↗",
+          "playbackStatus": "verified"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-external-stream-page",
+      "cameraStatus": "official-live-webcam",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "officialWebcamEvidence": {
+        "source": "https://www.ochangedincc.com/",
+        "playerPageUrl": "https://edin.camtour.net/",
+        "description": "공식 홈페이지의 '실시간 영상' 링크가 연결하는 Camtour 플레이어를 브라우저에서 확인. 1280×720 영상이 readyState 4, 재생시간 증가 상태로 재생됨. 플레이어 페이지에서 안정적인 직접 HLS 주소는 확인하지 못해 외부 라이브 페이지 링크로 등록.",
+        "checkedDate": "2026-12-03"
+      }
     },
     {
       "id": "flamingo",
