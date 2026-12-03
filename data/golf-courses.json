@@ -354,18 +354,13 @@
       "address": "경기도 용인시 기흥구 사은로 163",
       "provider": "남부컨트리클럽",
       "officialUrl": "https://www.namboocc.co.kr/",
-      "webcams": [
-        {
-          "name": "남부CC 공식 날씨안내",
-          "type": "official-page",
-          "url": "https://www.namboocc.co.kr/"
-        }
-      ],
+      "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "official-weather-page-browser-check",
+      "cameraStatus": "nearby-road-cctv-pending",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "cameraResearchNote": "2026-12-03 확인: 공식 홈페이지의 날씨 안내만 존재하고 실시간 영상 없음. 국도45 동경주유소사거리는 브라우저 재생되나 10.679km로 제외. 5km 이내 도로 CCTV 스트림 조사 중."
     },
     {
       "id": "hwasan",
@@ -375,15 +370,10 @@
       "address": "경기도 용인시 처인구 이동읍 화산로 239",
       "provider": "화산 컨트리 클럽",
       "officialUrl": "https://www.hwasancc.com/",
-      "webcams": [
-        {
-          "name": "화산CC 공식 날씨정보",
-          "type": "official-page",
-          "url": "https://www.hwasancc.com/"
-        }
-      ],
+      "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "official-weather-page"
+      "cameraStatus": "nearby-road-cctv-pending",
+      "cameraResearchNote": "2026-12-03 확인: 공식 날씨 페이지에 영상 없음. 송전1교 CCTV는 브라우저 재생되나 도로분류/좌표 교차확인 후 등록 예정."
     },
     {
       "id": "88cc",
