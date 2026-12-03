@@ -340,11 +340,35 @@
       "provider": "수원컨트리클럽",
       "officialUrl": "https://www.suwoncc.co.kr/",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "roadCameras": [
+        {
+          "name": "구갈교 4R",
+          "type": "official-page",
+          "url": "https://its.yongin.go.kr/traffic/cctv.do",
+          "sourceUrl": "https://its.yongin.go.kr/traffic/cctv.do",
+          "sourceLabel": "용인시 첨단교통센터 공식 CCTV 목록",
+          "sourcePageUrl": "https://its.yongin.go.kr/traffic/cctv.do",
+          "linkLabel": "용인시 CCTV 목록에서 구갈교 4R 선택 ↗",
+          "distanceKm": 1.665,
+          "coordinates": {
+            "longitude": 127.1339899,
+            "latitude": 37.2681036
+          },
+          "coordinatesSource": "https://its.yongin.go.kr/traffic/cctv.do",
+          "checkedDate": "2026-12-03",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "coordinates": {
+        "latitude": 37.278880141016174,
+        "longitude": 127.12092161476976
+      },
+      "coordinatesSource": "https://www.weather.go.kr/w/index.do#dong/4146357500/37.278880141016174/127.12092161476976/%EA%B2%BD%EA%B8%B0%20%EC%9A%A9%EC%9D%B8%EC%8B%9C%EA%B8%B0%ED%9D%A5%EA%B5%AC%20%EA%B5%AC%EA%B0%88%EB%8F%99/SCH/%EC%88%98%EC%9B%90CC"
     },
     {
       "id": "namboo",
