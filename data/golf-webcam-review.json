@@ -212,12 +212,13 @@
       "courseName": "수원CC",
       "region": "경기도",
       "address": "경기 용인시 기흥구 중부대로 495",
-      "kind": "주변 도로 CCTV 조회",
+      "kind": "공식 웹캠 및 주변 도로 CCTV 조사",
       "cameraName": "필드위의 신사 주변 CCTV",
-      "url": "https://fieldsinsa.com/g/1ipphhg",
-      "check": "CCTV 정보가 정상 로딩되는지, 카메라명·거리·영상 확인",
-      "status": "대기",
-      "note": "외부 페이지는 CCTV 정보를 불러오지 못했다고 표시함. 개별 카메라 자료는 아직 없음."
+      "url": "https://www.suwoncc.co.kr/",
+      "check": "공식 웹캠 확인 및 인근 ITS CCTV 조회",
+      "status": "공식 웹캠 없음 · 주변 ITS 조회 시간 초과",
+      "note": "공식 홈페이지에 웹캠 메뉴·영상 플레이어가 확인되지 않음. 수원CC 좌표 인근(127.08–127.16E, 37.24–37.32N) Worker ITS 조회는 openapi.its.go.kr:9443/cctvInfo 25초 시간 초과. 검증 가능한 도로 카메라 개별 주소·좌표가 없어 등록 보류.",
+      "checkedDate": "2026-12-03"
     },
     {
       "courseId": "taekwang",
@@ -5591,6 +5592,20 @@
       ],
       "outcome": "실제 재생을 검증한 공식 연결 라이브 페이지를 링크형 웹캠으로 등록.",
       "next": "다음 공식 웹캠 후보의 브라우저 재생을 확인하고, 확인되지 않는 항목은 등록하지 않음."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "수원CC 공식 웹캠 및 주변 ITS CCTV 확인",
+      "findings": [
+        "수원CC 공식 홈페이지에는 웹캠 메뉴, 실시간 영상 링크 또는 영상 플레이어가 확인되지 않음.",
+        "수원CC 인근 경계(경도 127.08–127.16, 위도 37.24–37.32)로 저장소 Worker의 ITS CCTV 조회를 요청했으나, upstream openapi.its.go.kr:9443/cctvInfo 요청이 25초 후 시간 초과됨."
+      ],
+      "sources": [
+        "https://www.suwoncc.co.kr/",
+        "https://outdoor-camera-stream-proxy.endy7977.workers.dev/cctv?type=its&minX=127.08&maxX=127.16&minY=37.24&maxY=37.32"
+      ],
+      "outcome": "재생 확인된 공식 웹캠·주변 도로 CCTV가 없어 카메라 미등록 상태를 유지하고 조회 실패를 기록.",
+      "next": "다음 후보를 조사하고 ITS 조회가 복구되면 수원CC 인근 도로 CCTV를 재검토."
     }
   ],
   "addressAudit": {
