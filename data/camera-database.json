@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "description": "카테고리별 카메라 데이터 파일을 연결하는 정적 카탈로그. 각 화면은 선택된 카테고리 데이터만 요청합니다.",
+  "datasets": {
+    "all": "data/cameras.json",
+    "ski": "data/ski-resorts.json",
+    "mountain": "data/mountain-cameras.json",
+    "golf": "data/golf-courses.json",
+    "fishing": "data/cameras.json",
+    "camping": "data/cameras.json",
+    "water": "data/cameras.json",
+    "tour": "data/cameras.json",
+    "beach": "data/cameras.json",
+    "themepark": "data/cameras.json",
+    "concert": "data/cameras.json",
+    "stadium": "data/cameras.json",
+    "festival": "data/cameras.json",
+    "traffic": "data/cameras.json",
+    "port": "data/cameras.json"
+  }
+}
