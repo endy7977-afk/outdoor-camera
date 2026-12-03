@@ -16,8 +16,8 @@ GitHub Pages에서 Deploy from a branch, main, /(root)를 선택합니다. JSON 
 ## 영상 권리 원칙
 초기 6개 장소는 공식 원본 페이지로 연결하는 link-only 항목이며, 사이트 내부 임베딩 또는 상업적 재사용 권한은 확인되지 않았습니다. 공개 영상이라도 무단 복제·재송출하지 않습니다. 임베딩과 광고가 허용되는지 제공기관의 이용조건을 확인한 뒤에만 사이트 내 재생을 추가합니다. 확인되지 않은 영상에는 LIVE 표시를 하지 않습니다.
 
-## 데이터
-장소 인벤토리는 data/cameras.json에서 관리합니다. 새 장소를 추가할 때 이 파일에 항목을 추가하면 카테고리 페이지에 자동 반영됩니다.
+## 데이터 카탈로그
+카테고리 페이지는 `camera-database.js`의 공통 로더를 통해 `data/camera-database.json`의 카테고리별 경로를 조회합니다. 선택된 카테고리의 JSON 파일만 요청하며, 스키장·명산·골프장 데이터는 각각 `data/ski-resorts.json`, `data/mountain-cameras.json`, `data/golf-courses.json`에서 관리합니다. 나머지 장소 목록은 `data/cameras.json`에 카테고리 필드와 함께 저장합니다. 이 JSON 카탈로그는 GitHub Pages 정적 호스팅에서 동작하며, 서버형 데이터베이스로 전환할 때도 공통 로더를 유지할 수 있습니다.
 
 ## HTTPS 영상 중계 Worker (Cloudflare)
 
