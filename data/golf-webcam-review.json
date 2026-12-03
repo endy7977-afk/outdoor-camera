@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-03",
   "scope": "전국 628개 골프장 주소 보완 → 공개 도로 CCTV 위치 대조 → 거리 계산 → 개별 영상 링크 등록. 공식 웹캠은 우선 유지.",
   "totalCourses": 628,
-  "browserCheckCount": 30,
+  "browserCheckCount": 29,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -15,17 +15,6 @@
       "check": "공식 웹캠 iframe/플레이어 표시, 실제 영상 재생, 자동재생 및 모바일·PC 화면비율 확인",
       "status": "대기",
       "note": "공식 웹캠 안내에서 24시간 연속촬영(비녹화), 크리크 코스 1·7·8번 홀 촬영 확인. 공식 페이지 iframe(/html_creek/1.asp)는 브라우저에서 차단 콘텐츠로 표시되어 직접 스트림을 확인하지 못함. 페이지 링크만 유지."
-    },
-    {
-      "courseId": "sophia-green",
-      "courseName": "소피아그린CC",
-      "region": "경기도",
-      "address": "경기 여주시 점동면 소피아그린길 84",
-      "kind": "official-page",
-      "cameraName": "황학코스 1·2번 홀",
-      "url": "https://sophiagreen.co.kr/board/weather",
-      "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
     },
     {
       "courseId": "hilldeloci",
@@ -5474,6 +5463,20 @@
       ],
       "outcome": "신원CC·일동레이크GC·아도니스CC의 HLS를 브라우저 재생 확인 후 등록. 파인크리크는 공식 페이지 링크만 유지. 일동레이크 feed의 촬영범위 매핑 1건은 추가 확인 대기. 브라우저 확인 대기 30건.",
       "next": "일동레이크의 두 촬영 범위와 단일 HLS feed의 대응을 확인한 뒤 남은 공식 페이지 전용 후보를 순서대로 점검."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "소피아그린CC 공식 웹캠 확인",
+      "findings": [
+        "공식 날씨안내에서 황학코스 1·2번 홀 촬영 및 24시간 연속촬영 운영을 확인.",
+        "공식 페이지에 웹캠은 Internet Explorer에서만 재생 가능하다고 안내. 현재 브라우저에서는 사이트의 시스템 오류 페이지가 표시되어 영상 재생 및 직접 스트림 주소를 확인하지 못함.",
+        "카메라는 official-page로 유지하고 직접 HLS를 등록하지 않음."
+      ],
+      "sources": [
+        "https://sophiagreen.co.kr/board/weather"
+      ],
+      "outcome": "공식 웹캠 운영은 확인했으나 직접 스트림은 확인되지 않아 공식 페이지 전용으로 분류. 브라우저 확인 대기 목록에서 해당 페이지 재생 확인 항목을 정리했으며 잔여 29건.",
+      "next": "다음 공식 웹캠 대기 후보인 힐드로사이CC를 조사."
     }
   ],
   "addressAudit": {
