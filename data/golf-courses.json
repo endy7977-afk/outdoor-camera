@@ -416,8 +416,25 @@
       "provider": "베어크리크 골프클럽 포천",
       "officialUrl": "https://www.bearcreek.co.kr/",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "nearby-road-cctv-pending",
+      "roadCameras": [
+        {
+          "name": "[국도 37호선] 포천 화현교차로(2)",
+          "type": "official-page",
+          "url": "https://www.its.go.kr/map/cctv",
+          "sourceUrl": "https://www.its.go.kr/map/cctv",
+          "sourceLabel": "국토교통부 국가교통정보센터 ITS · 국도37",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "linkLabel": "ITS 국도 CCTV에서 포천 화현교차로(2) 선택 ↗",
+          "cameraId": "01CT000000990",
+          "distanceKm": 1.79,
+          "distanceSourceUrl": "https://www.teeweather.com/golf/bear-creek-gc",
+          "cctvFormat": "공식 ITS 페이지 재생",
+          "checkedDate": "2026-12-03",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -430,7 +447,7 @@
         "longitude": 127.2787635
       },
       "coordinatesSource": "https://qae.purpleo.kr/article/7951",
-      "cameraResearchNote": "2026-12-03 확인: 공식 웹캠 페이지는 영상 재생시간 0:00 및 영상 디코딩 없음. 포천 화현교차로(2)는 외부 CCTV World 페이지에서 720×480, 재생시간 진행을 브라우저로 확인; 티웨더는 1.79km로 안내. 다만 앱에 넣을 직접 재생 URL을 확보하지 못해 등록하지 않고 조사 대기."
+      "cameraResearchNote": "2026-12-03 확인: 국토교통부 ITS CCTV 지도에서 [국도37] 포천 화현교차로(2), 카메라 ID 01CT000000990을 검색·선택해 720×480, readyState 1, paused=false 재생 확인. 페이지는 실제 HLS 주소를 공개하지 않으며 카메라 자동선택 딥링크가 작동하지 않아 공식 ITS 카메라 선택 페이지로 연결. 근접거리 1.79km는 티웨더 주변 CCTV 목록 기준."
     },
     {
       "id": "rexfield",
