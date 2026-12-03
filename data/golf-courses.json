@@ -1711,15 +1711,24 @@
         {
           "name": "베어크리크 춘천 공식 웹캠",
           "type": "official-page",
-          "url": "https://www.bearcreek.co.kr/",
-          "sourceLabel": "골프장 공식 웹사이트 · 실시간 웹캠 서비스 제공 확인(외부 서비스 운영사 실적)",
-          "linkLabel": "베어크리크 춘천 공식 웹캠 확인 ↗"
+          "url": "https://www.bearcreek.co.kr/Board/WebCam.aspx",
+          "sourceLabel": "베어크리크 공식 웹캠 페이지 · 춘천 카메라",
+          "sourcePageUrl": "https://www.bearcreek.co.kr/",
+          "linkLabel": "베어크리크 춘천 웹캠 열기 ↗",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-camera-browser-check",
+      "cameraStatus": "official-live-webcam",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "officialWebcamEvidence": {
+        "source": "https://www.bearcreek.co.kr/Board/WebCam.aspx",
+        "playerPageUrl": "https://www.bearcreek.co.kr/Board/WebCam.aspx",
+        "description": "공식 웹캠 페이지의 세 번째 영상이 춘천 카메라임을 확인. 브라우저에서 1280×720, readyState 4, 재생 중 상태와 재생시간 증가 확인. 페이지 플레이어는 Camtour WebSocket/MSE 방식이며 직접 HLS 스트림 URL은 노출되지 않아 공식 페이지 링크형으로 등록.",
+        "checkedDate": "2026-12-03"
+      }
     },
     {
       "id": "kgba-1-25",
