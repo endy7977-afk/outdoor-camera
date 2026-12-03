@@ -5783,7 +5783,6 @@
       ],
       "sources": [
         "https://www.its.go.kr/map/cctv",
-        "https://www.its.go.kr/map/cctv?roadId=0045&cctvId=172222432&kind=highway",
         "https://kaienpolice.tistory.com/entry/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%A0%95%EB%B3%B4-%EC%9C%84%ED%97%98%EB%AC%BC%EC%A7%88%EC%9A%B4%EC%86%90%EC%95%88%EC%A0%84-%EA%B4%80%EB%A6%AC-CCTV%EB%AA%A9%EB%A1%9D",
         "https://www.namyeoju.co.kr/main/cam_dual.html"
       ],
