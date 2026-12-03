@@ -3438,16 +3438,23 @@
       "webcams": [
         {
           "name": "서경타니CC 실시간 CCTV",
-          "type": "official-page",
-          "url": "https://www.tanicc.co.kr/mobile/?bct=01&mct=07",
-          "sourceLabel": "골프장 공식 실시간날씨 페이지 · CCTV 운영시간 07:00~18:00",
-          "linkLabel": "서경타니CC 공식 실시간 영상 열기 ↗"
+          "type": "hls",
+          "url": "https://live.iscs.co.kr/tanicc/tanicc.sdp.stream/playlist.m3u8",
+          "sourceLabel": "서경타니CC 공식 실시간날씨 페이지",
+          "sourcePageUrl": "https://www.tanicc.co.kr/mobile/?bct=01&mct=07",
+          "playbackStatus": "verified"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-camera-browser-check",
+      "cameraStatus": "official-live-webcam",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "officialWebcamEvidence": {
+        "source": "https://www.tanicc.co.kr/mobile/?bct=01&mct=07",
+        "streamUrl": "https://live.iscs.co.kr/tanicc/tanicc.sdp.stream/playlist.m3u8",
+        "description": "공식 실시간 정보 페이지 videojs 설정에서 HLS 주소 확인. 재생 버튼으로 시작해 브라우저에서 1920×1080 영상, readyState 4, 재생시간 증가 확인.",
+        "checkedDate": "2026-12-03"
+      }
     },
     {
       "id": "kgba-7-17",
