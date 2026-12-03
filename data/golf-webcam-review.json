@@ -129,7 +129,9 @@
       "cameraName": "레이크 8번 홀",
       "url": "https://www.skyvalley.co.kr/skyvalley/board/middleWeather",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
+      "status": "재생 확인",
+      "checkedDate": "2026-12-03",
+      "note": "공식 날씨 페이지의 레이크 8번 플레이어에서 HLS 직접 주소 https://liveserver.camtour.net/hls/skygolf1.m3u8 확인. 브라우저에서 1280×720, readyState 4 및 재생시간 진행 확인. 재생 검증되어 HLS로 등록."
     },
     {
       "courseId": "skyvalley",
@@ -140,7 +142,9 @@
       "cameraName": "클럽하우스",
       "url": "https://www.skyvalley.co.kr/skyvalley/board/middleWeather",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
+      "status": "재생 확인",
+      "checkedDate": "2026-12-03",
+      "note": "공식 날씨 페이지의 클럽하우스 플레이어에서 HLS 직접 주소 https://liveserver.camtour.net/hls/skygolf2.m3u8 확인. 브라우저에서 1280×720, readyState 4 및 재생시간 진행 확인. 재생 검증되어 HLS로 등록."
     },
     {
       "courseId": "ferrum-club",
