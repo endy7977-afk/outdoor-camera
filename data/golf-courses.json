@@ -552,8 +552,30 @@
       "provider": "남여주 골프클럽",
       "officialUrl": "https://www.namyeoju.co.kr/main/cam_dual.html",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "nearby-road-cctv-pending",
+      "roadCameras": [
+        {
+          "name": "[중부내륙선] 남여주",
+          "type": "official-page",
+          "url": "https://www.its.go.kr/map/cctv",
+          "sourceUrl": "https://www.its.go.kr/map/cctv",
+          "sourceLabel": "국토교통부 국가교통정보센터 ITS · 중부내륙선",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "linkLabel": "ITS 고속도로 CCTV에서 남여주 선택 ↗",
+          "cameraId": "172222432",
+          "distanceKm": 4.482,
+          "coordinates": {
+            "latitude": 37.25001,
+            "longitude": 127.587967
+          },
+          "coordinatesSource": "https://kaienpolice.tistory.com/entry/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%A0%95%EB%B3%B4-%EC%9C%84%ED%97%98%EB%AC%BC%EC%A7%88%EC%9A%B4%EC%86%90%EC%95%88%EC%A0%84-%EA%B4%80%EB%A6%AC-CCTV%EB%AA%A9%EB%A1%9D",
+          "distanceSourceUrl": "https://kaienpolice.tistory.com/entry/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%A0%95%EB%B3%B4-%EC%9C%84%ED%97%98%EB%AC%BC%EC%A7%88%EC%9A%B4%EC%86%A1%EC%95%88%EC%A0%84-%EA%B4%80%EB%A6%AC-CCTV%EB%AA%A9%EB%A1%9D",
+          "cctvFormat": "공식 ITS 페이지 재생",
+          "checkedDate": "2026-12-03",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -562,7 +584,7 @@
         "longitude": 127.630621492
       },
       "coordinatesSource": "https://trip.guidejung.com/place/6e6ab367-f01d-553c-a673-ccd6943c4564",
-      "cameraResearchNote": "2026-12-03 확인: 공식 누리·마루 코스 웹캠 모두 브라우저에서 재생되지 않음. 중부내륙고속도로 남여주 CCTV(37.249981, 127.588173)는 CCTV World 페이지에서 720×480 재생 확인, 골프장과 직선거리 4.465km. 원본 direct stream URL을 확보하지 못해 미등록."
+      "cameraResearchNote": "2026-12-03 확인: 국토교통부 ITS 지도에서 [중부내륙선] 남여주, ID 172222432를 검색·선택해 720×480, readyState 4, paused=false, currentTime 14.07초 재생 확인. 직접 스트림 주소와 카메라 자동선택 딥링크는 확인되지 않아 공식 ITS 선택 페이지로 연결. 공개 CCTV 좌표(37.250010, 127.587967)와 골프장 대표좌표로 직선거리 4.482km 계산."
     },
     {
       "id": "skyvalley",
