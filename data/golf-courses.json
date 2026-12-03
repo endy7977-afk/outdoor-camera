@@ -152,26 +152,19 @@
       "address": "경기 여주시 점동면 소피아그린길 84",
       "provider": "소피아그린 컨트리클럽",
       "officialUrl": "https://sophiagreen.co.kr/board/weather",
-      "webcams": [
-        {
-          "name": "황학코스 1·2번 홀",
-          "type": "official-page",
-          "url": "https://sophiagreen.co.kr/board/weather",
-          "sourceLabel": "골프장 공식 웹캠 · 구형 브라우저 제한 안내",
-          "linkLabel": "소피아그린 실시간 영상 안내 열기 ↗"
-        }
-      ],
+      "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "legacy-browser-limited",
+      "cameraStatus": "nearby-road-cctv-pending",
       "bookingPlatforms": [
         "골팡",
         "골프존 티스캐너"
       ],
       "officialWebcamEvidence": {
         "source": "https://sophiagreen.co.kr/board/weather",
-        "description": "공식 날씨안내에서 실시간 웹캠 설치·운영, 황학코스 1·2번 홀 촬영, 24시간 연속촬영 안내를 재확인. 페이지에 Internet Explorer에서만 재생 가능하다고 안내하며, 현대 브라우저에서는 직접 스트림 주소 확인이 불가해 공식 페이지 링크만 유지.",
+        "description": "공식 날씨안내에서 실시간 웹캠 설치·운영, 황학코스 1·2번 홀 촬영, 24시간 연속촬영 안내를 재확인. 페이지에 Internet Explorer에서만 재생 가능하다고 안내하며, 현대 브라우저에서는 직접 스트림 주소 확인이 불가해 공식 페이지 링크만 유지. 공식 웹캠 후보였으나 2026-12-03 현재 브라우저에서 재생 검증 실패; 실제 재생 확인 전까지 등록하지 않고 주변 도로 CCTV로 전환.",
         "checkedDate": "2026-12-03"
-      }
+      },
+      "cameraResearchNote": "2026-12-03 확인: 공식 날씨 페이지가 시스템 오류 화면을 반환해 영상 재생 확인 불가. 공식 안내는 구형 Internet Explorer에서만 재생 가능하다고 설명하므로 현재 재생 검증 전까지 카메라 등록을 보류하고 주변 도로 CCTV 조사 대기."
     },
     {
       "id": "hilldeloci",
@@ -2913,23 +2906,16 @@
       "city": "충남 금산군",
       "address": "충남 금산군",
       "provider": "에딘버러",
-      "webcams": [
-        {
-          "name": "에딘버러CC 실시간 영상",
-          "type": "official-page",
-          "url": "https://www.edinburgh.co.kr/",
-          "sourceLabel": "골프장 공식 웹사이트 · LiveCT 실시간영상 홈페이지 서비스 실적 확인",
-          "linkLabel": "에딘버러CC 공식 영상 확인 ↗"
-        }
-      ],
+      "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "official-camera-browser-check",
+      "cameraStatus": "nearby-road-cctv-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡",
         "골프존 티스캐너"
-      ]
+      ],
+      "cameraResearchNote": "2026-12-03 확인: 에딘버러 공식 홈페이지에 웹캠 메뉴·재생 링크가 없고 영상 소스도 확인되지 않음. 실제 재생 기준 미충족으로 웹캠 후보를 제거하고 인근 도로 CCTV 조사 대기."
     },
     {
       "id": "kgba-5-15",
