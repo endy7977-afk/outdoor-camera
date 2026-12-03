@@ -398,24 +398,22 @@
       "address": "경기도 포천시 화현면 달인동로 35",
       "provider": "베어크리크 골프클럽 포천",
       "officialUrl": "https://www.bearcreek.co.kr/",
-      "webcams": [
-        {
-          "name": "베어크리크 포천 공식 웹캠",
-          "type": "official-page",
-          "url": "http://webcam.bearcreek.co.kr/",
-          "sourceLabel": "골프장 내부 설치 웹캠 · 외부 웹캠 디렉터리에서 골프장 설치 카메라로 확인",
-          "linkLabel": "베어크리크 포천 웹캠 열기 ↗"
-        }
-      ],
+      "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "official-camera-browser-check",
+      "cameraStatus": "nearby-road-cctv-pending",
       "bookingPlatforms": [
         "골팡"
       ],
       "aliases": [
         "베어크리크GC 포천",
         "베어크리크GC"
-      ]
+      ],
+      "coordinates": {
+        "latitude": 37.90170273,
+        "longitude": 127.2787635
+      },
+      "coordinatesSource": "https://qae.purpleo.kr/article/7951",
+      "cameraResearchNote": "2026-12-03 확인: 공식 웹캠 페이지는 영상 재생시간 0:00 및 영상 디코딩 없음. 포천 화현교차로(2)는 외부 CCTV World 페이지에서 720×480, 재생시간 진행을 브라우저로 확인; 티웨더는 1.79km로 안내. 다만 앱에 넣을 직접 재생 URL을 확보하지 못해 등록하지 않고 조사 대기."
     },
     {
       "id": "rexfield",
