@@ -272,11 +272,21 @@
         {
           "name": "휘닉스CC 라이브 캠",
           "type": "hls",
-          "url": "https://streaming.phoenixhnr.co.kr/hls/bc_02_01.m3u8"
+          "url": "https://streaming.phoenixhnr.co.kr/hls/bc_02_01.m3u8",
+          "sourceLabel": "휘닉스 평창 실시간 웹캠",
+          "sourcePageUrl": "https://www.phoenixhnr.co.kr/",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "hls-playback-pending"
+      "cameraStatus": "official-live-webcam",
+      "officialWebcamEvidence": {
+        "source": "https://www.phoenixhnr.co.kr/",
+        "streamUrl": "https://streaming.phoenixhnr.co.kr/hls/bc_02_01.m3u8",
+        "description": "공식 휘닉스 평창 도메인의 HLS stream을 골프장 페이지에서 브라우저로 확인. 영상 1280×720 디코딩, readyState 4, 재생시간 진행 및 정상 재생 상태를 확인.",
+        "checkedDate": "2026-12-03"
+      }
     },
     {
       "id": "taegisan-nine",
@@ -291,11 +301,20 @@
           "name": "휘닉스 스노우빌리지 (태기산 나인CC 인근)",
           "type": "hls",
           "url": "https://streaming.phoenixhnr.co.kr/hls/yh_01_01.m3u8",
-          "sourceLabel": "인근 스키장 웹캠"
+          "sourceLabel": "인근 스키장 웹캠 · 골프장 공식 웹캠 아님",
+          "sourcePageUrl": "https://www.phoenixhnr.co.kr/",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "hls-playback-pending"
+      "cameraStatus": "nearby-live-webcam",
+      "cameraEvidence": {
+        "source": "https://www.phoenixhnr.co.kr/",
+        "streamUrl": "https://streaming.phoenixhnr.co.kr/hls/yh_01_01.m3u8",
+        "description": "태기산 나인CC 인근 휘닉스 스노우빌리지 웹캠. 브라우저에서 1280×720 영상 디코딩, readyState 4, 재생시간 진행을 확인. 골프 코스 자체 공식 웹캠은 아님.",
+        "checkedDate": "2026-12-03"
+      }
     },
     {
       "id": "taekwang",
