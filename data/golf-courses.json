@@ -372,12 +372,31 @@
       "provider": "남부컨트리클럽",
       "officialUrl": "https://www.namboocc.co.kr/",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "nearby-road-cctv-pending",
+      "roadCameras": [
+        {
+          "name": "보라동이마트",
+          "type": "official-page",
+          "url": "https://its.yongin.go.kr/traffic/cctv.do",
+          "sourceUrl": "https://its.yongin.go.kr/traffic/cctv.do",
+          "sourceLabel": "용인시 첨단교통센터 공식 도로 CCTV 목록",
+          "sourcePageUrl": "https://its.yongin.go.kr/traffic/cctv.do",
+          "linkLabel": "용인시 CCTV 목록에서 보라동이마트 선택 ↗",
+          "coordinates": {
+            "longitude": 127.1045342,
+            "latitude": 37.2479195
+          },
+          "coordinatesSource": "https://its.yongin.go.kr/traffic/cctv.do",
+          "cctvFormat": "공식 페이지 재생",
+          "checkedDate": "2026-12-03",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
       ],
-      "cameraResearchNote": "2026-12-03 확인: 공식 홈페이지의 날씨 안내만 존재하고 실시간 영상 없음. 국도45 동경주유소사거리는 브라우저 재생되나 10.679km로 제외. 5km 이내 도로 CCTV 스트림 조사 중."
+      "cameraResearchNote": "2026-12-03 확인: 공식 골프장 홈페이지에는 재생 가능한 웹캠 없음. 용인시 첨단교통센터 목록의 보라동이마트 CCTV를 선택해 720×480, readyState 4, paused=false 및 재생시간 증가를 확인. 카메라 좌표는 공식 CCTV 목록의 선택 항목(37.2479195, 127.1045342)에서 확인. 직접 스트림 주소는 페이지에 노출되지 않으며, 골프장 좌표 출처가 명확하지 않아 거리값은 표기하지 않음."
     },
     {
       "id": "hwasan",
