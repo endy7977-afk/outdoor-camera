@@ -3668,17 +3668,24 @@
       "webcams": [
         {
           "name": "경주신라CC 실시간 웹캠 라이브",
-          "type": "official-page",
-          "url": "https://www.sillacc.co.kr/board/weather",
-          "sourceLabel": "골프장 공식 날씨 페이지 · 실시간 웹캠 라이브",
-          "linkLabel": "경주신라CC 공식 실시간 웹캠 열기 ↗"
+          "type": "hls",
+          "url": "https://liveserver.camtour.net/hls/kj-sl.m3u8",
+          "sourceLabel": "경주신라CC 공식 웹캠",
+          "sourcePageUrl": "https://www.sillacc.co.kr/board/weather",
+          "playbackStatus": "verified"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-camera-browser-check",
+      "cameraStatus": "official-live-webcam",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
-      "officialUrl": "https://www.sillacc.co.kr/board/weather"
+      "officialUrl": "https://www.sillacc.co.kr/board/weather",
+      "officialWebcamEvidence": {
+        "source": "https://www.sillacc.co.kr/board/weather",
+        "streamUrl": "https://liveserver.camtour.net/hls/kj-sl.m3u8",
+        "description": "공식 날씨 페이지의 videojs 설정에서 HLS URL 확인. 브라우저에서 1280×720 영상, readyState 4 및 vjs-playing 상태와 재생시간 증가 확인.",
+        "checkedDate": "2026-12-03"
+      }
     },
     {
       "id": "kgba-7-33",
