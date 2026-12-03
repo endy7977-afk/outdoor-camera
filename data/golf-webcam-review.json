@@ -5544,6 +5544,21 @@
       ],
       "outcome": "파인리즈 공식 웹캠을 목록에서 제외하고 재생 확인된 국도 7호선 천진교차로 CCTV(2.451km)를 등록. Worker 재배포 전까지 사이트 내 재생 연결은 확인되지 않음.",
       "next": "다음 미확인 HLS 공식 후보인 휘닉스CC부터 실제 브라우저 재생을 확인하고, 미재생이면 주변 도로 CCTV를 조사."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "남여주GC 주변 CCTV 원본 주소 재확인",
+      "findings": [
+        "CCTV World의 중부내륙고속도로 남여주 페이지에서 720×480 영상이 브라우저에서 재생 중이고 재생시간이 진행하는 것을 재확인.",
+        "플레이어는 원본 영상 주소 대신 blob URL을 사용하며 MSE 재생으로 보인다. 원본 ITS 스트림 URL을 브라우저에서 직접 확인하지 못함.",
+        "저장소 Worker의 남여주 인근 ITS 조회가 openapi.its.go.kr:9443/cctvInfo 연결 시간 초과로 실패해 원본 카메라 메타데이터와 스트림을 확보하지 못함."
+      ],
+      "sources": [
+        "https://www.cctv-world.kr/highways/jungbu-naeryuk/nam-yeoju",
+        "https://outdoor-camera-stream-proxy.endy7977.workers.dev/cctv?type=its&minX=127.54&maxX=127.64&minY=37.19&maxY=37.29"
+      ],
+      "outcome": "브라우저 재생만 확인. 등록에 필요한 공공 ITS 직접 스트림과 카메라 좌표를 검증하지 못해 앱 등록은 보류.",
+      "next": "다른 대기 중 공식 웹캠 후보를 순서대로 재생 확인하고, 실패한 골프장은 검증 가능한 공공 도로 CCTV가 있을 때만 전환."
     }
   ],
   "addressAudit": {
