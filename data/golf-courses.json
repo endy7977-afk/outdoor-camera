@@ -2693,20 +2693,30 @@
       "provider": "써닝포인트",
       "webcams": [
         {
-          "name": "써닝포인트CC 코스 웹캠",
+          "name": "써닝포인트CC 실시간 영상",
           "type": "official-page",
-          "url": "https://www.sunningpoint.com/",
-          "sourceLabel": "골프장 공식 홈페이지 · 골프장 설치 웹캠 운영 정보 외부 카메라 디렉터리에서 확인",
-          "linkLabel": "써닝포인트CC 공식 웹사이트 열기 ↗"
+          "url": "https://www.sunningpoint.com/course/liveCam.asp",
+          "sourcePageUrl": "https://www.sunningpoint.com/",
+          "sourceLabel": "써닝포인트CC 공식 실시간영상 · YouTube 플레이어",
+          "linkLabel": "써닝포인트CC 실시간 영상 열기 ↗",
+          "embedUrl": "https://www.youtube.com/embed/IuzXLLUeTog?controls=1&autoplay=1&mute=1&rel=0",
+          "playbackStatus": "verified"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-camera-browser-check",
+      "cameraStatus": "official-live-webcam",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "officialWebcamEvidence": {
+        "source": "https://www.sunningpoint.com/",
+        "playerPageUrl": "https://www.sunningpoint.com/course/liveCam.asp",
+        "embedUrl": "https://www.youtube.com/embed/IuzXLLUeTog?controls=1&autoplay=1&mute=1&rel=0",
+        "description": "공식 홈페이지의 '실시간영상 바로가기'가 여는 liveCam.asp 페이지에서 YouTube embed ID IuzXLLUeTog 확인. 브라우저에서 1920×1080, readyState 4, 재생 중 상태와 currentTime 증가 확인. 앱에는 직접 스트림이 아닌 공식 영상 페이지 링크로 등록.",
+        "checkedDate": "2026-12-03"
+      }
     },
     {
       "id": "kgba-4-20",
