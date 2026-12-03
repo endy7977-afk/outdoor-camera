@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-03",
   "scope": "전국 628개 골프장 주소 보완 → 공개 도로 CCTV 위치 대조 → 거리 계산 → 개별 영상 링크 등록. 공식 웹캠은 우선 유지.",
   "totalCourses": 628,
-  "browserCheckCount": 28,
+  "browserCheckCount": 29,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -301,12 +301,13 @@
       "courseName": "에딘버러CC",
       "region": "충청남도",
       "address": "충남 금산군 진산면 살구정길 167",
-      "kind": "공식 웹캠 메뉴 및 재생 확인",
-      "cameraName": "에딘버러CC 실시간 영상",
+      "kind": "공식 웹캠 재생 확인",
+      "cameraName": "에딘버러CC 공식 웹캠 후보",
       "url": "https://www.edinburgh.co.kr/",
-      "check": "공식 홈페이지의 실시간영상 메뉴와 실제 영상 재생 확인",
-      "status": "대기",
-      "note": "LiveCT 주요 실적에 에딘버러CC 실시간영상 홈페이지 서비스가 명시됨. 현재 공식 홈페이지 메뉴 및 재생 경로 확인 필요."
+      "check": "공식 홈페이지의 웹캠 메뉴·영상 소스 및 실제 재생 확인",
+      "status": "확인 실패 · 주변 도로 CCTV 대기",
+      "note": "공식 홈페이지를 열어 확인했으나 웹캠 메뉴·실시간 영상 링크가 없고 iframe은 영상 없이 readyState 0, src 없음. 재생 검증되지 않아 공식 웹캠 후보를 제거하고 주변 도로 CCTV 조사 대기로 전환.",
+      "checkedDate": "2026-12-03"
     },
     {
       "courseId": "kgba-7-16",
@@ -356,6 +357,19 @@
       "check": "팝업의 단일 HLS feed가 어느 촬영 범위를 제공하는지 확인하고 두 번째 카메라 feed 유무 확인",
       "status": "대기",
       "note": "공식 팝업 HLS 1개는 브라우저 재생 확인 및 사이트 등록 완료. 공식 안내에 촬영범위 2곳이 있어 feed와 각 범위의 매핑은 미확인."
+    },
+    {
+      "courseId": "sophia-green",
+      "courseName": "소피아그린CC",
+      "region": "경기도",
+      "address": "경기 여주시 점동면 소피아그린길 84",
+      "kind": "공식 웹캠 재생 확인",
+      "cameraName": "소피아그린CC 공식 웹캠 후보",
+      "url": "https://sophiagreen.co.kr/board/weather",
+      "check": "공식 페이지에서 현대 브라우저의 실제 영상 재생 확인",
+      "status": "확인 실패 · 주변 도로 CCTV 대기",
+      "checkedDate": "2026-12-03",
+      "note": "공식 안내는 Internet Explorer에서만 재생 가능하다고 표기. 현재 공식 날씨 페이지 접속 시 시스템 오류 화면이 표시되어 영상 재생 검증 불가. 검증되지 않은 카메라를 목록에서 제거하고 주변 도로 CCTV 조사 대기로 전환."
     }
   ],
   "researchBacklogCount": 616,
@@ -5686,6 +5700,32 @@
       ],
       "outcome": "재생 검증된 베어크리크 춘천 공식 웹캠 페이지를 등록. 직접 스트림 URL로 분류하지 않음.",
       "next": "남은 공식 웹캠 대기 후보를 확인하고, 재생되지 않는 곳은 인근 도로 CCTV로 대체."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "에딘버러CC 공식 웹캠 후보 확인",
+      "findings": [
+        "공식 홈페이지에서 웹캠 메뉴나 실시간 영상 링크를 찾지 못함.",
+        "페이지 iframe은 영상 없이 readyState 0, src 없음."
+      ],
+      "sources": [
+        "https://www.edinburgh.co.kr/"
+      ],
+      "outcome": "재생 확인 기준을 충족하지 않아 공식 웹캠 후보를 목록에서 제거하고 주변 도로 CCTV 조사 대기로 전환.",
+      "next": "공식 원본이 재생되는 도로 CCTV를 인근에서 확인."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "소피아그린CC 공식 웹캠 후보 재확인",
+      "findings": [
+        "공식 안내는 웹캠이 Internet Explorer에서만 재생 가능하다고 표기.",
+        "현재 공식 날씨 페이지가 시스템 오류 화면으로 응답해 영상 재생 검증 불가."
+      ],
+      "sources": [
+        "https://sophiagreen.co.kr/board/weather"
+      ],
+      "outcome": "재생 검증을 통과하지 못해 웹캠을 목록에서 제거하고 주변 도로 CCTV 조사 대기로 전환.",
+      "next": "소피아그린 인근 공식 도로 CCTV를 조회."
     }
   ],
   "addressAudit": {
