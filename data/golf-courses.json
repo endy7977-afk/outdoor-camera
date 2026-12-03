@@ -167,23 +167,36 @@
       "officialUrl": "https://hilldeloci.co.kr/about/weather",
       "webcams": [
         {
-          "name": "힐드로사이CC 실시간 웹캠",
-          "type": "official-page",
-          "url": "https://hilldeloci.co.kr/about/weather",
-          "sourceLabel": "골프장 공식 기상정보 · 실시간 웹캠",
-          "linkLabel": "힐드로사이 공식 웹캠 열기 ↗"
+          "name": "힐드로사이CC 공식 웹캠 1",
+          "type": "hls",
+          "url": "https://liveserver.camtour.net/hls/hdr-cc.m3u8",
+          "sourceLabel": "힐드로사이 공식 웹캠",
+          "sourcePageUrl": "https://hilldeloci.co.kr/about/weather",
+          "playbackStatus": "verified"
+        },
+        {
+          "name": "힐드로사이CC 공식 웹캠 2",
+          "type": "hls",
+          "url": "https://liveserver.camtour.net/hls/hdr-cc1.m3u8",
+          "sourceLabel": "힐드로사이 공식 웹캠",
+          "sourcePageUrl": "https://hilldeloci.co.kr/about/weather",
+          "playbackStatus": "verified"
         }
       ],
       "roadCameras": [],
-      "cameraStatus": "official-live-page",
+      "cameraStatus": "official-live-webcam",
       "bookingPlatforms": [
         "골팡",
         "골프존 티스캐너"
       ],
       "officialWebcamEvidence": {
         "source": "https://hilldeloci.co.kr/about/weather",
-        "description": "공식 기상정보 페이지에 실시간 웹캠 서비스 운영 안내 확인. 영상 직접 재생 및 촬영 지점은 브라우저 확인 필요.",
-        "checkedDate": "2026-11-30"
+        "streamUrls": [
+          "https://liveserver.camtour.net/hls/hdr-cc.m3u8",
+          "https://liveserver.camtour.net/hls/hdr-cc1.m3u8"
+        ],
+        "description": "공식 기상정보 페이지에서 2개 영상 재생 확인. 실제 브라우저에서 두 HLS 피드 모두 재생 및 1280×720 디코딩 상태를 확인.",
+        "checkedDate": "2026-12-03"
       }
     },
     {
@@ -207,7 +220,13 @@
       "cameraStatus": "official-live-page-device-limited",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "officialWebcamEvidence": {
+        "source": "https://m.pineridge.co.kr/about/livecam.asp",
+        "playerPageUrl": "https://smilecdn-origin.smilecdn.com:8443/484600923.php?st=main",
+        "description": "공식 페이지의 iframe에서 외부 웹캠 플레이어 확인. 플레이어 내부에 만료 시각이 포함된 임시 HLS 주소가 설정되어 있었으나 브라우저에서 영상은 버퍼링 상태로 멈추고 재생시간은 0이어서 직접 스트림으로 등록하지 않음. 공식 페이지 전용 링크 유지.",
+        "checkedDate": "2026-12-03"
+      }
     },
     {
       "id": "phoenixcc",
