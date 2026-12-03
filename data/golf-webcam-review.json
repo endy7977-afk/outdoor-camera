@@ -88,7 +88,7 @@
       "kind": "공식 교통 CCTV 재생 확인",
       "cameraName": "[국도37] 포천 화현교차로(2)",
       "url": "https://www.its.go.kr/map/cctv",
-      "source": "티웨더 · 골프장 주변 CCTV 4개 채널 안내 · 브라우저 확인 대기",
+      "source": "국토교통부 국가교통정보센터 ITS 공식 CCTV 목록; CCTV World는 재생 확인에만 사용",
       "check": "ITS에서 카메라 ID 01CT000000990 선택 후 실제 영상 재생 확인",
       "status": "재생 확인 · 공식 ITS 선택 페이지 링크",
       "checkedDate": "2026-12-03",
