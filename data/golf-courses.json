@@ -605,17 +605,9 @@
       "address": "경기 여주시 점동면 점동로 181",
       "provider": "페럼클럽",
       "officialUrl": "https://www.ferrumclub.com/",
-      "webcams": [
-        {
-          "name": "페럼클럽 실시간 날씨 카메라",
-          "type": "official-page",
-          "url": "https://www.ferrumclub.com/",
-          "sourceLabel": "골프장 공식 실시간 카메라 서비스 확인 · 홈페이지에서 웹캠 메뉴 확인",
-          "linkLabel": "페럼클럽 공식 웹사이트 열기 ↗"
-        }
-      ],
+      "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "official-live-service-homepage-navigation",
+      "cameraStatus": "nearby-road-cctv-pending",
       "bookingPlatforms": [
         "골팡",
         "골프존 티스캐너"
