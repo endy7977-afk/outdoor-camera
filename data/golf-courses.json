@@ -388,9 +388,23 @@
       "provider": "화산 컨트리 클럽",
       "officialUrl": "https://www.hwasancc.com/",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "nearby-road-cctv-pending",
-      "cameraResearchNote": "2026-12-03 확인: 공식 날씨 페이지에 영상 없음. 송전1교 CCTV는 브라우저 재생되나 도로분류/좌표 교차확인 후 등록 예정."
+      "roadCameras": [
+        {
+          "name": "[국도45] 용인 송전1교",
+          "type": "official-page",
+          "url": "https://www.its.go.kr/map/cctv",
+          "sourceUrl": "https://www.its.go.kr/map/cctv",
+          "sourceLabel": "국토교통부 국가교통정보센터 ITS · 국도45",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "linkLabel": "ITS 국도 CCTV에서 용인 송전1교 선택 ↗",
+          "cctvFormat": "공식 ITS 페이지 재생",
+          "checkedDate": "2026-12-03",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
+      "cameraResearchNote": "2026-12-03 확인: 공식 골프장 날씨 페이지에는 영상이 없음. 국토교통부 ITS 지도에서 [국도45] 용인 송전1교를 선택해 720×480, readyState 4, paused=false 및 재생시간 진행을 확인. ITS는 직접 HLS 주소나 카메라 자동선택 링크를 공개하지 않아 공식 검색·선택 페이지로 연결. 기존 후보 간 도로 번호 표기는 ITS의 국도45 분류를 기준으로 정리했으며, CCTV 좌표를 확인하지 못해 거리값은 표기하지 않음."
     },
     {
       "id": "88cc",
