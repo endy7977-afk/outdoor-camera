@@ -174,11 +174,13 @@
       "courseName": "오창에딘버러CC",
       "region": "충청북도",
       "address": "충북 청주시 청원구 오창읍 두릉유리로 846",
-      "kind": "official-page",
+      "kind": "공식 홈페이지 연결 외부 라이브 페이지 재생 확인",
       "cameraName": "오창에딘버러CC 실시간 영상",
-      "url": "https://www.ochangedincc.com/",
-      "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
+      "url": "https://edin.camtour.net/",
+      "check": "공식 홈페이지 연결 및 외부 플레이어의 실제 영상 재생 확인",
+      "status": "재생 확인 · 외부 페이지 링크",
+      "note": "공식 홈페이지의 실시간 영상 링크가 https://edin.camtour.net/ 으로 연결됨. 외부 플레이어에서 1280×720, readyState 4, 재생시간 증가 확인. 직접 HLS URL은 확인하지 못해 라이브 페이지 링크로만 등록.",
+      "checkedDate": "2026-12-03"
     },
     {
       "courseId": "adonis",
@@ -5574,6 +5576,21 @@
       ],
       "outcome": "경주신라CC 공식 HLS 웹캠을 재생 검증 후 등록. 기존 카메라 데이터베이스 구조를 유지.",
       "next": "다음 공식 웹캠 후보를 순서대로 확인하고, 재생되지 않는 후보는 검증된 인근 도로 CCTV로만 전환."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "오창에딘버러CC 공식 연결 라이브 영상 확인",
+      "findings": [
+        "공식 홈페이지의 '실시간 영상' 링크가 https://edin.camtour.net/ 의 오창에딘버러CC Camtour 플레이어로 연결됨.",
+        "브라우저에서 1280×720 영상, readyState 4, 재생 중 상태와 currentTime 증가 확인.",
+        "Camtuor 페이지에서 저장 가능한 직접 HLS URL은 확인되지 않아 만료성·추정 주소를 데이터에 쓰지 않음."
+      ],
+      "sources": [
+        "https://www.ochangedincc.com/",
+        "https://edin.camtour.net/"
+      ],
+      "outcome": "실제 재생을 검증한 공식 연결 라이브 페이지를 링크형 웹캠으로 등록.",
+      "next": "다음 공식 웹캠 후보의 브라우저 재생을 확인하고, 확인되지 않는 항목은 등록하지 않음."
     }
   ],
   "addressAudit": {
