@@ -37,7 +37,9 @@
       "cameraName": "휘닉스CC 라이브 캠",
       "url": "https://streaming.phoenixhnr.co.kr/hls/bc_02_01.m3u8",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
+      "status": "재생 확인",
+      "checkedDate": "2026-12-03",
+      "note": "사이트 골프장 카메라 패널에서 공식 도메인 HLS를 브라우저로 직접 재생 확인. 1280×720, readyState 4, 재생시간 진행, UI 정상 재생 상태를 확인. 공식 스트림은 유지."
     },
     {
       "courseId": "taegisan-nine",
@@ -48,7 +50,9 @@
       "cameraName": "휘닉스 스노우빌리지 (태기산 나인CC 인근)",
       "url": "https://streaming.phoenixhnr.co.kr/hls/yh_01_01.m3u8",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
+      "status": "재생 확인 · 인근 웹캠",
+      "checkedDate": "2026-12-03",
+      "note": "태기산 나인CC 인근 휘닉스 스노우빌리지 HLS를 골프장 카메라 패널에서 브라우저로 직접 재생 확인. 1280×720, readyState 4, 재생시간 진행. 골프장 자체 웹캠이 아닌 인근 스키장 영상임을 명시하고 유지."
     },
     {
       "courseId": "namboo",
@@ -59,7 +63,9 @@
       "cameraName": "남부CC 공식 날씨안내",
       "url": "https://www.namboocc.co.kr/",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
+      "status": "도로 CCTV 조사중",
+      "checkedDate": "2026-12-03",
+      "note": "남부CC 공식 홈페이지와 클럽 날씨안내를 브라우저로 확인했으나 날씨 정보만 있고 웹캠 플레이어나 실시간 영상은 찾지 못함. 공식 웹캠 카드 등록 대상에서 제외하고 5km 이내 재생 가능한 도로 CCTV를 조사."
     },
     {
       "courseId": "hwasan",
@@ -70,7 +76,9 @@
       "cameraName": "화산CC 공식 날씨정보",
       "url": "https://www.hwasancc.com/",
       "check": "브라우저에서 실제 영상 표시·재생·자동재생·화면비율 확인",
-      "status": "대기"
+      "status": "도로 CCTV 조사중",
+      "checkedDate": "2026-12-03",
+      "note": "화산CC 공식 홈페이지와 날씨정보 페이지를 브라우저로 확인. 날씨 표만 표시되고 video 요소나 웹캠 안내가 없어 공식 웹캠 카드로 등록하지 않음. 5km 이내 재생 가능한 도로 CCTV를 조사."
     },
     {
       "courseId": "bearcreek-pocheon",
