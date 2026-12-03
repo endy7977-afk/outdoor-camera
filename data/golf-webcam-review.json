@@ -323,12 +323,13 @@
       "courseId": "kgba-4-17",
       "courseName": "써닝포인트CC",
       "region": "경기도",
-      "kind": "골프장 설치 웹캠 재생 확인",
-      "cameraName": "써닝포인트CC 코스 웹캠",
-      "url": "https://www.sunningpoint.com/",
-      "check": "공식 홈페이지의 웹캠 메뉴 또는 외부 실시간 카메라 링크 확인",
-      "status": "대기",
-      "note": "WorldCam 카메라 디렉터리가 골프장에 설치된 카메라로 소개하고 제공자 사이트로 공식 홈페이지를 연결함. 실제 메뉴·재생은 확인 필요."
+      "kind": "공식 웹캠 외부 플레이어 재생 확인",
+      "cameraName": "써닝포인트CC 실시간 영상",
+      "url": "https://www.sunningpoint.com/course/liveCam.asp",
+      "check": "공식 홈페이지 연결, embed 대상 영상과 실제 재생 확인",
+      "status": "재생 확인 · 공식 페이지 링크",
+      "note": "공식 홈페이지의 '실시간영상 바로가기'가 liveCam.asp를 엶. 페이지의 YouTube embed IuzXLLUeTog에서 1920×1080, readyState 4, 재생시간 증가 확인. 직접 HLS URL은 없으며 앱 목록에는 공식 영상 페이지 링크로 등록.",
+      "checkedDate": "2026-12-03"
     },
     {
       "courseId": "namyeoju",
@@ -5653,6 +5654,22 @@
       ],
       "outcome": "재생 중인 카메라만 등록하는 기준에 따라 페럼클럽 웹캠 항목을 목록에서 제거하고 주변 도로 CCTV 조사 대기로 설정.",
       "next": "페럼클럽 인근 공공 도로 CCTV를 거리와 브라우저 재생 기준으로 조사."
+    },
+    {
+      "date": "2026-12-03",
+      "task": "써닝포인트CC 공식 실시간영상 재생 확인",
+      "findings": [
+        "써닝포인트CC 공식 홈페이지의 '실시간영상 바로가기'가 https://www.sunningpoint.com/course/liveCam.asp 로 연결됨.",
+        "해당 페이지는 YouTube embed ID IuzXLLUeTog를 사용. 브라우저에서 1920×1080 영상, readyState 4, 재생 중 상태 및 currentTime 증가를 확인.",
+        "공식 페이지에는 직접 HLS 주소가 없어 앱에 공식 페이지 링크형으로 등록."
+      ],
+      "sources": [
+        "https://www.sunningpoint.com/",
+        "https://www.sunningpoint.com/course/liveCam.asp",
+        "https://www.youtube.com/embed/IuzXLLUeTog?controls=1&autoplay=1&mute=1&rel=0"
+      ],
+      "outcome": "써닝포인트CC의 브라우저 재생 검증된 공식 영상 페이지를 등록. 직접 HLS 스트림으로 분류하지 않음.",
+      "next": "남은 공식 웹캠 대기 항목을 확인하고, 미재생이면 검증 가능한 인근 도로 CCTV를 조사."
     }
   ],
   "addressAudit": {
