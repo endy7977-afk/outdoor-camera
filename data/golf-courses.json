@@ -223,17 +223,28 @@
       "address": "강원 고성군 토성면",
       "provider": "파인리즈리조트",
       "officialUrl": "https://m.pineridge.co.kr/about/livecam.asp",
-      "webcams": [
+      "webcams": [],
+      "roadCameras": [
         {
-          "name": "파인리즈 실시간 웹캠",
-          "type": "official-page",
-          "url": "https://m.pineridge.co.kr/about/livecam.asp",
-          "sourceLabel": "골프장 공식 웹캠 · 모바일 기기 일부 미지원",
-          "linkLabel": "파인리즈 공식 실시간 웹캠 열기 ↗"
+          "name": "[국도 7호선] 고성 천진교차로",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=https%3A%2F%2Fcctvsec.ktict.co.kr%2F71588%2F%2FbVEIAqcsb%2FzjswD7bq1JUID0ULVCfvl8RKsFkcfW8HArz5YDnn4esw2C1Kj4uKe!hls",
+          "sourceUrl": "https://cctvsec.ktict.co.kr/71588//bVEIAqcsb/zjswD7bq1JUID0ULVCfvl8RKsFkcfW8HArz5YDnn4esw2C1Kj4uKe!hls",
+          "sourceLabel": "국토교통부 ITS · 국도 7호선 실시간 CCTV",
+          "sourcePageUrl": "https://www.cctv-world.kr/national-roads/national-route-7/goseong-cheonjin-gyocharo",
+          "distanceKm": 2.26,
+          "coordinates": {
+            "longitude": 128.555617,
+            "latitude": 38.260115
+          },
+          "coordinatesSource": "https://www.cctv-world.kr/api/weather?lat=38.260115&lon=128.555617",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-03",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
         }
       ],
-      "roadCameras": [],
-      "cameraStatus": "official-live-page-device-limited",
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -242,7 +253,12 @@
         "playerPageUrl": "https://smilecdn-origin.smilecdn.com:8443/484600923.php?st=main",
         "description": "공식 페이지의 iframe에서 외부 웹캠 플레이어 확인. 플레이어 내부에 만료 시각이 포함된 임시 HLS 주소가 설정되어 있었으나 브라우저에서 영상은 버퍼링 상태로 멈추고 재생시간은 0이어서 직접 스트림으로 등록하지 않음. 공식 페이지 전용 링크 유지.",
         "checkedDate": "2026-12-03"
-      }
+      },
+      "coordinates": {
+        "latitude": 38.24322089,
+        "longitude": 128.5375866
+      },
+      "coordinatesSource": "https://qae.purpleo.kr/article/178"
     },
     {
       "id": "phoenixcc",
