@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-04",
   "scope": "전국 628개 골프장 주소 보완 → 공개 도로 CCTV 위치 대조 → 거리 계산 → 개별 영상 링크 등록. 공식 웹캠은 우선 유지.",
   "totalCourses": 628,
-  "browserCheckCount": 34,
+  "browserCheckCount": 35,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -440,6 +440,20 @@
       "status": "재생 실패 · 미등록",
       "checkedDate": "2026-12-04",
       "note": "영상 영역에 '미디어를 재생할 수 없습니다'가 표시되어 재생 검증 실패. CCTV World는 재생 확인용으로만 사용하며 저장소 연결 대상에서 제외. 공식 ITS의 동일 카메라 재생·정확한 좌표·88CC 기준 5km 이내 여부도 미검증."
+    },
+    {
+      "courseId": "88cc",
+      "courseName": "88CC",
+      "region": "경기도",
+      "address": "경기도 용인시 기흥구 석성로 521번길 169",
+      "kind": "공식 ITS 도로 CCTV 재생 확인",
+      "cameraName": "[국도42] 용인 상하교차로",
+      "url": "https://www.its.go.kr/map/cctv",
+      "source": "국토교통부 국가교통정보센터 ITS 공식 CCTV",
+      "check": "공식 지도에서 카메라 ID scmo000000000000427을 선택하고 영상 플레이어 상태 확인",
+      "status": "재생 실패 · 미등록",
+      "checkedDate": "2026-12-04",
+      "note": "선택 후 공식 영상 플레이어가 '미디어를 재생할 수 없습니다' 상태로 표시됨. 재생 가능한 CCTV로 확인되지 않아 등록하지 않음. CCTV World 확인 페이지에서도 앞서 재생 실패 기록이 있음. 좌표 및 골프장 기준 거리도 미확인."
     }
   ],
   "researchBacklogCount": 616,
@@ -5952,6 +5966,22 @@
       ],
       "outcome": "공식 웹캠 후보를 유지하고 주변 도로 CCTV 조사 대상으로 기록. 미검증 영상은 등록하지 않음.",
       "next": "공식 메뉴 전체와 날씨/코스 안내를 추가 확인하고, 인근 도로 CCTV는 공식 출처 및 브라우저 재생이 확인될 때만 연결."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "88CC 인근 국도42 용인 상하교차로 공식 ITS CCTV 확인",
+      "findings": [
+        "국토교통부 ITS 공식 CCTV 지도에서 [국도42] 용인 상하교차로를 선택. 공식 카메라 ID는 scmo000000000000427.",
+        "공식 페이지 영상 플레이어가 '미디어를 재생할 수 없습니다'로 표시돼 실제 재생을 검증하지 못함.",
+        "앞서 CCTV World 확인 페이지에서도 해당 후보의 재생 실패를 기록. 카메라 좌표와 88CC까지의 거리는 확인하지 못함."
+      ],
+      "sources": [
+        "https://www.its.go.kr/map/cctv",
+        "https://www.cctv-world.kr/national-roads/national-route-42/g42-yongin-sanghagyocharo",
+        "https://www.88countryclub.co.kr/"
+      ],
+      "outcome": "공식 원천에서도 재생 실패하여 후보 미등록. 88CC는 주변 도로 CCTV 대기 항목으로 유지.",
+      "next": "88CC 인근의 다른 공식 ITS·지자체 CCTV를 조사하고, 공식 플레이어에서 재생되는 카메라만 검토."
     }
   ],
   "addressAudit": {
