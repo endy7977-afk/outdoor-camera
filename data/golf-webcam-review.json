@@ -5999,6 +5999,20 @@
       ],
       "outcome": "골프장 공식 웹캠 우선, 위치 검증된 정부 도로 CCTV 근거리 최대 3대 선등록, 재생 상태 별도 관찰 기준을 명시.",
       "next": "이 기준으로 남은 대기열의 정부 CCTV 후보를 좌표·거리 순으로 찾아 등록하고 재생 상태 표시는 후속 관찰."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "정부 CCTV 일시 미재생 처리 근거 확인",
+      "findings": [
+        "UTIC 공식 CCTV 개방데이터 안내는 지방자치단체 상황이나 시스템 점검으로 영상이 표시되지 않거나 중단될 수 있고, 영상 목록과 제공 상태가 수시로 변경된다고 안내.",
+        "경기도 공식 CCTV API는 CCTV 종류(실시간 HLS·MP4·JPEG)와 위도·경도 및 지점명을 제공하지만 서비스 키가 필수이며, 문서의 샘플 키는 현재 등록되지 않은 키로 응답."
+      ],
+      "sources": [
+        "https://www.utic.go.kr/guide/cctvOpenData.do",
+        "https://openapigits.gg.go.kr/api/jsp/manual_getCctvKtictInfo.jsp?m1=2&m2=7"
+      ],
+      "outcome": "정부기관의 공식 출처·위치가 확인된 카메라는 일시 미재생이어도 거리순 후보로 유지하고, 재생 상태는 별도로 관찰하는 방침을 공식 안내와 대조해 보강.",
+      "next": "현재 접근 가능한 공식 공개 지도 및 위치 원천을 이용해 골프장 대표좌표와 가까운 CCTV를 대조. 필요한 비공개/개인 API 키는 소스 파일에 저장하지 않음."
     }
   ],
   "addressAudit": {
@@ -11144,6 +11158,13 @@
         "provides": "카메라 이름·위경도·도로명·실시간 영상 URL.",
         "limitation": "서비스 키 필요.",
         "status": "경기도 우선 연결 원천"
+      },
+      {
+        "name": "경찰청 도시교통정보센터 UTIC CCTV 개방데이터",
+        "url": "https://www.utic.go.kr/guide/cctvOpenData.do",
+        "provides": "기관이 제공하는 교통관제용 스트리밍 CCTV와 좌표속성 자료 안내.",
+        "limitation": "지자체 운영 상황과 시스템 점검으로 영상이 일시적으로 표출되지 않을 수 있으며, 목록과 제공 상태가 수시로 바뀜.",
+        "status": "정부 CCTV 후보·위치 원천; 순간 미재생은 제외 사유가 아님"
       }
     ],
     "requiredCredentials": "경기도 교통정보센터 API는 serviceKey 필수. UTIC는 키값 및 IP 인증. 국토부 공공데이터포털 API는 활용신청/서비스키 조건 확인 필요. GitHub Secrets 값은 외부에서 읽을 수 없으므로 사용 가능 여부 확인 불가.",
@@ -11185,6 +11206,6 @@
     },
     "preferredImplementation": "경기도는 getCctvInfoList의 CCTV 좌표와 liveUrl을 우선 사용. 타 지역은 국토부 CCTV 위치자료와 CCTV 화상자료를 별도 대조하고, UTIC는 인증키/IP 승인 후 보조 원천으로 사용.",
     "matchingRule": "골프장 정문/클럽하우스 대표좌표와 카메라 좌표 간 직선거리 계산 후 3km 이내 우선, 부족하면 5km까지 확대. 도로 촬영 및 영상 URL이 확인된 카메라만 최대 3개 등록.",
-    "playbackRule": "등록 판단은 정부기관 공식성·도로 촬영 목적·카메라 위치·거리로 한다. 재생 상태는 관측값이며 verified/unavailable/browser-check-required 같은 별도 상태로 기록한다. 미재생은 영구 중단으로 단정하지 않는다."
+    "playbackRule": "등록 판단은 정부기관 공식성·도로 촬영 목적·카메라 위치·거리로 한다. 재생 상태는 관측값이며 verified/unavailable/browser-check-required 같은 별도 상태로 기록한다. 미재생은 영구 중단으로 단정하지 않는다. UTIC 공식 안내는 지자체 상황·시스템 점검에 따라 스트림이 표출되지 않거나 중단될 수 있다고 명시하므로, 미재생 관측만으로 후보를 삭제하지 않는다."
   }
 }
