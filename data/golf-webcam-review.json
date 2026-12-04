@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "scope": "전국 628개 골프장 주소 보완 → 공개 도로 CCTV 위치 대조 → 거리 계산 → 개별 영상 링크 등록. 공식 웹캠은 우선 유지.",
   "totalCourses": 628,
   "browserCheckCount": 33,
@@ -429,7 +429,7 @@
       "note": "ITS에서 [국도37] 여주시 점동면 덕평리(1), 카메라 ID 01CT000000734를 선택해 720×480, readyState 4, paused=false, currentTime 832초대 영상 확인. 직접 HLS 주소는 ITS 페이지에 노출되지 않음. 골프장은 점동면 사곡리, 카메라는 점동면 덕평리로 표시되지만 공식 CCTV 좌표를 확인하지 못해 최대 5km 이내인지 검증되지 않아 아직 등록하지 않음."
     }
   ],
-  "researchBacklogCount": 617,
+  "researchBacklogCount": 616,
   "researchBacklog": [
     {
       "courseId": "bearcreek-pocheon",
@@ -489,8 +489,8 @@
       "region": "경기도",
       "city": "용인시",
       "address": "경기 용인시 처인구 모현읍 능원로 181",
-      "status": "공식 웹캠 및 주소 기준 도로 CCTV 조사 필요",
-      "note": "외부 페이지는 'CCTV 정보를 불러오지 못했어요'라고 표시. 골프장 개인정보처리방침의 보안 CCTV는 일반 공개 웹캠으로 간주하지 않음."
+      "status": "기등록 도로 CCTV 위치 근거 보완 필요",
+      "note": "2026-12-04 공식 홈페이지 메뉴를 재확인했으나 공개 웹캠은 확인되지 않음. 기존 국도43호선 인근 CCTV 3대는 실제 재생 검증 기록에 따라 유지. 카메라 좌표·거리 계산에 사용한 골프장 대표좌표 출처를 보완할 것."
     },
     {
       "courseId": "daehodanyang",
@@ -5367,16 +5367,6 @@
       "note": "공식 홈페이지에서 실시간 웹캠 메뉴 및 외부 영상 서비스 확인 필요."
     },
     {
-      "courseId": "lakeside",
-      "courseName": "레이크사이드CC",
-      "region": "경기도",
-      "address": "경기 용인시 처인구 모현읍 능원로 181",
-      "task": "공식 웹캠 조사",
-      "status": "조사 진행 · 확인 대기",
-      "url": "https://www.lakeside.kr/",
-      "note": "개인영상정보 처리방침은 24시간 CCTV 운영을 밝히지만 보안용 CCTV와 공개 웹캠은 구분해야 함."
-    },
-    {
       "courseId": "ferrum-club",
       "courseName": "페럼클럽",
       "region": "경기도",
@@ -5884,6 +5874,21 @@
       ],
       "outcome": "재생 확인된 후보를 위치/거리 검증 대기로 남기고 roadCameras에는 아직 등록하지 않음.",
       "next": "공식 카메라 좌표 또는 5km 이내임을 입증할 위치 자료를 확인한 뒤 등록 여부 결정."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "레이크사이드CC 공식 웹캠 후보 재검토 및 등록 상태 정리",
+      "findings": [
+        "공식 홈페이지의 현재 메뉴와 메인 페이지를 확인했으나 공개 실시간 웹캠 항목을 찾지 못함. 날씨 링크는 외부 기상정보로 연결됨.",
+        "보안 목적 CCTV 개인정보처리 안내는 공개 실시간 웹캠 증거로 취급하지 않음.",
+        "기존 국도43호선 용인 능원1교·양촌교·동림리 CCTV 3대는 2026-12-02 실제 재생 확인 기록이 있어 유지."
+      ],
+      "sources": [
+        "https://www.lakeside.kr/main/mainPage.do",
+        "https://www.lakeside.kr/club/directions01.do"
+      ],
+      "outcome": "공식 웹캠은 미등록으로 확정하고, 이미 재생 검증된 인근 도로 CCTV 3대만 유지. 카메라 좌표/거리 근거 보완은 별도 대기.",
+      "next": "레이크사이드 도로 CCTV 거리 산출에 쓰인 골프장 대표좌표와 출처를 보완하고, 남은 골프장도 공식 재생 가능성 우선 확인."
     }
   ],
   "addressAudit": {
