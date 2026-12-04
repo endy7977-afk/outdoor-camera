@@ -568,13 +568,18 @@
           "playbackCheckedDate": "2026-12-02"
         }
       ],
-      "cameraStatus": "camera-research-pending",
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
       ],
       "roadCameraDistanceBasis": "레이크사이드CC 주소 좌표 127.17531300516, 37.324642258523 기준 직선거리",
       "roadCameraPlaybackStatus": "all-verified",
-      "roadCameraPlaybackNote": "2026-12-02 사용자 사이트 재생 확인: 능원1교, 양촌교, 동림리 3개 모두 정상 재생."
+      "roadCameraPlaybackNote": "2026-12-02 사용자 사이트 재생 확인: 능원1교, 양촌교, 동림리 3개 모두 정상 재생.",
+      "officialWebcamEvidence": {
+        "source": "https://www.lakeside.kr/main/mainPage.do",
+        "description": "2026-12-04 공식 홈페이지의 메뉴와 본문을 확인. 예약·정보마당·클럽안내·코스소개·회원서비스 메뉴에는 공개 실시간 웹캠 안내가 없고, 날씨 링크는 외부 기상정보 페이지로 연결됨. 공식 웹캠은 확인되지 않아 등록하지 않음. 기존 재생 검증된 국도43호선 도로 CCTV 3대는 유지.",
+        "checkedDate": "2026-12-04"
+      }
     },
     {
       "id": "namyeoju",
