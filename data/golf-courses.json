@@ -322,7 +322,8 @@
       "cameraStatus": "camera-research-pending",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "cameraResearchNote": "2026-12-04 1차 확인: 공식 홈페이지 메인에서 예약, 공지, 클럽소개, 코스소개, 시설, 오시는 길을 확인했으나 메인 공개 영역에는 실시간 웹캠 링크가 보이지 않음. 메뉴 전체는 추가 확인 전이므로 공식 웹캠 부재로 단정하지 않고 후보를 유지. 주변 도로 CCTV도 조사 필요."
     },
     {
       "id": "suwoncc",
