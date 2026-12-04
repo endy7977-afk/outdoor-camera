@@ -319,11 +319,11 @@
       "officialUrl": "https://taekwangcc.co.kr/",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "cameraStatus": "nearby-road-cctv-pending",
       "bookingPlatforms": [
         "골프존 티스캐너"
       ],
-      "cameraResearchNote": "2026-12-04 1차 확인: 공식 홈페이지 메인에서 예약, 공지, 클럽소개, 코스소개, 시설, 오시는 길을 확인했으나 메인 공개 영역에는 실시간 웹캠 링크가 보이지 않음. 메뉴 전체는 추가 확인 전이므로 공식 웹캠 부재로 단정하지 않고 후보를 유지. 주변 도로 CCTV도 조사 필요."
+      "cameraResearchNote": "2026-12-04 공식 홈페이지 전체 공개 메뉴와 오시는 길을 확인했으나 공개 실시간 웹캠은 찾지 못함. 골프장 자체 웹캠은 미등록. 정부기관 공식 도로 CCTV는 위치와 거리를 확인한 뒤 가까운 순으로 최대 3대 추가 예정이며, 일시 미재생은 제외 사유로 사용하지 않음."
     },
     {
       "id": "suwoncc",
