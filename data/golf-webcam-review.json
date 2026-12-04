@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-04",
   "scope": "전국 628개 골프장 주소 보완 → 공개 도로 CCTV 위치 대조 → 거리 계산 → 개별 영상 링크 등록. 공식 웹캠은 우선 유지.",
   "totalCourses": 628,
-  "browserCheckCount": 33,
+  "browserCheckCount": 34,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -427,6 +427,19 @@
       "status": "재생 확인 · 위치/거리 검증 대기",
       "checkedDate": "2026-12-04",
       "note": "ITS에서 [국도37] 여주시 점동면 덕평리(1), 카메라 ID 01CT000000734를 선택해 720×480, readyState 4, paused=false, currentTime 832초대 영상 확인. 직접 HLS 주소는 ITS 페이지에 노출되지 않음. 골프장은 점동면 사곡리, 카메라는 점동면 덕평리로 표시되지만 공식 CCTV 좌표를 확인하지 못해 최대 5km 이내인지 검증되지 않아 아직 등록하지 않음."
+    },
+    {
+      "courseId": "88cc",
+      "courseName": "88CC",
+      "region": "경기도",
+      "address": "경기도 용인시 기흥구 석성로 521번길 169",
+      "kind": "인근 도로 CCTV 후보 재생 확인",
+      "cameraName": "[국도42호선] 용인 상하교차로",
+      "url": "https://www.cctv-world.kr/national-roads/national-route-42/g42-yongin-sanghagyocharo",
+      "check": "CCTV 확인용 페이지에서 영상 재생 상태 확인",
+      "status": "재생 실패 · 미등록",
+      "checkedDate": "2026-12-04",
+      "note": "영상 영역에 '미디어를 재생할 수 없습니다'가 표시되어 재생 검증 실패. CCTV World는 재생 확인용으로만 사용하며 저장소 연결 대상에서 제외. 공식 ITS의 동일 카메라 재생·정확한 좌표·88CC 기준 5km 이내 여부도 미검증."
     }
   ],
   "researchBacklogCount": 616,
@@ -5908,6 +5921,23 @@
       ],
       "outcome": "검증되지 않은 공식 웹캠은 추가하지 않고 세 골프장을 주변 도로 CCTV 조사 대상으로 기록.",
       "next": "세 골프장 공식 주소/대표좌표와 인근 공개 도로 CCTV를 대조하고, 실제 재생 가능한 항목만 공식 출처 링크로 연결."
+    },
+    {
+      "date": "2026-12-04",
+      "task": "88CC 인근 국도42 용인 상하교차로 CCTV 후보 재생 점검",
+      "findings": [
+        "88CC 주소와 국민체육진흥공단 체육시설정보로 골프장 좌표 후보를 확인했으나, 후보 CCTV와의 거리값은 계산/검증하지 않음.",
+        "CCTV World에서 [국도42호선] 용인 상하교차로 페이지를 열었으나 영상 영역에 '미디어를 재생할 수 없습니다'가 표시되어 실제 재생에 실패.",
+        "재생 실패 후보는 저장소에 연결하지 않으며, 재생 확인 사이트는 영상 상태 확인 목적으로만 사용."
+      ],
+      "sources": [
+        "https://www.88countryclub.co.kr/",
+        "https://www.kkgin.com/find/gym/88CC-%EA%B3%A8%ED%94%84%EC%9E%A5_ffabca01d2/",
+        "https://www.cctv-world.kr/national-roads/national-route-42/g42-yongin-sanghagyocharo",
+        "https://www.its.go.kr/map/cctv"
+      ],
+      "outcome": "재생 불가로 CCTV 후보 미등록, 88CC 도로 CCTV 대기 항목은 유지.",
+      "next": "88CC 인근 다른 공식 국도·지자체 CCTV 후보를 찾아 공식 원본 페이지에서 재생 검증."
     }
   ],
   "addressAudit": {
