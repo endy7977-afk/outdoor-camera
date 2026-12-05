@@ -1,0 +1,24 @@
+name: Golf CCTV API discovery smoke test
+
+on:
+  push:
+    paths:
+      - ".github/workflows/golf-cctv-api-smoke.yml"
+      - "scripts/test_its_cctv_api.py"
+      - "data/golf-courses.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Query official ITS expressway and national-road CCTV APIs through the Cloudflare Worker
+        run: python scripts/test_its_cctv_api.py
