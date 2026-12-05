@@ -1,0 +1,30 @@
+name: Discover national road CCTV near golf courses
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Query national expressway and road CCTV APIs
+        env:
+          CCTV_WORKER: https://outdoor-camera-stream-proxy.endy7977.workers.dev
+        run: python scripts/discover-national-cctv.py
+      - name: Upload discovery report
+        uses: actions/upload-artifact@v4
+        with:
+          name: national-cctv-discovery
+          path: cctv-discovery-results.json
+          if-no-files-found: error
+          retention-days: 14
