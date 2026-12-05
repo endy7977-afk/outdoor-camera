@@ -47,6 +47,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: national-cctv-discovery
-          path: |\n            cctv-discovery-results.json\n            golf-course-geocoding-results.json
+          path: |
+            cctv-discovery-results.json
+            golf-course-geocoding-results.json
           if-no-files-found: error
           retention-days: 14
