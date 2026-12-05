@@ -486,8 +486,21 @@
       "provider": "88컨트리클럽",
       "officialUrl": "https://www.88countryclub.co.kr/",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "nearby-road-cctv-pending",
+      "roadCameras": [
+        {
+          "name": "한성CC사거리",
+          "type": "official-page",
+          "url": "https://its.yongin.go.kr/traffic/cctv.do",
+          "sourceUrl": "https://its.yongin.go.kr/traffic/cctv.do",
+          "sourceLabel": "용인시 첨단교통센터 공식 도로 CCTV",
+          "sourcePageUrl": "https://its.yongin.go.kr/traffic/cctv.do",
+          "linkLabel": "용인시 CCTV 목록에서 한성CC사거리 선택 ↗",
+          "cctvFormat": "용인시 공식 CCTV 페이지",
+          "checkedDate": "2026-12-05",
+          "playbackStatus": "not-checked"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -495,7 +508,8 @@
         "source": "https://www.88countryclub.co.kr/",
         "description": "2026-12-04 공식 홈페이지 공개 메뉴(클럽소개, 이용안내, 예약, 코스소개, 클럽마당, 회원광장)와 메인 화면을 확인했으나 실시간 웹캠 메뉴 또는 재생 가능한 코스 웹캠을 찾지 못함. 영상정보처리방침에 따른 CCTV는 공개 웹캠으로 취급하지 않음.",
         "checkedDate": "2026-12-04"
-      }
+      },
+      "cameraResearchNote": "2026-12-05 등록: 용인시 첨단교통센터 공식 CCTV 목록에 등재된 '한성CC사거리'를 88CC 인근 도로 교통 CCTV 후보로 등록. 2026-12-04 조사한 국도42 용인 상하교차로는 공식 플레이어 재생 실패로 제외했으며, 한성CC사거리 영상은 사용자 지침에 따라 사전 재생 확인 없이 등록. 카메라 좌표가 검색 가능한 목록에 노출되지 않아 거리 수치는 미표기. 이후 더 가까운 공식 CCTV가 확인되면 교체/추가하되 골프장당 총 3개 한도 적용."
     },
     {
       "id": "bearcreek-pocheon",
