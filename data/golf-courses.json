@@ -354,25 +354,13 @@
           "cctvFormat": "용인시 공식 CCTV 페이지",
           "checkedDate": "2026-12-05",
           "playbackStatus": "not-checked"
-        },
-        {
-          "name": "흥덕이마트사거리",
-          "type": "official-page",
-          "url": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceLabel": "용인시 첨단교통센터 공식 도로 CCTV",
-          "sourcePageUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "linkLabel": "용인시 CCTV 목록에서 흥덕이마트사거리 선택 ↗",
-          "cctvFormat": "용인시 공식 CCTV 페이지",
-          "checkedDate": "2026-12-05",
-          "playbackStatus": "not-checked"
         }
       ],
       "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골프존 티스캐너"
       ],
-      "cameraResearchNote": "2026-12-05 사용자 지침에 따라 정부·지자체 공식 제공 영상은 사전 재생 확인 없이 우선 등록. 용인시 첨단교통센터 공식 CCTV 목록에 등재된 흥덕교, 흥덕IC사거리, 흥덕교차로, 흥덕이마트사거리 4개를 모두 연결. 영상 미재생 여부는 추후 점검하며, 일시 장애를 이유로 사전 제외하지 않음. 골프장 좌표는 공공 체육시설 데이터(37.2785731954, 127.089082929). 카메라 좌표가 확인되지 않아 거리 수치는 표시하지 않았고, 근접권 후보 순서로 배치함.",
+      "cameraResearchNote": "2026-12-05 사용자 지침: 골프장당 영상은 최대 3개까지만 등록. 용인시 첨단교통센터 공식 CCTV 후보 중 근접권 우선 후보 3개(흥덕교, 흥덕IC사거리, 흥덕교차로)를 유지하고 흥덕이마트사거리는 목록에서 제외. 사전 재생 확인 없이 공식 제공 CCTV 우선 등록, 장애 여부는 전체 등록 후 점검. 카메라 좌표가 확인되지 않아 거리 수치는 미표시.",
       "coords": {
         "latitude": 37.2785731954,
         "longitude": 127.089082929
