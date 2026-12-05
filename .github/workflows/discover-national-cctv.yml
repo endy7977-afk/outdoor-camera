@@ -2,6 +2,10 @@ name: Discover national road CCTV near golf courses
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/discover-national-cctv.py'
+      - '.github/workflows/discover-national-cctv.yml'
 
 permissions:
   contents: write
