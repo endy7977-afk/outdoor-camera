@@ -49,9 +49,13 @@ def probe(url):
             first_segment = next((line.strip() for line in body.splitlines()
                                   if line.strip() and not line.strip().startswith("#")), None)
             if first_segment:
-                segment_url = urllib.parse.urljoin(url, first_segment)
-                # The Worker rewrites playlist URIs; probe one segment through the same proxy.
-                seg_req = urllib.request.Request(proxied(segment_url), headers={"User-Agent": "Mozilla/5.0 OutdoorCameraDiscovery", "Range": "bytes=0-2047"})
+                # Worker rewrites playlist segment URIs to its own /?url=... path.
+                if first_segment.startswith("/?url="):
+                    segment_proxy_url = WORKER.rstrip("/") + first_segment
+                else:
+                    segment_url = urllib.parse.urljoin(url, first_segment)
+                    segment_proxy_url = proxied(segment_url)
+                seg_req = urllib.request.Request(segment_proxy_url, headers={"User-Agent": "Mozilla/5.0 OutdoorCameraDiscovery", "Range": "bytes=0-2047"})
                 with urllib.request.urlopen(seg_req, timeout=18) as seg:
                     chunk = seg.read(2048)
                     return {"status": "stream-responsive" if seg.status in (200, 206) and len(chunk) > 0 else "segment-failed",
