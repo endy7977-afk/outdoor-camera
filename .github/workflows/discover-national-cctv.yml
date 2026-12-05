@@ -29,26 +29,29 @@ jobs:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
         run: python scripts/geocode-golf-course-coordinates.py
       - name: Query and register national expressway and road CCTV
+        id: discover
         env:
           CCTV_WORKER: https://outdoor-camera-stream-proxy.endy7977.workers.dev
         run: python scripts/discover-national-cctv.py
-      - name: Commit discovered CCTV registrations
+      - name: Commit discovered CCTV registrations and geocoding
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/golf-courses.json cctv-discovery-results.json golf-course-geocoding-results.json
           if git diff --cached --quiet; then
-            echo "No new national CCTV registrations."
+            echo "No data changes to commit."
           else
-            git commit -m "Register national road CCTV discovered from ITS API"
+            git commit -m "Update golf course coordinates and national CCTV discovery report"
             git push
           fi
       - name: Upload discovery report
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: national-cctv-discovery
           path: |
             cctv-discovery-results.json
             golf-course-geocoding-results.json
-          if-no-files-found: error
+          if-no-files-found: warn
           retention-days: 14
