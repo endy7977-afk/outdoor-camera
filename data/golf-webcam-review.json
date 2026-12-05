@@ -2,7 +2,7 @@
   "updatedAt": "2026-12-05",
   "scope": "전국 628개 골프장 주소 보완 → 공개 도로 CCTV 위치 대조 → 거리 계산 → 개별 영상 링크 등록. 공식 웹캠은 우선 유지.",
   "totalCourses": 628,
-  "browserCheckCount": 39,
+  "browserCheckCount": 40,
   "browserCheck": [
     {
       "courseId": "pinecreek",
@@ -508,6 +508,20 @@
       "status": "3대 등록 · 좌표/거리 및 재생상태 후속 점검",
       "checkedDate": "2026-12-05",
       "note": "흥덕권의 공식 CCTV 후보 4개 중 3개만 선택해 코스당 최대 3대 한도 적용. 카메라 좌표가 검색 가능한 페이지에 노출되지 않아 거리 수치는 표기하지 않음."
+    },
+    {
+      "courseId": "88cc",
+      "courseName": "88CC",
+      "region": "경기도",
+      "address": "경기 용인시 기흥구 석성로 521번길 169",
+      "kind": "용인시 공식 도로 CCTV 등록",
+      "cameraName": "한성CC사거리",
+      "url": "https://its.yongin.go.kr/traffic/cctv.do",
+      "source": "용인시 첨단교통센터 공식 CCTV 목록",
+      "check": "공식 CCTV 목록에서 한성CC사거리 명칭 확인. 실제 영상 재생은 사전 확인 없이 사용자 지침에 따라 등록",
+      "status": "공식 목록 확인 · 재생/좌표 미확인",
+      "checkedDate": "2026-12-05",
+      "note": "용인시 공식 CCTV 목록에 한성CC사거리 등재 확인. 88CC 인근 교통 CCTV 후보로 등록. 단, 별도 용인시 주정차 단속 CCTV 위치 페이지의 한성CC사거리 항목과 혼동하지 않도록, 실제 연결은 첨단교통센터 교통 CCTV 목록에서 해당 이름을 선택해야 함."
     }
   ],
   "researchBacklogCount": 616,
@@ -6100,6 +6114,21 @@
       ],
       "outcome": "data/golf-courses.json에 반영. 전체 628개 골프장의 공식 웹캠+도로 CCTV 합산 등록 수를 점검했으며 3대를 초과하는 골프장은 없음.",
       "next": "경기도 남은 88CC·렉스필드CC·남촌CC의 정부/지자체 공식 CCTV를 거리 우선으로 등록하고 이후 강원도부터 지역 순서대로 진행."
+    },
+    {
+      "date": "2026-12-05",
+      "task": "88CC 주변 용인시 공식 교통 CCTV 등록",
+      "findings": [
+        "용인시 첨단교통센터 공식 교통 CCTV 목록에 한성CC사거리, 흥덕IC사거리, 흥덕교, 흥덕교차로 등 명칭이 등재되어 있음을 확인.",
+        "88CC는 한성CC사거리 CCTV 후보를 1개 등록. 기존 국도42 용인 상하교차로는 공식 플레이어 재생 실패 기록이 있어 제외 유지.",
+        "용인시청의 별도 주정차 무인단속 CCTV 위치안내에도 한성CC사거리 항목이 있으나, 해당 단속용 CCTV는 교통관제 실시간 영상과 다른 시스템이므로 등록 근거로 혼용하지 않도록 기록."
+      ],
+      "sources": [
+        "https://its.yongin.go.kr/traffic/cctv.do",
+        "https://www.yongin.go.kr/home/www/www07/www07_04/www07_04_01/www07_04_01_07/www07_04_01_07_02.jsp"
+      ],
+      "outcome": "88CC에 첨단교통센터 공식 교통 CCTV 목록의 한성CC사거리 선택 페이지 연결 등록. 좌표와 거리, 영상 재생 상태는 후속 점검.",
+      "next": "렉스필드CC와 남촌CC는 해당 지역 교통관제 공식 CCTV 목록에서 근접 후보를 추가 탐색. 이후 강원도 순서로 진행."
     }
   ],
   "addressAudit": {
