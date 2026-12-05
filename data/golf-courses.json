@@ -26,8 +26,27 @@
       "provider": "파인크리크CC",
       "officialUrl": "https://www.pinecreek.co.kr/",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "no-verified-direct-stream",
+      "roadCameras": [
+        {
+          "name": "[국도 45호선] 안성 양성교",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=https%3A%2F%2Fcctvsec.ktict.co.kr%2F5609%2F4QthKHhq8dwV5iLsLjOchkcfK0bIqnHRuzABaaR1SEanuQM3LeT7woLl%2FZS%2FZSze!hls",
+          "sourceUrl": "https://cctvsec.ktict.co.kr/5609/4QthKHhq8dwV5iLsLjOchkcfK0bIqnHRuzABaaR1SEanuQM3LeT7woLl/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS · 국도 45호선 실시간 CCTV",
+          "sourcePageUrl": "https://www.cctv-world.kr/national-roads/national-route-45/g45-anseong-yangseonggyo",
+          "distanceKm": 4.633,
+          "coordinates": {
+            "longitude": 127.200949,
+            "latitude": 37.071236
+          },
+          "coordinatesSource": "https://gtt.purpleo.kr/article/153",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-03",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "officialWebcamEvidence": {
         "source": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
         "description": "파인크리크 공식 도메인의 웹캠 안내. 실시간 웹캠 운영, 24시간 연속촬영(비녹화), 크리크 코스 1·7·8번 홀 촬영범위 명시.",
@@ -198,8 +217,27 @@
       "provider": "파인리즈리조트",
       "officialUrl": "https://m.pineridge.co.kr/about/livecam.asp",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "no-verified-direct-stream",
+      "roadCameras": [
+        {
+          "name": "[국도 7호선] 고성 천진교차로",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=https%3A%2F%2Fcctvsec.ktict.co.kr%2F71588%2F%2FbVEIAqcsb%2FzjswD7bq1JUID0ULVCfvl8RKsFkcfW8HArz5YDnn4esw2C1Kj4uKe!hls",
+          "sourceUrl": "https://cctvsec.ktict.co.kr/71588//bVEIAqcsb/zjswD7bq1JUID0ULVCfvl8RKsFkcfW8HArz5YDnn4esw2C1Kj4uKe!hls",
+          "sourceLabel": "국토교통부 ITS · 국도 7호선 실시간 CCTV",
+          "sourcePageUrl": "https://www.cctv-world.kr/national-roads/national-route-7/goseong-cheonjin-gyocharo",
+          "distanceKm": 2.451,
+          "coordinates": {
+            "longitude": 128.555617,
+            "latitude": 38.260115
+          },
+          "coordinatesSource": "https://www.cctv-world.kr/api/weather?lat=38.260115&lon=128.555617",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-03",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-03"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -432,8 +470,57 @@
       "provider": "레이크사이드 컨트리클럽",
       "officialUrl": "https://www.lakeside.kr/",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "no-verified-direct-stream",
+      "roadCameras": [
+        {
+          "name": "[국도 43호선] 용인 능원1교",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F71360%2FH7pv2dg96M9DJpVL%2FtNihbFq%2BIGOLFdKGk022plOgmD4IVM%2FifORFDmSRsPDs5T1sy6a%2FE6SHotfFPoeaGr8mVoKTZskkZ4tn5rR4fDxcus%3D",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/71360/H7pv2dg96M9DJpVL/tNihbFq+IGOLFdKGk022plOgmD4IVM/ifORFDmSRsPDs5T1sy6a/E6SHotfFPoeaGr8mVoKTZskkZ4tn5rR4fDxcus=",
+          "sourceLabel": "국토교통부 ITS · 국도 43호선 실시간 CCTV",
+          "distanceKm": 1.579,
+          "coordinates": {
+            "longitude": 127.168,
+            "latitude": 37.3376
+          },
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-02",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-02"
+        },
+        {
+          "name": "[국도 43호선] 용인 양촌교",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F71363%2FtkYAOING4pbqA9MfSMhEzdEM5nISBUAWw32F0HxxINaXFVBtzSD13qya2gdHsa3f3Un9YxMpLs7k8EUeu%2BY860FwvY4W7YAqK3G%2Bv31Kt%2FU%3D",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/71363/tkYAOING4pbqA9MfSMhEzdEM5nISBUAWw32F0HxxINaXFVBtzSD13qya2gdHsa3f3Un9YxMpLs7k8EUeu+Y860FwvY4W7YAqK3G+v31Kt/U=",
+          "sourceLabel": "국토교통부 ITS · 국도 43호선 실시간 CCTV",
+          "distanceKm": 1.626,
+          "coordinates": {
+            "longitude": 127.159,
+            "latitude": 37.3314
+          },
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-02",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-02"
+        },
+        {
+          "name": "[국도 43호선] 용인 동림리",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F4214%2FiXkeWN7rFMt%2B4FFnH0DddxFs%2Bg%2F5kXzWJIRrsTH%2Fl3FaYCr7lvqBD3lsLzj8XSXAsmWrumed%2Fko7MvhpvdNQiKvt4jxOpQmU8XTQqEWfiDI%3D",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/4214/iXkeWN7rFMt+4FFnH0DddxFs+g/5kXzWJIRrsTH/l3FaYCr7lvqBD3lsLzj8XSXAsmWrumed/ko7MvhpvdNQiKvt4jxOpQmU8XTQqEWfiDI=",
+          "sourceLabel": "국토교통부 ITS · 국도 43호선 실시간 CCTV",
+          "distanceKm": 1.891,
+          "coordinates": {
+            "longitude": 127.185,
+            "latitude": 37.3398
+          },
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-02",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-02"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
       ],
