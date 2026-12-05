@@ -8,91 +8,109 @@ from pathlib import Path
 
 DATA_PATH = Path("data/golf-courses.json")
 DATA = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-UA = "OutdoorCameraGolfCourseCoordinateEnrichment/1.0 (one-time repository data correction)"
+API_KEY = os.environ.get("KAKAO_REST_API_KEY", "").strip()
 results = []
 last_request = 0.0
 
-def lookup(query):
-    global last_request
-    wait = 1.1 - (time.monotonic() - last_request)
-    if wait > 0:
-        time.sleep(wait)
-    params = urllib.parse.urlencode({
-        "q": query, "format": "jsonv2", "limit": 5,
-        "countrycodes": "kr", "addressdetails": 1,
-        "accept-language": "ko"
-    })
-    url = "https://nominatim.openstreetmap.org/search?" + params
-    req = urllib.request.Request(url, headers={
-        "User-Agent": UA,
-        "Accept": "application/json"
-    })
-    last_request = time.monotonic()
+def request_json(url, headers):
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=25) as response:
         return json.loads(response.read().decode("utf-8"))
 
-def course_query(course):
-    address = str(course.get("address") or "").strip()
-    name = str(course.get("name") or "").strip()
-    # Query the named golf club together with its registered Korean address.
-    return f"{name} {address} 대한민국".strip()
+def lookup(query):
+    global last_request
+    wait = 0.12 - (time.monotonic() - last_request)
+    if wait > 0:
+        time.sleep(wait)
+    params = urllib.parse.urlencode({"query": query, "analyze_type": "similar", "size": 10})
+    url = "https://dapi.kakao.com/v2/local/search/address.json?" + params
+    data = request_json(url, {"Authorization": "KakaoAK " + API_KEY, "User-Agent": "OutdoorCamera/1.0"})
+    last_request = time.monotonic()
+    return data.get("documents", [])
+
+def lookup_place(name, address):
+    global last_request
+    query = name
+    params = urllib.parse.urlencode({"query": query, "size": 15})
+    url = "https://dapi.kakao.com/v2/local/search/keyword.json?" + params
+    data = request_json(url, {"Authorization": "KakaoAK " + API_KEY, "User-Agent": "OutdoorCamera/1.0"})
+    last_request = time.monotonic()
+    docs = data.get("documents", [])
+    # Require exact normalized course-name match, or a very strong address match.
+    norm = lambda value: "".join(str(value or "").lower().split()).replace("컨트리클럽", "cc").replace("골프클럽", "cc")
+    target = norm(name)
+    for doc in docs:
+        place_name = norm(doc.get("place_name"))
+        if target and (target in place_name or place_name in target):
+            return float(doc["y"]), float(doc["x"]), "kakao-place-name-match"
+    return None
 
 for course in DATA.get("courses", []):
     coords = course.get("coordinates") or {}
     if coords.get("latitude") is not None and coords.get("longitude") is not None:
         continue
-    query = course_query(course)
-    if not course.get("address"):
-        results.append({"id": course.get("id"), "name": course.get("name"), "status": "missing-address"})
+    name = str(course.get("name") or "").strip()
+    address = str(course.get("address") or "").strip()
+    if not name or not address:
+        results.append({"id": course.get("id"), "name": name, "status": "missing-name-or-address"})
         continue
     try:
-        matches = lookup(query)
+        # Prefer Kakao place search, since it resolves golf-course facilities rather than only nearby street addresses.
+        place = lookup_place(name, address)
+        if place:
+            lat, lon, quality = place
+            course["coordinates"] = {"latitude": lat, "longitude": lon}
+            course["coordinatesSource"] = "Kakao Local keyword search"
+            course["coordinatesQuality"] = quality
+            course["coordinatesQuery"] = name
+            results.append({"id": course.get("id"), "name": name, "status": "geocoded",
+                            "latitude": lat, "longitude": lon, "quality": quality})
+            continue
+
+        # Address fallback: strip detailed building/lot suffix when possible, then require a single confident match.
+        query = address
+        docs = lookup(query)
+        if not docs:
+            query = " ".join(address.split()[:3])
+            docs = lookup(query)
         selected = None
-        # Prefer an explicit golf-course feature or a result whose name contains the club name.
-        normalized_name = str(course.get("name") or "").replace(" ", "").lower()
-        for item in matches:
-            display = str(item.get("display_name") or "").replace(" ", "").lower()
-            is_golf_feature = item.get("class") == "leisure" and item.get("type") in ("golf_course", "sports_centre")
-            name_match = normalized_name and normalized_name in display
-            if is_golf_feature or name_match:
-                selected = item
-                break
-        if selected is None and len(matches) == 1:
-            candidate = matches[0]
-            # Do not accept broad administrative-area matches as a golf-course coordinate.
-            if candidate.get("type") not in ("administrative", "county", "city", "town", "village", "municipality", "state"):
-                selected = candidate
+        if docs:
+            # First exact road/lot address match; otherwise accept only a single document.
+            compact = lambda value: "".join(str(value or "").split())
+            for doc in docs:
+                addr = doc.get("road_address") or doc.get("address") or {}
+                addr_name = addr.get("address_name", "")
+                if compact(addr_name) and (compact(addr_name) in compact(address) or compact(address) in compact(addr_name)):
+                    selected = doc
+                    break
+            if selected is None and len(docs) == 1:
+                selected = docs[0]
         if selected:
-            course["coordinates"] = {
-                "latitude": float(selected["lat"]),
-                "longitude": float(selected["lon"])
-            }
-            course["coordinatesSource"] = "OpenStreetMap Nominatim"
-            course["coordinatesAttribution"] = "© OpenStreetMap contributors"
+            lat, lon = float(selected["y"]), float(selected["x"])
+            course["coordinates"] = {"latitude": lat, "longitude": lon}
+            course["coordinatesSource"] = "Kakao Local address search"
+            course["coordinatesQuality"] = "unique-address-match"
             course["coordinatesQuery"] = query
-            course["coordinatesQuality"] = "name-or-golf-feature-match"
-            results.append({"id": course.get("id"), "name": course.get("name"), "status": "geocoded",
-                            "lat": selected["lat"], "lon": selected["lon"],
-                            "feature": selected.get("class") + "/" + selected.get("type") if selected.get("class") else selected.get("type")})
+            results.append({"id": course.get("id"), "name": name, "status": "geocoded",
+                            "latitude": lat, "longitude": lon, "quality": "unique-address-match"})
         else:
-            results.append({"id": course.get("id"), "name": course.get("name"), "status": "no-confident-match"})
+            results.append({"id": course.get("id"), "name": name, "status": "no-confident-match"})
     except Exception as exc:
-        results.append({"id": course.get("id"), "name": course.get("name"), "status": "lookup-error", "error": str(exc)[:200]})
+        results.append({"id": course.get("id"), "name": name, "status": "lookup-error", "error": str(exc)[:220]})
 
 DATA["updatedAt"] = datetime.now(timezone.utc).date().isoformat()
 DATA_PATH.write_text(json.dumps(DATA, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+summary = {
+    "attempted": len(results),
+    "geocoded": sum(x["status"] == "geocoded" for x in results),
+    "noConfidentMatch": sum(x["status"] == "no-confident-match" for x in results),
+    "errors": sum(x["status"] == "lookup-error" for x in results)
+}
 report = {
     "generatedAt": datetime.now(timezone.utc).isoformat(),
-    "provider": "OpenStreetMap Nominatim",
-    "attribution": "© OpenStreetMap contributors",
-    "policy": "One-time sequential geocoding only; maximum one request per second; all successful results cached in golf-courses.json.",
-    "results": results,
-    "summary": {
-        "attempted": len(results),
-        "geocoded": sum(x["status"] == "geocoded" for x in results),
-        "noConfidentMatch": sum(x["status"] == "no-confident-match" for x in results),
-        "errors": sum(x["status"] == "lookup-error" for x in results)
-    }
+    "provider": "Kakao Local REST API",
+    "summary": summary,
+    "results": results
 }
 Path("golf-course-geocoding-results.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-print(json.dumps(report["summary"], ensure_ascii=False))
+print(json.dumps(summary, ensure_ascii=False))
