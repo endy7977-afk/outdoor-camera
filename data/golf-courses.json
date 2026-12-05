@@ -239,8 +239,8 @@
         {
           "name": "[국도 7호선] 고성 봉포교",
           "type": "hls",
-          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=https%3A%2F%2Fcctvsec.ktict.co.kr%2F71726%2Fwao8NpZlEt5bxcrY%2BsytAwm%2BfwTULCYEvRK9X%2FlLVxkVGUHurBmkFAupp61ceTqN6Mt78bRxiujVsOhQbPC0CWmeRxzoM8v21Vvz1t6hWwA%3D",
-          "sourceUrl": "https://cctvsec.ktict.co.kr/71726/wao8NpZlEt5bxcrY+sytAwm+fwTULCYEvRK9X/lLVxkVGUHurBmkFAupp61ceTqN6Mt78bRxiujVsOhQbPC0CWmeRxzoM8v21Vvz1t6hWwA=",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F71726%2Fwao8NpZlEt5bxcrY%2BsytAwm%2BfwTULCYEvRK9X%2FlLVxkVGUHurBmkFAupp61ceTqN6Mt78bRxiujVsOhQbPC0CWmeRxzoM8v21Vvz1t6hWwA%3D",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/71726/wao8NpZlEt5bxcrY+sytAwm+fwTULCYEvRK9X/lLVxkVGUHurBmkFAupp61ceTqN6Mt78bRxiujVsOhQbPC0CWmeRxzoM8v21Vvz1t6hWwA=",
           "sourceLabel": "국토교통부 ITS API · 고성 봉포교 실시간 CCTV",
           "sourcePageUrl": "https://www.its.go.kr/map/cctv",
           "distanceKm": 2.354,
@@ -258,8 +258,8 @@
         {
           "name": "[국도 7호선] 고성 용촌삼거리",
           "type": "hls",
-          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=https%3A%2F%2Fcctvsec.ktict.co.kr%2F9583%2FOqVBLKfwbMRal4k5iBH%2By7PyvLHC7wJ%2B4fU8tWx%2F7ioD7gcoD4j7Y98o4xwIvvQRdnm%2FdENDXvqO2Doytb04hmDFV58oytYwX6gPiFCQ920%3D",
-          "sourceUrl": "https://cctvsec.ktict.co.kr/9583/OqVBLKfwbMRal4k5iBH+y7PyvLHC7wJ+4fU8tWx/7ioD7gcoD4j7Y98o4xwIvvQRdnm/dENDXvqO2Doytb04hmDFV58oytYwX6gPiFCQ920=",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F9583%2FOqVBLKfwbMRal4k5iBH%2By7PyvLHC7wJ%2B4fU8tWx%2F7ioD7gcoD4j7Y98o4xwIvvQRdnm%2FdENDXvqO2Doytb04hmDFV58oytYwX6gPiFCQ920%3D",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/9583/OqVBLKfwbMRal4k5iBH+y7PyvLHC7wJ+4fU8tWx/7ioD7gcoD4j7Y98o4xwIvvQRdnm/dENDXvqO2Doytb04hmDFV58oytYwX6gPiFCQ920=",
           "sourceLabel": "국토교통부 ITS API · 고성 용촌삼거리 실시간 CCTV",
           "sourcePageUrl": "https://www.its.go.kr/map/cctv",
           "distanceKm": 3.079,
@@ -380,8 +380,8 @@
         {
           "name": "[국도 42호선] 용인 상하교차로",
           "type": "hls",
-          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=https%3A%2F%2Fcctvsec.ktict.co.kr%2F5604%2FaW1FGr0vbKa%2FMPUX2QcVZlR8DJj4rBQbuU%2FWCMi6F8RPiewCWWlb9wQ1SZ6Q4LesSyfKCzeSsn2byLRIv1g3xlXJI1iIW9Tc2tI1uo8IfLs%3D",
-          "sourceUrl": "https://cctvsec.ktict.co.kr/5604/aW1FGr0vbKa/MPUX2QcVZlR8DJj4rBQbuU/WCMi6F8RPiewCWWlb9wQ1SZ6Q4LesSyfKCzeSsn2byLRIv1g3xlXJI1iIW9Tc2tI1uo8IfLs=",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F5604%2FaW1FGr0vbKa%2FMPUX2QcVZlR8DJj4rBQbuU%2FWCMi6F8RPiewCWWlb9wQ1SZ6Q4LesSyfKCzeSsn2byLRIv1g3xlXJI1iIW9Tc2tI1uo8IfLs%3D",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/5604/aW1FGr0vbKa/MPUX2QcVZlR8DJj4rBQbuU/WCMi6F8RPiewCWWlb9wQ1SZ6Q4LesSyfKCzeSsn2byLRIv1g3xlXJI1iIW9Tc2tI1uo8IfLs=",
           "sourceLabel": "국토교통부 ITS API · 용인 상하교차로 실시간 CCTV",
           "sourcePageUrl": "https://www.its.go.kr/map/cctv",
           "distanceKm": 3.263,
@@ -399,8 +399,8 @@
         {
           "name": "[국도 42호선] 용인 궁촌교",
           "type": "hls",
-          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=https%3A%2F%2Fcctvsec.ktict.co.kr%2F71356%2F4LM0ParzJobL5qNnsfIGJaawb%2B3rCUlholKGcwI6%2BByNbvSp6dkrTUCEJY0U3lDOSHXvW%2FSff0FVhNVGby97MMnBQGm%2Byej0hfl4EEumhxE%3D",
-          "sourceUrl": "https://cctvsec.ktict.co.kr/71356/4LM0ParzJobL5qNnsfIGJaawb+3rCUlholKGcwI6+ByNbvSp6dkrTUCEJY0U3lDOSHXvW/Sff0FVhNVGby97MMnBQGm+yej0hfl4EEumhxE=",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F71356%2F4LM0ParzJobL5qNnsfIGJaawb%2B3rCUlholKGcwI6%2BByNbvSp6dkrTUCEJY0U3lDOSHXvW%2FSff0FVhNVGby97MMnBQGm%2Byej0hfl4EEumhxE%3D",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/71356/4LM0ParzJobL5qNnsfIGJaawb+3rCUlholKGcwI6+ByNbvSp6dkrTUCEJY0U3lDOSHXvW/Sff0FVhNVGby97MMnBQGm+yej0hfl4EEumhxE=",
           "sourceLabel": "국토교통부 ITS API · 용인 궁촌교 실시간 CCTV",
           "sourcePageUrl": "https://www.its.go.kr/map/cctv",
           "distanceKm": 5.967,
