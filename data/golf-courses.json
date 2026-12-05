@@ -26,27 +26,8 @@
       "provider": "파인크리크CC",
       "officialUrl": "https://www.pinecreek.co.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "[국도 45호선] 안성 양성교",
-          "type": "hls",
-          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=https%3A%2F%2Fcctvsec.ktict.co.kr%2F5609%2F4QthKHhq8dwV5iLsLjOchkcfK0bIqnHRuzABaaR1SEanuQM3LeT7woLl%2FZS%2FZSze!hls",
-          "sourceUrl": "https://cctvsec.ktict.co.kr/5609/4QthKHhq8dwV5iLsLjOchkcfK0bIqnHRuzABaaR1SEanuQM3LeT7woLl/ZS/ZSze!hls",
-          "sourceLabel": "국토교통부 ITS · 국도 45호선 실시간 CCTV",
-          "sourcePageUrl": "https://www.cctv-world.kr/national-roads/national-route-45/g45-anseong-yangseonggyo",
-          "distanceKm": 4.633,
-          "coordinates": {
-            "longitude": 127.200949,
-            "latitude": 37.071236
-          },
-          "coordinatesSource": "https://gtt.purpleo.kr/article/153",
-          "cctvFormat": "HLS",
-          "checkedDate": "2026-12-03",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-03"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "officialWebcamEvidence": {
         "source": "https://www.pinecreek.co.kr/html_creek/webcam.asp",
         "description": "파인크리크 공식 도메인의 웹캠 안내. 실시간 웹캠 운영, 24시간 연속촬영(비녹화), 크리크 코스 1·7·8번 홀 촬영범위 명시.",
@@ -152,19 +133,9 @@
       "address": "경기 여주시 점동면 소피아그린길 84",
       "provider": "소피아그린 컨트리클럽",
       "officialUrl": "https://sophiagreen.co.kr/board/weather",
-      "webcams": [
-        {
-          "name": "소피아그린 황학코스 1·2번 홀",
-          "type": "official-page",
-          "url": "https://sophiagreen.co.kr/board/weather",
-          "sourceLabel": "소피아그린CC 공식 실시간 웹캠",
-          "sourcePageUrl": "https://sophiagreen.co.kr/board/weather",
-          "linkLabel": "소피아그린 공식 웹캠 열기 ↗",
-          "playbackStatus": "not-checked"
-        }
-      ],
+      "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "official-live-webcam",
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골팡",
         "골프존 티스캐너"
@@ -227,27 +198,8 @@
       "provider": "파인리즈리조트",
       "officialUrl": "https://m.pineridge.co.kr/about/livecam.asp",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "[국도 7호선] 고성 천진교차로",
-          "type": "hls",
-          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=https%3A%2F%2Fcctvsec.ktict.co.kr%2F71588%2F%2FbVEIAqcsb%2FzjswD7bq1JUID0ULVCfvl8RKsFkcfW8HArz5YDnn4esw2C1Kj4uKe!hls",
-          "sourceUrl": "https://cctvsec.ktict.co.kr/71588//bVEIAqcsb/zjswD7bq1JUID0ULVCfvl8RKsFkcfW8HArz5YDnn4esw2C1Kj4uKe!hls",
-          "sourceLabel": "국토교통부 ITS · 국도 7호선 실시간 CCTV",
-          "sourcePageUrl": "https://www.cctv-world.kr/national-roads/national-route-7/goseong-cheonjin-gyocharo",
-          "distanceKm": 2.451,
-          "coordinates": {
-            "longitude": 128.555617,
-            "latitude": 38.260115
-          },
-          "coordinatesSource": "https://www.cctv-world.kr/api/weather?lat=38.260115&lon=128.555617",
-          "cctvFormat": "HLS",
-          "checkedDate": "2026-12-03",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-03"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -328,45 +280,8 @@
       "provider": "태광컨트리클럽",
       "officialUrl": "https://taekwangcc.co.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "흥덕교",
-          "type": "official-page",
-          "url": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceLabel": "용인시 첨단교통센터 공식 도로 CCTV",
-          "sourcePageUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "linkLabel": "용인시 CCTV 목록에서 흥덕교 선택 ↗",
-          "cctvFormat": "용인시 공식 CCTV 페이지",
-          "checkedDate": "2026-12-05",
-          "playbackStatus": "not-checked"
-        },
-        {
-          "name": "흥덕IC사거리",
-          "type": "official-page",
-          "url": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceLabel": "용인시 첨단교통센터 공식 도로 CCTV",
-          "sourcePageUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "linkLabel": "용인시 CCTV 목록에서 흥덕IC사거리 선택 ↗",
-          "cctvFormat": "용인시 공식 CCTV 페이지",
-          "checkedDate": "2026-12-05",
-          "playbackStatus": "not-checked"
-        },
-        {
-          "name": "흥덕교차로",
-          "type": "official-page",
-          "url": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceLabel": "용인시 첨단교통센터 공식 도로 CCTV",
-          "sourcePageUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "linkLabel": "용인시 CCTV 목록에서 흥덕교차로 선택 ↗",
-          "cctvFormat": "용인시 공식 CCTV 페이지",
-          "checkedDate": "2026-12-05",
-          "playbackStatus": "not-checked"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골프존 티스캐너"
       ],
@@ -385,27 +300,8 @@
       "provider": "수원컨트리클럽",
       "officialUrl": "https://www.suwoncc.co.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "구갈교 4R",
-          "type": "official-page",
-          "url": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceLabel": "용인시 첨단교통센터 공식 CCTV 목록",
-          "sourcePageUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "linkLabel": "용인시 CCTV 목록에서 구갈교 4R 선택 ↗",
-          "distanceKm": 1.665,
-          "coordinates": {
-            "longitude": 127.1339899,
-            "latitude": 37.2681036
-          },
-          "coordinatesSource": "https://its.yongin.go.kr/traffic/cctv.do",
-          "checkedDate": "2026-12-03",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-03"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -424,27 +320,8 @@
       "provider": "남부컨트리클럽",
       "officialUrl": "https://www.namboocc.co.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "보라동이마트",
-          "type": "official-page",
-          "url": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceLabel": "용인시 첨단교통센터 공식 도로 CCTV 목록",
-          "sourcePageUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "linkLabel": "용인시 CCTV 목록에서 보라동이마트 선택 ↗",
-          "coordinates": {
-            "longitude": 127.1045342,
-            "latitude": 37.2479195
-          },
-          "coordinatesSource": "https://its.yongin.go.kr/traffic/cctv.do",
-          "cctvFormat": "공식 페이지 재생",
-          "checkedDate": "2026-12-03",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-03"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -459,22 +336,8 @@
       "provider": "화산 컨트리 클럽",
       "officialUrl": "https://www.hwasancc.com/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "[국도45] 용인 송전1교",
-          "type": "official-page",
-          "url": "https://www.its.go.kr/map/cctv",
-          "sourceUrl": "https://www.its.go.kr/map/cctv",
-          "sourceLabel": "국토교통부 국가교통정보센터 ITS · 국도45",
-          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
-          "linkLabel": "ITS 국도 CCTV에서 용인 송전1교 선택 ↗",
-          "cctvFormat": "공식 ITS 페이지 재생",
-          "checkedDate": "2026-12-03",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-03"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "cameraResearchNote": "2026-12-03 확인: 공식 골프장 날씨 페이지에는 영상이 없음. 국토교통부 ITS 지도에서 [국도45] 용인 송전1교를 선택해 720×480, readyState 4, paused=false 및 재생시간 진행을 확인. ITS는 직접 HLS 주소나 카메라 자동선택 링크를 공개하지 않아 공식 검색·선택 페이지로 연결. 기존 후보 간 도로 번호 표기는 ITS의 국도45 분류를 기준으로 정리했으며, CCTV 좌표를 확인하지 못해 거리값은 표기하지 않음."
     },
     {
@@ -486,21 +349,8 @@
       "provider": "88컨트리클럽",
       "officialUrl": "https://www.88countryclub.co.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "한성CC사거리",
-          "type": "official-page",
-          "url": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "sourceLabel": "용인시 첨단교통센터 공식 도로 CCTV",
-          "sourcePageUrl": "https://its.yongin.go.kr/traffic/cctv.do",
-          "linkLabel": "용인시 CCTV 목록에서 한성CC사거리 선택 ↗",
-          "cctvFormat": "용인시 공식 CCTV 페이지",
-          "checkedDate": "2026-12-05",
-          "playbackStatus": "not-checked"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -520,25 +370,8 @@
       "provider": "베어크리크 골프클럽 포천",
       "officialUrl": "https://www.bearcreek.co.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "[국도 37호선] 포천 화현교차로(2)",
-          "type": "official-page",
-          "url": "https://www.its.go.kr/map/cctv",
-          "sourceUrl": "https://www.its.go.kr/map/cctv",
-          "sourceLabel": "국토교통부 국가교통정보센터 ITS · 국도37",
-          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
-          "linkLabel": "ITS 국도 CCTV에서 포천 화현교차로(2) 선택 ↗",
-          "cameraId": "01CT000000990",
-          "distanceKm": 1.79,
-          "distanceSourceUrl": "https://www.teeweather.com/golf/bear-creek-gc",
-          "cctvFormat": "공식 ITS 페이지 재생",
-          "checkedDate": "2026-12-03",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-03"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -599,57 +432,8 @@
       "provider": "레이크사이드 컨트리클럽",
       "officialUrl": "https://www.lakeside.kr/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "[국도 43호선] 용인 능원1교",
-          "type": "hls",
-          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F71360%2FH7pv2dg96M9DJpVL%2FtNihbFq%2BIGOLFdKGk022plOgmD4IVM%2FifORFDmSRsPDs5T1sy6a%2FE6SHotfFPoeaGr8mVoKTZskkZ4tn5rR4fDxcus%3D",
-          "sourceUrl": "http://cctvsec.ktict.co.kr/71360/H7pv2dg96M9DJpVL/tNihbFq+IGOLFdKGk022plOgmD4IVM/ifORFDmSRsPDs5T1sy6a/E6SHotfFPoeaGr8mVoKTZskkZ4tn5rR4fDxcus=",
-          "sourceLabel": "국토교통부 ITS · 국도 43호선 실시간 CCTV",
-          "distanceKm": 1.579,
-          "coordinates": {
-            "longitude": 127.168,
-            "latitude": 37.3376
-          },
-          "cctvFormat": "HLS",
-          "checkedDate": "2026-12-02",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-02"
-        },
-        {
-          "name": "[국도 43호선] 용인 양촌교",
-          "type": "hls",
-          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F71363%2FtkYAOING4pbqA9MfSMhEzdEM5nISBUAWw32F0HxxINaXFVBtzSD13qya2gdHsa3f3Un9YxMpLs7k8EUeu%2BY860FwvY4W7YAqK3G%2Bv31Kt%2FU%3D",
-          "sourceUrl": "http://cctvsec.ktict.co.kr/71363/tkYAOING4pbqA9MfSMhEzdEM5nISBUAWw32F0HxxINaXFVBtzSD13qya2gdHsa3f3Un9YxMpLs7k8EUeu+Y860FwvY4W7YAqK3G+v31Kt/U=",
-          "sourceLabel": "국토교통부 ITS · 국도 43호선 실시간 CCTV",
-          "distanceKm": 1.626,
-          "coordinates": {
-            "longitude": 127.159,
-            "latitude": 37.3314
-          },
-          "cctvFormat": "HLS",
-          "checkedDate": "2026-12-02",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-02"
-        },
-        {
-          "name": "[국도 43호선] 용인 동림리",
-          "type": "hls",
-          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F4214%2FiXkeWN7rFMt%2B4FFnH0DddxFs%2Bg%2F5kXzWJIRrsTH%2Fl3FaYCr7lvqBD3lsLzj8XSXAsmWrumed%2Fko7MvhpvdNQiKvt4jxOpQmU8XTQqEWfiDI%3D",
-          "sourceUrl": "http://cctvsec.ktict.co.kr/4214/iXkeWN7rFMt+4FFnH0DddxFs+g/5kXzWJIRrsTH/l3FaYCr7lvqBD3lsLzj8XSXAsmWrumed/ko7MvhpvdNQiKvt4jxOpQmU8XTQqEWfiDI=",
-          "sourceLabel": "국토교통부 ITS · 국도 43호선 실시간 CCTV",
-          "distanceKm": 1.891,
-          "coordinates": {
-            "longitude": 127.185,
-            "latitude": 37.3398
-          },
-          "cctvFormat": "HLS",
-          "checkedDate": "2026-12-02",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-02"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -671,30 +455,8 @@
       "provider": "남여주 골프클럽",
       "officialUrl": "https://www.namyeoju.co.kr/main/cam_dual.html",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "[중부내륙선] 남여주",
-          "type": "official-page",
-          "url": "https://www.its.go.kr/map/cctv",
-          "sourceUrl": "https://www.its.go.kr/map/cctv",
-          "sourceLabel": "국토교통부 국가교통정보센터 ITS · 중부내륙선",
-          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
-          "linkLabel": "ITS 고속도로 CCTV에서 남여주 선택 ↗",
-          "cameraId": "172222432",
-          "distanceKm": 4.482,
-          "coordinates": {
-            "latitude": 37.25001,
-            "longitude": 127.587967
-          },
-          "coordinatesSource": "https://kaienpolice.tistory.com/entry/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%A0%95%EB%B3%B4-%EC%9C%84%ED%97%98%EB%AC%BC%EC%A7%88%EC%9A%B4%EC%86%90%EC%95%88%EC%A0%84-%EA%B4%80%EB%A6%AC-CCTV%EB%AA%A9%EB%A1%9D",
-          "distanceSourceUrl": "https://kaienpolice.tistory.com/entry/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EC%A0%95%EB%B3%B4-%EC%9C%84%ED%97%98%EB%AC%BC%EC%A7%88%EC%9A%B4%EC%86%A1%EC%95%88%EC%A0%84-%EA%B4%80%EB%A6%AC-CCTV%EB%AA%A9%EB%A1%9D",
-          "cctvFormat": "공식 ITS 페이지 재생",
-          "checkedDate": "2026-12-03",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-03"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -757,23 +519,8 @@
       "provider": "페럼클럽",
       "officialUrl": "https://www.ferrumclub.com/",
       "webcams": [],
-      "roadCameras": [
-        {
-          "name": "[국도37] 여주시 점동면 덕평리(1)",
-          "type": "official-page",
-          "url": "https://www.its.go.kr/map/cctv",
-          "sourceUrl": "https://www.its.go.kr/map/cctv",
-          "sourceLabel": "국토교통부 국가교통정보센터 ITS · 국도37",
-          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
-          "linkLabel": "국토교통부 ITS CCTV에서 덕평리(1) 선택 ↗",
-          "cameraId": "01CT000000734",
-          "cctvFormat": "공식 ITS 페이지 재생",
-          "checkedDate": "2026-12-05",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-04"
-        }
-      ],
-      "cameraStatus": "nearby-road-cctv",
+      "roadCameras": [],
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골팡",
         "골프존 티스캐너"
@@ -1501,19 +1248,9 @@
       "address": "충북 청주시 청원구 오창읍 두릉유리로 846",
       "provider": "오창에딘버러 컨트리클럽",
       "officialUrl": "https://www.ochangedincc.com/",
-      "webcams": [
-        {
-          "name": "오창에딘버러CC 실시간 영상",
-          "type": "official-page",
-          "url": "https://edin.camtour.net/",
-          "sourceLabel": "공식 홈페이지 연결 · Camtour 라이브",
-          "sourcePageUrl": "https://www.ochangedincc.com/",
-          "linkLabel": "실시간 영상 열기 ↗",
-          "playbackStatus": "verified"
-        }
-      ],
+      "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "official-live-webcam",
+      "cameraStatus": "no-verified-direct-stream",
       "bookingPlatforms": [
         "골프존 티스캐너"
       ],
@@ -1874,20 +1611,9 @@
       "city": "강원 춘천시",
       "address": "강원 춘천시",
       "provider": "베어크리크 춘천",
-      "webcams": [
-        {
-          "name": "베어크리크 춘천 공식 웹캠",
-          "type": "official-page",
-          "url": "https://www.bearcreek.co.kr/Board/WebCam.aspx",
-          "sourceLabel": "베어크리크 공식 웹캠 페이지 · 춘천 카메라",
-          "sourcePageUrl": "https://www.bearcreek.co.kr/",
-          "linkLabel": "베어크리크 춘천 웹캠 열기 ↗",
-          "playbackStatus": "verified",
-          "playbackCheckedDate": "2026-12-03"
-        }
-      ],
+      "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "official-live-webcam",
+      "cameraStatus": "no-verified-direct-stream",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "officialWebcamEvidence": {
@@ -2867,20 +2593,9 @@
       "city": "용인시 처인구 백암면",
       "address": "경기도 용인시 처인구 백암면",
       "provider": "써닝포인트",
-      "webcams": [
-        {
-          "name": "써닝포인트CC 실시간 영상",
-          "type": "official-page",
-          "url": "https://www.sunningpoint.com/course/liveCam.asp",
-          "sourcePageUrl": "https://www.sunningpoint.com/",
-          "sourceLabel": "써닝포인트CC 공식 실시간영상 · YouTube 플레이어",
-          "linkLabel": "써닝포인트CC 실시간 영상 열기 ↗",
-          "embedUrl": "https://www.youtube.com/embed/IuzXLLUeTog?controls=1&autoplay=1&mute=1&rel=0",
-          "playbackStatus": "verified"
-        }
-      ],
+      "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "official-live-webcam",
+      "cameraStatus": "no-verified-direct-stream",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
