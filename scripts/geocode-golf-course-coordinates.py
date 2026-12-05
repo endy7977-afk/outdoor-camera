@@ -9,6 +9,10 @@ from pathlib import Path
 DATA_PATH = Path("data/golf-courses.json")
 DATA = json.loads(DATA_PATH.read_text(encoding="utf-8"))
 API_KEY = os.environ.get("KAKAO_REST_API_KEY", "").strip()
+if not API_KEY:
+    raise SystemExit(
+        "KAKAO_REST_API_KEY is missing. Add the Kakao REST API key as a GitHub Actions repository secret."
+    )
 results = []
 last_request = 0.0
 
