@@ -1,6 +1,7 @@
 import json
 import os
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -14,12 +15,19 @@ if not API_KEY:
         "KAKAO_REST_API_KEY is missing. Add the Kakao REST API key as a GitHub Actions repository secret."
     )
 results = []
+fatal_api_error = False
 last_request = 0.0
 
 def request_json(url, headers):
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=25) as response:
-        return json.loads(response.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=25) as response:
+            return json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")
+        raise RuntimeError(
+            f"Kakao HTTP {exc.code}: {body[:1200] or exc.reason}"
+        ) from exc
 
 def lookup(query):
     global last_request
@@ -100,7 +108,12 @@ for course in DATA.get("courses", []):
         else:
             results.append({"id": course.get("id"), "name": name, "status": "no-confident-match"})
     except Exception as exc:
-        results.append({"id": course.get("id"), "name": name, "status": "lookup-error", "error": str(exc)[:220]})
+        error_text = str(exc)
+        results.append({"id": course.get("id"), "name": name, "status": "lookup-error", "error": error_text[:1400]})
+        if "Kakao HTTP 401:" in error_text or "Kakao HTTP 403:" in error_text:
+            fatal_api_error = True
+            print("Kakao API authorization/service error detected; stopping geocoding early.")
+            break
 
 DATA["updatedAt"] = datetime.now(timezone.utc).date().isoformat()
 DATA_PATH.write_text(json.dumps(DATA, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -118,3 +131,5 @@ report = {
 }
 Path("golf-course-geocoding-results.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(json.dumps(summary, ensure_ascii=False))
+if fatal_api_error:
+    raise SystemExit("Kakao API authorization/service is not enabled for this key. See golf-course-geocoding-results.json for the full response body.")
