@@ -152,9 +152,19 @@
       "address": "경기 여주시 점동면 소피아그린길 84",
       "provider": "소피아그린 컨트리클럽",
       "officialUrl": "https://sophiagreen.co.kr/board/weather",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "소피아그린 황학코스 1·2번 홀",
+          "type": "official-page",
+          "url": "https://sophiagreen.co.kr/board/weather",
+          "sourceLabel": "소피아그린CC 공식 실시간 웹캠",
+          "sourcePageUrl": "https://sophiagreen.co.kr/board/weather",
+          "linkLabel": "소피아그린 공식 웹캠 열기 ↗",
+          "playbackStatus": "not-checked"
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "nearby-road-cctv-pending",
+      "cameraStatus": "official-live-webcam",
       "bookingPlatforms": [
         "골팡",
         "골프존 티스캐너"
@@ -164,7 +174,7 @@
         "description": "공식 날씨안내에서 실시간 웹캠 설치·운영, 황학코스 1·2번 홀 촬영, 24시간 연속촬영 안내를 재확인. 페이지에 Internet Explorer에서만 재생 가능하다고 안내하며, 현대 브라우저에서는 직접 스트림 주소 확인이 불가해 공식 페이지 링크만 유지. 공식 웹캠 후보였으나 2026-12-03 현재 브라우저에서 재생 검증 실패; 실제 재생 확인 전까지 등록하지 않고 주변 도로 CCTV로 전환.",
         "checkedDate": "2026-12-03"
       },
-      "cameraResearchNote": "2026-12-03 확인: 공식 날씨 페이지가 시스템 오류 화면을 반환해 영상 재생 확인 불가. 공식 안내는 구형 Internet Explorer에서만 재생 가능하다고 설명하므로 현재 재생 검증 전까지 카메라 등록을 보류하고 주변 도로 CCTV 조사 대기."
+      "cameraResearchNote": "2026-12-05 등록: 공식 날씨안내에서 황학코스 1·2번 홀 실시간 웹캠 운영을 명시하고 있어, 사용자 지침에 따라 재생 여부 사전 확인 없이 공식 웹캠 페이지를 등록. 운영 안내에는 구형 Internet Explorer 필요 문구가 있어 추후 호환성 점검 대상. 인근 도로 CCTV는 추가로 근접 후보 조사 예정."
     },
     {
       "id": "hilldeloci",
@@ -733,13 +743,28 @@
       "provider": "페럼클럽",
       "officialUrl": "https://www.ferrumclub.com/",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "nearby-road-cctv-pending",
+      "roadCameras": [
+        {
+          "name": "[국도37] 여주시 점동면 덕평리(1)",
+          "type": "official-page",
+          "url": "https://www.its.go.kr/map/cctv",
+          "sourceUrl": "https://www.its.go.kr/map/cctv",
+          "sourceLabel": "국토교통부 국가교통정보센터 ITS · 국도37",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "linkLabel": "국토교통부 ITS CCTV에서 덕평리(1) 선택 ↗",
+          "cameraId": "01CT000000734",
+          "cctvFormat": "공식 ITS 페이지 재생",
+          "checkedDate": "2026-12-05",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-04"
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡",
         "골프존 티스캐너"
       ],
-      "cameraResearchNote": "2026-12-04 확인: 공식 홈페이지에서 재생 가능한 골프장 웹캠은 찾지 못함. 국토교통부 ITS 공식 목록에서 [국도37] 여주시 점동면 덕평리(1), 카메라 ID 01CT000000734를 선택해 720×480, readyState 4, paused=false, currentTime 832초대 영상 확인. 골프장(점동면 사곡리)과 CCTV(점동면 덕평리) 간 정확한 카메라 좌표·거리를 공식 자료에서 확인하지 못해 아직 등록하지 않음."
+      "cameraResearchNote": "2026-12-05 등록: 국토교통부 ITS 공식 목록에서 [국도37] 여주시 점동면 덕평리(1), 카메라 ID 01CT000000734. 2026-12-04 720×480, readyState 4, paused=false, currentTime 진행으로 재생 확인 기록이 있어 우선 등록. 골프장/카메라 좌표가 확인되지 않아 거리 수치는 보류. 향후 인근 후보 중 더 가까운 공식 CCTV가 확인되면 교체 또는 추가(최대 3개)."
     },
     {
       "id": "daehodanyang",
