@@ -25,6 +25,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Enrich missing golf course coordinates
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
         run: python scripts/geocode-golf-course-coordinates.py
       - name: Query and register national expressway and road CCTV
         env:
