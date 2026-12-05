@@ -1,0 +1,3718 @@
+{
+  "generatedAt": "2026-12-05T05:14:27.667806+00:00",
+  "provider": "Kakao Local REST API",
+  "summary": {
+    "attempted": 623,
+    "geocoded": 0,
+    "noConfidentMatch": 0,
+    "errors": 591
+  },
+  "results": [
+    {
+      "id": "shinwon",
+      "name": "신원CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "ildonglakes",
+      "name": "일동레이크GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "adonis",
+      "name": "아도니스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "sophia-green",
+      "name": "소피아그린CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "hilldeloci",
+      "name": "힐드로사이CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "phoenixcc",
+      "name": "휘닉스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "taegisan-nine",
+      "name": "태기산 나인CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "taekwang",
+      "name": "태광CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "namboo",
+      "name": "남부CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "hwasan",
+      "name": "화산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "88cc",
+      "name": "88CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "rexfield",
+      "name": "렉스필드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "namchon",
+      "name": "남촌CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "lakeside",
+      "name": "레이크사이드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "skyvalley",
+      "name": "스카이밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "ferrum-club",
+      "name": "페럼클럽",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "daehodanyang",
+      "name": "대호단양CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "royalforet",
+      "name": "로얄포레CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "sailcc",
+      "name": "세일CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "ananticentral",
+      "name": "아난티 중앙GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "evendale",
+      "name": "이븐데일CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "elevencc",
+      "name": "일레븐CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kingsdale",
+      "name": "킹스데일GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "chunryong",
+      "name": "천룡CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "grandcc",
+      "name": "그랜드CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "goldnine",
+      "name": "골드나인CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "dongchon",
+      "name": "동촌GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "jinyangvalley",
+      "name": "진양밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "seosansu",
+      "name": "서산수CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "solago",
+      "name": "솔라고CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "goldenbay",
+      "name": "골든베이 골프&리조트",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "woojunghills",
+      "name": "우정힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "cheonan-sangrok",
+      "name": "천안상록CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "baekje",
+      "name": "백제CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "pinestone",
+      "name": "파인스톤CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "princess",
+      "name": "프린세스GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "boryeongbase",
+      "name": "보령베이스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "maron",
+      "name": "마론CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "arista",
+      "name": "아리스타CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "stonebeach",
+      "name": "스톤비치CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "daeyeong-base",
+      "name": "대영베이스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "daeyeong-hills",
+      "name": "대영힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "geumgang-centerium",
+      "name": "금강센테리움CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "starcc-chungju",
+      "name": "스타CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "cygnus",
+      "name": "시그너스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "allday",
+      "name": "올데이CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "imperial-lake",
+      "name": "임페리얼레이크CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "jungwon",
+      "name": "중원CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "rainbowhills",
+      "name": "레인보우힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "tjb",
+      "name": "떼제베CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "gamgok",
+      "name": "감곡CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "monarch",
+      "name": "모나크CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "blackstone-belleforet",
+      "name": "블랙스톤벨포레CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "seoul-serenity",
+      "name": "세레니티CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "clubd-boeun",
+      "name": "클럽디보은",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "golfzon-jincheon",
+      "name": "골프존카운티 진천",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "hiddenvalley",
+      "name": "히든밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kingzrock",
+      "name": "킹즈락CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "ecolian-jecheon",
+      "name": "에콜리안 제천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "gu-ryongdae",
+      "name": "구룡대CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "thehill",
+      "name": "더힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "dogo",
+      "name": "도고CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "royalhills",
+      "name": "로얄힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "lotte-buyeo",
+      "name": "롯데스카이힐 부여CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "maron-newday",
+      "name": "마론뉴데이CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "panasia",
+      "name": "파나시아골프클럽",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "pinehurst",
+      "name": "파인허스트골프클럽",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "sn-golf",
+      "name": "에스앤골프리조트",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "goldriver",
+      "name": "골드리버CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "taeanbeach",
+      "name": "태안비치CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "bearriver",
+      "name": "베어리버골프리조트",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "winchester",
+      "name": "윈체스트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "seosan-thehill",
+      "name": "서산더힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "sg-beautiful",
+      "name": "SG아름다운CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "ochang-edinburgh",
+      "name": "오창에딘버러CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "flamingo",
+      "name": "플라밍고CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-02",
+      "name": "라비에벨 듄스코스",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-04",
+      "name": "휘슬링락CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-05",
+      "name": "휘닉스평창CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-1-06",
+      "name": "하이원CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-07",
+      "name": "플라자CC 설악",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-1-08",
+      "name": "카스카디아CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-09",
+      "name": "제이드팰리스 골프클럽",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-10",
+      "name": "웰리힐리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-11",
+      "name": "용평CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-1-12",
+      "name": "올데이 옥스필드CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-1-13",
+      "name": "오크힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-14",
+      "name": "오크밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-15",
+      "name": "엘리시안강촌CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-16",
+      "name": "알펜시아CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-1-17",
+      "name": "소노펠리체CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-1-18",
+      "name": "센추리21CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-1-19",
+      "name": "세이지우드 홍천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-20",
+      "name": "설해원CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-21",
+      "name": "샌드파인CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-1-22",
+      "name": "블랙밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-23",
+      "name": "벨라45오너스클럽",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-24",
+      "name": "베어크리크 춘천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-25",
+      "name": "라비에벨 올드코스",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-26",
+      "name": "라데나CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-1-27",
+      "name": "동원썬밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-01",
+      "name": "샴발라CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-02",
+      "name": "비전힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-03",
+      "name": "해비치(서울)CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-04",
+      "name": "한양CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-05",
+      "name": "프리스틴밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-06",
+      "name": "푸른솔포천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-08",
+      "name": "티클라우드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-09",
+      "name": "크리스탈밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-12",
+      "name": "인천국제컨트리클럽",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-13",
+      "name": "양주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-14",
+      "name": "아난티클럽서울",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-15",
+      "name": "썬힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-16",
+      "name": "송추CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-17",
+      "name": "서원밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-18",
+      "name": "서서울CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-19",
+      "name": "베뉴지CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-20",
+      "name": "몽베르CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-21",
+      "name": "마이다스밸리 청평CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-22",
+      "name": "레이크우드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-23",
+      "name": "뉴코리아CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-24",
+      "name": "노스팜CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-25",
+      "name": "김포씨사이드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-2-26",
+      "name": "가평베네스트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-01",
+      "name": "더 시에나 서울CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-03",
+      "name": "캐슬렉스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-04",
+      "name": "자유CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-05",
+      "name": "크리스밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-06",
+      "name": "이포CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-07",
+      "name": "이스트밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-08",
+      "name": "웰링턴CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-09",
+      "name": "여주클래식CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-10",
+      "name": "H1 CLUBCC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-11",
+      "name": "안성베네스트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-12",
+      "name": "신안CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-14",
+      "name": "솔모로CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-16",
+      "name": "사우스스프링스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-17",
+      "name": "비에이비스타CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-18",
+      "name": "블루헤런CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-19",
+      "name": "블랙스톤 이천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-20",
+      "name": "마이다스레이크 이천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-21",
+      "name": "ROUTE52CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-23",
+      "name": "더스타휴CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-24",
+      "name": "뉴스프링빌CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-25",
+      "name": "뉴서울CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-28",
+      "name": "남서울CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-29",
+      "name": "금강CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-30",
+      "name": "그린힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-31",
+      "name": "곤지암CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-3-32",
+      "name": "강남300CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-01",
+      "name": "화성상록CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-03",
+      "name": "해슬리나인브릿지CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-04",
+      "name": "한원CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-05",
+      "name": "한성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-06",
+      "name": "플라자CC 용인",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-09",
+      "name": "코리아CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-10",
+      "name": "지산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-11",
+      "name": "제일CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-12",
+      "name": "은화삼CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-13",
+      "name": "양지파인CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-14",
+      "name": "안양CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-15",
+      "name": "안성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-16",
+      "name": "아시아나CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-17",
+      "name": "써닝포인트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-20",
+      "name": "블루원용인CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-21",
+      "name": "발리오스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-22",
+      "name": "리베라CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-25",
+      "name": "기흥CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-26",
+      "name": "골프클럽Q",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-27",
+      "name": "골프존카운티 안성HCC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-4-28",
+      "name": "골드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-5-01",
+      "name": "예미지CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-5-02",
+      "name": "포웰CC 프린세스",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-5-05",
+      "name": "코스카CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-5-08",
+      "name": "유성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-5-10",
+      "name": "올데이 임페리얼레이크CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-5-11",
+      "name": "올데이 로얄포레CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-5-13",
+      "name": "에딘버러CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-5-15",
+      "name": "썬밸리CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-5-16",
+      "name": "센테리움CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-5-25",
+      "name": "골든베이CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-5-26",
+      "name": "계룡대CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-6-01",
+      "name": "포세븐금강CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-02",
+      "name": "르오네뜨CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-03",
+      "name": "화순CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-04",
+      "name": "해피니스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-05",
+      "name": "푸른솔장성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-06",
+      "name": "포라이즌(구.승주)CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-6-07",
+      "name": "파인비치CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-08",
+      "name": "어등산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-09",
+      "name": "세이지우드 여수경도CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-10",
+      "name": "석정힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-11",
+      "name": "무주덕유산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-12",
+      "name": "무등산CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-6-13",
+      "name": "담양레이나CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-14",
+      "name": "다산베아채CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-6-15",
+      "name": "남원상록CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-16",
+      "name": "광주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-17",
+      "name": "골프존카운티 선운CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-6-18",
+      "name": "골드레이크CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-6-19",
+      "name": "고창CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-01",
+      "name": "힐마루 골프앤리조트 창녕CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-7-02",
+      "name": "세븐밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-03",
+      "name": "4WELLCC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-7-04",
+      "name": "해운대비치CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-7-05",
+      "name": "해운대CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-06",
+      "name": "해내다CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-07",
+      "name": "팔공CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-08",
+      "name": "파미힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-09",
+      "name": "창원CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-10",
+      "name": "정산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-11",
+      "name": "이지스카이CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-12",
+      "name": "울산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-13",
+      "name": "오펠CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-7-14",
+      "name": "에이원CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-15",
+      "name": "양산에덴밸리CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-7-16",
+      "name": "서경타니CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-7-17",
+      "name": "블루원상주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-18",
+      "name": "부산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-19",
+      "name": "부곡CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-20",
+      "name": "보라CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-21",
+      "name": "베이사이드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-22",
+      "name": "문경CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-23",
+      "name": "마우나오션CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-24",
+      "name": "드비치CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-25",
+      "name": "동부산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-26",
+      "name": "동래베네스트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-27",
+      "name": "대구CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-28",
+      "name": "노벨CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-7-29",
+      "name": "김해상록CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-30",
+      "name": "구미CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-31",
+      "name": "골프존카운티 선산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-32",
+      "name": "경주신라CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-33",
+      "name": "강동 디아너스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-7-34",
+      "name": "가야CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-01",
+      "name": "아난티 클럽 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-02",
+      "name": "해비치(제주)CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-03",
+      "name": "핀크스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-04",
+      "name": "테디밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-05",
+      "name": "크라운컨트리클럽 골프 & 빌리지",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-06",
+      "name": "캐슬렉스제주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-07",
+      "name": "중문골프장",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-08",
+      "name": "엘리시안제주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-09",
+      "name": "에버리스 골프리조트",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-10",
+      "name": "사이프러스 골프 & 리조트",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-11",
+      "name": "블랙스톤 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-12",
+      "name": "볼카노CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-8-13",
+      "name": "롯데스카이힐 제주 C.C",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-14",
+      "name": "나인브릿지CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "kgba-8-15",
+      "name": "그린필드CC",
+      "status": "missing-name-or-address"
+    },
+    {
+      "id": "kgba-8-16",
+      "name": "골프존카운티 오라",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-001",
+      "name": "파주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-002",
+      "name": "오렌지듄스 영종GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-003",
+      "name": "베어즈베스트 청라GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-004",
+      "name": "서원힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-011",
+      "name": "힐마루 포천",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-019",
+      "name": "블루마운틴CC 원주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-020",
+      "name": "피닉스파크GC 평창",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-021",
+      "name": "오크밸리CC 원주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-025",
+      "name": "아산파인스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-026",
+      "name": "충주골프클럽",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-029",
+      "name": "스카이뷰CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-030",
+      "name": "아델스코트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-031",
+      "name": "경주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-032",
+      "name": "더클래식500CC 대구",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-033",
+      "name": "부산아시안골프CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-035",
+      "name": "전주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-036",
+      "name": "광주라온CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-037",
+      "name": "순천만CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-055",
+      "name": "클럽72CC 하늘코스",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-056",
+      "name": "클럽72CC 오션코스",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-057",
+      "name": "클럽72CC 레이크코스",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-058",
+      "name": "클럽72CC 클래식코스",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-059",
+      "name": "오렌지듄스 송도GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-060",
+      "name": "드림파크CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-061",
+      "name": "인천그랜드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-062",
+      "name": "잭 니클라우스 골프클럽 코리아",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-064",
+      "name": "유니아일랜드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-065",
+      "name": "인서울27골프클럽",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-069",
+      "name": "중부CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-070",
+      "name": "포천힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-071",
+      "name": "여주신라CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-073",
+      "name": "코리아퍼블릭CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-076",
+      "name": "세레니티 강촌CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-077",
+      "name": "소노펠리체CC 비발디파크",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-078",
+      "name": "남춘천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-079",
+      "name": "클럽모우GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-082",
+      "name": "성문안CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-083",
+      "name": "오로라골프앤리조트",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-085",
+      "name": "아름다운CC 아산",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-091",
+      "name": "일죽썬밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-094",
+      "name": "힐데스하임CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-095",
+      "name": "그랜드CC 청주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-096",
+      "name": "사우스케이프CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-099",
+      "name": "아난티 남해CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-102",
+      "name": "이스턴CC 포항",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-103",
+      "name": "블루원 대구CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-104",
+      "name": "루나엑스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-105",
+      "name": "코오롱가든GC 경주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-107",
+      "name": "익산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-108",
+      "name": "군산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-110",
+      "name": "골프존카운티 드래곤",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-111",
+      "name": "포라이즌CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-113",
+      "name": "빛고을CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-114",
+      "name": "골드레이크CC 나주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-115",
+      "name": "웅포CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-116",
+      "name": "더클래식GC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-117",
+      "name": "라온GC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-120",
+      "name": "에코랜드CC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-121",
+      "name": "부영CC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-122",
+      "name": "레이크힐스CC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-123",
+      "name": "스프링데일GC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-124",
+      "name": "아덴힐CC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-127",
+      "name": "타미우스CC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-128",
+      "name": "한화프라자GC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-132",
+      "name": "한라산CC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-134",
+      "name": "라헨느GC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-138",
+      "name": "로제비앙CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-140",
+      "name": "용인플라자CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-141",
+      "name": "용인CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-143",
+      "name": "더스타휴GC 양평",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-144",
+      "name": "TPC 골프클럽 양평",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-145",
+      "name": "화성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-146",
+      "name": "평택CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-147",
+      "name": "이천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-150",
+      "name": "파인밸리CC 삼척",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-153",
+      "name": "설악썬밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-154",
+      "name": "샌드파인GC 강릉",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-155",
+      "name": "알프스대영CC 원주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-156",
+      "name": "쏠리치 리조트GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-157",
+      "name": "공주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-159",
+      "name": "파나시아GC 당진",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-160",
+      "name": "썬밸리CC 음성",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-161",
+      "name": "젠스필드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-165",
+      "name": "통도파인이스트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-167",
+      "name": "스톤게이트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-168",
+      "name": "다이아몬드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-170",
+      "name": "안동CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-171",
+      "name": "진해CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-172",
+      "name": "거제CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-173",
+      "name": "통영CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-174",
+      "name": "전북대CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-175",
+      "name": "목포CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-176",
+      "name": "여수CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-178",
+      "name": "진도CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-181",
+      "name": "아시아드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-184",
+      "name": "기장스톤게이트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-187",
+      "name": "인터불고CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-189",
+      "name": "서라벌GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-190",
+      "name": "포항CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-191",
+      "name": "포항영일만CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-193",
+      "name": "진주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-194",
+      "name": "제이스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-195",
+      "name": "오션힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-196",
+      "name": "고성노벨CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-197",
+      "name": "사천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-198",
+      "name": "하동CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-199",
+      "name": "남해골프CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-200",
+      "name": "양산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-201",
+      "name": "양산동원로얄CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-203",
+      "name": "힐마루CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-204",
+      "name": "창녕CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-205",
+      "name": "함안CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-206",
+      "name": "의령리온CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-207",
+      "name": "산청CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-208",
+      "name": "합천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-209",
+      "name": "함양CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-211",
+      "name": "파라지오CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-213",
+      "name": "용원CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-214",
+      "name": "레이크힐스경남CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-216",
+      "name": "울산오션힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-217",
+      "name": "고령CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-218",
+      "name": "성주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-219",
+      "name": "청도CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-220",
+      "name": "경산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-221",
+      "name": "칠곡CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-222",
+      "name": "예천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-223",
+      "name": "봉화CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-224",
+      "name": "상주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-225",
+      "name": "김천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-226",
+      "name": "의성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-227",
+      "name": "영덕CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-228",
+      "name": "울진마린CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-229",
+      "name": "포도CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-230",
+      "name": "안동레이크GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-231",
+      "name": "삼삼CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-232",
+      "name": "보문CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-234",
+      "name": "골프존카운티 감포",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-235",
+      "name": "골프존카운티 사천",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-236",
+      "name": "밀양에스파크CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-237",
+      "name": "진해신항CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-238",
+      "name": "포웰CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-241",
+      "name": "에덴밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-245",
+      "name": "영천오펠GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-246",
+      "name": "오션힐스 영천",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-247",
+      "name": "오션비치CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-248",
+      "name": "구니CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-250",
+      "name": "그레이스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-251",
+      "name": "뉴스프링빌2CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-253",
+      "name": "오션힐스 청도",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-255",
+      "name": "블루원 디아너스",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-257",
+      "name": "광산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-258",
+      "name": "나주힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-259",
+      "name": "에콜리안 영광CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-260",
+      "name": "내장산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-261",
+      "name": "디오션CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-262",
+      "name": "솔라시도CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-264",
+      "name": "여수시티파크CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-267",
+      "name": "담양CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-268",
+      "name": "화순엘리체CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-269",
+      "name": "장수골프리조트",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-270",
+      "name": "케이밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-271",
+      "name": "골프존카운티 무주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-273",
+      "name": "골프존카운티 영암45",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-274",
+      "name": "골프존카운티 순천",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-275",
+      "name": "레이크힐스 순천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-276",
+      "name": "파인힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-277",
+      "name": "순천부영CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-278",
+      "name": "승주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-279",
+      "name": "순천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-280",
+      "name": "보성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-281",
+      "name": "무안CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-282",
+      "name": "웨스트오션CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-283",
+      "name": "함평엘리체CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-284",
+      "name": "함평나비CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-285",
+      "name": "나주호골프리조트",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-286",
+      "name": "아크로CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-287",
+      "name": "정남진CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-288",
+      "name": "고흥CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-289",
+      "name": "옥과기안CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-290",
+      "name": "베르힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-292",
+      "name": "영암CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-293",
+      "name": "해남CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-294",
+      "name": "강진CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-295",
+      "name": "구례CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-296",
+      "name": "광양CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-297",
+      "name": "순창CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-298",
+      "name": "임실CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-299",
+      "name": "진안CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-300",
+      "name": "코스모스링스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-301",
+      "name": "태인CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-302",
+      "name": "베어리버CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-303",
+      "name": "전주샹그릴라CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-305",
+      "name": "광주CC 곡성",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-311",
+      "name": "오리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-313",
+      "name": "김포CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-314",
+      "name": "시흥CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-315",
+      "name": "관악CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-318",
+      "name": "개나리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-319",
+      "name": "오색뜰CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-320",
+      "name": "춘천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-321",
+      "name": "홍천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-322",
+      "name": "횡성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-323",
+      "name": "철원CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-324",
+      "name": "인제CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-325",
+      "name": "양구CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-326",
+      "name": "화천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-331",
+      "name": "오너스GC 춘천",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-332",
+      "name": "더플레이어스GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-333",
+      "name": "로드힐스GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-334",
+      "name": "파가니카CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-336",
+      "name": "샤인데일CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-337",
+      "name": "소노펠리체CC 비발디파크 WEST",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-339",
+      "name": "월송리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-340",
+      "name": "파크밸리GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-342",
+      "name": "벨라45 마스터스클럽",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-343",
+      "name": "메이플비치CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-344",
+      "name": "소노펠리체CC 델피노",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-345",
+      "name": "설악플라자CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-346",
+      "name": "논산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-347",
+      "name": "홍성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-348",
+      "name": "예산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-349",
+      "name": "부여CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-350",
+      "name": "태안CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-351",
+      "name": "금산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-352",
+      "name": "서산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-353",
+      "name": "보령CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-354",
+      "name": "진천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-356",
+      "name": "아리스타CC 논산",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-357",
+      "name": "아산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-362",
+      "name": "로얄링스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-367",
+      "name": "골프존카운티 천안",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-368",
+      "name": "에버힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-370",
+      "name": "세레니티CC 청주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-384",
+      "name": "일라이트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-385",
+      "name": "양지파인리조트GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-388",
+      "name": "여주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-389",
+      "name": "세라지오GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-390",
+      "name": "파크뷰CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-392",
+      "name": "세인트포CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-393",
+      "name": "캐슬파인GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-394",
+      "name": "원더클럽 파주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-397",
+      "name": "포천일동레이크GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-398",
+      "name": "베어파인GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-399",
+      "name": "알파인GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-400",
+      "name": "현대성우리조트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-401",
+      "name": "청평CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-402",
+      "name": "롯데스카이힐화성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-403",
+      "name": "한림광릉CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-404",
+      "name": "남양주CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-405",
+      "name": "동부CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-406",
+      "name": "웨스턴CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-407",
+      "name": "솔모루CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-408",
+      "name": "한마음CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-409",
+      "name": "더클래식CC 용인",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-410",
+      "name": "자동차CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-411",
+      "name": "레이크힐스CC 용인",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-412",
+      "name": "하이포인트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-413",
+      "name": "블루버드GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-414",
+      "name": "초당리GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-415",
+      "name": "협곡CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-416",
+      "name": "제왕CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-417",
+      "name": "동원파인힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-418",
+      "name": "이천블루헤런CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-419",
+      "name": "상록CC 이천",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-420",
+      "name": "오성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-421",
+      "name": "자연과GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-422",
+      "name": "장호원CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-423",
+      "name": "코오롱하늘GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-424",
+      "name": "해밀CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-425",
+      "name": "리버사이드CC 이천",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-426",
+      "name": "노블레스GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-427",
+      "name": "에버리치GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-428",
+      "name": "명지CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-429",
+      "name": "SKY72 여주GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-430",
+      "name": "청계CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-431",
+      "name": "남한산성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-432",
+      "name": "한강CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-433",
+      "name": "뮤즈파크GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-434",
+      "name": "에코랜드GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-435",
+      "name": "세레나CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-436",
+      "name": "신원CC 파주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-437",
+      "name": "하나CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-438",
+      "name": "가나CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-439",
+      "name": "파주렉스필드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-440",
+      "name": "와이드앵글GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-441",
+      "name": "글로리아골프리조트",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-442",
+      "name": "마스터즈CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-443",
+      "name": "미리내CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-444",
+      "name": "스프링밸리GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-445",
+      "name": "한솔CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-446",
+      "name": "아이파크GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-448",
+      "name": "인터CC 평택",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-449",
+      "name": "가산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-450",
+      "name": "운악CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-452",
+      "name": "아덴힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-453",
+      "name": "연천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-454",
+      "name": "반월CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-455",
+      "name": "더헤븐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-457",
+      "name": "분당CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-458",
+      "name": "파주골드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-459",
+      "name": "에이블GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-460",
+      "name": "솔빛GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-461",
+      "name": "파인앤서드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-462",
+      "name": "클럽D비전힐스",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-463",
+      "name": "스타힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-464",
+      "name": "화성레이크CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-465",
+      "name": "엘리시안GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-466",
+      "name": "경기CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-467",
+      "name": "신원CC 양평",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-469",
+      "name": "에버랜드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-470",
+      "name": "여주솔모루GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-471",
+      "name": "덕평CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-472",
+      "name": "세현CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-473",
+      "name": "해솔리아CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-478",
+      "name": "태영CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-479",
+      "name": "글렌로스GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-480",
+      "name": "석천GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-481",
+      "name": "수지CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-482",
+      "name": "태광대중GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-484",
+      "name": "한림안성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-486",
+      "name": "골프클럽안성Q",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-487",
+      "name": "보개CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-488",
+      "name": "올림픽CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-489",
+      "name": "원더클럽",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-491",
+      "name": "베스트밸리GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-492",
+      "name": "서울레이크CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-493",
+      "name": "성남CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-496",
+      "name": "오산CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-497",
+      "name": "스프링필드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-499",
+      "name": "이천베어스베스트CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-501",
+      "name": "동두천CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-502",
+      "name": "구리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-503",
+      "name": "포천FC CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-504",
+      "name": "가평CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-505",
+      "name": "자라섬CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-506",
+      "name": "양평CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-507",
+      "name": "양평힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-508",
+      "name": "아이파크CC 평택",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-509",
+      "name": "신둔CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-510",
+      "name": "쌍리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-511",
+      "name": "여주솔라CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-512",
+      "name": "블루헤런CC 여주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-513",
+      "name": "이글우드CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-514",
+      "name": "광주CC 퍼블릭",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-515",
+      "name": "한원안성CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-516",
+      "name": "안성팜랜드GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-519",
+      "name": "용평버치힐CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-520",
+      "name": "알펜시아CC 트룬",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-521",
+      "name": "알펜시아700GC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-522",
+      "name": "한탄강CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-523",
+      "name": "거제뷰CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-524",
+      "name": "남안동CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-525",
+      "name": "가산CC 칠곡",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "directory-526",
+      "name": "골프존카운티 구미",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "golfzon-anseongw",
+      "name": "골프존카운티 안성W",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "hallim-yongin",
+      "name": "한림용인",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "golfzon-cheongtong",
+      "name": "골프존카운티 청통",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "golfzon-gyeongnam",
+      "name": "골프존카운티 경남",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "golfzon-hwarang",
+      "name": "골프존카운티 화랑",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "golfzon-the-golf",
+      "name": "골프존카운티 더골프",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "the-crossby",
+      "name": "더크로스비CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "shineville-park",
+      "name": "샤인빌파크CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "saltbay",
+      "name": "솔트베이CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "ilsan-springhills",
+      "name": "일산스프링힐스CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "clubd-geochang",
+      "name": "클럽디 거창",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "hanmac",
+      "name": "한맥CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "ariji",
+      "name": "아리지CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "aseco-valley",
+      "name": "아세코밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "applevalley",
+      "name": "애플밸리CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "jecheon-ecolian",
+      "name": "제천에콜리안CC",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "clubd-sokrisan",
+      "name": "클럽D 속리산",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "plaza-jeju",
+      "name": "플라자CC 제주",
+      "status": "lookup-error",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}

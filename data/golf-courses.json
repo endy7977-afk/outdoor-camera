@@ -485,8 +485,47 @@
       "provider": "베어크리크 골프클럽 포천",
       "officialUrl": "https://www.bearcreek.co.kr/",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "no-verified-direct-stream",
+      "roadCameras": [
+        {
+          "name": "[구리포천선] 신북TG",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F3704%2Fxm2Wjj2wl3qptoScPVcsVSNkoOhG%2FD28gV2FFXieDj07W2GiF%2F63CG4H322oD94U53cah9rYCtQw1vtcg9v%2BvR%2BSiWj%2ByQxcHiToBCrjdic%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/3704/xm2Wjj2wl3qptoScPVcsVSNkoOhG/D28gV2FFXieDj07W2GiF/63CG4H322oD94U53cah9rYCtQw1vtcg9v+vR+SiWj+yQxcHiToBCrjdic=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 4.641,
+          "coordinates": {
+            "longitude": 127.226,
+            "latitude": 37.8988
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-05",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        },
+        {
+          "name": "[구리포천선] 포천IC 북측",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F3703%2F66uzW03%2B%2B3ejKLnP51cK8BdTliA8Cv8S0UQcY9xo4ew3JPNFli5wrqPhCkKNTCWayJAyvdFlN3AoCN2uGjCMCAtj5EF7j%2BbywLOtweLw3sk%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/3703/66uzW03++3ejKLnP51cK8BdTliA8Cv8S0UQcY9xo4ew3JPNFli5wrqPhCkKNTCWayJAyvdFlN3AoCN2uGjCMCAtj5EF7j+bywLOtweLw3sk=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 5.166,
+          "coordinates": {
+            "longitude": 127.223,
+            "latitude": 37.8868
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-05",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -619,8 +658,66 @@
       "provider": "남여주 골프클럽",
       "officialUrl": "https://www.namyeoju.co.kr/main/cam_dual.html",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "no-verified-direct-stream",
+      "roadCameras": [
+        {
+          "name": "[국도37호선] 여주 처리교차로",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F71671%2FrmJLINySR8rtOpcMnHI7lh49tnaHBPnBJhfTVDzAAcibdseu2cFZaCERNrDT2QSE3QC64O6ine02F%2BDA4NnU9EY2hCdR9Fbq2GdUIcGNN9o%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/71671/rmJLINySR8rtOpcMnHI7lh49tnaHBPnBJhfTVDzAAcibdseu2cFZaCERNrDT2QSE3QC64O6ine02F+DA4NnU9EY2hCdR9Fbq2GdUIcGNN9o=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 국도 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 3.203,
+          "coordinates": {
+            "longitude": 127.666,
+            "latitude": 37.2223
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-05",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        },
+        {
+          "name": "[국도 42호선] 여주 여주IC삼거리",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F4385%2FeKMKquqyjINegrtfJ7VPxN9wD4jl5J%2Bu2bmy%2FkhRhRXUm43gsqlk8xaD285DCv0V52Uy8j%2BHoyhjaycKZKeZQaEX3f6B89n8P9RsL3YHy7c%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/4385/eKMKquqyjINegrtfJ7VPxN9wD4jl5J+u2bmy/khRhRXUm43gsqlk8xaD285DCv0V52Uy8j+HoyhjaycKZKeZQaEX3f6B89n8P9RsL3YHy7c=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 국도 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 3.295,
+          "coordinates": {
+            "longitude": 127.648,
+            "latitude": 37.2545
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-05",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        },
+        {
+          "name": "[국도37호선] 여주 청안교차로",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F71438%2Fe3LXEek3WTS0%2BHnYGoFkvPyLIOe%2BLhK7E00aV1yNJhjHfYgJbnpl1VkCeHHJkpP16QaNsfbV63KdJaPDp6l7ONQ%2FFjFoFE1FFj%2FMSAjBZjQ%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/71438/e3LXEek3WTS0+HnYGoFkvPyLIOe+LhK7E00aV1yNJhjHfYgJbnpl1VkCeHHJkpP16QaNsfbV63KdJaPDp6l7ONQ/FjFoFE1FFj/MSAjBZjQ=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 국도 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 4.162,
+          "coordinates": {
+            "longitude": 127.668,
+            "latitude": 37.2056
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-05",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "bookingPlatforms": [
         "골팡"
       ],
@@ -9235,7 +9332,7 @@
       "note": "플랫폼 제휴/입점 명단은 특정 날짜의 실시간 티타임 판매 여부와 다릅니다. bookingPlatforms는 공개 명단에서 확인한 제휴·입점 근거이며, 실시간 예약 가능을 보장하지 않습니다."
     }
   },
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-05",
   "researchLog": {
     "roadCctvAudit": {
       "date": "2026-11-30",

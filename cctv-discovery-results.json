@@ -1,0 +1,118 @@
+{
+  "generatedAt": "2026-12-05T05:24:03.666984+00:00",
+  "coursesWithCoordinates": 5,
+  "registrationRule": "ITS API cameras are registered without browser playback verification, as requested. Only national expressway/national-road API feeds; no local-government CCTV.",
+  "added": [
+    {
+      "courseId": "bearcreek-pocheon",
+      "courseName": "베어크리크 골프클럽 포천",
+      "name": "[구리포천선] 신북TG",
+      "roadType": "고속도로",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/3704/xm2Wjj2wl3qptoScPVcsVSNkoOhG/D28gV2FFXieDj07W2GiF/63CG4H322oD94U53cah9rYCtQw1vtcg9v+vR+SiWj+yQxcHiToBCrjdic=/ZS/ZSze!hls",
+      "coordinates": {
+        "longitude": 127.226,
+        "latitude": 37.8988
+      },
+      "distanceKm": 4.641
+    },
+    {
+      "courseId": "bearcreek-pocheon",
+      "courseName": "베어크리크 골프클럽 포천",
+      "name": "[구리포천선] 포천IC 북측",
+      "roadType": "고속도로",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/3703/66uzW03++3ejKLnP51cK8BdTliA8Cv8S0UQcY9xo4ew3JPNFli5wrqPhCkKNTCWayJAyvdFlN3AoCN2uGjCMCAtj5EF7j+bywLOtweLw3sk=/ZS/ZSze!hls",
+      "coordinates": {
+        "longitude": 127.223,
+        "latitude": 37.8868
+      },
+      "distanceKm": 5.166
+    },
+    {
+      "courseId": "namyeoju",
+      "courseName": "남여주GC",
+      "name": "[국도37호선] 여주 처리교차로",
+      "roadType": "국도",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/71671/rmJLINySR8rtOpcMnHI7lh49tnaHBPnBJhfTVDzAAcibdseu2cFZaCERNrDT2QSE3QC64O6ine02F+DA4NnU9EY2hCdR9Fbq2GdUIcGNN9o=/ZS/ZSze!hls",
+      "coordinates": {
+        "longitude": 127.666,
+        "latitude": 37.2223
+      },
+      "distanceKm": 3.203
+    },
+    {
+      "courseId": "namyeoju",
+      "courseName": "남여주GC",
+      "name": "[국도 42호선] 여주 여주IC삼거리",
+      "roadType": "국도",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/4385/eKMKquqyjINegrtfJ7VPxN9wD4jl5J+u2bmy/khRhRXUm43gsqlk8xaD285DCv0V52Uy8j+HoyhjaycKZKeZQaEX3f6B89n8P9RsL3YHy7c=/ZS/ZSze!hls",
+      "coordinates": {
+        "longitude": 127.648,
+        "latitude": 37.2545
+      },
+      "distanceKm": 3.295
+    },
+    {
+      "courseId": "namyeoju",
+      "courseName": "남여주GC",
+      "name": "[국도37호선] 여주 청안교차로",
+      "roadType": "국도",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/71438/e3LXEek3WTS0+HnYGoFkvPyLIOe+LhK7E00aV1yNJhjHfYgJbnpl1VkCeHHJkpP16QaNsfbV63KdJaPDp6l7ONQ/FjFoFE1FFj/MSAjBZjQ=/ZS/ZSze!hls",
+      "coordinates": {
+        "longitude": 127.668,
+        "latitude": 37.2056
+      },
+      "distanceKm": 4.162
+    }
+  ],
+  "results": [
+    {
+      "courseId": "pinecreek",
+      "courseName": "파인크리크CC",
+      "roadType": "고속도로",
+      "status": "request-failed",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "courseId": "pinecreek",
+      "courseName": "파인크리크CC",
+      "roadType": "국도",
+      "status": "request-failed",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "courseId": "pineridge",
+      "courseName": "파인리즈CC",
+      "roadType": "고속도로",
+      "status": "request-failed",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "courseId": "pineridge",
+      "courseName": "파인리즈CC",
+      "roadType": "국도",
+      "status": "request-failed",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "courseId": "suwoncc",
+      "courseName": "수원CC",
+      "roadType": "고속도로",
+      "status": "request-failed",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "courseId": "bearcreek-pocheon",
+      "courseName": "베어크리크 골프클럽 포천",
+      "roadType": "국도",
+      "status": "request-failed",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "courseId": "namyeoju",
+      "courseName": "남여주GC",
+      "roadType": "고속도로",
+      "status": "request-failed",
+      "error": "HTTP Error 502: Bad Gateway"
+    }
+  ]
+}
