@@ -99,10 +99,10 @@ function renderMountainPanel(){
  const listOnly=c.mode==="official-list-only";
  const maintenance=c.connection_status==="maintenance";
  const status=maintenance?"점검 중":isHalla||isSeorak||listOnly?"공식 페이지 연결":"실시간영상";
- const title=isHalla?"한라산 CCTV는 제주도 공식 사이트에서 확인해 주세요.":isSeorak?"울산바위 영상은 공식 영상 페이지에서 확인해 주세요.":listOnly?"국립공원공단 실시간영상 목록에서 해당 지점을 선택해 주세요.":"공식 실시간 영상을 확인해 주세요.";
- const detail=isHalla?"제주도 CCTV는 팝업 방식으로 동작해 사이트 내부 임베드 대신 공식 페이지로 연결합니다.":isSeorak?"울산바위는 별도 공식 영상 페이지에서 확인할 수 있습니다.":"공단 영상은 별도 팝업으로 열리는 방식이므로 공식 목록에서 지점을 선택해야 합니다.";
+ const title=isHalla?"한라산 CCTV는 제주도 공식 사이트에서 확인해 주세요.":isSeorak?"울산바위 영상은 공식 영상 페이지에서 확인해 주세요.":listOnly?esc(c.provider)+" 공식 실시간영상 목록에서 해당 지점을 선택해 주세요.":"공식 실시간 영상을 확인해 주세요.";
+ const detail=isHalla?"제주도 CCTV는 팝업 방식으로 동작해 사이트 내부 임베드 대신 공식 페이지로 연결합니다.":isSeorak?"울산바위는 별도 공식 영상 페이지에서 확인할 수 있습니다.":listOnly?"공식 사이트에서 해당 지점을 선택하면 실시간 영상이 열립니다.":"공식 영상 페이지로 연결합니다.";
  const content=(isHalla||isSeorak||listOnly)
-   ?'<div class="mountain-external-only"><span>📹</span><strong>'+title+'</strong><p>'+detail+'</p><a class="mountain-open-source" href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">'+(isHalla?"한라산 공식 CCTV 열기":isSeorak?"울산바위 공식 영상 열기":"국립공원공단 실시간영상 목록 열기")+' ↗</a></div>'
+   ?'<div class="mountain-external-only"><span>📹</span><strong>'+title+'</strong><p>'+detail+'</p><a class="mountain-open-source" href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">'+(isHalla?"한라산 공식 CCTV 열기":isSeorak?"울산바위 공식 영상 열기":esc(c.provider)+" 실시간영상 열기")+' ↗</a></div>'
    :'<div class="mountain-video-frame" style="width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;background:#101820"><iframe src="'+esc(c.url)+'" title="'+esc(c.name)+' 공식 실시간영상" style="display:block;width:100%;height:100%;border:0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>';
  panel.innerHTML='<article class="mountain-selected-camera"><div class="mountain-selected-heading"><div><span class="eyebrow">'+esc(c.region)+' · '+esc(c.mountain)+'</span><h2>'+esc(c.name)+'</h2></div><span class="mountain-status">'+status+'</span></div>'+content+'<div class="mountain-source-row"><span>제공기관: '+esc(c.provider)+'</span><a href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">공식 영상 페이지 ↗</a></div></article>';
 }
