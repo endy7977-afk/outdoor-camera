@@ -481,3 +481,21 @@
 .golf-camera-retry{display:block;margin:8px 0 0 auto;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-size:12px;font-weight:700;cursor:pointer}
 .golf-camera-retry[hidden]{display:none}
 .golf-live-state[data-state="info"]{background:#eef3f0;color:#52635b}
+
+
+/* Interactive province selectors for the mountain camera map */
+.mountain-region-layer{position:absolute;inset:0;pointer-events:none;z-index:3}
+.mountain-region-hit{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;display:flex;align-items:center;gap:4px;max-width:145px;border:1px solid #b9cbbd;border-radius:999px;background:rgba(255,255,255,.94);color:#315847;padding:6px 9px;box-shadow:0 2px 7px rgba(24,61,43,.16);font:700 10px/1.2 'Noto Sans KR',sans-serif;white-space:nowrap;cursor:pointer;transition:transform .16s ease,background .16s ease,color .16s ease,box-shadow .16s ease,border-color .16s ease;z-index:2}
+.mountain-region-hit small{display:inline-flex;align-items:center;justify-content:center;min-width:16px;height:16px;padding:0 4px;border-radius:20px;background:#e8f0e9;color:#456c56;font-size:9px}
+.mountain-region-hit:hover,.mountain-region-hit:focus-visible{transform:translate(-50%,calc(-50% - 5px));background:#28634d;color:#fff;border-color:#28634d;box-shadow:0 6px 14px rgba(24,61,43,.28);z-index:5;outline:none}
+.mountain-region-hit:hover small,.mountain-region-hit:focus-visible small,.mountain-region-hit.is-selected small{background:rgba(255,255,255,.2);color:#fff}
+.mountain-region-hit.is-selected{background:#1d594b;color:#fff;border-color:#1d594b;box-shadow:0 4px 12px rgba(24,61,43,.25);z-index:4}
+.mountain-region-list{margin-top:8px;padding:12px;border:1px solid #e1e9e2;border-radius:12px;background:#f8faf8}
+.mountain-region-list-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:9px;color:#294c3c;font-size:13px}
+.mountain-region-list-heading span{font-size:10px;color:#829087}
+.mountain-camera-picker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.mountain-camera-choice{display:flex;justify-content:space-between;align-items:center;gap:6px;min-width:0;border:1px solid #dce7dd;border-radius:8px;background:#fff;color:#294c3c;padding:10px;font:700 11px 'Noto Sans KR',sans-serif;text-align:left;cursor:pointer;transition:background .15s,border-color .15s}
+.mountain-camera-choice span{flex:none;color:#819088;font-size:9px;font-weight:500}
+.mountain-camera-choice:hover,.mountain-camera-choice.is-selected{border-color:#1d594b;background:#eaf2ec;color:#1d594b}
+.mountain-region-empty,.mountain-region-prompt{padding:13px 4px;color:#819088;font-size:11px;text-align:center}
+@media(max-width:700px){.mountain-region-hit{padding:5px 7px;font-size:8px;max-width:112px;gap:3px}.mountain-region-hit small{min-width:14px;height:14px;font-size:8px}.mountain-region-list{padding:9px}.mountain-camera-picker{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.mountain-camera-choice{padding:9px 7px;font-size:10px}.mountain-camera-choice span{font-size:8px}}
