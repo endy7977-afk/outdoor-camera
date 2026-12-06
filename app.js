@@ -66,40 +66,34 @@ const categories=[{id:"ski",name:"스키장",icon:"⛷️"},{id:"mountain",name:
   }else videos.forEach(startVideo);
 }function renderSkiPicker(){const picker=$("#skiResortPicker"),panel=$("#skiWebcamPanel");if(!picker||!panel)return;const resortMarks={yongpyong:"🏔️",high1:"🌄",vivaldi:"❄️",muju:"🏔️",phoenix:"❄️",oakvalley:"🌲",wellihilli:"⛷️",konjiam:"🍃",jisan:"🌲",edenvalley:"❄️",alpensia:"🏔️",elysian:"🌲",oto:"❄️"};picker.innerHTML=skiResorts.map(r=>'<button type="button" class="ski-resort '+(r.id===selectedSkiId?"is-selected":"")+'" data-ski="'+esc(r.id)+'" aria-pressed="'+(r.id===selectedSkiId)+'">' +(r.logo_url?'<span class="ski-logo"><img src="'+esc(r.logo_url)+'" alt="'+esc(r.name)+' 공식 로고" loading="lazy"></span>':'<span class="ski-logo ski-logo-wordmark" aria-label="'+esc(r.name)+'">'+esc(r.logo_text||r.name)+'</span>')+'<strong>'+esc(r.name)+'</strong></button>').join("");picker.querySelectorAll("[data-ski]").forEach(b=>b.addEventListener("click",()=>{selectedSkiId=b.dataset.ski;renderSkiPicker();}));const resort=skiResorts.find(r=>r.id===selectedSkiId);if(!resort){panel.innerHTML="";return;}const webcams=Array.isArray(resort.webcams)?resort.webcams:[];const cards=webcams.length?webcams.map((cam,i)=>'<article class="ski-cam-card"><h3><span class="cam-number">'+(i+1)+'</span>'+esc(cam.name||("웹캠 "+(i+1)))+'</h3>'+(cam.stream_url?'<div class="ski-video-frame"><video class="ski-hls-video" controls muted autoplay playsinline preload="metadata" data-stream="'+esc(resolveStreamUrl(cam.stream_url))+'" aria-label="'+esc(resort.name+" "+(cam.name||"웹캠"))+'"></video><p class="ski-player-status" data-player-status hidden></p><button type="button" class="ski-play-button" data-play-stream hidden>다시 시도</button></div>':(cam.embed_allowed&&cam.embed_url?'<div class="ski-video-frame"><iframe src="'+esc(cam.embed_url)+'" title="'+esc(resort.name+" "+(cam.name||"웹캠"))+'" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>':'<div class="ski-video-placeholder"><span>📹</span><strong>'+esc(cam.name||("웹캠 "+(i+1)))+'</strong><p>공식 웹캠 페이지에서 영상을 확인할 수 있습니다.</p></div>'))+(cam.url?'<a class="ski-source-link" href="'+esc(cam.url)+'" target="_blank" rel="noopener noreferrer">공식 웹캠에서 영상 보기 ↗</a>':'')+'</article>').join(""):'<div class="ski-no-cams">아직 등록된 웹캠이 없습니다.<br><small>공식 웹캠 주소와 이용 조건을 확인한 뒤 추가합니다.</small></div>';panel.innerHTML='<div class="ski-panel-heading"><div><h2>'+esc(resort.name)+'</h2><span>'+esc(resort.region||"") + '</span></div><span class="source-status">'+webcams.length+'개 웹캠</span></div><div class="ski-cam-list">'+cards+'</div>';initHlsPlayers(panel);}
 const mountainMapShape='<img class="korea-outline" src="assets/korea-outline.svg" alt="대한민국 지도 윤곽">';
+let selectedMountainRegion=null;
+const MOUNTAIN_REGIONS=[
+{id:"seoul",name:"서울특별시",x:37.5,y:19.5},{id:"gyeonggi",name:"경기도",x:43,y:25},
+{id:"gangwon",name:"강원특별자치도",x:68,y:18},{id:"chungbuk",name:"충청북도",x:61,y:39},
+{id:"chungnam",name:"충청남도",x:40,y:44},{id:"jeonbuk",name:"전북특별자치도",x:50,y:57},
+{id:"jeonnam",name:"전라남도",x:38,y:73},{id:"gyeongbuk",name:"경상북도",x:76,y:43},
+{id:"gyeongnam",name:"경상남도",x:62,y:68},{id:"daegu",name:"대구광역시",x:78,y:56},
+{id:"busan",name:"부산광역시",x:83,y:72},{id:"jeju",name:"제주특별자치도",x:25,y:94}
+];
+const MOUNTAIN_REGION_ALIASES={"서울":"seoul","서울특별시":"seoul","경기":"gyeonggi","경기도":"gyeonggi","인천":"gyeonggi","인천광역시":"gyeonggi","강원":"gangwon","강원도":"gangwon","강원특별자치도":"gangwon","충북":"chungbuk","충청북도":"chungbuk","충남":"chungnam","충청남도":"chungnam","대전":"chungnam","대전광역시":"chungnam","세종":"chungnam","세종특별자치시":"chungnam","전북":"jeonbuk","전라북도":"jeonbuk","전북특별자치도":"jeonbuk","전남":"jeonnam","전라남도":"jeonnam","광주":"jeonnam","광주광역시":"jeonnam","경북":"gyeongbuk","경상북도":"gyeongbuk","경남":"gyeongnam","경상남도":"gyeongnam","울산":"gyeongnam","울산광역시":"gyeongnam","대구":"daegu","대구광역시":"daegu","부산":"busan","부산광역시":"busan","제주":"jeju","제주특별자치도":"jeju"};
+function mountainRegionId(camera){return MOUNTAIN_REGION_ALIASES[camera.region]||null;}
 function renderMountainMap(){
- const map=$("#mountainMap"),panel=$("#mountainWebcamPanel");if(!map||!panel)return;
- const mainland=mountainCameras.filter(c=>c.mountain!=="한라산"&&c.mountain!=="지리산");
- const halla=mountainCameras.filter(c=>c.mountain==="한라산");
- const jiri=mountainCameras.filter(c=>c.mountain==="지리산");
- const groups=[];
- mainland.forEach(c=>{
-   let group=groups.find(g=>g.some(p=>Math.abs(p.x-c.x)<=8.5&&Math.abs(p.y-c.y)<=8));
-   if(!group){group=[];groups.push(group);}
-   group.push(c);
- });
- const pins=[],stacks=[];
- groups.forEach(group=>{
-   if(group.length===1){
-     const c=group[0];
-     pins.push('<button type="button" class="mountain-pin '+(c.id===selectedMountainId?'is-selected':'')+' pin-'+esc(c.id)+'" data-mountain="'+esc(c.id)+'" style="left:'+c.x+'%;top:'+c.y+'%" aria-label="'+esc(c.name)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span><span class="mountain-pin-label">'+esc(c.name)+'</span></button>');
-     return;
-   }
-   const cx=group.reduce((n,c)=>n+c.x,0)/group.length;
-   const cy=group.reduce((n,c)=>n+c.y,0)/group.length;
-   group.forEach(c=>pins.push('<button type="button" class="mountain-pin mountain-pin-dot-only '+(c.id===selectedMountainId?'is-selected':'')+' pin-'+esc(c.id)+'" data-mountain="'+esc(c.id)+'" style="left:'+c.x+'%;top:'+c.y+'%" aria-label="'+esc(c.name)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span></button>'));
-   const items=group.map(c=>'<button type="button" class="mountain-cluster-item '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span>'+esc(c.name)+'</button>').join("");
-   stacks.push('<div class="mountain-cluster-list" style="left:'+Math.min(84,cx+1.5)+'%;top:'+Math.max(2,cy-(group.length*2.2))+'%">'+items+'</div>');
- });
- const makeList=(items,showMountain=false)=>items.map(c=>'<button type="button" class="mountain-halla-item '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedMountainId)+'"><span class="mountain-pin-dot"></span>'+esc(showMountain?c.name:c.name.replace(c.mountain+" ",""))+'</button>').join("");
- map.innerHTML=mountainMapShape+'<div class="mountain-pin-layer">'+pins.join("")+'</div>'+stacks.join("")+'<div class="mountain-halla-list" aria-label="한라산 카메라 지점">'+makeList(halla)+'</div><div class="mountain-jiri-list" aria-label="지리산 카메라 지점">'+makeList(jiri,true)+'</div>';
- map.querySelectorAll("[data-mountain]").forEach(b=>b.addEventListener("click",()=>{selectedMountainId=b.dataset.mountain;renderMountainMap();renderMountainPanel();if(window.matchMedia("(max-width:700px)").matches)panel.scrollIntoView({behavior:"smooth",block:"start"});}));
+ const map=$("#mountainMap"),panel=$("#mountainWebcamPanel"),list=$("#mountainRegionList");if(!map||!panel||!list)return;
+ const counts={};mountainCameras.forEach(c=>{const id=mountainRegionId(c);if(id)counts[id]=(counts[id]||0)+1;});
+ const regionButtons=MOUNTAIN_REGIONS.map(r=>'<button type="button" class="mountain-region-hit '+(r.id===selectedMountainRegion?'is-selected':'')+'" data-region="'+r.id+'" style="left:'+r.x+'%;top:'+r.y+'%" aria-pressed="'+(r.id===selectedMountainRegion)+'"><span>'+esc(r.name)+'</span>'+(counts[r.id]?'<small>'+counts[r.id]+'</small>':'')+'</button>').join("");
+ map.innerHTML=mountainMapShape+'<div class="mountain-region-layer">'+regionButtons+'</div>';
+ map.querySelectorAll("[data-region]").forEach(b=>b.addEventListener("click",()=>{selectedMountainRegion=b.dataset.region;selectedMountainId=null;renderMountainMap();if(window.matchMedia("(max-width:700px)").matches)list.scrollIntoView({behavior:"smooth",block:"start"});}));
+ const region=MOUNTAIN_REGIONS.find(r=>r.id===selectedMountainRegion);
+ const items=selectedMountainRegion?mountainCameras.filter(c=>mountainRegionId(c)===selectedMountainRegion):[];
+ list.innerHTML=region?'<div class="mountain-region-list-heading"><strong>'+esc(region.name)+'</strong><span>'+items.length+'개 웹캠 지점</span></div>'+(items.length?'<div class="mountain-camera-picker">'+items.map(c=>'<button type="button" class="mountain-camera-choice '+(c.id===selectedMountainId?'is-selected':'')+'" data-mountain="'+esc(c.id)+'" aria-pressed="'+(c.id===selectedMountainId)+'">'+esc(c.name)+'<span>영상 보기</span></button>').join("")+'</div>':'<div class="mountain-region-empty">현재 이 지역에 등록된 산 웹캠이 없습니다.</div>'):'<div class="mountain-region-prompt">지도에서 지역을 선택하면 해당 지역의 산 웹캠 목록이 표시됩니다.</div>';
+ list.querySelectorAll("[data-mountain]").forEach(b=>b.addEventListener("click",()=>{selectedMountainId=b.dataset.mountain;renderMountainMap();renderMountainPanel();if(window.matchMedia("(max-width:700px)").matches)panel.scrollIntoView({behavior:"smooth",block:"start"});}));
  $("#mountainCount").textContent=mountainCameras.length+"개 지점";
  renderMountainPanel();
 }
 function renderMountainPanel(){
  const panel=$("#mountainWebcamPanel");if(!panel)return;
  const c=mountainCameras.find(x=>x.id===selectedMountainId);
- if(!c){panel.innerHTML='<div class="mountain-empty">지도에서 산 이름을 선택하면 웹캠이 여기에 표시됩니다.</div>';return;}
+ if(!c){panel.innerHTML='<div class="mountain-empty">위 목록에서 산 웹캠을 선택하면 영상이 여기에 표시됩니다.</div>';return;}
  const isHalla=c.id.startsWith("halla-");
  const isSeorak=c.id==="seorak-ulsanbawi";
  const maintenance=c.connection_status==="maintenance";
