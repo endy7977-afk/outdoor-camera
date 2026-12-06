@@ -9,12 +9,13 @@
     "url": "https://m.knps.or.kr/live/bukhan.do",
     "mode": "official-embed",
     "rights_status": "commercial_embedding_not_verified",
-    "connection_status": "official-live-page",
+    "connection_status": "maintenance",
     "x": 37.28,
     "y": 19.83,
     "latitude": 37.61115,
     "longitude": 126.93033,
-    "external_only": true
+    "external_only": true,
+    "status_note": "최근 공식 영상에서 재생 장애 또는 점검이 보고되어 정상 재생 여부 재확인이 필요합니다."
   },
   {
     "id": "bukhansan-sapaesan",
@@ -26,12 +27,13 @@
     "url": "https://m.knps.or.kr/live/cctv14.do",
     "mode": "official-embed",
     "rights_status": "commercial_embedding_not_verified",
-    "connection_status": "official-live-page",
+    "connection_status": "maintenance",
     "x": 38.93,
     "y": 17.66,
     "latitude": 37.72,
     "longitude": 127.02,
-    "external_only": true
+    "external_only": true,
+    "status_note": "최근 공식 영상에서 재생 장애 또는 점검이 보고되어 정상 재생 여부 재확인이 필요합니다."
   },
   {
     "id": "seorak-ulsanbawi",
@@ -196,12 +198,13 @@
     "url": "https://m.knps.or.kr/live/cctv7.do",
     "mode": "official-embed",
     "rights_status": "commercial_embedding_not_verified",
-    "connection_status": "official-live-page",
+    "connection_status": "maintenance",
     "x": 48.9,
     "y": 65.24,
     "latitude": 35.33222,
     "longitude": 127.71639,
-    "external_only": true
+    "external_only": true,
+    "status_note": "최근 공식 영상에서 재생 장애 또는 점검이 보고되어 정상 재생 여부 재확인이 필요합니다."
   },
   {
     "id": "mudeungsan-jangbuljae",
