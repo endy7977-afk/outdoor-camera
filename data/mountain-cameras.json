@@ -121,7 +121,7 @@
   {
     "id": "gyeryongsan-sinseonbong",
     "category": "mountain",
-    "name": "계룡산 신선봉",
+    "name": "계룡산 천황봉",
     "mountain": "계룡산",
     "region": "충남",
     "provider": "국립공원공단",
@@ -280,17 +280,6 @@
     "region": "전북",
     "provider": "국립공원공단",
     "url": "https://m.knps.or.kr/live/cctv18.do",
-    "mode": "official-embed",
-    "connection_status": "official-live-page"
-  },
-  {
-    "id": "taean-hakampo",
-    "category": "mountain",
-    "name": "태안해안 학암포",
-    "mountain": "태안해안국립공원",
-    "region": "충남",
-    "provider": "국립공원공단",
-    "url": "https://m.knps.or.kr/live/cctv21.do",
     "mode": "official-embed",
     "connection_status": "official-live-page"
   },
