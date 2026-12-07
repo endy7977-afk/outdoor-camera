@@ -18519,11 +18519,11 @@
         "골팡"
       ],
       "coordinates": {
-        "latitude": 34.8406281343,
-        "longitude": 128.0613311358
+        "latitude": 34.83647618478586,
+        "longitude": 128.07440602348757
       },
-      "coordinatesSource": "국민체육진흥공단 전국 체육시설 데이터",
-      "coordinatesQuality": "unique-address-match",
+      "coordinatesSource": "Kakao Local 골프장 카테고리 매칭 + South Cape 공식 주소 대조",
+      "coordinatesQuality": "matched-golf-course-place",
       "coordinatesQuery": "경남 남해군"
     },
     {
@@ -24330,11 +24330,11 @@
         "골프존 티스캐너"
       ],
       "coordinates": {
-        "latitude": 36.5678489545,
-        "longitude": 128.773668621
+        "latitude": 36.567358739103376,
+        "longitude": 128.77349097693178
       },
-      "coordinatesSource": "국민체육진흥공단 전국 체육시설 데이터",
-      "coordinatesQuality": "unique-address-match",
+      "coordinatesSource": "Kakao Local 골프장 카테고리 매칭 + 안동레이크GC 공식 주소 대조",
+      "coordinatesQuality": "matched-golf-course-place",
       "coordinatesQuery": "경북 안동시"
     },
     {
