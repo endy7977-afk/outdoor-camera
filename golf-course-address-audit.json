@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T07:22:10.674115+00:00",
+  "generatedAt": "2026-12-07T08:01:28.861945+00:00",
   "provider": "Kakao Local golf-category keyword search + coordinate reverse geocoding",
   "totalCourses": 629,
-  "flaggedCount": 267,
+  "flaggedCount": 263,
   "flagged": [
     {
       "id": "taegisan-nine",
@@ -4268,128 +4268,6 @@
       "coordinateAddressText": "충청남도 아산시 시민로 456"
     },
     {
-      "id": "directory-096",
-      "name": "사우스케이프CC",
-      "regionStored": "경상남도",
-      "cityStored": "경남 남해군",
-      "addressStored": "경남 남해군",
-      "coordinatesStored": {
-        "latitude": 34.8377033412786,
-        "longitude": 127.892653150096
-      },
-      "issues": [
-        "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
-        "REQUIRES_MANUAL_COORDINATE_REVIEW"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "사우스케이프오너스클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "1644-0280",
-          "latitude": 34.83647618478586,
-          "longitude": 128.07440602348757,
-          "score": 0.706,
-          "distanceFromStoredKm": 16.559
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "사우스케이프오너스클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "1644-0280",
-        "latitude": 34.83647618478586,
-        "longitude": 128.07440602348757,
-        "score": 0.706,
-        "distanceFromStoredKm": 16.559
-      },
-      "matchedPlaceAddress": {
-        "roadAddress": "",
-        "parcelAddress": "경남 남해군 창선면 진동리 1361",
-        "sido": "경남",
-        "sigungu": "남해군",
-        "eupmyeondong": "창선면 진동리"
-      },
-      "matchedPlaceRegion": {
-        "sido": "경상남도",
-        "sigungu": "남해군",
-        "eupmyeondong": "창선면"
-      },
-      "coordinateDistanceKm": 16.559,
-      "coordinateAddress": {
-        "roadAddress": "경상남도 남해군 남해읍 망운로9번길 12",
-        "parcelAddress": "경남 남해군 남해읍 북변리 140-5",
-        "sido": "경남",
-        "sigungu": "남해군",
-        "eupmyeondong": "남해읍"
-      },
-      "coordinateRegion": {
-        "sido": "경상남도",
-        "sigungu": "남해군",
-        "eupmyeondong": "남해읍"
-      },
-      "coordinateAddressText": "경상남도 남해군 남해읍 망운로9번길 12"
-    },
-    {
-      "id": "directory-099",
-      "name": "아난티 남해CC",
-      "regionStored": "경상남도",
-      "cityStored": "경남 남해군",
-      "addressStored": "경남 남해군",
-      "coordinatesStored": {
-        "latitude": 34.8377033412786,
-        "longitude": 127.892653150096
-      },
-      "issues": [
-        "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
-        "REQUIRES_MANUAL_COORDINATE_REVIEW"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "아난티남해GC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "1877-8448",
-          "latitude": 34.77672764596254,
-          "longitude": 127.8518338521368,
-          "score": 1.0,
-          "distanceFromStoredKm": 7.723
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "아난티남해GC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "1877-8448",
-        "latitude": 34.77672764596254,
-        "longitude": 127.8518338521368,
-        "score": 1.0,
-        "distanceFromStoredKm": 7.723
-      },
-      "matchedPlaceAddress": {
-        "roadAddress": "경상남도 남해군 남면 남서대로1179번길 40-109",
-        "parcelAddress": "경남 남해군 남면 덕월리 316",
-        "sido": "경남",
-        "sigungu": "남해군",
-        "eupmyeondong": "남면"
-      },
-      "matchedPlaceRegion": {
-        "sido": "경상남도",
-        "sigungu": "남해군",
-        "eupmyeondong": "남면"
-      },
-      "coordinateDistanceKm": 7.723,
-      "coordinateAddress": {
-        "roadAddress": "경상남도 남해군 남해읍 망운로9번길 12",
-        "parcelAddress": "경남 남해군 남해읍 북변리 140-5",
-        "sido": "경남",
-        "sigungu": "남해군",
-        "eupmyeondong": "남해읍"
-      },
-      "coordinateRegion": {
-        "sido": "경상남도",
-        "sigungu": "남해군",
-        "eupmyeondong": "남해읍"
-      },
-      "coordinateAddressText": "경상남도 남해군 남해읍 망운로9번길 12"
-    },
-    {
       "id": "directory-103",
       "name": "블루원 대구CC",
       "regionStored": "대구광역시",
@@ -5417,17 +5295,16 @@
     {
       "id": "directory-187",
       "name": "인터불고CC",
-      "regionStored": "대구광역시",
-      "cityStored": "대구 동구",
-      "addressStored": "대구 동구",
+      "regionStored": "경상북도",
+      "cityStored": "경산시 평산동",
+      "addressStored": "경상북도 경산시 삼성현로 614-26",
       "coordinatesStored": {
-        "latitude": 35.7987802549035,
-        "longitude": 128.76436913628248
+        "latitude": 35.810964,
+        "longitude": 128.776617
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
         "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -5438,7 +5315,7 @@
           "latitude": 37.33267085445619,
           "longitude": 127.97456063967397,
           "score": 0.667,
-          "distanceFromStoredKm": 184.513
+          "distanceFromStoredKm": 183.692
         }
       ],
       "matchedGolfPlace": {
@@ -5448,7 +5325,7 @@
         "latitude": 37.33267085445619,
         "longitude": 127.97456063967397,
         "score": 0.667,
-        "distanceFromStoredKm": 184.513
+        "distanceFromStoredKm": 183.692
       },
       "matchedPlaceAddress": {
         "roadAddress": "강원특별자치도 원주시 동부순환로 200",
@@ -5462,10 +5339,10 @@
         "sigungu": "원주시",
         "eupmyeondong": "반곡동"
       },
-      "coordinateDistanceKm": 184.513,
+      "coordinateDistanceKm": 183.692,
       "coordinateAddress": {
-        "roadAddress": "경상북도 경산시 삼성현로 614-26",
-        "parcelAddress": "경북 경산시 평산동 542-16",
+        "roadAddress": "",
+        "parcelAddress": "경북 경산시 평산동 51",
         "sido": "경북",
         "sigungu": "경산시",
         "eupmyeondong": "평산동"
@@ -5475,68 +5352,7 @@
         "sigungu": "경산시",
         "eupmyeondong": "평산동"
       },
-      "coordinateAddressText": "경상북도 경산시 삼성현로 614-26"
-    },
-    {
-      "id": "directory-189",
-      "name": "서라벌GC",
-      "regionStored": "경상북도",
-      "cityStored": "경북 경주시",
-      "addressStored": "경북 경주시",
-      "coordinatesStored": {
-        "latitude": 35.8562184605104,
-        "longitude": 129.224781713089
-      },
-      "issues": [
-        "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
-        "REQUIRES_MANUAL_COORDINATE_REVIEW"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "서라벌골프클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "054-773-7000",
-          "latitude": 35.6930156576215,
-          "longitude": 129.274180028684,
-          "score": 1.0,
-          "distanceFromStoredKm": 18.653
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "서라벌골프클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "054-773-7000",
-        "latitude": 35.6930156576215,
-        "longitude": 129.274180028684,
-        "score": 1.0,
-        "distanceFromStoredKm": 18.653
-      },
-      "matchedPlaceAddress": {
-        "roadAddress": "경상북도 경주시 외동읍 내외로 577-189",
-        "parcelAddress": "경북 경주시 외동읍 석계리 산 1",
-        "sido": "경북",
-        "sigungu": "경주시",
-        "eupmyeondong": "외동읍"
-      },
-      "matchedPlaceRegion": {
-        "sido": "경상북도",
-        "sigungu": "경주시",
-        "eupmyeondong": "외동읍"
-      },
-      "coordinateDistanceKm": 18.653,
-      "coordinateAddress": {
-        "roadAddress": "경상북도 경주시 양정로 260",
-        "parcelAddress": "경북 경주시 동천동 800",
-        "sido": "경북",
-        "sigungu": "경주시",
-        "eupmyeondong": "동천동"
-      },
-      "coordinateRegion": {
-        "sido": "경상북도",
-        "sigungu": "경주시",
-        "eupmyeondong": "동천동"
-      },
-      "coordinateAddressText": "경상북도 경주시 양정로 260"
+      "coordinateAddressText": "경북 경산시 평산동 51"
     },
     {
       "id": "directory-191",
@@ -6394,67 +6210,6 @@
         "eupmyeondong": "영덕읍"
       },
       "coordinateAddressText": "경상북도 영덕군 영덕읍 군청길 116"
-    },
-    {
-      "id": "directory-230",
-      "name": "안동레이크GC",
-      "regionStored": "경상북도",
-      "cityStored": "경북 안동시",
-      "addressStored": "경북 안동시",
-      "coordinatesStored": {
-        "latitude": 36.568460763249,
-        "longitude": 128.729587379397
-      },
-      "issues": [
-        "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
-        "REQUIRES_MANUAL_COORDINATE_REVIEW"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "안동레이크골프클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "054-821-9191",
-          "latitude": 36.567358739103376,
-          "longitude": 128.77349097693178,
-          "score": 1.0,
-          "distanceFromStoredKm": 3.916
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "안동레이크골프클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "054-821-9191",
-        "latitude": 36.567358739103376,
-        "longitude": 128.77349097693178,
-        "score": 1.0,
-        "distanceFromStoredKm": 3.916
-      },
-      "matchedPlaceAddress": {
-        "roadAddress": "",
-        "parcelAddress": "경북 안동시 성곡동 1572",
-        "sido": "경북",
-        "sigungu": "안동시",
-        "eupmyeondong": "성곡동"
-      },
-      "matchedPlaceRegion": {
-        "sido": "경상북도",
-        "sigungu": "안동시",
-        "eupmyeondong": "성곡동"
-      },
-      "coordinateDistanceKm": 3.916,
-      "coordinateAddress": {
-        "roadAddress": "경상북도 안동시 퇴계로 115",
-        "parcelAddress": "경북 안동시 명륜동 344",
-        "sido": "경북",
-        "sigungu": "안동시",
-        "eupmyeondong": "명륜동"
-      },
-      "coordinateRegion": {
-        "sido": "경상북도",
-        "sigungu": "안동시",
-        "eupmyeondong": "명륜동"
-      },
-      "coordinateAddressText": "경상북도 안동시 퇴계로 115"
     },
     {
       "id": "directory-241",
