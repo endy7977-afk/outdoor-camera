@@ -14338,13 +14338,13 @@
       "cameraStatus": "camera-research-pending",
       "registrySource": "골프장별 실명 확인 · 오펠골프클럽 공식 홈페이지 및 주소 확인",
       "directoryStatus": "user-confirmed-distinct-course",
-      "officialUrl": "https://www.ophelgc.com/_Gunwi/",
+      "officialUrl": "https://www.ophelgc.com/_Gunwi",
       "coordinates": {
-        "latitude": 36.112540840043245,
-        "longitude": 128.68086996260155
+        "latitude": 36.1124971131,
+        "longitude": 128.679362046
       },
-      "coordinatesSource": "Kakao Local golf-category keyword search",
-      "coordinatesQuality": "golf-place-name-match",
+      "coordinatesSource": "공공 체육시설 데이터(2026-08-28 수정)",
+      "coordinatesQuality": "facility-registry-coordinate",
       "coordinatesQuery": "군위오펠GC"
     },
     {
@@ -41064,7 +41064,7 @@
       "city": "고령군",
       "address": "경상북도 고령군 다산면 벌지로 175-115",
       "provider": "고령오펠골프클럽",
-      "officialUrl": "https://www.ophelgc.com/_Goryeong/",
+      "officialUrl": "https://www.ophelgc.com/",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
