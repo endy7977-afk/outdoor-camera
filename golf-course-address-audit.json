@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-07T03:27:43.487077+00:00",
   "provider": "Kakao Local golf-category keyword search + coordinate reverse geocoding",
   "totalCourses": 629,
-  "flaggedCount": 322,
+  "flaggedCount": 301,
   "flagged": [
     {
       "id": "taegisan-nine",
@@ -422,54 +422,6 @@
         "eupmyeondong": "봉황동"
       },
       "coordinateAddressText": "충청남도 공주시 봉황로 1"
-    },
-    {
-      "id": "winchester",
-      "name": "윈체스트CC",
-      "regionStored": "충청남도",
-      "cityStored": "서산시",
-      "addressStored": "충남 서산시",
-      "coordinatesStored": {
-        "latitude": 36.959937056243895,
-        "longitude": 127.28748533877378
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "윈체스트골프클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "031-678-9000",
-          "latitude": 36.959937056243895,
-          "longitude": 127.28748533877378,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "윈체스트골프클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "031-678-9000",
-        "latitude": 36.959937056243895,
-        "longitude": 127.28748533877378,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "경기도 안성시 서운면 오촌길 97-31",
-        "parcelAddress": "경기 안성시 서운면 오촌리 173-4",
-        "sido": "경기",
-        "sigungu": "안성시",
-        "eupmyeondong": "서운면"
-      },
-      "coordinateRegion": {
-        "sido": "경기도",
-        "sigungu": "안성시",
-        "eupmyeondong": "서운면"
-      },
-      "coordinateAddressText": "경기도 안성시 서운면 오촌길 97-31"
     },
     {
       "id": "seosan-thehill",
@@ -1725,63 +1677,6 @@
       }
     },
     {
-      "id": "kgba-5-08",
-      "name": "유성CC",
-      "regionStored": "충청남도",
-      "cityStored": "대전 유성구",
-      "addressStored": "대전 유성구 현충원로 200",
-      "coordinatesStored": {
-        "latitude": 36.35459894823412,
-        "longitude": 127.29069469151182
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "유성CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "042-822-7103",
-          "latitude": 36.35459894823412,
-          "longitude": 127.29069469151182,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        },
-        {
-          "placeName": "유성관광",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "042-823-7103",
-          "latitude": 36.353733843237,
-          "longitude": 127.290313799755,
-          "score": 0.667,
-          "distanceFromStoredKm": 0.102
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "유성CC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "042-822-7103",
-        "latitude": 36.35459894823412,
-        "longitude": 127.29069469151182,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "대전광역시 유성구 현충원로 200",
-        "parcelAddress": "대전 유성구 덕명동 215-7",
-        "sido": "대전",
-        "sigungu": "유성구",
-        "eupmyeondong": "덕명동"
-      },
-      "coordinateRegion": {
-        "sido": "대전광역시",
-        "sigungu": "유성구",
-        "eupmyeondong": "덕명동"
-      },
-      "coordinateAddressText": "대전광역시 유성구 현충원로 200"
-    },
-    {
       "id": "kgba-5-10",
       "name": "올데이 임페리얼레이크CC",
       "regionStored": "충청남도",
@@ -2216,63 +2111,6 @@
         "sigungu": "순천시",
         "eupmyeondong": "별량면"
       }
-    },
-    {
-      "id": "kgba-6-07",
-      "name": "파인비치CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 진도군",
-      "addressStored": "전남 진도군",
-      "coordinatesStored": {
-        "latitude": 34.69671822966634,
-        "longitude": 126.26240123296574
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "파인비치",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "061-530-7700",
-          "latitude": 34.69671822966634,
-          "longitude": 126.26240123296574,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        },
-        {
-          "placeName": "파인비치골프링크스 오시아노코스",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "",
-          "latitude": 34.697086527923425,
-          "longitude": 126.2638298730371,
-          "score": 0.421,
-          "distanceFromStoredKm": 0.137
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "파인비치",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "061-530-7700",
-        "latitude": 34.69671822966634,
-        "longitude": 126.26240123296574,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 해남군 화원면 시아로 224",
-        "parcelAddress": "전남광주통합특별시 해남군 화원면 주광리 산 19",
-        "sido": "전남광주통합특별시",
-        "sigungu": "해남군",
-        "eupmyeondong": "화원면"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "해남군",
-        "eupmyeondong": "화원면"
-      },
-      "coordinateAddressText": "전남광주통합특별시 해남군 화원면 시아로 224"
     },
     {
       "id": "kgba-6-08",
@@ -2783,54 +2621,6 @@
       "coordinateAddressText": "부산 기장군 정관읍 병산리 산 2-1"
     },
     {
-      "id": "kgba-7-07",
-      "name": "팔공CC",
-      "regionStored": "경상북도",
-      "cityStored": "대구 동구",
-      "addressStored": "대구 동구 팔공산로237길 186",
-      "coordinatesStored": {
-        "latitude": 35.990030595084946,
-        "longitude": 128.72149431122608
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "팔공컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "053-982-8080",
-          "latitude": 35.990030595084946,
-          "longitude": 128.72149431122608,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "팔공컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "053-982-8080",
-        "latitude": 35.990030595084946,
-        "longitude": 128.72149431122608,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "대구광역시 동구 팔공산로237길 186",
-        "parcelAddress": "대구 동구 도학동 산 1-1",
-        "sido": "대구",
-        "sigungu": "동구",
-        "eupmyeondong": "도학동"
-      },
-      "coordinateRegion": {
-        "sido": "대구광역시",
-        "sigungu": "동구",
-        "eupmyeondong": "도학동"
-      },
-      "coordinateAddressText": "대구광역시 동구 팔공산로237길 186"
-    },
-    {
       "id": "kgba-7-08",
       "name": "파미힐스CC",
       "regionStored": "경상남도",
@@ -2877,102 +2667,6 @@
         "eupmyeondong": "왜관읍"
       },
       "coordinateAddressText": "경상북도 칠곡군 왜관읍 봉계로 263"
-    },
-    {
-      "id": "kgba-7-11",
-      "name": "이지스카이CC",
-      "regionStored": "경상북도",
-      "cityStored": "경북 군위군",
-      "addressStored": "경북 군위군",
-      "coordinatesStored": {
-        "latitude": 36.28906335895967,
-        "longitude": 128.53951784677787
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "이지스카이CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "054-380-9200",
-          "latitude": 36.28906335895967,
-          "longitude": 128.53951784677787,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "이지스카이CC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "054-380-9200",
-        "latitude": 36.28906335895967,
-        "longitude": 128.53951784677787,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "대구광역시 군위군 군위읍 대흥1길 48-100",
-        "parcelAddress": "대구 군위군 군위읍 대흥리 978",
-        "sido": "대구",
-        "sigungu": "군위군",
-        "eupmyeondong": "군위읍"
-      },
-      "coordinateRegion": {
-        "sido": "대구광역시",
-        "sigungu": "군위군",
-        "eupmyeondong": "군위읍"
-      },
-      "coordinateAddressText": "대구광역시 군위군 군위읍 대흥1길 48-100"
-    },
-    {
-      "id": "kgba-7-12",
-      "name": "울산CC",
-      "regionStored": "경상남도",
-      "cityStored": "울산 울주군",
-      "addressStored": "울산 울주군",
-      "coordinatesStored": {
-        "latitude": 35.44152963808451,
-        "longitude": 129.18711012915264
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "울산컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "052-225-0707",
-          "latitude": 35.44152963808451,
-          "longitude": 129.18711012915264,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "울산컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "052-225-0707",
-        "latitude": 35.44152963808451,
-        "longitude": 129.18711012915264,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "울산광역시 울주군 웅촌면 웅촌로 1",
-        "parcelAddress": "울산 울주군 웅촌면 대대리 1527",
-        "sido": "울산",
-        "sigungu": "울주군",
-        "eupmyeondong": "웅촌면"
-      },
-      "coordinateRegion": {
-        "sido": "울산광역시",
-        "sigungu": "울주군",
-        "eupmyeondong": "웅촌면"
-      },
-      "coordinateAddressText": "울산광역시 울주군 웅촌면 웅촌로 1"
     },
     {
       "id": "kgba-7-15",
@@ -3025,216 +2719,6 @@
         "sigungu": "사천시",
         "eupmyeondong": "곤양면"
       }
-    },
-    {
-      "id": "kgba-7-18",
-      "name": "부산CC",
-      "regionStored": "경상남도",
-      "cityStored": "부산 금정구",
-      "addressStored": "부산 금정구",
-      "coordinatesStored": {
-        "latitude": 35.2995211598539,
-        "longitude": 129.094333596075
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "부산컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "051-509-0707",
-          "latitude": 35.2995211598539,
-          "longitude": 129.094333596075,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        },
-        {
-          "placeName": "동부산컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "055-388-1315",
-          "latitude": 35.362968932544014,
-          "longitude": 129.18250437132,
-          "score": 0.8,
-          "distanceFromStoredKm": 10.649
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "부산컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "051-509-0707",
-        "latitude": 35.2995211598539,
-        "longitude": 129.094333596075,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "부산광역시 금정구 중앙대로2327번길 112",
-        "parcelAddress": "부산 금정구 노포동 368",
-        "sido": "부산",
-        "sigungu": "금정구",
-        "eupmyeondong": "노포동"
-      },
-      "coordinateRegion": {
-        "sido": "부산광역시",
-        "sigungu": "금정구",
-        "eupmyeondong": "노포동"
-      },
-      "coordinateAddressText": "부산광역시 금정구 중앙대로2327번길 112"
-    },
-    {
-      "id": "kgba-7-20",
-      "name": "보라CC",
-      "regionStored": "경상남도",
-      "cityStored": "부산 기장군",
-      "addressStored": "부산 기장군",
-      "coordinatesStored": {
-        "latitude": 35.493188601149505,
-        "longitude": 129.13379090010704
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "보라컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "052-255-1000",
-          "latitude": 35.493188601149505,
-          "longitude": 129.13379090010704,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        },
-        {
-          "placeName": "칠곡왜관 보라파크골프장",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "",
-          "latitude": 35.9298183784724,
-          "longitude": 128.409785250473,
-          "score": 0.4,
-          "distanceFromStoredKm": 81.426
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "보라컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "052-255-1000",
-        "latitude": 35.493188601149505,
-        "longitude": 129.13379090010704,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "울산광역시 울주군 삼동면 삼동로 404",
-        "parcelAddress": "울산 울주군 삼동면 금곡리 547-14",
-        "sido": "울산",
-        "sigungu": "울주군",
-        "eupmyeondong": "삼동면"
-      },
-      "coordinateRegion": {
-        "sido": "울산광역시",
-        "sigungu": "울주군",
-        "eupmyeondong": "삼동면"
-      },
-      "coordinateAddressText": "울산광역시 울주군 삼동면 삼동로 404"
-    },
-    {
-      "id": "kgba-7-21",
-      "name": "베이사이드CC",
-      "regionStored": "경상남도",
-      "cityStored": "경남 창원시",
-      "addressStored": "경남 창원시",
-      "coordinatesStored": {
-        "latitude": 35.27644705757488,
-        "longitude": 129.24254914742477
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "베이사이드골프클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "051-930-0000",
-          "latitude": 35.27644705757488,
-          "longitude": 129.24254914742477,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "베이사이드골프클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "051-930-0000",
-        "latitude": 35.27644705757488,
-        "longitude": 129.24254914742477,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "부산광역시 기장군 일광읍 이천8길 100",
-        "parcelAddress": "부산 기장군 일광읍 이천리 산 32",
-        "sido": "부산",
-        "sigungu": "기장군",
-        "eupmyeondong": "일광읍"
-      },
-      "coordinateRegion": {
-        "sido": "부산광역시",
-        "sigungu": "기장군",
-        "eupmyeondong": "일광읍"
-      },
-      "coordinateAddressText": "부산광역시 기장군 일광읍 이천8길 100"
-    },
-    {
-      "id": "kgba-7-25",
-      "name": "동부산CC",
-      "regionStored": "경상남도",
-      "cityStored": "부산 기장군",
-      "addressStored": "부산 기장군",
-      "coordinatesStored": {
-        "latitude": 35.362968932544014,
-        "longitude": 129.18250437132
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "동부산컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "055-388-1315",
-          "latitude": 35.362968932544014,
-          "longitude": 129.18250437132,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "동부산컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "055-388-1315",
-        "latitude": 35.362968932544014,
-        "longitude": 129.18250437132,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "경상남도 양산시 매곡외산로 282",
-        "parcelAddress": "경남 양산시 매곡동 산 100",
-        "sido": "경남",
-        "sigungu": "양산시",
-        "eupmyeondong": "매곡동"
-      },
-      "coordinateRegion": {
-        "sido": "경상남도",
-        "sigungu": "양산시",
-        "eupmyeondong": "매곡동"
-      },
-      "coordinateAddressText": "경상남도 양산시 매곡외산로 282"
     },
     {
       "id": "kgba-7-26",
@@ -5480,54 +4964,6 @@
       "coordinateAddressText": "충청남도 당진시 시청1로 1"
     },
     {
-      "id": "directory-167",
-      "name": "스톤게이트CC",
-      "regionStored": "경상남도",
-      "cityStored": "경남 창원시",
-      "addressStored": "경남 창원시",
-      "coordinatesStored": {
-        "latitude": 35.28362125265761,
-        "longitude": 129.20148323836165
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "스톤게이트CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "051-722-7000",
-          "latitude": 35.28362125265761,
-          "longitude": 129.20148323836165,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "스톤게이트CC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "051-722-7000",
-        "latitude": 35.28362125265761,
-        "longitude": 129.20148323836165,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "",
-        "parcelAddress": "부산 기장군 일광읍 용천리 산 239",
-        "sido": "부산",
-        "sigungu": "기장군",
-        "eupmyeondong": "일광읍 용천리"
-      },
-      "coordinateRegion": {
-        "sido": "부산광역시",
-        "sigungu": "기장군",
-        "eupmyeondong": "일광읍"
-      },
-      "coordinateAddressText": "부산 기장군 일광읍 용천리 산 239"
-    },
-    {
       "id": "directory-172",
       "name": "거제CC",
       "regionStored": "경상남도",
@@ -5764,63 +5200,6 @@
         "eupmyeondong": "진도읍"
       },
       "coordinateAddressText": "전남광주통합특별시 진도군 진도읍 철마길 25"
-    },
-    {
-      "id": "directory-181",
-      "name": "아시아드CC",
-      "regionStored": "부산광역시",
-      "cityStored": "부산 북구",
-      "addressStored": "부산 북구",
-      "coordinatesStored": {
-        "latitude": 35.28723645276212,
-        "longitude": 129.2401454302479
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "아시아드CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "051-720-6000",
-          "latitude": 35.28723645276212,
-          "longitude": 129.2401454302479,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        },
-        {
-          "placeName": "인천아시아드주경기장 파크골프장",
-          "category": "스포츠,레저 > 골프 > 파크골프장",
-          "phone": "",
-          "latitude": 37.54180169188443,
-          "longitude": 126.66763131429033,
-          "score": 0.5,
-          "distanceFromStoredKm": 341.989
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "아시아드CC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "051-720-6000",
-        "latitude": 35.28723645276212,
-        "longitude": 129.2401454302479,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "부산광역시 기장군 일광읍 차양길 26",
-        "parcelAddress": "부산 기장군 일광읍 이천리 945",
-        "sido": "부산",
-        "sigungu": "기장군",
-        "eupmyeondong": "일광읍"
-      },
-      "coordinateRegion": {
-        "sido": "부산광역시",
-        "sigungu": "기장군",
-        "eupmyeondong": "일광읍"
-      },
-      "coordinateAddressText": "부산광역시 기장군 일광읍 차양길 26"
     },
     {
       "id": "directory-184",
@@ -6349,54 +5728,6 @@
       "coordinateAddressText": "경상남도 산청군 산청읍 산엔청로 1"
     },
     {
-      "id": "directory-211",
-      "name": "파라지오CC",
-      "regionStored": "경상남도",
-      "cityStored": "경남 하동군",
-      "addressStored": "경남 하동군",
-      "coordinatesStored": {
-        "latitude": 36.292757066427846,
-        "longitude": 128.55343851319896
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "파라지오컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "054-833-6200",
-          "latitude": 36.292757066427846,
-          "longitude": 128.55343851319896,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "파라지오컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "054-833-6200",
-        "latitude": 36.292757066427846,
-        "longitude": 128.55343851319896,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "경상북도 의성군 봉양면 농공마전길 167",
-        "parcelAddress": "경북 의성군 봉양면 신평리 산 50",
-        "sido": "경북",
-        "sigungu": "의성군",
-        "eupmyeondong": "봉양면"
-      },
-      "coordinateRegion": {
-        "sido": "경상북도",
-        "sigungu": "의성군",
-        "eupmyeondong": "봉양면"
-      },
-      "coordinateAddressText": "경상북도 의성군 봉양면 농공마전길 167"
-    },
-    {
       "id": "directory-214",
       "name": "레이크힐스경남CC",
       "regionStored": "경상남도",
@@ -6815,63 +6146,6 @@
       "coordinateAddressText": "경상북도 안동시 퇴계로 115"
     },
     {
-      "id": "directory-231",
-      "name": "삼삼CC",
-      "regionStored": "경상북도",
-      "cityStored": "경북 경주시",
-      "addressStored": "경북 경주시",
-      "coordinatesStored": {
-        "latitude": 35.110779755745,
-        "longitude": 128.047619356247
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "삼삼컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "055-958-3300",
-          "latitude": 35.110779755745,
-          "longitude": 128.047619356247,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        },
-        {
-          "placeName": "삼삼레져개발",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "055-958-3333",
-          "latitude": 35.1107725081035,
-          "longitude": 128.047623650881,
-          "score": 0.5,
-          "distanceFromStoredKm": 0.001
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "삼삼컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "055-958-3300",
-        "latitude": 35.110779755745,
-        "longitude": 128.047619356247,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "경상남도 사천시 축동면 화당산로 224",
-        "parcelAddress": "경남 사천시 축동면 반용리 산 111-2",
-        "sido": "경남",
-        "sigungu": "사천시",
-        "eupmyeondong": "축동면"
-      },
-      "coordinateRegion": {
-        "sido": "경상남도",
-        "sigungu": "사천시",
-        "eupmyeondong": "축동면"
-      },
-      "coordinateAddressText": "경상남도 사천시 축동면 화당산로 224"
-    },
-    {
       "id": "directory-241",
       "name": "에덴밸리CC",
       "regionStored": "경상남도",
@@ -6897,54 +6171,6 @@
         "eupmyeondong": "원동면"
       },
       "coordinateAddressText": "경상남도 양산시 어실로 910"
-    },
-    {
-      "id": "directory-248",
-      "name": "구니CC",
-      "regionStored": "경상북도",
-      "cityStored": "경북 군위군",
-      "addressStored": "경북 군위군",
-      "coordinatesStored": {
-        "latitude": 36.2540540290177,
-        "longitude": 128.542665523907
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "구니컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "054-380-0000",
-          "latitude": 36.2540540290177,
-          "longitude": 128.542665523907,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "구니컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "054-380-0000",
-        "latitude": 36.2540540290177,
-        "longitude": 128.542665523907,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "대구광역시 군위군 군위읍 도군로 2450",
-        "parcelAddress": "대구 군위군 군위읍 외량리 산 13",
-        "sido": "대구",
-        "sigungu": "군위군",
-        "eupmyeondong": "군위읍"
-      },
-      "coordinateRegion": {
-        "sido": "대구광역시",
-        "sigungu": "군위군",
-        "eupmyeondong": "군위읍"
-      },
-      "coordinateAddressText": "대구광역시 군위군 군위읍 도군로 2450"
     },
     {
       "id": "directory-255",
@@ -7116,54 +6342,6 @@
         "eupmyeondong": "영광읍"
       },
       "coordinateAddressText": "전남광주통합특별시 영광군 영광읍 월현로1길 40"
-    },
-    {
-      "id": "directory-261",
-      "name": "디오션CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 해남군",
-      "addressStored": "전남 해남군",
-      "coordinatesStored": {
-        "latitude": 34.64982922335883,
-        "longitude": 127.61927442675606
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "디오션 컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "1588-0377",
-          "latitude": 34.64982922335883,
-          "longitude": 127.61927442675606,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "디오션 컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "1588-0377",
-        "latitude": 34.64982922335883,
-        "longitude": 127.61927442675606,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 여수시 화양면 장수안포로 142",
-        "parcelAddress": "전남광주통합특별시 여수시 화양면 안포리 1917",
-        "sido": "전남광주통합특별시",
-        "sigungu": "여수시",
-        "eupmyeondong": "화양면"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "여수시",
-        "eupmyeondong": "화양면"
-      },
-      "coordinateAddressText": "전남광주통합특별시 여수시 화양면 장수안포로 142"
     },
     {
       "id": "directory-262",
@@ -8046,63 +7224,6 @@
       "coordinateAddressText": "전남광주통합특별시 나주시 시청길 22"
     },
     {
-      "id": "directory-286",
-      "name": "아크로CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 광양시",
-      "addressStored": "전남 광양시",
-      "coordinatesStored": {
-        "latitude": 34.87182726693678,
-        "longitude": 126.78532296007903
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "아크로CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "061-470-7700",
-          "latitude": 34.87182726693678,
-          "longitude": 126.78532296007903,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        },
-        {
-          "placeName": "아크로관광",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "",
-          "latitude": 34.8731461012166,
-          "longitude": 126.784352662033,
-          "score": 0.75,
-          "distanceFromStoredKm": 0.171
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "아크로CC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "061-470-7700",
-        "latitude": 34.87182726693678,
-        "longitude": 126.78532296007903,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 영암군 금정면 안적동길 403",
-        "parcelAddress": "전남광주통합특별시 영암군 금정면 세류리 533-1",
-        "sido": "전남광주통합특별시",
-        "sigungu": "영암군",
-        "eupmyeondong": "금정면"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "영암군",
-        "eupmyeondong": "금정면"
-      },
-      "coordinateAddressText": "전남광주통합특별시 영암군 금정면 안적동길 403"
-    },
-    {
       "id": "directory-287",
       "name": "정남진CC",
       "regionStored": "전라남도",
@@ -8603,54 +7724,6 @@
         "eupmyeondong": "진안읍"
       },
       "coordinateAddressText": "전북특별자치도 진안군 진안읍 중앙로 67"
-    },
-    {
-      "id": "directory-300",
-      "name": "코스모스링스CC",
-      "regionStored": "전북특별자치도",
-      "cityStored": "전북 완주군",
-      "addressStored": "전북 완주군",
-      "coordinatesStored": {
-        "latitude": 34.72322422284909,
-        "longitude": 126.453305201262
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "코스모스 링스",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "061-818-4000",
-          "latitude": 34.72322422284909,
-          "longitude": 126.453305201262,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "코스모스 링스",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "061-818-4000",
-        "latitude": 34.72322422284909,
-        "longitude": 126.453305201262,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "",
-        "parcelAddress": "전남광주통합특별시 영암군 삼호읍 난전리 2165-2",
-        "sido": "전남광주통합특별시",
-        "sigungu": "영암군",
-        "eupmyeondong": "삼호읍 난전리"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "영암군",
-        "eupmyeondong": "삼호읍"
-      },
-      "coordinateAddressText": "전남광주통합특별시 영암군 삼호읍 난전리 2165-2"
     },
     {
       "id": "directory-302",
@@ -10926,54 +9999,6 @@
       "coordinateAddressText": "경기도 파주시 탄현면 방촌로649번길 24-7"
     },
     {
-      "id": "directory-434",
-      "name": "에코랜드GC",
-      "regionStored": "경기도",
-      "cityStored": "경기 파주시 조리읍",
-      "addressStored": "경기 파주시 조리읍",
-      "coordinatesStored": {
-        "latitude": 33.456532732345146,
-        "longitude": 126.666986364556
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "에코랜드GC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "064-802-8000",
-          "latitude": 33.456532732345146,
-          "longitude": 126.666986364556,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "에코랜드GC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "064-802-8000",
-        "latitude": 33.456532732345146,
-        "longitude": 126.666986364556,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "",
-        "parcelAddress": "제주특별자치도 제주시 조천읍 대흘리 1221-1",
-        "sido": "제주특별자치도",
-        "sigungu": "제주시",
-        "eupmyeondong": "조천읍 대흘리"
-      },
-      "coordinateRegion": {
-        "sido": "제주특별자치도",
-        "sigungu": "제주시",
-        "eupmyeondong": "조천읍"
-      },
-      "coordinateAddressText": "제주특별자치도 제주시 조천읍 대흘리 1221-1"
-    },
-    {
       "id": "directory-435",
       "name": "세레나CC",
       "regionStored": "경기도",
@@ -11370,72 +10395,6 @@
       "coordinateAddressText": "경기도 평택시 경기대로 245"
     },
     {
-      "id": "directory-449",
-      "name": "가산CC",
-      "regionStored": "경기도",
-      "cityStored": "경기 포천시 가산면",
-      "addressStored": "경기 포천시 가산면",
-      "coordinatesStored": {
-        "latitude": 36.0833008094798,
-        "longitude": 128.469279711608
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "가산CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "054-970-3700",
-          "latitude": 36.0833008094798,
-          "longitude": 128.469279711608,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        },
-        {
-          "placeName": "가산파크골프장",
-          "category": "스포츠,레저 > 골프 > 파크골프장",
-          "phone": "",
-          "latitude": 36.0750011634156,
-          "longitude": 128.538094641492,
-          "score": 0.667,
-          "distanceFromStoredKm": 6.241
-        },
-        {
-          "placeName": "가산수변공원 파크골프장",
-          "category": "스포츠,레저 > 골프 > 파크골프장",
-          "phone": "",
-          "latitude": 35.2958912641918,
-          "longitude": 129.018742640059,
-          "score": 0.4,
-          "distanceFromStoredKm": 100.343
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "가산CC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "054-970-3700",
-        "latitude": 36.0833008094798,
-        "longitude": 128.469279711608,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "경상북도 칠곡군 가산면 학하2길 54-171",
-        "parcelAddress": "경북 칠곡군 가산면 학하리 1199-1",
-        "sido": "경북",
-        "sigungu": "칠곡군",
-        "eupmyeondong": "가산면"
-      },
-      "coordinateRegion": {
-        "sido": "경상북도",
-        "sigungu": "칠곡군",
-        "eupmyeondong": "가산면"
-      },
-      "coordinateAddressText": "경상북도 칠곡군 가산면 학하2길 54-171"
-    },
-    {
       "id": "directory-450",
       "name": "운악CC",
       "regionStored": "경기도",
@@ -11461,54 +10420,6 @@
         "eupmyeondong": "화현면"
       },
       "coordinateAddressText": "경기도 포천시 화현면 달인동로1길 55"
-    },
-    {
-      "id": "directory-452",
-      "name": "아덴힐CC",
-      "regionStored": "경기도",
-      "cityStored": "경기 남양주시",
-      "addressStored": "경기 남양주시",
-      "coordinatesStored": {
-        "latitude": 33.34743082381944,
-        "longitude": 126.36692615012797
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "아덴힐CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "1588-7208",
-          "latitude": 33.34743082381944,
-          "longitude": 126.36692615012797,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "아덴힐CC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "1588-7208",
-        "latitude": 33.34743082381944,
-        "longitude": 126.36692615012797,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "제주특별자치도 제주시 한림읍 화전길 82",
-        "parcelAddress": "제주특별자치도 제주시 한림읍 금악리 산 92",
-        "sido": "제주특별자치도",
-        "sigungu": "제주시",
-        "eupmyeondong": "한림읍"
-      },
-      "coordinateRegion": {
-        "sido": "제주특별자치도",
-        "sigungu": "제주시",
-        "eupmyeondong": "한림읍"
-      },
-      "coordinateAddressText": "제주특별자치도 제주시 한림읍 화전길 82"
     },
     {
       "id": "directory-453",
@@ -12904,5 +11815,5 @@
     }
   ],
   "resolvedAt": "2026-12-07",
-  "resolutionNote": "브랜드 단위로만 등록되어 있던 오펠CC 및 노벨CC 후보 2건을 영천·군위·고령오펠CC와 고성·밀양노벨CC 개별 골프장으로 분리하여 감사 대상의 모호한 후보에서 제외함. 군위오펠은 대구광역시 군위군으로 행정구역 수정."
+  "resolutionNote": "브랜드 단위로만 등록되어 있던 오펠CC 및 노벨CC 후보 2건을 영천·군위·고령오펠CC와 고성·밀양노벨CC 개별 골프장으로 분리하여 감사 대상의 모호한 후보에서 제외함. 군위오펠은 대구광역시 군위군으로 행정구역 수정. 2026-12-07 2차 검증에서 골프장명과 좌표 일치가 확인된 주소·지역 불일치 20건을 본 데이터에서 보정하고 감사목록에서 제외함. 모호한 좌표·이름 불일치 건은 유지."
 }
