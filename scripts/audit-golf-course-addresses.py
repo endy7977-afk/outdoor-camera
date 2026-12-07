@@ -78,6 +78,10 @@ def main():
                 rec["golfPlaceCandidates"]=candidates[:5]
                 best=candidates[0]
                 rec["matchedGolfPlace"]=best
+                # Independently reverse-geocode the matched golf-course place itself.
+                # Do not use the stored coordinate's address as a substitute for the course address.
+                rec["matchedPlaceAddress"]=coord_address(best["longitude"],best["latitude"])
+                rec["matchedPlaceRegion"]=coord_region(best["longitude"],best["latitude"])
                 if len(candidates)>1 and candidates[0]["score"]==candidates[1]["score"] and abs(candidates[0].get("distanceFromStoredKm",9999)-candidates[1].get("distanceFromStoredKm",9999))<1:
                     rec["issues"].append("AMBIGUOUS_GOLF_PLACE_MATCH")
                 if lat is not None and lon is not None:
@@ -85,6 +89,25 @@ def main():
                     if rec["coordinateDistanceKm"]>2: rec["issues"].append("COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE")
                 else:
                     rec["suggestedCoordinates"]={"latitude":best["latitude"],"longitude":best["longitude"]}
+                # Region validation is based on the matched golf-course place, not a possibly
+                # incorrect stored coordinate. Keep UI region grouping separate from legal address naming.
+                expected_place_region=rec["matchedPlaceRegion"].get("sido","")
+                stored_region=str(c.get("region",""))
+                region_aliases={
+                    "강원특별자치도":["강원도","강원"],
+                    "전북특별자치도":["전북특별자치도","전라북도","전북"],
+                    "전남광주통합특별시":["전라남도","전남","광주광역시","광주"],
+                    "경상북도":["경상북도","경북"],
+                    "경상남도":["경상남도","경남"],
+                    "충청북도":["충청북도","충북"],
+                    "충청남도":["충청남도","충남"],
+                    "전라남도":["전라남도","전남"],
+                    "경기도":["경기도","경기"],
+                    "제주특별자치도":["제주특별자치도","제주"],
+                }
+                accepted=region_aliases.get(expected_place_region,[expected_place_region])
+                if expected_place_region and stored_region and not any(alias in stored_region for alias in accepted):
+                    rec["issues"].append("STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE")
             else:
                 rec["issues"].append("NO_VERIFIED_GOLF_CATEGORY_MATCH")
 
@@ -98,12 +121,19 @@ def main():
                 expected=rec["coordinateRegion"].get("sido","")
                 stored_text=(c.get("address","")+" "+c.get("city","")).strip()
                 if expected and stored_text:
-                    # Check whether the administrative region represented in the stored text agrees with coordinates.
-                    aliases={"강원특별자치도":["강원","강원도"],"전북특별자치도":["전북","전라북도"],"경상북도":["경북"],"경상남도":["경남"],"충청북도":["충북"],"충청남도":["충남"],"전라남도":["전남"],"경기도":["경기"],"제주특별자치도":["제주"]}
+                    # Legacy Jeonnam/Gwangju UI groupings may reverse-geocode under the merged
+                    # administrative name returned by the current Local API.
+                    aliases={
+                        "강원특별자치도":["강원","강원도"],
+                        "전북특별자치도":["전북","전라북도"],
+                        "전남광주통합특별시":["전남","전라남도","광주"],
+                        "경상북도":["경북"],"경상남도":["경남"],
+                        "충청북도":["충북"],"충청남도":["충남"],
+                        "전라남도":["전남"],"경기도":["경기"],
+                        "제주특별자치도":["제주"]
+                    }
                     allowed=aliases.get(expected,[expected.replace("특별자치","")])
                     if not any(a in stored_text for a in allowed) and expected not in stored_text:
-                        # Metropolitan cities can be grouped under a neighbouring province in the UI;
-                        # report the factual address discrepancy without changing the display-region field.
                         rec["issues"].append("STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION")
                 if not c.get("address"):
                     rec["issues"].append("MISSING_ADDRESS")
