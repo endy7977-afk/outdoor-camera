@@ -21594,11 +21594,11 @@
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
       "directoryStatus": "candidate-unverified",
       "coordinates": {
-        "latitude": 35.7987802549035,
-        "longitude": 128.76436913628248
+        "latitude": 35.810964,
+        "longitude": 128.776617
       },
-      "coordinatesSource": "Kakao Local keyword search",
-      "coordinatesQuality": "kakao-place-name-match",
+      "coordinatesSource": "Inter-Burgo Gyeongsan Country Club location coordinates; address verified as 614-26 Samseonghyeon-ro",
+      "coordinatesQuality": "external-golf-course-location",
       "coordinatesQuery": "인터불고CC"
     },
     {
