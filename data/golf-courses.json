@@ -1926,8 +1926,8 @@
       "coordinatesQuality": "unique-address-match",
       "coordinatesQuery": "충북 진천군 백곡면",
       "coords": {
-        "latitude": 36.9406030023,
-        "longitude": 127.3372885149
+        "latitude": 36.9394897697318,
+        "longitude": 127.337108490067
       }
     },
     {
@@ -5839,8 +5839,8 @@
       "coordinatesQuality": "unique-address-match",
       "coordinatesQuery": "강원 춘천시",
       "coords": {
-        "latitude": 37.74119582,
-        "longitude": 127.75737
+        "latitude": 37.74378122867093,
+        "longitude": 127.76668549843224
       }
     },
     {
@@ -6982,8 +6982,8 @@
       "coordinatesQuality": "unique-address-match",
       "coordinatesQuery": "강원 춘천시",
       "coords": {
-        "latitude": 37.769010289487,
-        "longitude": 127.719297383115
+        "latitude": 37.76900073493675,
+        "longitude": 127.71920955832778
       }
     },
     {
@@ -14010,8 +14010,8 @@
       "coordinatesQuality": "kakao-place-name-match",
       "coordinatesQuery": "파미힐스CC",
       "coords": {
-        "latitude": 35.9980807495,
-        "longitude": 128.4471647534
+        "latitude": 36.002945038790706,
+        "longitude": 128.44627548874223
       }
     },
     {
@@ -17917,8 +17917,8 @@
       "coordinatesQuality": "unique-address-match",
       "coordinatesQuery": "강원 홍천군",
       "coords": {
-        "latitude": 37.6923127163771,
-        "longitude": 127.566765671735
+        "latitude": 37.692296770836805,
+        "longitude": 127.56659661475858
       }
     },
     {
