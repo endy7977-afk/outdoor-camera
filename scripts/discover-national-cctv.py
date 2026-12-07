@@ -13,9 +13,15 @@ WORKER = os.environ.get("CCTV_WORKER", "https://outdoor-camera-stream-proxy.endy
 DATA_PATH = Path("data/golf-courses.json")
 REPORT_PATH = Path("cctv-discovery-results.json")
 DATA = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+COURSE_IDS = {
+    value.strip()
+    for value in os.environ.get("COURSE_IDS", "").split(",")
+    if value.strip()
+}
 COURSES = [
     c for c in DATA.get("courses", [])
-    if isinstance(c.get("coordinates"), dict)
+    if (not COURSE_IDS or c.get("id") in COURSE_IDS)
+    and isinstance(c.get("coordinates"), dict)
     and c["coordinates"].get("latitude") is not None
     and c["coordinates"].get("longitude") is not None
 ]
