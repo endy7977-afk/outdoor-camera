@@ -5730,8 +5730,8 @@
       "id": "kgba-1-02",
       "name": "라비에벨 듄스코스",
       "region": "강원도",
-      "city": "강원 춘천시",
-      "address": "강원 춘천시",
+      "city": "강원 춘천시 동산면",
+      "address": "강원특별자치도 춘천시 동산면 종자리로 436",
       "provider": "라비에벨 듄스코스",
       "webcams": [],
       "roadCameras": [
@@ -5808,7 +5808,11 @@
       },
       "coordinatesSource": "Kakao Local address search",
       "coordinatesQuality": "unique-address-match",
-      "coordinatesQuery": "강원 춘천시"
+      "coordinatesQuery": "강원 춘천시",
+      "coords": {
+        "latitude": 37.74378122867093,
+        "longitude": 127.76668549843224
+      }
     },
     {
       "id": "kgba-1-04",
@@ -13842,9 +13846,9 @@
     {
       "id": "kgba-7-08",
       "name": "파미힐스CC",
-      "region": "경상남도",
-      "city": "경남 거창군",
-      "address": "경남 거창군",
+      "region": "경상북도",
+      "city": "경북 칠곡군 왜관읍",
+      "address": "경상북도 칠곡군 왜관읍 봉계로 263",
       "provider": "파미힐스",
       "webcams": [],
       "roadCameras": [
@@ -15451,9 +15455,9 @@
     {
       "id": "kgba-7-33",
       "name": "강동 디아너스CC",
-      "region": "경상남도",
-      "city": "경남 양산시",
-      "address": "경남 양산시",
+      "region": "경상북도",
+      "city": "경북 경주시",
+      "address": "경상북도 경주시 보불로 391",
       "provider": "강동 디아너스",
       "webcams": [],
       "roadCameras": [],
@@ -15466,7 +15470,11 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "강동 디아너스CC"
+      "coordinatesQuery": "강동 디아너스CC",
+      "coords": {
+        "latitude": 35.822719048345746,
+        "longitude": 129.2955928124428
+      }
     },
     {
       "id": "kgba-7-34",
@@ -17730,8 +17738,8 @@
       "id": "directory-079",
       "name": "클럽모우GC",
       "region": "강원도",
-      "city": "강원 홍천군",
-      "address": "강원 홍천군",
+      "city": "강원 홍천군 서면",
+      "address": "강원도 홍천군 서면 장락동길 111",
       "provider": "클럽모우GC",
       "webcams": [],
       "roadCameras": [
@@ -17802,7 +17810,11 @@
       },
       "coordinatesSource": "Kakao Local address search",
       "coordinatesQuality": "unique-address-match",
-      "coordinatesQuery": "강원 홍천군"
+      "coordinatesQuery": "강원 홍천군",
+      "coords": {
+        "latitude": 37.692296770836805,
+        "longitude": 127.56659661475858
+      }
     },
     {
       "id": "directory-082",
