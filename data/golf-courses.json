@@ -1854,7 +1854,7 @@
       "id": "ananticentral",
       "name": "아난티 중앙GC",
       "region": "충청북도",
-      "city": "진천군",
+      "city": "충북 진천군 백곡면",
       "provider": "아난티 중앙GC",
       "webcams": [],
       "roadCameras": [
@@ -1917,14 +1917,18 @@
         }
       ],
       "cameraStatus": "nearby-road-cctv",
-      "address": "충북 진천군 백곡면",
+      "address": "충청북도 진천군 백곡면 배티로 818-105",
       "coordinates": {
         "latitude": 36.8834463138955,
         "longitude": 127.376450133252
       },
       "coordinatesSource": "Kakao Local address search",
       "coordinatesQuality": "unique-address-match",
-      "coordinatesQuery": "충북 진천군 백곡면"
+      "coordinatesQuery": "충북 진천군 백곡면",
+      "coords": {
+        "latitude": 36.9406030023,
+        "longitude": 127.3372885149
+      }
     },
     {
       "id": "evendale",
@@ -5810,8 +5814,8 @@
       "coordinatesQuality": "unique-address-match",
       "coordinatesQuery": "강원 춘천시",
       "coords": {
-        "latitude": 37.74378122867093,
-        "longitude": 127.76668549843224
+        "latitude": 37.74119582,
+        "longitude": 127.75737
       }
     },
     {
@@ -6853,8 +6857,8 @@
       "id": "kgba-1-24",
       "name": "베어크리크 춘천CC",
       "region": "강원도",
-      "city": "강원 춘천시",
-      "address": "강원 춘천시",
+      "city": "강원 춘천시 신동면",
+      "address": "강원특별자치도 춘천시 신동면 김유정로 730",
       "provider": "베어크리크 춘천",
       "webcams": [],
       "roadCameras": [
@@ -6931,7 +6935,11 @@
       },
       "coordinatesSource": "Kakao Local address search",
       "coordinatesQuality": "unique-address-match",
-      "coordinatesQuery": "강원 춘천시"
+      "coordinatesQuery": "강원 춘천시",
+      "coords": {
+        "latitude": 37.769010289487,
+        "longitude": 127.719297383115
+      }
     },
     {
       "id": "kgba-1-25",
@@ -13919,7 +13927,11 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "파미힐스CC"
+      "coordinatesQuery": "파미힐스CC",
+      "coords": {
+        "latitude": 35.9980807495,
+        "longitude": 128.4471647534
+      }
     },
     {
       "id": "kgba-7-09",
@@ -17812,8 +17824,8 @@
       "coordinatesQuality": "unique-address-match",
       "coordinatesQuery": "강원 홍천군",
       "coords": {
-        "latitude": 37.692296770836805,
-        "longitude": 127.56659661475858
+        "latitude": 37.6923127163771,
+        "longitude": 127.566765671735
       }
     },
     {
