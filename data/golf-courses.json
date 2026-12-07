@@ -18449,8 +18449,8 @@
       "id": "directory-096",
       "name": "사우스케이프CC",
       "region": "경상남도",
-      "city": "경남 남해군",
-      "address": "경남 남해군",
+      "city": "남해군 창선면",
+      "address": "경상남도 남해군 창선면 흥선로 1545",
       "provider": "사우스케이프CC",
       "webcams": [],
       "roadCameras": [
@@ -18519,10 +18519,10 @@
         "골팡"
       ],
       "coordinates": {
-        "latitude": 34.8377033412786,
-        "longitude": 127.892653150096
+        "latitude": 34.8406281343,
+        "longitude": 128.0613311358
       },
-      "coordinatesSource": "Kakao Local address search",
+      "coordinatesSource": "국민체육진흥공단 전국 체육시설 데이터",
       "coordinatesQuality": "unique-address-match",
       "coordinatesQuery": "경남 남해군"
     },
@@ -18530,8 +18530,8 @@
       "id": "directory-099",
       "name": "아난티 남해CC",
       "region": "경상남도",
-      "city": "경남 남해군",
-      "address": "경남 남해군",
+      "city": "남해군 남면",
+      "address": "경상남도 남해군 남면 남서대로1179번길 40-109",
       "provider": "아난티 남해CC",
       "webcams": [],
       "roadCameras": [
@@ -18597,10 +18597,10 @@
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
       "directoryStatus": "candidate-unverified",
       "coordinates": {
-        "latitude": 34.8377033412786,
-        "longitude": 127.892653150096
+        "latitude": 34.77672764596254,
+        "longitude": 127.8518338521368
       },
-      "coordinatesSource": "Kakao Local address search",
+      "coordinatesSource": "Kakao Local 골프장 매칭 + 아난티 공식 주소 대조",
       "coordinatesQuality": "unique-address-match",
       "coordinatesQuery": "경남 남해군"
     },
@@ -21526,9 +21526,9 @@
     {
       "id": "directory-187",
       "name": "인터불고CC",
-      "region": "대구광역시",
-      "city": "대구 동구",
-      "address": "대구 동구",
+      "region": "경상북도",
+      "city": "경산시 평산동",
+      "address": "경상북도 경산시 삼성현로 614-26",
       "provider": "인터불고CC",
       "webcams": [],
       "roadCameras": [
@@ -21605,8 +21605,8 @@
       "id": "directory-189",
       "name": "서라벌GC",
       "region": "경상북도",
-      "city": "경북 경주시",
-      "address": "경북 경주시",
+      "city": "경주시 외동읍",
+      "address": "경상북도 경주시 외동읍 내외로 577-189",
       "provider": "서라벌GC",
       "webcams": [],
       "roadCameras": [],
@@ -21614,10 +21614,10 @@
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
       "directoryStatus": "candidate-unverified",
       "coordinates": {
-        "latitude": 35.8562184605104,
-        "longitude": 129.224781713089
+        "latitude": 35.694867999,
+        "longitude": 129.2808556608
       },
-      "coordinatesSource": "Kakao Local address search",
+      "coordinatesSource": "국민체육진흥공단 전국 체육시설 데이터",
       "coordinatesQuality": "unique-address-match",
       "coordinatesQuery": "경북 경주시"
     },
@@ -24260,8 +24260,8 @@
       "id": "directory-230",
       "name": "안동레이크GC",
       "region": "경상북도",
-      "city": "경북 안동시",
-      "address": "경북 안동시",
+      "city": "안동시",
+      "address": "경상북도 안동시 관광단지로 316",
       "provider": "안동레이크GC",
       "webcams": [],
       "roadCameras": [
@@ -24330,10 +24330,10 @@
         "골프존 티스캐너"
       ],
       "coordinates": {
-        "latitude": 36.568460763249,
-        "longitude": 128.729587379397
+        "latitude": 36.5678489545,
+        "longitude": 128.773668621
       },
-      "coordinatesSource": "Kakao Local address search",
+      "coordinatesSource": "국민체육진흥공단 전국 체육시설 데이터",
       "coordinatesQuality": "unique-address-match",
       "coordinatesQuery": "경북 안동시"
     },
