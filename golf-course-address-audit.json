@@ -1,8 +1,8 @@
 {
   "generatedAt": "2026-12-07T03:27:43.487077+00:00",
   "provider": "Kakao Local golf-category keyword search + coordinate reverse geocoding",
-  "totalCourses": 628,
-  "flaggedCount": 324,
+  "totalCourses": 629,
+  "flaggedCount": 322,
   "flagged": [
     {
       "id": "taegisan-nine",
@@ -52,7 +52,7 @@
           "phone": "043-533-6666",
           "latitude": 36.9394897697318,
           "longitude": 127.337108490067,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 7.134
         }
       ],
@@ -62,7 +62,7 @@
         "phone": "043-533-6666",
         "latitude": 36.9394897697318,
         "longitude": 127.337108490067,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 7.134
       },
       "coordinateDistanceKm": 7.134,
@@ -97,7 +97,7 @@
           "phone": "043-880-3500",
           "latitude": 37.09362079025461,
           "longitude": 127.73566843596551,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -106,7 +106,7 @@
         "phone": "043-880-3500",
         "latitude": 37.09362079025461,
         "longitude": 127.73566843596551,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 37.09362079025461,
@@ -137,7 +137,7 @@
           "phone": "043-212-7111",
           "latitude": 36.72191611326156,
           "longitude": 127.38337956461453,
-          "score": 1.0
+          "score": 1
         },
         {
           "placeName": "인천그랜드CC",
@@ -154,7 +154,7 @@
         "phone": "043-212-7111",
         "latitude": 36.72191611326156,
         "longitude": 127.38337956461453,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 36.72191611326156,
@@ -185,7 +185,7 @@
           "phone": "043-229-1000",
           "latitude": 36.61643622861368,
           "longitude": 127.618228034197,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -194,7 +194,7 @@
         "phone": "043-229-1000",
         "latitude": 36.61643622861368,
         "longitude": 127.618228034197,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 36.61643622861368,
@@ -225,7 +225,7 @@
           "phone": "041-671-8000",
           "latitude": 36.710103009972,
           "longitude": 126.172537879751,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -234,7 +234,7 @@
         "phone": "041-671-8000",
         "latitude": 36.710103009972,
         "longitude": 126.172537879751,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 36.710103009972,
@@ -265,7 +265,7 @@
           "phone": "041-623-5555",
           "latitude": 36.866063540549725,
           "longitude": 127.25697663977346,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -274,7 +274,7 @@
         "phone": "041-623-5555",
         "latitude": 36.866063540549725,
         "longitude": 127.25697663977346,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 36.866063540549725,
@@ -443,8 +443,8 @@
           "phone": "031-678-9000",
           "latitude": 36.959937056243895,
           "longitude": 127.28748533877378,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -453,10 +453,10 @@
         "phone": "031-678-9000",
         "latitude": 36.959937056243895,
         "longitude": 127.28748533877378,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "경기도 안성시 서운면 오촌길 97-31",
         "parcelAddress": "경기 안성시 서운면 오촌리 173-4",
@@ -519,7 +519,7 @@
           "phone": "033-245-7100",
           "latitude": 37.74378122867093,
           "longitude": 127.76668549843224,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 15.614
         }
       ],
@@ -529,7 +529,7 @@
         "phone": "033-245-7100",
         "latitude": 37.74378122867093,
         "longitude": 127.76668549843224,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 15.614
       },
       "coordinateDistanceKm": 15.614,
@@ -613,7 +613,7 @@
           "phone": "033-630-5511",
           "latitude": 38.208101442480086,
           "longitude": 128.53085842925407,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -622,7 +622,7 @@
         "phone": "033-630-5511",
         "latitude": 38.208101442480086,
         "longitude": 128.53085842925407,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 38.208101442480086,
@@ -656,7 +656,7 @@
           "phone": "033-260-8000",
           "latitude": 37.83087727293093,
           "longitude": 127.54849185070542,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 0.03
         },
         {
@@ -665,7 +665,7 @@
           "phone": "033-260-8000",
           "latitude": 37.8373211309186,
           "longitude": 127.542200606915,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 0.895
         }
       ],
@@ -675,7 +675,7 @@
         "phone": "033-260-8000",
         "latitude": 37.83087727293093,
         "longitude": 127.54849185070542,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 0.03
       },
       "coordinateDistanceKm": 0.03,
@@ -710,7 +710,7 @@
           "phone": "1522-3111",
           "latitude": 37.6457500334068,
           "longitude": 128.70212171836425,
-          "score": 1.0
+          "score": 1
         },
         {
           "placeName": "용평파크골프장",
@@ -735,7 +735,7 @@
         "phone": "1522-3111",
         "latitude": 37.6457500334068,
         "longitude": 128.70212171836425,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 37.6457500334068,
@@ -806,7 +806,7 @@
           "phone": "033-339-0000",
           "latitude": 37.65483046648458,
           "longitude": 128.6644093419753,
-          "score": 1.0
+          "score": 1
         },
         {
           "placeName": "알펜시아700GC",
@@ -823,7 +823,7 @@
         "phone": "033-339-0000",
         "latitude": 37.65483046648458,
         "longitude": 128.6644093419753,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 37.65483046648458,
@@ -926,7 +926,7 @@
           "phone": "033-733-2114",
           "latitude": 37.281188351101875,
           "longitude": 127.85372502377466,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -935,7 +935,7 @@
         "phone": "033-733-2114",
         "latitude": 37.281188351101875,
         "longitude": 127.85372502377466,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 37.281188351101875,
@@ -966,7 +966,7 @@
           "phone": "1644-3001",
           "latitude": 37.797101457943704,
           "longitude": 128.881841328222,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -975,7 +975,7 @@
         "phone": "1644-3001",
         "latitude": 37.797101457943704,
         "longitude": 128.881841328222,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 37.797101457943704,
@@ -1010,7 +1010,7 @@
           "phone": "1899-0115",
           "latitude": 37.76900073493675,
           "longitude": 127.71920955832778,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 12.511
         }
       ],
@@ -1020,7 +1020,7 @@
         "phone": "1899-0115",
         "latitude": 37.76900073493675,
         "longitude": 127.71920955832778,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 12.511
       },
       "coordinateDistanceKm": 12.511,
@@ -1059,7 +1059,7 @@
           "phone": "033-245-7000",
           "latitude": 37.74134248203846,
           "longitude": 127.75789040691461,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 15.741
         }
       ],
@@ -1069,7 +1069,7 @@
         "phone": "033-245-7000",
         "latitude": 37.74134248203846,
         "longitude": 127.75789040691461,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 15.741
       },
       "coordinateDistanceKm": 15.741,
@@ -1108,7 +1108,7 @@
           "latitude": 37.657015398716595,
           "longitude": 126.8544197297553,
           "score": 0.667,
-          "distanceFromStoredKm": 0.0
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "한양파인CC",
@@ -1127,9 +1127,9 @@
         "latitude": 37.657015398716595,
         "longitude": 126.8544197297553,
         "score": 0.667,
-        "distanceFromStoredKm": 0.0
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "경기도 고양시 덕양구 고양대로1643번길 164",
         "parcelAddress": "경기 고양시 덕양구 원당동 198-114",
@@ -1165,7 +1165,7 @@
           "phone": "031-589-2000",
           "latitude": 37.65619848379498,
           "longitude": 127.45088371818504,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 4.423
         }
       ],
@@ -1175,7 +1175,7 @@
         "phone": "031-589-2000",
         "latitude": 37.65619848379498,
         "longitude": 127.45088371818504,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 4.423
       },
       "coordinateDistanceKm": 4.423,
@@ -1214,7 +1214,7 @@
           "phone": "031-850-3000",
           "latitude": 37.84171666376665,
           "longitude": 127.23469180295304,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 4.29
         }
       ],
@@ -1224,7 +1224,7 @@
         "phone": "031-850-3000",
         "latitude": 37.84171666376665,
         "longitude": 127.23469180295304,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 4.29
       },
       "coordinateDistanceKm": 4.29,
@@ -1290,7 +1290,7 @@
           "phone": "1577-9727",
           "latitude": 37.797179627607626,
           "longitude": 127.30548204663428,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 18.292
         }
       ],
@@ -1300,7 +1300,7 @@
         "phone": "1577-9727",
         "latitude": 37.797179627607626,
         "longitude": 127.30548204663428,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 18.292
       },
       "coordinateDistanceKm": 18.292,
@@ -1451,7 +1451,7 @@
           "phone": "031-643-2000",
           "latitude": 37.16161140349128,
           "longitude": 127.61785294648605,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 5.175
         }
       ],
@@ -1461,7 +1461,7 @@
         "phone": "031-643-2000",
         "latitude": 37.16161140349128,
         "longitude": 127.61785294648605,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 5.175
       },
       "coordinateDistanceKm": 5.175,
@@ -1527,7 +1527,7 @@
           "phone": "031-770-9900",
           "latitude": 37.47574888883979,
           "longitude": 127.70120707081074,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 7.142
         }
       ],
@@ -1537,7 +1537,7 @@
         "phone": "031-770-9900",
         "latitude": 37.47574888883979,
         "longitude": 127.70120707081074,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 7.142
       },
       "coordinateDistanceKm": 7.142,
@@ -1572,7 +1572,7 @@
           "phone": "031-371-0100",
           "latitude": 37.197114911430006,
           "longitude": 127.13337253892449,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -1581,7 +1581,7 @@
         "phone": "031-371-0100",
         "latitude": 37.197114911430006,
         "longitude": 127.13337253892449,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 37.197114911430006,
@@ -1616,7 +1616,7 @@
           "phone": "031-329-9500",
           "latitude": 37.21790719543672,
           "longitude": 127.29500730253754,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 2.366
         }
       ],
@@ -1626,7 +1626,7 @@
         "phone": "031-329-9500",
         "latitude": 37.21790719543672,
         "longitude": 127.29500730253754,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 2.366
       },
       "coordinateDistanceKm": 2.366,
@@ -1661,7 +1661,7 @@
           "phone": "041-943-8777",
           "latitude": 36.460160014558966,
           "longitude": 126.84211766871177,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -1670,7 +1670,7 @@
         "phone": "041-943-8777",
         "latitude": 36.460160014558966,
         "longitude": 126.84211766871177,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 36.460160014558966,
@@ -1701,7 +1701,7 @@
           "phone": "041-851-6300",
           "latitude": 36.6493645698447,
           "longitude": 127.11617810668396,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -1710,7 +1710,7 @@
         "phone": "041-851-6300",
         "latitude": 36.6493645698447,
         "longitude": 127.11617810668396,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 36.6493645698447,
@@ -1744,8 +1744,8 @@
           "phone": "042-822-7103",
           "latitude": 36.35459894823412,
           "longitude": 127.29069469151182,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "유성관광",
@@ -1763,10 +1763,10 @@
         "phone": "042-822-7103",
         "latitude": 36.35459894823412,
         "longitude": 127.29069469151182,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "대전광역시 유성구 현충원로 200",
         "parcelAddress": "대전 유성구 덕명동 215-7",
@@ -1878,7 +1878,7 @@
           "phone": "043-881-5307",
           "latitude": 37.03597543990849,
           "longitude": 127.4648736095017,
-          "score": 1.0
+          "score": 1
         },
         {
           "placeName": "동원썬밸리CC",
@@ -1911,7 +1911,7 @@
         "phone": "043-881-5307",
         "latitude": 37.03597543990849,
         "longitude": 127.4648736095017,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 37.03597543990849,
@@ -1942,7 +1942,7 @@
           "phone": "",
           "latitude": 36.3232101764454,
           "longitude": 127.247797123608,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -1951,7 +1951,7 @@
         "phone": "",
         "latitude": 36.3232101764454,
         "longitude": 127.247797123608,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 36.3232101764454,
@@ -1985,8 +1985,8 @@
           "phone": "061-362-2500",
           "latitude": 35.25188225552483,
           "longitude": 127.09989060170021,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -1995,10 +1995,10 @@
         "phone": "061-362-2500",
         "latitude": 35.25188225552483,
         "longitude": 127.09989060170021,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "전남광주통합특별시 곡성군 오산면 연화리 1085",
@@ -2033,8 +2033,8 @@
           "phone": "061-373-9955",
           "latitude": 34.9716979918113,
           "longitude": 126.909377618384,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "화순능주파크골프장",
@@ -2061,10 +2061,10 @@
         "phone": "061-373-9955",
         "latitude": 34.9716979918113,
         "longitude": 126.909377618384,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 화순군 도곡면 천태로 1000-151",
         "parcelAddress": "전남광주통합특별시 화순군 도곡면 쌍옥리 산 4-7",
@@ -2099,8 +2099,8 @@
           "phone": "061-330-5000",
           "latitude": 34.99592870154454,
           "longitude": 126.83269424597137,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -2109,10 +2109,10 @@
         "phone": "061-330-5000",
         "latitude": 34.99592870154454,
         "longitude": 126.83269424597137,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 나주시 다도면 다도로 171-60",
         "parcelAddress": "전남광주통합특별시 나주시 다도면 송학리 1219-1",
@@ -2149,7 +2149,7 @@
           "phone": "061-399-6000",
           "latitude": 35.25267463765086,
           "longitude": 126.71603545843266,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 4.07
         }
       ],
@@ -2159,7 +2159,7 @@
         "phone": "061-399-6000",
         "latitude": 35.25267463765086,
         "longitude": 126.71603545843266,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 4.07
       },
       "coordinateDistanceKm": 4.07,
@@ -2237,8 +2237,8 @@
           "phone": "061-530-7700",
           "latitude": 34.69671822966634,
           "longitude": 126.26240123296574,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "파인비치골프링크스 오시아노코스",
@@ -2256,10 +2256,10 @@
         "phone": "061-530-7700",
         "latitude": 34.69671822966634,
         "longitude": 126.26240123296574,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 해남군 화원면 시아로 224",
         "parcelAddress": "전남광주통합특별시 해남군 화원면 주광리 산 19",
@@ -2294,8 +2294,8 @@
           "phone": "062-605-3000",
           "latitude": 35.1654096044061,
           "longitude": 126.77186992725,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -2304,10 +2304,10 @@
         "phone": "062-605-3000",
         "latitude": 35.1654096044061,
         "longitude": 126.77186992725,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 광산구 무진대로 31",
         "parcelAddress": "전남광주통합특별시 광산구 운수동 산 157-15",
@@ -2342,7 +2342,7 @@
           "phone": "061-660-1000",
           "latitude": 34.70788438450527,
           "longitude": 127.73033328278399,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 0.8
         }
       ],
@@ -2352,7 +2352,7 @@
         "phone": "061-660-1000",
         "latitude": 34.70788438450527,
         "longitude": 127.73033328278399,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 0.8
       },
       "coordinateDistanceKm": 0.8,
@@ -2387,7 +2387,7 @@
           "phone": "061-379-1000",
           "latitude": 35.047410191787044,
           "longitude": 126.9358254124728,
-          "score": 1.0
+          "score": 1
         },
         {
           "placeName": "무등산파크골프장",
@@ -2404,7 +2404,7 @@
         "phone": "061-379-1000",
         "latitude": 35.047410191787044,
         "longitude": 126.9358254124728,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 35.047410191787044,
@@ -2438,8 +2438,8 @@
           "phone": "061-380-7500",
           "latitude": 35.31031565857374,
           "longitude": 127.01729450279615,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -2448,10 +2448,10 @@
         "phone": "061-380-7500",
         "latitude": 35.31031565857374,
         "longitude": 127.01729450279615,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 담양군 담양읍 깊은실길 169",
         "parcelAddress": "전남광주통합특별시 담양군 담양읍 학동리 산 79",
@@ -2483,7 +2483,7 @@
           "phone": "061-430-9999",
           "latitude": 34.54803519378948,
           "longitude": 126.75852886958688,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -2492,7 +2492,7 @@
         "phone": "061-430-9999",
         "latitude": 34.54803519378948,
         "longitude": 126.75852886958688,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 34.54803519378948,
@@ -2527,7 +2527,7 @@
           "phone": "063-630-1300",
           "latitude": 35.41717356518964,
           "longitude": 127.29711007130082,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 8.439
         }
       ],
@@ -2537,7 +2537,7 @@
         "phone": "063-630-1300",
         "latitude": 35.41717356518964,
         "longitude": 127.29711007130082,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 8.439
       },
       "coordinateDistanceKm": 8.439,
@@ -2575,8 +2575,8 @@
           "phone": "061-339-7100",
           "latitude": 35.3108232226243,
           "longitude": 127.170434523802,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "광주북구 파크골프장",
@@ -2594,10 +2594,10 @@
         "phone": "061-339-7100",
         "latitude": 35.3108232226243,
         "longitude": 127.170434523802,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 곡성군 옥과면 입면로 455",
         "parcelAddress": "전남광주통합특별시 곡성군 옥과면 합강리 410-12",
@@ -2629,7 +2629,7 @@
           "phone": "061-339-3000",
           "latitude": 34.9579497970781,
           "longitude": 126.875533847308,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -2638,7 +2638,7 @@
         "phone": "061-339-3000",
         "latitude": 34.9579497970781,
         "longitude": 126.875533847308,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 34.9579497970781,
@@ -2693,7 +2693,7 @@
           "phone": "051-726-0707",
           "latitude": 35.22492938715379,
           "longitude": 129.22032211500095,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -2702,7 +2702,7 @@
         "phone": "051-726-0707",
         "latitude": 35.22492938715379,
         "longitude": 129.22032211500095,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 35.22492938715379,
@@ -2736,8 +2736,8 @@
           "phone": "051-726-8000",
           "latitude": 35.36426329585244,
           "longitude": 129.20189812741683,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "해운대비치골프&리조트",
@@ -2764,10 +2764,10 @@
         "phone": "051-726-8000",
         "latitude": 35.36426329585244,
         "longitude": 129.20189812741683,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "부산 기장군 정관읍 병산리 산 2-1",
@@ -2802,8 +2802,8 @@
           "phone": "053-982-8080",
           "latitude": 35.990030595084946,
           "longitude": 128.72149431122608,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -2812,10 +2812,10 @@
         "phone": "053-982-8080",
         "latitude": 35.990030595084946,
         "longitude": 128.72149431122608,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "대구광역시 동구 팔공산로237길 186",
         "parcelAddress": "대구 동구 도학동 산 1-1",
@@ -2850,8 +2850,8 @@
           "phone": "054-971-9900",
           "latitude": 36.002945038790706,
           "longitude": 128.44627548874223,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -2860,10 +2860,10 @@
         "phone": "054-971-9900",
         "latitude": 36.002945038790706,
         "longitude": 128.44627548874223,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "경상북도 칠곡군 왜관읍 봉계로 263",
         "parcelAddress": "경북 칠곡군 왜관읍 매원리 295-1",
@@ -2898,8 +2898,8 @@
           "phone": "054-380-9200",
           "latitude": 36.28906335895967,
           "longitude": 128.53951784677787,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -2908,10 +2908,10 @@
         "phone": "054-380-9200",
         "latitude": 36.28906335895967,
         "longitude": 128.53951784677787,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "대구광역시 군위군 군위읍 대흥1길 48-100",
         "parcelAddress": "대구 군위군 군위읍 대흥리 978",
@@ -2946,8 +2946,8 @@
           "phone": "052-225-0707",
           "latitude": 35.44152963808451,
           "longitude": 129.18711012915264,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -2956,10 +2956,10 @@
         "phone": "052-225-0707",
         "latitude": 35.44152963808451,
         "longitude": 129.18711012915264,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "울산광역시 울주군 웅촌면 웅촌로 1",
         "parcelAddress": "울산 울주군 웅촌면 대대리 1527",
@@ -2973,63 +2973,6 @@
         "eupmyeondong": "웅촌면"
       },
       "coordinateAddressText": "울산광역시 울주군 웅촌면 웅촌로 1"
-    },
-    {
-      "id": "kgba-7-13",
-      "name": "오펠CC",
-      "regionStored": "경상남도",
-      "cityStored": "",
-      "addressStored": "",
-      "coordinatesStored": {},
-      "issues": [
-        "AMBIGUOUS_GOLF_PLACE_MATCH",
-        "MISSING_COORDINATES"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "영천오펠GC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "054-333-2100",
-          "latitude": 36.00924793583982,
-          "longitude": 129.0577823138791,
-          "score": 0.667
-        },
-        {
-          "placeName": "고령오펠GC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "054-950-5000",
-          "latitude": 35.81500384633969,
-          "longitude": 128.38314579409706,
-          "score": 0.667
-        },
-        {
-          "placeName": "군위오펠GC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "054-380-8000",
-          "latitude": 36.112540840043245,
-          "longitude": 128.68086996260155,
-          "score": 0.667
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "영천오펠GC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "054-333-2100",
-        "latitude": 36.00924793583982,
-        "longitude": 129.0577823138791,
-        "score": 0.667
-      },
-      "suggestedCoordinates": {
-        "latitude": 36.00924793583982,
-        "longitude": 129.0577823138791
-      },
-      "suggestedCoordinateAddress": {
-        "roadAddress": "경상북도 영천시 고경면 호국로 1221-24",
-        "parcelAddress": "경북 영천시 고경면 동도리 산 12",
-        "sido": "경북",
-        "sigungu": "영천시",
-        "eupmyeondong": "고경면"
-      }
     },
     {
       "id": "kgba-7-15",
@@ -3060,7 +3003,7 @@
           "phone": "055-831-7007",
           "latitude": 35.099511135977615,
           "longitude": 128.0158901800214,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -3069,7 +3012,7 @@
         "phone": "055-831-7007",
         "latitude": 35.099511135977615,
         "longitude": 128.0158901800214,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 35.099511135977615,
@@ -3103,8 +3046,8 @@
           "phone": "051-509-0707",
           "latitude": 35.2995211598539,
           "longitude": 129.094333596075,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "동부산컨트리클럽",
@@ -3122,10 +3065,10 @@
         "phone": "051-509-0707",
         "latitude": 35.2995211598539,
         "longitude": 129.094333596075,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "부산광역시 금정구 중앙대로2327번길 112",
         "parcelAddress": "부산 금정구 노포동 368",
@@ -3160,8 +3103,8 @@
           "phone": "052-255-1000",
           "latitude": 35.493188601149505,
           "longitude": 129.13379090010704,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "칠곡왜관 보라파크골프장",
@@ -3179,10 +3122,10 @@
         "phone": "052-255-1000",
         "latitude": 35.493188601149505,
         "longitude": 129.13379090010704,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "울산광역시 울주군 삼동면 삼동로 404",
         "parcelAddress": "울산 울주군 삼동면 금곡리 547-14",
@@ -3217,8 +3160,8 @@
           "phone": "051-930-0000",
           "latitude": 35.27644705757488,
           "longitude": 129.24254914742477,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -3227,10 +3170,10 @@
         "phone": "051-930-0000",
         "latitude": 35.27644705757488,
         "longitude": 129.24254914742477,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "부산광역시 기장군 일광읍 이천8길 100",
         "parcelAddress": "부산 기장군 일광읍 이천리 산 32",
@@ -3265,8 +3208,8 @@
           "phone": "055-388-1315",
           "latitude": 35.362968932544014,
           "longitude": 129.18250437132,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -3275,10 +3218,10 @@
         "phone": "055-388-1315",
         "latitude": 35.362968932544014,
         "longitude": 129.18250437132,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "경상남도 양산시 매곡외산로 282",
         "parcelAddress": "경남 양산시 매곡동 산 100",
@@ -3313,8 +3256,8 @@
           "phone": "051-580-0300",
           "latitude": 35.2643698906837,
           "longitude": 129.09644432664243,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -3323,10 +3266,10 @@
         "phone": "051-580-0300",
         "latitude": 35.2643698906837,
         "longitude": 129.09644432664243,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "부산 금정구 선동 1052",
@@ -3340,55 +3283,6 @@
         "eupmyeondong": "선동"
       },
       "coordinateAddressText": "부산 금정구 선동 1052"
-    },
-    {
-      "id": "kgba-7-28",
-      "name": "노벨CC",
-      "regionStored": "경상남도",
-      "cityStored": "",
-      "addressStored": "",
-      "coordinatesStored": {},
-      "issues": [
-        "AMBIGUOUS_GOLF_PLACE_MATCH",
-        "MISSING_COORDINATES"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "고성노벨CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "055-670-8000",
-          "latitude": 35.06985959885955,
-          "longitude": 128.40528858293743,
-          "score": 0.667
-        },
-        {
-          "placeName": "밀양노벨CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "055-359-8500",
-          "latitude": 35.476063966295946,
-          "longitude": 128.86345504382965,
-          "score": 0.667
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "고성노벨CC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "055-670-8000",
-        "latitude": 35.06985959885955,
-        "longitude": 128.40528858293743,
-        "score": 0.667
-      },
-      "suggestedCoordinates": {
-        "latitude": 35.06985959885955,
-        "longitude": 128.40528858293743
-      },
-      "suggestedCoordinateAddress": {
-        "roadAddress": "경상남도 고성군 회화면 회진로 567",
-        "parcelAddress": "경남 고성군 회화면 봉동리 1531",
-        "sido": "경남",
-        "sigungu": "고성군",
-        "eupmyeondong": "회화면"
-      }
     },
     {
       "id": "kgba-7-29",
@@ -3411,7 +3305,7 @@
           "phone": "055-340-1400",
           "latitude": 35.27229646276029,
           "longitude": 128.79763675422782,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 9.63
         }
       ],
@@ -3421,7 +3315,7 @@
         "phone": "055-340-1400",
         "latitude": 35.27229646276029,
         "longitude": 128.79763675422782,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 9.63
       },
       "coordinateDistanceKm": 9.63,
@@ -3459,8 +3353,8 @@
           "phone": "054-778-9000",
           "latitude": 35.822719048345746,
           "longitude": 129.2955928124428,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -3469,10 +3363,10 @@
         "phone": "054-778-9000",
         "latitude": 35.822719048345746,
         "longitude": 129.2955928124428,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "경상북도 경주시 보불로 391",
         "parcelAddress": "경북 경주시 천군동 산 30-4",
@@ -3535,7 +3429,7 @@
           "phone": "064-766-6220",
           "latitude": 33.35890457701024,
           "longitude": 126.72731127079386,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 10.257
         }
       ],
@@ -3545,7 +3439,7 @@
         "phone": "064-766-6220",
         "latitude": 33.35890457701024,
         "longitude": 126.72731127079386,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 10.257
       },
       "coordinateDistanceKm": 10.257,
@@ -3584,7 +3478,7 @@
           "phone": "064-792-8000",
           "latitude": 33.31532779732929,
           "longitude": 126.38862809091401,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 8.364
         }
       ],
@@ -3594,7 +3488,7 @@
         "phone": "064-792-8000",
         "latitude": 33.31532779732929,
         "longitude": 126.38862809091401,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 8.364
       },
       "coordinateDistanceKm": 8.364,
@@ -3656,7 +3550,7 @@
           "phone": "1533-3888",
           "latitude": 33.30183317309766,
           "longitude": 126.43546374597676,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -3665,7 +3559,7 @@
         "phone": "1533-3888",
         "latitude": 33.30183317309766,
         "longitude": 126.43546374597676,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 33.30183317309766,
@@ -3696,7 +3590,7 @@
           "phone": "064-720-7000",
           "latitude": 33.4638317398555,
           "longitude": 126.645392616648,
-          "score": 1.0
+          "score": 1
         }
       ],
       "matchedGolfPlace": {
@@ -3705,7 +3599,7 @@
         "phone": "064-720-7000",
         "latitude": 33.4638317398555,
         "longitude": 126.645392616648,
-        "score": 1.0
+        "score": 1
       },
       "suggestedCoordinates": {
         "latitude": 33.4638317398555,
@@ -3739,8 +3633,8 @@
           "phone": "032-745-3000",
           "latitude": 37.43446486081986,
           "longitude": 126.455114630229,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -3749,10 +3643,10 @@
         "phone": "032-745-3000",
         "latitude": 37.43446486081986,
         "longitude": 126.455114630229,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 영종해안남로321번길 184",
         "parcelAddress": "인천 영종구 운서동 3215",
@@ -3787,8 +3681,8 @@
           "phone": "032-560-2000",
           "latitude": 37.5447271810818,
           "longitude": 126.63467843871203,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -3797,10 +3691,10 @@
         "phone": "032-560-2000",
         "latitude": 37.5447271810818,
         "longitude": 126.63467843871203,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "인천 서해구 청라동 9-90",
@@ -4189,8 +4083,8 @@
           "phone": "1599-0072",
           "latitude": 37.44702829588575,
           "longitude": 126.48295358915436,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -4199,10 +4093,10 @@
         "phone": "1599-0072",
         "latitude": 37.44702829588575,
         "longitude": 126.48295358915436,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 공항동로135번길 267",
         "parcelAddress": "인천 영종구 운서동 2586-8",
@@ -4237,8 +4131,8 @@
           "phone": "1599-0072",
           "latitude": 37.483442725669185,
           "longitude": 126.46883552315005,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -4247,10 +4141,10 @@
         "phone": "1599-0072",
         "latitude": 37.483442725669185,
         "longitude": 126.46883552315005,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 공항동로 392",
         "parcelAddress": "인천 영종구 운서동 3238",
@@ -4285,8 +4179,8 @@
           "phone": "1599-0072",
           "latitude": 37.483451735367545,
           "longitude": 126.46883545936618,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -4295,10 +4189,10 @@
         "phone": "1599-0072",
         "latitude": 37.483451735367545,
         "longitude": 126.46883545936618,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 공항동로 392",
         "parcelAddress": "인천 영종구 운서동 3238",
@@ -4333,8 +4227,8 @@
           "phone": "",
           "latitude": 37.48347403086371,
           "longitude": 126.46878442298342,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -4343,10 +4237,10 @@
         "phone": "",
         "latitude": 37.48347403086371,
         "longitude": 126.46878442298342,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 공항동로 392",
         "parcelAddress": "인천 영종구 운서동 3238",
@@ -4409,8 +4303,8 @@
           "phone": "032-560-1700",
           "latitude": 37.572662627569315,
           "longitude": 126.64357868600555,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -4419,10 +4313,10 @@
         "phone": "032-560-1700",
         "latitude": 37.572662627569315,
         "longitude": 126.64357868600555,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 검단구 자원순환로260번길 46",
         "parcelAddress": "인천 검단구 백석동 0",
@@ -4457,8 +4351,8 @@
           "phone": "032-584-3111",
           "latitude": 37.51374380990363,
           "longitude": 126.64118062962669,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -4467,10 +4361,10 @@
         "phone": "032-584-3111",
         "latitude": 37.51374380990363,
         "longitude": 126.64118062962669,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 서해구 원석로 195",
         "parcelAddress": "인천 서해구 원창동 380",
@@ -4555,7 +4449,7 @@
           "phone": "02-6395-8000",
           "latitude": 37.54671776022477,
           "longitude": 126.79583202505603,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 0.078
         }
       ],
@@ -4565,7 +4459,7 @@
         "phone": "02-6395-8000",
         "latitude": 37.54671776022477,
         "longitude": 126.79583202505603,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 0.078
       },
       "coordinateDistanceKm": 0.078,
@@ -4631,7 +4525,7 @@
           "phone": "033-439-9000",
           "latitude": 37.692296770836805,
           "longitude": 127.56659661475858,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 28.294
         }
       ],
@@ -4641,7 +4535,7 @@
         "phone": "033-439-9000",
         "latitude": 37.692296770836805,
         "longitude": 127.56659661475858,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 28.294
       },
       "coordinateDistanceKm": 28.294,
@@ -4756,7 +4650,7 @@
           "phone": "1877-8448",
           "latitude": 34.77672764596254,
           "longitude": 127.8518338521368,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 7.723
         }
       ],
@@ -4766,7 +4660,7 @@
         "phone": "1877-8448",
         "latitude": 34.77672764596254,
         "longitude": 127.8518338521368,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 7.723
       },
       "coordinateDistanceKm": 7.723,
@@ -4886,8 +4780,8 @@
           "phone": "061-740-8000",
           "latitude": 34.90182248871408,
           "longitude": 127.44874363311183,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -4896,10 +4790,10 @@
         "phone": "061-740-8000",
         "latitude": 34.90182248871408,
         "longitude": 127.44874363311183,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 순천시 별량면 오실길 333",
         "parcelAddress": "전남광주통합특별시 순천시 별량면 덕정리 산 90-1",
@@ -4934,8 +4828,8 @@
           "phone": "062-672-7400",
           "latitude": 35.1007099529907,
           "longitude": 126.899679955355,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -4944,10 +4838,10 @@
         "phone": "062-672-7400",
         "latitude": 35.1007099529907,
         "longitude": 126.899679955355,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 남구 효우로 153",
         "parcelAddress": "전남광주통합특별시 남구 노대동 879",
@@ -4983,7 +4877,7 @@
           "latitude": 34.9579497970781,
           "longitude": 126.875533847308,
           "score": 0.833,
-          "distanceFromStoredKm": 0.0
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -4993,9 +4887,9 @@
         "latitude": 34.9579497970781,
         "longitude": 126.875533847308,
         "score": 0.833,
-        "distanceFromStoredKm": 0.0
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 나주시 남평읍 나주호로 442-129",
         "parcelAddress": "전남광주통합특별시 나주시 남평읍 우산리 2356-4",
@@ -5605,8 +5499,8 @@
           "phone": "051-722-7000",
           "latitude": 35.28362125265761,
           "longitude": 129.20148323836165,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -5615,10 +5509,10 @@
         "phone": "051-722-7000",
         "latitude": 35.28362125265761,
         "longitude": 129.20148323836165,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "부산 기장군 일광읍 용천리 산 239",
@@ -5891,8 +5785,8 @@
           "phone": "051-720-6000",
           "latitude": 35.28723645276212,
           "longitude": 129.2401454302479,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "인천아시아드주경기장 파크골프장",
@@ -5910,10 +5804,10 @@
         "phone": "051-720-6000",
         "latitude": 35.28723645276212,
         "longitude": 129.2401454302479,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "부산광역시 기장군 일광읍 차양길 26",
         "parcelAddress": "부산 기장군 일광읍 이천리 945",
@@ -5949,7 +5843,7 @@
           "latitude": 35.28362125265761,
           "longitude": 129.20148323836165,
           "score": 0.833,
-          "distanceFromStoredKm": 0.0
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -5959,9 +5853,9 @@
         "latitude": 35.28362125265761,
         "longitude": 129.20148323836165,
         "score": 0.833,
-        "distanceFromStoredKm": 0.0
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "부산 기장군 일광읍 용천리 산 239",
@@ -6047,7 +5941,7 @@
           "phone": "054-773-7000",
           "latitude": 35.6930156576215,
           "longitude": 129.274180028684,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 18.653
         }
       ],
@@ -6057,7 +5951,7 @@
         "phone": "054-773-7000",
         "latitude": 35.6930156576215,
         "longitude": 129.274180028684,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 18.653
       },
       "coordinateDistanceKm": 18.653,
@@ -6176,7 +6070,7 @@
           "phone": "054-260-7000",
           "latitude": 36.2449774615428,
           "longitude": 129.349942318899,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 79.597
         }
       ],
@@ -6474,8 +6368,8 @@
           "phone": "054-833-6200",
           "latitude": 36.292757066427846,
           "longitude": 128.55343851319896,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -6484,10 +6378,10 @@
         "phone": "054-833-6200",
         "latitude": 36.292757066427846,
         "longitude": 128.55343851319896,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "경상북도 의성군 봉양면 농공마전길 167",
         "parcelAddress": "경북 의성군 봉양면 신평리 산 50",
@@ -6892,7 +6786,7 @@
           "phone": "054-821-9191",
           "latitude": 36.567358739103376,
           "longitude": 128.77349097693178,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 3.916
         }
       ],
@@ -6902,7 +6796,7 @@
         "phone": "054-821-9191",
         "latitude": 36.567358739103376,
         "longitude": 128.77349097693178,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 3.916
       },
       "coordinateDistanceKm": 3.916,
@@ -6940,8 +6834,8 @@
           "phone": "055-958-3300",
           "latitude": 35.110779755745,
           "longitude": 128.047619356247,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "삼삼레져개발",
@@ -6959,10 +6853,10 @@
         "phone": "055-958-3300",
         "latitude": 35.110779755745,
         "longitude": 128.047619356247,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "경상남도 사천시 축동면 화당산로 224",
         "parcelAddress": "경남 사천시 축동면 반용리 산 111-2",
@@ -7024,8 +6918,8 @@
           "phone": "054-380-0000",
           "latitude": 36.2540540290177,
           "longitude": 128.542665523907,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -7034,10 +6928,10 @@
         "phone": "054-380-0000",
         "latitude": 36.2540540290177,
         "longitude": 128.542665523907,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "대구광역시 군위군 군위읍 도군로 2450",
         "parcelAddress": "대구 군위군 군위읍 외량리 산 13",
@@ -7099,8 +6993,8 @@
           "phone": "062-616-5870",
           "latitude": 35.1068392802693,
           "longitude": 126.741809373343,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -7109,10 +7003,10 @@
         "phone": "062-616-5870",
         "latitude": 35.1068392802693,
         "longitude": 126.741809373343,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 광산구 오목내길 26",
         "parcelAddress": "전남광주통합특별시 광산구 연산동 1111",
@@ -7147,8 +7041,8 @@
           "phone": "061-337-5700",
           "latitude": 34.8939024354908,
           "longitude": 126.725676551784,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -7157,10 +7051,10 @@
         "phone": "061-337-5700",
         "latitude": 34.8939024354908,
         "longitude": 126.725676551784,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 나주시 세지면 신지로 806",
         "parcelAddress": "전남광주통합특별시 나주시 세지면 성산리 810",
@@ -7195,7 +7089,7 @@
           "phone": "1800-9399",
           "latitude": 35.294852206283785,
           "longitude": 126.501336198241,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 0.028
         }
       ],
@@ -7205,7 +7099,7 @@
         "phone": "1800-9399",
         "latitude": 35.294852206283785,
         "longitude": 126.501336198241,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 0.028
       },
       "coordinateDistanceKm": 0.028,
@@ -7243,8 +7137,8 @@
           "phone": "1588-0377",
           "latitude": 34.64982922335883,
           "longitude": 127.61927442675606,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -7253,10 +7147,10 @@
         "phone": "1588-0377",
         "latitude": 34.64982922335883,
         "longitude": 127.61927442675606,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 여수시 화양면 장수안포로 142",
         "parcelAddress": "전남광주통합특별시 여수시 화양면 안포리 1917",
@@ -7291,8 +7185,8 @@
           "phone": "061-530-9500",
           "latitude": 34.69938780067434,
           "longitude": 126.39540308285298,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -7301,10 +7195,10 @@
         "phone": "061-530-9500",
         "latitude": 34.69938780067434,
         "longitude": 126.39540308285298,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "전남광주통합특별시 해남군 산이면 구성리 659",
@@ -7445,7 +7339,7 @@
           "latitude": 34.9538720027423,
           "longitude": 126.925061894667,
           "score": 0.75,
-          "distanceFromStoredKm": 0.0
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -7455,9 +7349,9 @@
         "latitude": 34.9538720027423,
         "longitude": 126.925061894667,
         "score": 0.75,
-        "distanceFromStoredKm": 0.0
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 화순군 춘양면 장곡길 55",
         "parcelAddress": "전남광주통합특별시 화순군 춘양면 양곡리 산 67-83",
@@ -7519,8 +7413,8 @@
           "phone": "061-460-6000",
           "latitude": 34.73572951034628,
           "longitude": 126.42837633401945,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "골프존카운티 영암45 짐앵코스",
@@ -7547,10 +7441,10 @@
         "phone": "061-460-6000",
         "latitude": 34.73572951034628,
         "longitude": 126.42837633401945,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "전남광주통합특별시 영암군 삼호읍 난전리 2156-8",
@@ -7585,8 +7479,8 @@
           "phone": "061-729-8888",
           "latitude": 35.044795847579564,
           "longitude": 127.30817896972536,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -7595,10 +7489,10 @@
         "phone": "061-729-8888",
         "latitude": 35.044795847579564,
         "longitude": 127.30817896972536,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 순천시 주암면 행정1길 77",
         "parcelAddress": "전남광주통합특별시 순천시 주암면 행정리 1",
@@ -7718,8 +7612,8 @@
           "phone": "061-816-5500",
           "latitude": 34.94008292425133,
           "longitude": 127.55534903482108,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -7728,10 +7622,10 @@
         "phone": "061-816-5500",
         "latitude": 34.94008292425133,
         "longitude": 127.55534903482108,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 순천시 해룡면 신대로 188",
         "parcelAddress": "전남광주통합특별시 순천시 해룡면 신대리 1043",
@@ -7794,8 +7688,8 @@
           "phone": "061-720-0000",
           "latitude": 34.86653465529919,
           "longitude": 127.40596079461346,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "순천시해룡파크골프장",
@@ -7831,10 +7725,10 @@
         "phone": "061-720-0000",
         "latitude": 34.86653465529919,
         "longitude": 127.40596079461346,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 순천시 별량면 동화사길 85",
         "parcelAddress": "전남광주통합특별시 순천시 별량면 죽산리 산 16",
@@ -7869,8 +7763,8 @@
           "phone": "061-804-1000",
           "latitude": 34.81687787619474,
           "longitude": 127.2210978685311,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "보성득량파크골프장",
@@ -7915,10 +7809,10 @@
         "phone": "061-804-1000",
         "latitude": 34.81687787619474,
         "longitude": 127.2210978685311,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 보성군 조성면 조성3길 338",
         "parcelAddress": "전남광주통합특별시 보성군 조성면 대곡리 산 46",
@@ -7953,8 +7847,8 @@
           "phone": "061-450-9000",
           "latitude": 34.96718749883334,
           "longitude": 126.40787182205085,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "무안클린밸리CC",
@@ -7981,10 +7875,10 @@
         "phone": "061-450-9000",
         "latitude": 34.96718749883334,
         "longitude": 126.40787182205085,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 무안군 청계면 서호로 162",
         "parcelAddress": "전남광주통합특별시 무안군 청계면 도대리 818",
@@ -8020,7 +7914,7 @@
           "latitude": 35.35537010756762,
           "longitude": 126.41143509783358,
           "score": 0.833,
-          "distanceFromStoredKm": 0.0
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -8030,9 +7924,9 @@
         "latitude": 35.35537010756762,
         "longitude": 126.41143509783358,
         "score": 0.833,
-        "distanceFromStoredKm": 0.0
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 영광군 백수읍 해안로 1362-70",
         "parcelAddress": "전남광주통합특별시 영광군 백수읍 구수리 산 40-18",
@@ -8067,8 +7961,8 @@
           "phone": "061-320-7800",
           "latitude": 35.0025059183795,
           "longitude": 126.559396472944,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -8077,10 +7971,10 @@
         "phone": "061-320-7800",
         "latitude": 35.0025059183795,
         "longitude": 126.559396472944,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 함평군 학교면 서당매길 242",
         "parcelAddress": "전남광주통합특별시 함평군 학교면 곡창리 1-183",
@@ -8171,8 +8065,8 @@
           "phone": "061-470-7700",
           "latitude": 34.87182726693678,
           "longitude": 126.78532296007903,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "아크로관광",
@@ -8190,10 +8084,10 @@
         "phone": "061-470-7700",
         "latitude": 34.87182726693678,
         "longitude": 126.78532296007903,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 영암군 금정면 안적동길 403",
         "parcelAddress": "전남광주통합특별시 영암군 금정면 세류리 533-1",
@@ -8284,8 +8178,8 @@
           "phone": "061-363-9700",
           "latitude": 35.2874751444212,
           "longitude": 127.165113386472,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -8294,10 +8188,10 @@
         "phone": "061-363-9700",
         "latitude": 35.2874751444212,
         "longitude": 127.165113386472,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 곡성군 옥과면 입면로 197",
         "parcelAddress": "전남광주통합특별시 곡성군 옥과면 무창리 산 1-14",
@@ -8333,7 +8227,7 @@
           "latitude": 37.52595366617864,
           "longitude": 126.56271308760988,
           "score": 0.75,
-          "distanceFromStoredKm": 0.0
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "베르힐CC 함평",
@@ -8352,9 +8246,9 @@
         "latitude": 37.52595366617864,
         "longitude": 126.56271308760988,
         "score": 0.75,
-        "distanceFromStoredKm": 0.0
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 한상중앙로 66",
         "parcelAddress": "인천 영종구 중산동 1995",
@@ -8570,8 +8464,8 @@
           "phone": "061-817-0707",
           "latitude": 34.95666552872575,
           "longitude": 127.7102000536188,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "광양동천파크골프장",
@@ -8616,10 +8510,10 @@
         "phone": "061-817-0707",
         "latitude": 34.95666552872575,
         "longitude": 127.7102000536188,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 광양시 가야로 223",
         "parcelAddress": "전남광주통합특별시 광양시 마동 1130",
@@ -8730,8 +8624,8 @@
           "phone": "061-818-4000",
           "latitude": 34.72322422284909,
           "longitude": 126.453305201262,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -8740,10 +8634,10 @@
         "phone": "061-818-4000",
         "latitude": 34.72322422284909,
         "longitude": 126.453305201262,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "전남광주통합특별시 영암군 삼호읍 난전리 2165-2",
@@ -8806,7 +8700,7 @@
           "latitude": 35.3108232226243,
           "longitude": 127.170434523802,
           "score": 0.667,
-          "distanceFromStoredKm": 0.0
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -8816,9 +8710,9 @@
         "latitude": 35.3108232226243,
         "longitude": 127.170434523802,
         "score": 0.667,
-        "distanceFromStoredKm": 0.0
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 곡성군 옥과면 입면로 455",
         "parcelAddress": "전남광주통합특별시 곡성군 옥과면 합강리 410-12",
@@ -9173,7 +9067,7 @@
           "phone": "033-269-8888",
           "latitude": 37.740755087227555,
           "longitude": 127.72757558874088,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 6.166
         }
       ],
@@ -9183,7 +9077,7 @@
         "phone": "033-269-8888",
         "latitude": 37.740755087227555,
         "longitude": 127.72757558874088,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 6.166
       },
       "coordinateDistanceKm": 6.166,
@@ -9249,7 +9143,7 @@
           "phone": "033-744-4000",
           "latitude": 37.3889320503913,
           "longitude": 128.013091211777,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 3.358
         }
       ],
@@ -9259,7 +9153,7 @@
         "phone": "033-744-4000",
         "latitude": 37.3889320503913,
         "longitude": 128.013091211777,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 3.358
       },
       "coordinateDistanceKm": 3.358,
@@ -9325,7 +9219,7 @@
           "phone": "033-650-0000",
           "latitude": 37.74644257904671,
           "longitude": 128.96872757019057,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 2.402
         }
       ],
@@ -9335,7 +9229,7 @@
         "phone": "033-650-0000",
         "latitude": 37.74644257904671,
         "longitude": 128.96872757019057,
-        "score": 1.0,
+        "score": 1,
         "distanceFromStoredKm": 2.402
       },
       "coordinateDistanceKm": 2.402,
@@ -9882,8 +9776,8 @@
           "phone": "043-740-0000",
           "latitude": 36.15678415309732,
           "longitude": 127.79183639853423,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "일라이트 골프&리조트",
@@ -9891,7 +9785,7 @@
           "phone": "043-740-0000",
           "latitude": 36.1567925764548,
           "longitude": 127.791925384463,
-          "score": 1.0,
+          "score": 1,
           "distanceFromStoredKm": 0.008
         }
       ],
@@ -9901,10 +9795,10 @@
         "phone": "043-740-0000",
         "latitude": 36.15678415309732,
         "longitude": 127.79183639853423,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "충청북도 영동군 영동읍 영동힐링로 161",
         "parcelAddress": "충북 영동군 영동읍 매천리 산 37-34",
@@ -11051,8 +10945,8 @@
           "phone": "064-802-8000",
           "latitude": 33.456532732345146,
           "longitude": 126.666986364556,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -11061,10 +10955,10 @@
         "phone": "064-802-8000",
         "latitude": 33.456532732345146,
         "longitude": 126.666986364556,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "제주특별자치도 제주시 조천읍 대흘리 1221-1",
@@ -11495,8 +11389,8 @@
           "phone": "054-970-3700",
           "latitude": 36.0833008094798,
           "longitude": 128.469279711608,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         },
         {
           "placeName": "가산파크골프장",
@@ -11523,10 +11417,10 @@
         "phone": "054-970-3700",
         "latitude": 36.0833008094798,
         "longitude": 128.469279711608,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "경상북도 칠곡군 가산면 학하2길 54-171",
         "parcelAddress": "경북 칠곡군 가산면 학하리 1199-1",
@@ -11588,8 +11482,8 @@
           "phone": "1588-7208",
           "latitude": 33.34743082381944,
           "longitude": 126.36692615012797,
-          "score": 1.0,
-          "distanceFromStoredKm": 0.0
+          "score": 1,
+          "distanceFromStoredKm": 0
         }
       ],
       "matchedGolfPlace": {
@@ -11598,10 +11492,10 @@
         "phone": "1588-7208",
         "latitude": 33.34743082381944,
         "longitude": 126.36692615012797,
-        "score": 1.0,
-        "distanceFromStoredKm": 0.0
+        "score": 1,
+        "distanceFromStoredKm": 0
       },
-      "coordinateDistanceKm": 0.0,
+      "coordinateDistanceKm": 0,
       "coordinateAddress": {
         "roadAddress": "제주특별자치도 제주시 한림읍 화전길 82",
         "parcelAddress": "제주특별자치도 제주시 한림읍 금악리 산 92",
@@ -13008,5 +12902,7 @@
       },
       "coordinateAddressText": "충청북도 보은군 탄부면 평각상장로 230"
     }
-  ]
+  ],
+  "resolvedAt": "2026-12-07",
+  "resolutionNote": "브랜드 단위로만 등록되어 있던 오펠CC 및 노벨CC 후보 2건을 영천·군위·고령오펠CC와 고성·밀양노벨CC 개별 골프장으로 분리하여 감사 대상의 모호한 후보에서 제외함. 군위오펠은 대구광역시 군위군으로 행정구역 수정."
 }
