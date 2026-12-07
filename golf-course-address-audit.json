@@ -1,0 +1,5428 @@
+{
+  "generatedAt": "2026-12-07T01:14:40.732973+00:00",
+  "provider": "Kakao Local keyword search + coordinate reverse geocoding",
+  "totalCourses": 628,
+  "flaggedCount": 288,
+  "flagged": [
+    {
+      "id": "taegisan-nine",
+      "name": "태기산 나인CC",
+      "regionStored": "강원도",
+      "cityStored": "평창군",
+      "addressStored": "강원 평창군 봉평면",
+      "coordinatesStored": {
+        "latitude": 37.6161929793163,
+        "longitude": 128.379492494281
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "평창군",
+        "dong": "봉평면"
+      }
+    },
+    {
+      "id": "bearcreek-pocheon",
+      "name": "베어크리크 골프클럽 포천",
+      "regionStored": "경기도",
+      "cityStored": "포천시 화현면",
+      "addressStored": "경기도 포천시 화현면 달인동로 35",
+      "coordinatesStored": {
+        "latitude": 37.90170273,
+        "longitude": 127.2787635
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "포천시",
+        "dong": "화현면"
+      }
+    },
+    {
+      "id": "ananticentral",
+      "name": "아난티 중앙GC",
+      "regionStored": "충청북도",
+      "cityStored": "진천군",
+      "addressStored": "충북 진천군 백곡면",
+      "coordinatesStored": {
+        "latitude": 36.8834463138955,
+        "longitude": 127.376450133252
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청북도",
+        "sigungu": "진천군",
+        "dong": "백곡면"
+      }
+    },
+    {
+      "id": "elevencc",
+      "name": "일레븐CC",
+      "regionStored": "충청북도",
+      "cityStored": "충주시",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "일레븐CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "043-880-3500",
+        "latitude": 37.09362079025461,
+        "longitude": 127.73566843596551
+      },
+      "issues": [
+        "MISSING_ADDRESS"
+      ]
+    },
+    {
+      "id": "grandcc",
+      "name": "그랜드CC",
+      "regionStored": "충청북도",
+      "cityStored": "청주시",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "그랜드CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "043-212-7111",
+        "latitude": 36.72191611326156,
+        "longitude": 127.38337956461453
+      },
+      "issues": [
+        "MISSING_ADDRESS"
+      ]
+    },
+    {
+      "id": "goldnine",
+      "name": "골드나인CC",
+      "regionStored": "충청북도",
+      "cityStored": "청주시",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "골드나인CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "043-229-1000",
+        "latitude": 36.61643622861368,
+        "longitude": 127.618228034197
+      },
+      "issues": [
+        "MISSING_ADDRESS"
+      ]
+    },
+    {
+      "id": "goldenbay",
+      "name": "골든베이 골프&리조트",
+      "regionStored": "충청남도",
+      "cityStored": "태안군",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "골든베이골프&리조트",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "041-671-8000",
+        "latitude": 36.710103009972,
+        "longitude": 126.172537879751
+      },
+      "issues": [
+        "MISSING_ADDRESS"
+      ]
+    },
+    {
+      "id": "maron",
+      "name": "마론CC",
+      "regionStored": "충청남도",
+      "cityStored": "천안시",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "마론CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "041-623-5555",
+        "latitude": 36.866063540549725,
+        "longitude": 127.25697663977346
+      },
+      "issues": [
+        "MISSING_ADDRESS"
+      ]
+    },
+    {
+      "id": "jungwon",
+      "name": "중원CC",
+      "regionStored": "충청북도",
+      "cityStored": "충주시",
+      "addressStored": "충북 충주시 산척면 인등로 392",
+      "coordinatesStored": {
+        "latitude": 37.069050973253574,
+        "longitude": 127.99738277560216
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청북도",
+        "sigungu": "충주시",
+        "dong": "산척면"
+      }
+    },
+    {
+      "id": "royalhills",
+      "name": "로얄힐스CC",
+      "regionStored": "충청남도",
+      "cityStored": "태안군",
+      "addressStored": "충남 태안군",
+      "coordinatesStored": {
+        "latitude": 36.74560468436,
+        "longitude": 126.297926066959
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "태안군",
+        "dong": "태안읍"
+      }
+    },
+    {
+      "id": "maron-newday",
+      "name": "마론뉴데이CC",
+      "regionStored": "충청남도",
+      "cityStored": "천안시",
+      "addressStored": "충남 천안시 동남구 북면 납안5길 74",
+      "coordinatesStored": {
+        "latitude": 36.8660647058933,
+        "longitude": 127.256979447377
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "천안시 동남구",
+        "dong": "북면"
+      }
+    },
+    {
+      "id": "panasia",
+      "name": "파나시아골프클럽",
+      "regionStored": "충청남도",
+      "cityStored": "당진시",
+      "addressStored": "충남 당진시 신평면 계명길 33",
+      "coordinatesStored": {
+        "latitude": 36.88413150390943,
+        "longitude": 126.79443412938735
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "당진시",
+        "dong": "신평면"
+      }
+    },
+    {
+      "id": "pinehurst",
+      "name": "파인허스트골프클럽",
+      "regionStored": "충청남도",
+      "cityStored": "아산시",
+      "addressStored": "충남 아산시",
+      "coordinatesStored": {
+        "latitude": 36.84173360174942,
+        "longitude": 127.04491241854132
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "아산시",
+        "dong": "음봉면"
+      }
+    },
+    {
+      "id": "taeanbeach",
+      "name": "태안비치CC",
+      "regionStored": "충청남도",
+      "cityStored": "태안군",
+      "addressStored": "충남 태안군",
+      "coordinatesStored": {
+        "latitude": 36.74560468436,
+        "longitude": 126.297926066959
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "태안군",
+        "dong": "태안읍"
+      }
+    },
+    {
+      "id": "bearriver",
+      "name": "베어리버골프리조트",
+      "regionStored": "충청남도",
+      "cityStored": "공주시",
+      "addressStored": "충남 공주시",
+      "coordinatesStored": {
+        "latitude": 36.4465551158221,
+        "longitude": 127.11905504092
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "공주시",
+        "dong": "봉황동"
+      }
+    },
+    {
+      "id": "seosan-thehill",
+      "name": "서산더힐CC",
+      "regionStored": "충청남도",
+      "cityStored": "서산시",
+      "addressStored": "충남 서산시",
+      "coordinatesStored": {
+        "latitude": 36.7848762954282,
+        "longitude": 126.450333937447
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "서산시",
+        "dong": "읍내동"
+      }
+    },
+    {
+      "id": "kgba-1-02",
+      "name": "라비에벨 듄스코스",
+      "regionStored": "강원도",
+      "cityStored": "강원 춘천시",
+      "addressStored": "강원 춘천시",
+      "coordinatesStored": {
+        "latitude": 37.8814016908642,
+        "longitude": 127.729772096166
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "dong": "옥천동"
+      }
+    },
+    {
+      "id": "kgba-1-05",
+      "name": "휘닉스평창CC",
+      "regionStored": "강원도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH",
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-1-07",
+      "name": "플라자CC 설악",
+      "regionStored": "강원도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "플라자CC 설악",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "033-630-5511",
+        "latitude": 38.208101442480086,
+        "longitude": 128.53085842925407
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-1-09",
+      "name": "제이드팰리스 골프클럽",
+      "regionStored": "강원도",
+      "cityStored": "춘천시 남산면",
+      "addressStored": "강원특별자치도 춘천시 남산면 경춘로 212-30",
+      "coordinatesStored": {
+        "latitude": 37.8307797553449,
+        "longitude": 127.548170460554
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "dong": "남산면"
+      }
+    },
+    {
+      "id": "kgba-1-11",
+      "name": "용평CC",
+      "regionStored": "강원도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "용평CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "1522-3111",
+        "latitude": 37.6457500334068,
+        "longitude": 128.70212171836425
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-1-12",
+      "name": "올데이 옥스필드CC",
+      "regionStored": "강원도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "옥스필드CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "033-340-7700",
+        "latitude": 37.5232683269508,
+        "longitude": 127.842327906754
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-1-16",
+      "name": "알펜시아CC",
+      "regionStored": "강원도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "알펜시아CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "033-339-0000",
+        "latitude": 37.65483046648458,
+        "longitude": 128.6644093419753
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-1-17",
+      "name": "소노펠리체CC",
+      "regionStored": "강원도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "소노펠리체CC 델피노",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "1644-0063",
+        "latitude": 38.20987391492742,
+        "longitude": 128.4946808864959
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-1-18",
+      "name": "센추리21CC",
+      "regionStored": "강원도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "센추리21CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "033-733-2114",
+        "latitude": 37.281188351101875,
+        "longitude": 127.85372502377466
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-1-21",
+      "name": "샌드파인CC",
+      "regionStored": "강원도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH",
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-1-23",
+      "name": "벨라45오너스클럽",
+      "regionStored": "강원도",
+      "cityStored": "강원 횡성군 서원면",
+      "addressStored": "강원 횡성군 서원면",
+      "coordinatesStored": {
+        "latitude": 37.4870801187572,
+        "longitude": 127.850550659118
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "횡성군",
+        "dong": "서원면"
+      }
+    },
+    {
+      "id": "kgba-1-24",
+      "name": "베어크리크 춘천CC",
+      "regionStored": "강원도",
+      "cityStored": "강원 춘천시",
+      "addressStored": "강원 춘천시",
+      "coordinatesStored": {
+        "latitude": 37.8814016908642,
+        "longitude": 127.729772096166
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "dong": "옥천동"
+      }
+    },
+    {
+      "id": "kgba-1-25",
+      "name": "라비에벨 올드코스",
+      "regionStored": "강원도",
+      "cityStored": "강원 춘천시",
+      "addressStored": "강원 춘천시",
+      "coordinatesStored": {
+        "latitude": 37.8814016908642,
+        "longitude": 127.729772096166
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "dong": "옥천동"
+      }
+    },
+    {
+      "id": "kgba-2-03",
+      "name": "해비치(서울)CC",
+      "regionStored": "경기도",
+      "cityStored": "남양주시 화도읍",
+      "addressStored": "경기도 남양주시 화도읍 재재기로 190번길 160",
+      "coordinatesStored": {
+        "latitude": 37.6134587063097,
+        "longitude": 127.289894027742
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "남양주시",
+        "dong": "화도읍"
+      }
+    },
+    {
+      "id": "kgba-2-05",
+      "name": "프리스틴밸리CC",
+      "regionStored": "경기도",
+      "cityStored": "가평군 설악면",
+      "addressStored": "경기도 가평군 설악면",
+      "coordinatesStored": {
+        "latitude": 37.675800962675,
+        "longitude": 127.494710840944
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "dong": "설악면"
+      }
+    },
+    {
+      "id": "kgba-2-06",
+      "name": "푸른솔포천CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 포천시 가산면",
+      "addressStored": "경기 포천시 가산면",
+      "coordinatesStored": {
+        "latitude": 37.8486887449825,
+        "longitude": 127.186545889806
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "포천시",
+        "dong": "가산면"
+      }
+    },
+    {
+      "id": "kgba-2-15",
+      "name": "썬힐CC",
+      "regionStored": "경기도",
+      "cityStored": "가평군 조종면",
+      "addressStored": "경기도 가평군 조종면",
+      "coordinatesStored": {
+        "latitude": 37.8797742529153,
+        "longitude": 127.351063603426
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "dong": "조종면"
+      }
+    },
+    {
+      "id": "kgba-2-21",
+      "name": "마이다스밸리 청평CC",
+      "regionStored": "경기도",
+      "cityStored": "가평군 설악면",
+      "addressStored": "경기도 가평군 설악면",
+      "coordinatesStored": {
+        "latitude": 37.66577635076712,
+        "longitude": 127.45869635658018
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "dong": "설악면"
+      }
+    },
+    {
+      "id": "kgba-2-26",
+      "name": "가평베네스트CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 가평군",
+      "addressStored": "경기 가평군",
+      "coordinatesStored": {
+        "latitude": 37.8314413100686,
+        "longitude": 127.509570182184
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "dong": "가평읍"
+      }
+    },
+    {
+      "id": "kgba-3-01",
+      "name": "더 시에나 서울CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 광주시",
+      "addressStored": "경기 광주시",
+      "coordinatesStored": {
+        "latitude": 37.33555345641244,
+        "longitude": 127.35182577520683
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "광주시",
+        "dong": "곤지암읍"
+      }
+    },
+    {
+      "id": "kgba-3-03",
+      "name": "캐슬렉스CC",
+      "regionStored": "경기도",
+      "cityStored": "하남시",
+      "addressStored": "경기도 하남시",
+      "coordinatesStored": {
+        "latitude": 37.5392745653537,
+        "longitude": 127.214860598563
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "하남시",
+        "dong": "신장동"
+      }
+    },
+    {
+      "id": "kgba-3-09",
+      "name": "여주클래식CC",
+      "regionStored": "경기도",
+      "cityStored": "여주시",
+      "addressStored": "경기도 여주시",
+      "coordinatesStored": {
+        "latitude": 37.2984233734533,
+        "longitude": 127.637058787484
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "dong": "홍문동"
+      }
+    },
+    {
+      "id": "kgba-3-10",
+      "name": "H1 CLUBCC",
+      "regionStored": "경기도",
+      "cityStored": "이천시 호법면",
+      "addressStored": "경기도 이천시 호법면",
+      "coordinatesStored": {
+        "latitude": 37.2231047253813,
+        "longitude": 127.424787739446
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "호법면"
+      }
+    },
+    {
+      "id": "kgba-3-19",
+      "name": "블랙스톤 이천CC",
+      "regionStored": "경기도",
+      "cityStored": "이천시 장호원읍",
+      "addressStored": "경기도 이천시 장호원읍",
+      "coordinatesStored": {
+        "latitude": 37.1150001718671,
+        "longitude": 127.616828179737
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "장호원읍"
+      }
+    },
+    {
+      "id": "kgba-3-21",
+      "name": "ROUTE52CC",
+      "regionStored": "경기도",
+      "cityStored": "여주시",
+      "addressStored": "경기도 여주시",
+      "coordinatesStored": {
+        "latitude": 37.2984233734533,
+        "longitude": 127.637058787484
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "dong": "홍문동"
+      }
+    },
+    {
+      "id": "kgba-3-23",
+      "name": "더스타휴CC",
+      "regionStored": "경기도",
+      "cityStored": "양평군 양동면",
+      "addressStored": "경기도 양평군 양동면",
+      "coordinatesStored": {
+        "latitude": 37.4251059645742,
+        "longitude": 127.751177593936
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "dong": "양동면"
+      }
+    },
+    {
+      "id": "kgba-4-01",
+      "name": "화성상록CC",
+      "regionStored": "경기도",
+      "cityStored": "화성시 동탄면",
+      "addressStored": "경기도 화성시 동탄면",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ]
+    },
+    {
+      "id": "kgba-4-13",
+      "name": "양지파인CC",
+      "regionStored": "경기도",
+      "cityStored": "용인시 처인구 양지면",
+      "addressStored": "경기도 용인시 처인구 양지면",
+      "coordinatesStored": {
+        "latitude": 37.235472908635,
+        "longitude": 127.279848670922
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "양지읍"
+      }
+    },
+    {
+      "id": "kgba-4-26",
+      "name": "골프클럽Q",
+      "regionStored": "경기도",
+      "cityStored": "안성시 죽산면",
+      "addressStored": "경기도 안성시 죽산면",
+      "coordinatesStored": {
+        "latitude": 37.046870010310634,
+        "longitude": 127.38962558747431
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "죽산면"
+      }
+    },
+    {
+      "id": "kgba-5-01",
+      "name": "예미지CC",
+      "regionStored": "충청남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH",
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-5-02",
+      "name": "포웰CC 프린세스",
+      "regionStored": "충청남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "포웰CC프린세스",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "041-851-6300",
+        "latitude": 36.6493645698447,
+        "longitude": 127.11617810668396
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-5-10",
+      "name": "올데이 임페리얼레이크CC",
+      "regionStored": "충청남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "임페리얼레이크CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "043-853-5555",
+        "latitude": 37.02871692586883,
+        "longitude": 127.8677203341639
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-5-11",
+      "name": "올데이 로얄포레CC",
+      "regionStored": "충청남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "로얄포레 CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "043-853-8000",
+        "latitude": 36.99481191968684,
+        "longitude": 127.67787187311177
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-5-15",
+      "name": "썬밸리CC",
+      "regionStored": "충청남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "썬밸리CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "043-881-5307",
+        "latitude": 37.03597543990849,
+        "longitude": 127.4648736095017
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-5-26",
+      "name": "계룡대CC",
+      "regionStored": "충청남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH",
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-6-01",
+      "name": "포세븐금강CC",
+      "regionStored": "전라남도",
+      "cityStored": "전북 익산시 웅포면",
+      "addressStored": "전북 익산시 웅포면",
+      "coordinatesStored": {
+        "latitude": 36.07136042728471,
+        "longitude": 126.8840783637244
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "익산시",
+        "dong": "웅포면"
+      }
+    },
+    {
+      "id": "kgba-6-05",
+      "name": "푸른솔장성CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 장성군 동화면",
+      "addressStored": "전남 장성군 동화면",
+      "coordinatesStored": {
+        "latitude": 35.2842845356821,
+        "longitude": 126.738797095148
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "장성군",
+        "dong": "동화면"
+      }
+    },
+    {
+      "id": "kgba-6-06",
+      "name": "포라이즌(구.승주)CC",
+      "regionStored": "전라남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH",
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-6-12",
+      "name": "무등산CC",
+      "regionStored": "전라남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "무등산CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "061-379-1000",
+        "latitude": 35.047410191787044,
+        "longitude": 126.9358254124728
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-6-14",
+      "name": "다산베아채CC",
+      "regionStored": "전라남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "다산베아채CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "061-430-9999",
+        "latitude": 34.54803519378948,
+        "longitude": 126.75852886958688
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-6-15",
+      "name": "남원상록CC",
+      "regionStored": "전라남도",
+      "cityStored": "전북 남원시",
+      "addressStored": "전북 남원시",
+      "coordinatesStored": {
+        "latitude": 35.4163627529975,
+        "longitude": 127.390396427422
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "남원시",
+        "dong": "도통동"
+      }
+    },
+    {
+      "id": "kgba-6-16",
+      "name": "광주CC",
+      "regionStored": "전라남도",
+      "cityStored": "경기 광주시",
+      "addressStored": "경기 광주시",
+      "coordinatesStored": {
+        "latitude": 35.3108232226243,
+        "longitude": 127.170434523802
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "곡성군",
+        "dong": "옥과면"
+      }
+    },
+    {
+      "id": "kgba-6-18",
+      "name": "골드레이크CC",
+      "regionStored": "전라남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "골드레이크CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "061-339-3000",
+        "latitude": 34.9579497970781,
+        "longitude": 126.875533847308
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-7-01",
+      "name": "힐마루 골프앤리조트 창녕CC",
+      "regionStored": "경상남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH",
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-7-03",
+      "name": "4WELLCC",
+      "regionStored": "경상남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH",
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-7-04",
+      "name": "해운대비치CC",
+      "regionStored": "경상남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "BNK 부산은행 해운대비치CC ATM",
+        "address": "",
+        "category": "금융,보험 > 금융서비스 > 은행 > ATM",
+        "phone": "",
+        "latitude": 35.22870473905579,
+        "longitude": 128.882153415754
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-7-13",
+      "name": "오펠CC",
+      "regionStored": "경상남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "IBK기업은행365 오펠CC클럽하우스",
+        "address": "",
+        "category": "금융,보험 > 금융서비스 > 은행 > ATM",
+        "phone": "",
+        "latitude": 35.8102806147317,
+        "longitude": 128.389721866037
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-7-15",
+      "name": "양산에덴밸리CC",
+      "regionStored": "경상남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH",
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-7-16",
+      "name": "서경타니CC",
+      "regionStored": "경상남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "서경타니CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "055-831-7007",
+        "latitude": 35.099511135977615,
+        "longitude": 128.0158901800214
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-7-24",
+      "name": "드비치CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 거제시 장목면",
+      "addressStored": "경남 거제시 장목면",
+      "coordinatesStored": {
+        "latitude": 35.01589604082478,
+        "longitude": 128.67393947989117
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "거제시",
+        "dong": "장목면"
+      }
+    },
+    {
+      "id": "kgba-7-28",
+      "name": "노벨CC",
+      "regionStored": "경상남도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "고성노벨CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "055-670-8000",
+        "latitude": 35.06985959885955,
+        "longitude": 128.40528858293743
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-7-29",
+      "name": "김해상록CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 김해시",
+      "addressStored": "경남 김해시",
+      "coordinatesStored": {
+        "latitude": 35.228565355864,
+        "longitude": 128.88936269803
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "김해시",
+        "dong": "부원동"
+      }
+    },
+    {
+      "id": "kgba-8-02",
+      "name": "해비치(제주)CC",
+      "regionStored": "제주특별자치도",
+      "cityStored": "제주 서귀포시 표선면",
+      "addressStored": "제주 서귀포시 표선면",
+      "coordinatesStored": {
+        "latitude": 33.3267161050564,
+        "longitude": 126.83098213169
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "dong": "표선면"
+      }
+    },
+    {
+      "id": "kgba-8-03",
+      "name": "핀크스CC",
+      "regionStored": "제주특별자치도",
+      "cityStored": "제주 서귀포시 안덕면",
+      "addressStored": "제주 서귀포시 안덕면",
+      "coordinatesStored": {
+        "latitude": 33.2576271445337,
+        "longitude": 126.330674173691
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "dong": "안덕면"
+      }
+    },
+    {
+      "id": "kgba-8-05",
+      "name": "크라운컨트리클럽 골프 & 빌리지",
+      "regionStored": "제주특별자치도",
+      "cityStored": "제주시 조천읍",
+      "addressStored": "제주특별자치도 제주시 조천읍 북선로 125",
+      "coordinatesStored": {
+        "latitude": 33.5329160407054,
+        "longitude": 126.699340687562
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "dong": "조천읍"
+      }
+    },
+    {
+      "id": "kgba-8-12",
+      "name": "볼카노CC",
+      "regionStored": "제주특별자치도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH",
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "kgba-8-15",
+      "name": "그린필드CC",
+      "regionStored": "제주특별자치도",
+      "cityStored": "",
+      "addressStored": "",
+      "coordinatesStored": {},
+      "kakaoPlace": {
+        "placeName": "그린필드CC",
+        "address": "",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "064-720-7000",
+        "latitude": 33.4638317398555,
+        "longitude": 126.645392616648
+      },
+      "issues": [
+        "MISSING_ADDRESS",
+        "MISSING_CITY"
+      ]
+    },
+    {
+      "id": "directory-011",
+      "name": "힐마루 포천",
+      "regionStored": "경기도",
+      "cityStored": "경기 포천시",
+      "addressStored": "경기 포천시",
+      "coordinatesStored": {
+        "latitude": 37.8949928340087,
+        "longitude": 127.200332890652
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "포천시",
+        "dong": "신읍동"
+      }
+    },
+    {
+      "id": "directory-019",
+      "name": "블루마운틴CC 원주",
+      "regionStored": "강원도",
+      "cityStored": "강원 원주시",
+      "addressStored": "강원 원주시",
+      "coordinatesStored": {
+        "latitude": 37.3420475880601,
+        "longitude": 127.92009712318
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "원주시",
+        "dong": "무실동"
+      }
+    },
+    {
+      "id": "directory-020",
+      "name": "피닉스파크GC 평창",
+      "regionStored": "강원도",
+      "cityStored": "강원 평창군",
+      "addressStored": "강원 평창군",
+      "coordinatesStored": {
+        "latitude": 37.3707820404543,
+        "longitude": 128.39016179013
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "평창군",
+        "dong": "평창읍"
+      }
+    },
+    {
+      "id": "directory-025",
+      "name": "아산파인스CC",
+      "regionStored": "충청남도",
+      "cityStored": "충남 아산시",
+      "addressStored": "충남 아산시",
+      "coordinatesStored": {
+        "latitude": 36.789974167605,
+        "longitude": 127.002509638233
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "아산시",
+        "dong": "온천동"
+      }
+    },
+    {
+      "id": "directory-026",
+      "name": "충주골프클럽",
+      "regionStored": "충청북도",
+      "cityStored": "충북 충주시",
+      "addressStored": "충북 충주시",
+      "coordinatesStored": {
+        "latitude": 36.9910490160218,
+        "longitude": 127.925961035784
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청북도",
+        "sigungu": "충주시",
+        "dong": "금릉동"
+      }
+    },
+    {
+      "id": "directory-032",
+      "name": "더클래식500CC 대구",
+      "regionStored": "대구광역시",
+      "cityStored": "대구 달성군",
+      "addressStored": "대구 달성군",
+      "coordinatesStored": {
+        "latitude": 35.7744738663994,
+        "longitude": 128.431220139822
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "대구광역시",
+        "sigungu": "달성군",
+        "dong": "논공읍"
+      }
+    },
+    {
+      "id": "directory-033",
+      "name": "부산아시안골프CC",
+      "regionStored": "부산광역시",
+      "cityStored": "부산 기장군",
+      "addressStored": "부산 기장군",
+      "coordinatesStored": {
+        "latitude": 35.2444181044993,
+        "longitude": 129.222422056731
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "부산광역시",
+        "sigungu": "기장군",
+        "dong": "기장읍"
+      }
+    },
+    {
+      "id": "directory-036",
+      "name": "광주라온CC",
+      "regionStored": "광주광역시",
+      "cityStored": "광주 광산구",
+      "addressStored": "광주 광산구",
+      "coordinatesStored": {
+        "latitude": 35.1395471867532,
+        "longitude": 126.793633444381
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "광산구",
+        "dong": "송정동"
+      }
+    },
+    {
+      "id": "directory-037",
+      "name": "순천만CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 순천시",
+      "addressStored": "전남 순천시",
+      "coordinatesStored": {
+        "latitude": 34.950703152475,
+        "longitude": 127.488373152638
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "순천시",
+        "dong": "장천동"
+      }
+    },
+    {
+      "id": "directory-059",
+      "name": "오렌지듄스 송도GC",
+      "regionStored": "인천광역시",
+      "cityStored": "인천 연수구 동춘동",
+      "addressStored": "인천 연수구 동춘동",
+      "coordinatesStored": {
+        "latitude": 37.4096123478582,
+        "longitude": 126.670826553603
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "인천광역시",
+        "sigungu": "연수구",
+        "dong": "동춘동"
+      }
+    },
+    {
+      "id": "directory-062",
+      "name": "잭 니클라우스 골프클럽 코리아",
+      "regionStored": "인천광역시",
+      "cityStored": "인천 연수구 송도동",
+      "addressStored": "인천광역시 연수구 아카데미로 209",
+      "coordinatesStored": {
+        "latitude": 37.3814676485051,
+        "longitude": 126.618009916
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "인천광역시",
+        "sigungu": "연수구",
+        "dong": "송도동"
+      }
+    },
+    {
+      "id": "directory-064",
+      "name": "유니아일랜드CC",
+      "regionStored": "인천광역시",
+      "cityStored": "인천 강화군 삼산면 석모도",
+      "addressStored": "인천 강화군 삼산면 석모도",
+      "coordinatesStored": {
+        "latitude": 37.7049294083116,
+        "longitude": 126.320409905491
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "인천광역시",
+        "sigungu": "강화군",
+        "dong": "삼산면"
+      }
+    },
+    {
+      "id": "directory-065",
+      "name": "인서울27골프클럽",
+      "regionStored": "서울특별시",
+      "cityStored": "서울 강서구 오쇠동",
+      "addressStored": "서울 강서구 오쇠동",
+      "coordinatesStored": {
+        "latitude": 37.54741787692773,
+        "longitude": 126.79585614258298
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "서울특별시",
+        "sigungu": "강서구",
+        "dong": "오곡동"
+      }
+    },
+    {
+      "id": "directory-079",
+      "name": "클럽모우GC",
+      "regionStored": "강원도",
+      "cityStored": "강원 홍천군",
+      "addressStored": "강원 홍천군",
+      "coordinatesStored": {
+        "latitude": 37.697167316273,
+        "longitude": 127.888684130433
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "홍천군",
+        "dong": "홍천읍"
+      }
+    },
+    {
+      "id": "directory-085",
+      "name": "아름다운CC 아산",
+      "regionStored": "충청남도",
+      "cityStored": "충남 아산시",
+      "addressStored": "충남 아산시",
+      "coordinatesStored": {
+        "latitude": 36.789974167605,
+        "longitude": 127.002509638233
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "아산시",
+        "dong": "온천동"
+      }
+    },
+    {
+      "id": "directory-096",
+      "name": "사우스케이프CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 남해군",
+      "addressStored": "경남 남해군",
+      "coordinatesStored": {
+        "latitude": 34.8377033412786,
+        "longitude": 127.892653150096
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "남해군",
+        "dong": "남해읍"
+      }
+    },
+    {
+      "id": "directory-099",
+      "name": "아난티 남해CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 남해군",
+      "addressStored": "경남 남해군",
+      "coordinatesStored": {
+        "latitude": 34.8377033412786,
+        "longitude": 127.892653150096
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "남해군",
+        "dong": "남해읍"
+      }
+    },
+    {
+      "id": "directory-102",
+      "name": "이스턴CC 포항",
+      "regionStored": "경상북도",
+      "cityStored": "경북 포항시",
+      "addressStored": "경북 포항시",
+      "coordinatesStored": {
+        "latitude": 36.1651371169125,
+        "longitude": 129.360873559683
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "포항시 북구",
+        "dong": "청하면"
+      }
+    },
+    {
+      "id": "directory-103",
+      "name": "블루원 대구CC",
+      "regionStored": "대구광역시",
+      "cityStored": "대구 달성군",
+      "addressStored": "대구 달성군",
+      "coordinatesStored": {
+        "latitude": 35.7744738663994,
+        "longitude": 128.431220139822
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "대구광역시",
+        "sigungu": "달성군",
+        "dong": "논공읍"
+      }
+    },
+    {
+      "id": "directory-104",
+      "name": "루나엑스CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 거창군",
+      "addressStored": "경남 거창군",
+      "coordinatesStored": {
+        "latitude": 35.6866846276575,
+        "longitude": 127.90950298922
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "거창군",
+        "dong": "거창읍"
+      }
+    },
+    {
+      "id": "directory-105",
+      "name": "코오롱가든GC 경주",
+      "regionStored": "경상북도",
+      "cityStored": "경북 경주시",
+      "addressStored": "경북 경주시",
+      "coordinatesStored": {
+        "latitude": 35.8562184605104,
+        "longitude": 129.224781713089
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "경주시",
+        "dong": "동천동"
+      }
+    },
+    {
+      "id": "directory-107",
+      "name": "익산CC",
+      "regionStored": "전북특별자치도",
+      "cityStored": "전북 익산시",
+      "addressStored": "전북 익산시",
+      "coordinatesStored": {
+        "latitude": 35.96175180267342,
+        "longitude": 127.0261841607182
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "익산시",
+        "dong": "덕기동"
+      }
+    },
+    {
+      "id": "directory-115",
+      "name": "웅포CC",
+      "regionStored": "전북특별자치도",
+      "cityStored": "전북 익산시",
+      "addressStored": "전북 익산시",
+      "coordinatesStored": {
+        "latitude": 36.0671255515929,
+        "longitude": 126.890763656152
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "익산시",
+        "dong": "웅포면"
+      }
+    },
+    {
+      "id": "directory-116",
+      "name": "더클래식GC 제주",
+      "regionStored": "제주특별자치도",
+      "cityStored": "제주 서귀포시",
+      "addressStored": "제주 서귀포시",
+      "coordinatesStored": {
+        "latitude": 33.2540646255023,
+        "longitude": 126.559563466911
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "dong": "서홍동"
+      }
+    },
+    {
+      "id": "directory-120",
+      "name": "에코랜드CC 제주",
+      "regionStored": "제주특별자치도",
+      "cityStored": "제주 제주시 조천읍",
+      "addressStored": "제주 제주시 조천읍",
+      "coordinatesStored": {
+        "latitude": 33.5344013008286,
+        "longitude": 126.634132237491
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "dong": "조천읍"
+      }
+    },
+    {
+      "id": "directory-122",
+      "name": "레이크힐스CC 제주",
+      "regionStored": "제주특별자치도",
+      "cityStored": "제주 서귀포시",
+      "addressStored": "제주 서귀포시",
+      "coordinatesStored": {
+        "latitude": 33.2540646255023,
+        "longitude": 126.559563466911
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "dong": "서홍동"
+      }
+    },
+    {
+      "id": "directory-123",
+      "name": "스프링데일GC 제주",
+      "regionStored": "제주특별자치도",
+      "cityStored": "제주 서귀포시",
+      "addressStored": "제주 서귀포시",
+      "coordinatesStored": {
+        "latitude": 33.2540646255023,
+        "longitude": 126.559563466911
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "dong": "서홍동"
+      }
+    },
+    {
+      "id": "directory-127",
+      "name": "타미우스CC 제주",
+      "regionStored": "제주특별자치도",
+      "cityStored": "제주 서귀포시",
+      "addressStored": "제주 서귀포시",
+      "coordinatesStored": {
+        "latitude": 33.3516153351736,
+        "longitude": 126.388183323953
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "dong": "애월읍"
+      }
+    },
+    {
+      "id": "directory-128",
+      "name": "한화프라자GC 제주",
+      "regionStored": "제주특별자치도",
+      "cityStored": "제주 서귀포시",
+      "addressStored": "제주 서귀포시",
+      "coordinatesStored": {
+        "latitude": 33.2540646255023,
+        "longitude": 126.559563466911
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "dong": "서홍동"
+      }
+    },
+    {
+      "id": "directory-134",
+      "name": "라헨느GC 제주",
+      "regionStored": "제주특별자치도",
+      "cityStored": "제주 서귀포시",
+      "addressStored": "제주 서귀포시",
+      "coordinatesStored": {
+        "latitude": 33.2540646255023,
+        "longitude": 126.559563466911
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "dong": "서홍동"
+      }
+    },
+    {
+      "id": "directory-138",
+      "name": "로제비앙CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 광주시",
+      "addressStored": "경기 광주시",
+      "coordinatesStored": {
+        "latitude": 37.4293941934863,
+        "longitude": 127.255138719721
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "광주시",
+        "dong": "송정동"
+      }
+    },
+    {
+      "id": "directory-143",
+      "name": "더스타휴GC 양평",
+      "regionStored": "경기도",
+      "cityStored": "경기 양평군",
+      "addressStored": "경기 양평군",
+      "coordinatesStored": {
+        "latitude": 37.4917882876855,
+        "longitude": 127.487578470072
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "dong": "양평읍"
+      }
+    },
+    {
+      "id": "directory-144",
+      "name": "TPC 골프클럽 양평",
+      "regionStored": "경기도",
+      "cityStored": "경기 양평군",
+      "addressStored": "경기 양평군",
+      "coordinatesStored": {
+        "latitude": 37.4917882876855,
+        "longitude": 127.487578470072
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "dong": "양평읍"
+      }
+    },
+    {
+      "id": "directory-145",
+      "name": "화성CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 화성시",
+      "addressStored": "경기 화성시",
+      "coordinatesStored": {
+        "latitude": 37.2240503860608,
+        "longitude": 126.834776066462
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "화성시 만세구",
+        "dong": "남양읍"
+      }
+    },
+    {
+      "id": "directory-146",
+      "name": "평택CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 평택시",
+      "addressStored": "경기 평택시",
+      "coordinatesStored": {
+        "latitude": 36.99215769338977,
+        "longitude": 126.85846010518298
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "평택시",
+        "dong": "포승읍"
+      }
+    },
+    {
+      "id": "directory-147",
+      "name": "이천CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시",
+      "addressStored": "경기 이천시",
+      "coordinatesStored": {
+        "latitude": 37.2722675901773,
+        "longitude": 127.435089282738
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "중리동"
+      }
+    },
+    {
+      "id": "directory-156",
+      "name": "쏠리치 리조트GC",
+      "regionStored": "강원도",
+      "cityStored": "강원 강원 속초·양양",
+      "addressStored": "강원 강원 속초·양양",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ]
+    },
+    {
+      "id": "directory-157",
+      "name": "공주CC",
+      "regionStored": "충청남도",
+      "cityStored": "충남 공주시",
+      "addressStored": "충남 공주시",
+      "coordinatesStored": {
+        "latitude": 36.4465551158221,
+        "longitude": 127.11905504092
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "공주시",
+        "dong": "봉황동"
+      }
+    },
+    {
+      "id": "directory-159",
+      "name": "파나시아GC 당진",
+      "regionStored": "충청남도",
+      "cityStored": "충남 당진시",
+      "addressStored": "충남 당진시",
+      "coordinatesStored": {
+        "latitude": 36.8896748628643,
+        "longitude": 126.645888436838
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "당진시",
+        "dong": "수청동"
+      }
+    },
+    {
+      "id": "directory-170",
+      "name": "안동CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 안동시",
+      "addressStored": "경북 안동시",
+      "coordinatesStored": {
+        "latitude": 36.47789861608677,
+        "longitude": 128.60664083893033
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "안동시",
+        "dong": "일직면"
+      }
+    },
+    {
+      "id": "directory-171",
+      "name": "진해CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 창원시 진해구",
+      "addressStored": "경남 창원시 진해구",
+      "coordinatesStored": {
+        "latitude": 35.1334297856872,
+        "longitude": 128.710188416055
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "창원시 진해구",
+        "dong": "풍호동"
+      }
+    },
+    {
+      "id": "directory-172",
+      "name": "거제CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 거제시",
+      "addressStored": "경남 거제시",
+      "coordinatesStored": {
+        "latitude": 34.8805390453822,
+        "longitude": 128.621129462965
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "거제시",
+        "dong": "고현동"
+      }
+    },
+    {
+      "id": "directory-173",
+      "name": "통영CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 통영시",
+      "addressStored": "경남 통영시",
+      "coordinatesStored": {
+        "latitude": 34.8544448243999,
+        "longitude": 128.43314921138
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "통영시",
+        "dong": "무전동"
+      }
+    },
+    {
+      "id": "directory-174",
+      "name": "전북대CC",
+      "regionStored": "전북특별자치도",
+      "cityStored": "전북 전주시",
+      "addressStored": "전북 전주시",
+      "coordinatesStored": {
+        "latitude": 35.8240731508767,
+        "longitude": 127.148143800621
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "전주시 완산구",
+        "dong": "서노송동"
+      }
+    },
+    {
+      "id": "directory-175",
+      "name": "목포CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 목포시",
+      "addressStored": "전남 목포시",
+      "coordinatesStored": {
+        "latitude": 34.82623319482089,
+        "longitude": 126.39364132796352
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "목포시",
+        "dong": "연산동"
+      }
+    },
+    {
+      "id": "directory-176",
+      "name": "여수CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 여수시",
+      "addressStored": "전남 여수시",
+      "coordinatesStored": {
+        "latitude": 34.7604010648246,
+        "longitude": 127.662331251572
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "여수시",
+        "dong": "학동"
+      }
+    },
+    {
+      "id": "directory-178",
+      "name": "진도CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 진도군",
+      "addressStored": "전남 진도군",
+      "coordinatesStored": {
+        "latitude": 34.4868286203469,
+        "longitude": 126.263446186439
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "진도군",
+        "dong": "진도읍"
+      }
+    },
+    {
+      "id": "directory-189",
+      "name": "서라벌GC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 경주시",
+      "addressStored": "경북 경주시",
+      "coordinatesStored": {
+        "latitude": 35.8562184605104,
+        "longitude": 129.224781713089
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "경주시",
+        "dong": "동천동"
+      }
+    },
+    {
+      "id": "directory-191",
+      "name": "포항영일만CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 포항시",
+      "addressStored": "경북 포항시",
+      "coordinatesStored": {
+        "latitude": 36.0189954294848,
+        "longitude": 129.343164578824
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "포항시 남구",
+        "dong": "대잠동"
+      }
+    },
+    {
+      "id": "directory-193",
+      "name": "진주CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 진주시",
+      "addressStored": "경남 진주시",
+      "coordinatesStored": {
+        "latitude": 35.1733179660411,
+        "longitude": 128.233151457858
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "진주시",
+        "dong": "진성면"
+      }
+    },
+    {
+      "id": "directory-194",
+      "name": "제이스CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 진주시",
+      "addressStored": "경남 진주시",
+      "coordinatesStored": {
+        "latitude": 35.1802228341536,
+        "longitude": 128.107706335688
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "진주시",
+        "dong": "상대동"
+      }
+    },
+    {
+      "id": "directory-195",
+      "name": "오션힐스CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 남해군",
+      "addressStored": "경남 남해군",
+      "coordinatesStored": {
+        "latitude": 35.67633360571102,
+        "longitude": 128.81212144646315
+      },
+      "kakaoPlace": {
+        "placeName": "롯데ATM BNK경남은행 오션힐스CC",
+        "address": "",
+        "category": "금융,보험 > 금융서비스 > 은행 > ATM",
+        "phone": "",
+        "latitude": 36.2449694013404,
+        "longitude": 129.349939852962
+      },
+      "issues": [
+        "COORDINATE_MISMATCH_OVER_2KM"
+      ],
+      "coordinateDistanceKm": 79.597
+    },
+    {
+      "id": "directory-197",
+      "name": "사천CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 사천시",
+      "addressStored": "경남 사천시",
+      "coordinatesStored": {
+        "latitude": 35.0036771766929,
+        "longitude": 128.064212593324
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "사천시",
+        "dong": "용현면"
+      }
+    },
+    {
+      "id": "directory-198",
+      "name": "하동CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 하동군",
+      "addressStored": "경남 하동군",
+      "coordinatesStored": {
+        "latitude": 35.1033102267594,
+        "longitude": 127.807326054698
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "하동군",
+        "dong": "횡천면"
+      }
+    },
+    {
+      "id": "directory-199",
+      "name": "남해골프CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 남해군",
+      "addressStored": "경남 남해군",
+      "coordinatesStored": {
+        "latitude": 34.8377033412786,
+        "longitude": 127.892653150096
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "남해군",
+        "dong": "남해읍"
+      }
+    },
+    {
+      "id": "directory-204",
+      "name": "창녕CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 창녕군",
+      "addressStored": "경남 창녕군",
+      "coordinatesStored": {
+        "latitude": 35.5446153780505,
+        "longitude": 128.492168076007
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "창녕군",
+        "dong": "창녕읍"
+      }
+    },
+    {
+      "id": "directory-205",
+      "name": "함안CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 함안군",
+      "addressStored": "경남 함안군",
+      "coordinatesStored": {
+        "latitude": 35.2724275981435,
+        "longitude": 128.406498603978
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "함안군",
+        "dong": "가야읍"
+      }
+    },
+    {
+      "id": "directory-206",
+      "name": "의령리온CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 의령군",
+      "addressStored": "경남 의령군",
+      "coordinatesStored": {
+        "latitude": 35.35498038198296,
+        "longitude": 128.1883687477465
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "의령군",
+        "dong": "칠곡면"
+      }
+    },
+    {
+      "id": "directory-207",
+      "name": "산청CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 산청군",
+      "addressStored": "경남 산청군",
+      "coordinatesStored": {
+        "latitude": 35.4155303921176,
+        "longitude": 127.873349988179
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "산청군",
+        "dong": "산청읍"
+      }
+    },
+    {
+      "id": "directory-208",
+      "name": "합천CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 합천군",
+      "addressStored": "경남 합천군",
+      "coordinatesStored": {
+        "latitude": 35.5666703386368,
+        "longitude": 128.165790828628
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "합천군",
+        "dong": "합천읍"
+      }
+    },
+    {
+      "id": "directory-209",
+      "name": "함양CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 함양군",
+      "addressStored": "경남 함양군",
+      "coordinatesStored": {
+        "latitude": 35.5205271695144,
+        "longitude": 127.725160459864
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "함양군",
+        "dong": "함양읍"
+      }
+    },
+    {
+      "id": "directory-216",
+      "name": "울산오션힐CC",
+      "regionStored": "울산광역시",
+      "cityStored": "울산 동구",
+      "addressStored": "울산 동구",
+      "coordinatesStored": {
+        "latitude": 35.5046358750559,
+        "longitude": 129.416487775873
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "울산광역시",
+        "sigungu": "동구",
+        "dong": "화정동"
+      }
+    },
+    {
+      "id": "directory-217",
+      "name": "고령CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 고령군",
+      "addressStored": "경북 고령군",
+      "coordinatesStored": {
+        "latitude": 35.6815345338533,
+        "longitude": 128.293898346613
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "고령군",
+        "dong": "대가야읍"
+      }
+    },
+    {
+      "id": "directory-218",
+      "name": "성주CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 성주군",
+      "addressStored": "경북 성주군",
+      "coordinatesStored": {
+        "latitude": 35.1982841757634,
+        "longitude": 128.711037642694
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "창원시 성산구",
+        "dong": "성주동"
+      }
+    },
+    {
+      "id": "directory-220",
+      "name": "경산CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 경산시",
+      "addressStored": "경북 경산시",
+      "coordinatesStored": {
+        "latitude": 35.7710472147158,
+        "longitude": 128.904112506976
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "경산시",
+        "dong": "용성면"
+      }
+    },
+    {
+      "id": "directory-221",
+      "name": "칠곡CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 칠곡군",
+      "addressStored": "경북 칠곡군",
+      "coordinatesStored": {
+        "latitude": 35.9955896857128,
+        "longitude": 128.401662171953
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "칠곡군",
+        "dong": "왜관읍"
+      }
+    },
+    {
+      "id": "directory-222",
+      "name": "예천CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 예천군",
+      "addressStored": "경북 예천군",
+      "coordinatesStored": {
+        "latitude": 36.6469364091701,
+        "longitude": 128.437359521528
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "예천군",
+        "dong": "예천읍"
+      }
+    },
+    {
+      "id": "directory-223",
+      "name": "봉화CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 봉화군",
+      "addressStored": "경북 봉화군",
+      "coordinatesStored": {
+        "latitude": 36.8931350959362,
+        "longitude": 128.732386681867
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "봉화군",
+        "dong": "봉화읍"
+      }
+    },
+    {
+      "id": "directory-225",
+      "name": "김천CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 김천시",
+      "addressStored": "경북 김천시",
+      "coordinatesStored": {
+        "latitude": 36.1398881671645,
+        "longitude": 128.11362447591
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "김천시",
+        "dong": "신음동"
+      }
+    },
+    {
+      "id": "directory-226",
+      "name": "의성CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 의성군",
+      "addressStored": "경북 의성군",
+      "coordinatesStored": {
+        "latitude": 36.28180959704224,
+        "longitude": 128.56071271535373
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "의성군",
+        "dong": "봉양면"
+      }
+    },
+    {
+      "id": "directory-227",
+      "name": "영덕CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 영덕군",
+      "addressStored": "경북 영덕군",
+      "coordinatesStored": {
+        "latitude": 36.415061879816,
+        "longitude": 129.365306771358
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "영덕군",
+        "dong": "영덕읍"
+      }
+    },
+    {
+      "id": "directory-230",
+      "name": "안동레이크GC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 안동시",
+      "addressStored": "경북 안동시",
+      "coordinatesStored": {
+        "latitude": 36.568460763249,
+        "longitude": 128.729587379397
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "안동시",
+        "dong": "명륜동"
+      }
+    },
+    {
+      "id": "directory-236",
+      "name": "밀양에스파크CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 밀양시 단장면",
+      "addressStored": "경남 밀양시 단장면",
+      "coordinatesStored": {
+        "latitude": 35.49967841054717,
+        "longitude": 128.8312318026315
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "밀양시",
+        "dong": "단장면"
+      }
+    },
+    {
+      "id": "directory-241",
+      "name": "에덴밸리CC",
+      "regionStored": "경상남도",
+      "cityStored": "경남 양산시 원동면",
+      "addressStored": "경남 양산시 원동면",
+      "coordinatesStored": {
+        "latitude": 35.4253089214707,
+        "longitude": 128.990747564424
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상남도",
+        "sigungu": "양산시",
+        "dong": "원동면"
+      }
+    },
+    {
+      "id": "directory-267",
+      "name": "담양CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 담양군",
+      "addressStored": "전남 담양군",
+      "coordinatesStored": {
+        "latitude": 35.3212107735494,
+        "longitude": 126.988210711052
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "담양군",
+        "dong": "담양읍"
+      }
+    },
+    {
+      "id": "directory-268",
+      "name": "화순엘리체CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 화순군",
+      "addressStored": "전남 화순군",
+      "coordinatesStored": {
+        "latitude": 34.9538720027423,
+        "longitude": 126.925061894667
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "화순군",
+        "dong": "춘양면"
+      }
+    },
+    {
+      "id": "directory-270",
+      "name": "케이밸리CC",
+      "regionStored": "전북특별자치도",
+      "cityStored": "전북 장수군",
+      "addressStored": "전북 장수군",
+      "coordinatesStored": {
+        "latitude": 35.6478395956293,
+        "longitude": 127.521293139612
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "장수군",
+        "dong": "장수읍"
+      }
+    },
+    {
+      "id": "directory-275",
+      "name": "레이크힐스 순천CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 순천시",
+      "addressStored": "전남 순천시",
+      "coordinatesStored": {
+        "latitude": 34.950703152475,
+        "longitude": 127.488373152638
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "순천시",
+        "dong": "장천동"
+      }
+    },
+    {
+      "id": "directory-277",
+      "name": "순천부영CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 순천시",
+      "addressStored": "전남 순천시",
+      "coordinatesStored": {
+        "latitude": 34.94008292425133,
+        "longitude": 127.55534903482108
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "순천시",
+        "dong": "해룡면"
+      }
+    },
+    {
+      "id": "directory-278",
+      "name": "승주CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 순천시",
+      "addressStored": "전남 순천시",
+      "coordinatesStored": {
+        "latitude": 34.950703152475,
+        "longitude": 127.488373152638
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "순천시",
+        "dong": "장천동"
+      }
+    },
+    {
+      "id": "directory-283",
+      "name": "함평엘리체CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 함평군",
+      "addressStored": "전남 함평군",
+      "coordinatesStored": {
+        "latitude": 35.0025059183795,
+        "longitude": 126.559396472944
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "함평군",
+        "dong": "학교면"
+      }
+    },
+    {
+      "id": "directory-284",
+      "name": "함평나비CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 함평군",
+      "addressStored": "전남 함평군",
+      "coordinatesStored": {
+        "latitude": 35.0659111691232,
+        "longitude": 126.516624840635
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "함평군",
+        "dong": "함평읍"
+      }
+    },
+    {
+      "id": "directory-285",
+      "name": "나주호골프리조트",
+      "regionStored": "전라남도",
+      "cityStored": "전남 나주시",
+      "addressStored": "전남 나주시",
+      "coordinatesStored": {
+        "latitude": 35.0158976865693,
+        "longitude": 126.71082925505
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "나주시",
+        "dong": "송월동"
+      }
+    },
+    {
+      "id": "directory-287",
+      "name": "정남진CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 장흥군",
+      "addressStored": "전남 장흥군",
+      "coordinatesStored": {
+        "latitude": 34.6816120675641,
+        "longitude": 126.907058431105
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "장흥군",
+        "dong": "장흥읍"
+      }
+    },
+    {
+      "id": "directory-288",
+      "name": "고흥CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 고흥군",
+      "addressStored": "전남 고흥군",
+      "coordinatesStored": {
+        "latitude": 34.6045630228768,
+        "longitude": 127.275461659475
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "고흥군",
+        "dong": "고흥읍"
+      }
+    },
+    {
+      "id": "directory-292",
+      "name": "영암CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 영암군",
+      "addressStored": "전남 영암군",
+      "coordinatesStored": {
+        "latitude": 34.73428066815835,
+        "longitude": 126.46482069986322
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "영암군",
+        "dong": "삼호읍"
+      }
+    },
+    {
+      "id": "directory-293",
+      "name": "해남CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 해남군",
+      "addressStored": "전남 해남군",
+      "coordinatesStored": {
+        "latitude": 34.5739072340814,
+        "longitude": 126.599643083332
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "해남군",
+        "dong": "해남읍"
+      }
+    },
+    {
+      "id": "directory-294",
+      "name": "강진CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 강진군",
+      "addressStored": "전남 강진군",
+      "coordinatesStored": {
+        "latitude": 34.6420615268847,
+        "longitude": 126.767213471898
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "강진군",
+        "dong": "강진읍"
+      }
+    },
+    {
+      "id": "directory-295",
+      "name": "구례CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 구례군",
+      "addressStored": "전남 구례군",
+      "coordinatesStored": {
+        "latitude": 35.2024963617061,
+        "longitude": 127.46270363657
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "구례군",
+        "dong": "구례읍"
+      }
+    },
+    {
+      "id": "directory-296",
+      "name": "광양CC",
+      "regionStored": "전라남도",
+      "cityStored": "전남 광양시",
+      "addressStored": "전남 광양시",
+      "coordinatesStored": {
+        "latitude": 34.95666552872575,
+        "longitude": 127.7102000536188
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "광양시",
+        "dong": "마동"
+      }
+    },
+    {
+      "id": "directory-298",
+      "name": "임실CC",
+      "regionStored": "전북특별자치도",
+      "cityStored": "전북 임실군",
+      "addressStored": "전북 임실군",
+      "coordinatesStored": {
+        "latitude": 35.6178545082341,
+        "longitude": 127.289087482791
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "임실군",
+        "dong": "임실읍"
+      }
+    },
+    {
+      "id": "directory-299",
+      "name": "진안CC",
+      "regionStored": "전북특별자치도",
+      "cityStored": "전북 진안군",
+      "addressStored": "전북 진안군",
+      "coordinatesStored": {
+        "latitude": 35.7917723036084,
+        "longitude": 127.424865465441
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "진안군",
+        "dong": "진안읍"
+      }
+    },
+    {
+      "id": "directory-302",
+      "name": "베어리버CC",
+      "regionStored": "전북특별자치도",
+      "cityStored": "전북 완주군",
+      "addressStored": "전북 완주군",
+      "coordinatesStored": {
+        "latitude": 35.9048145963415,
+        "longitude": 127.162119017463
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "완주군",
+        "dong": "용진읍"
+      }
+    },
+    {
+      "id": "directory-305",
+      "name": "광주CC 곡성",
+      "regionStored": "전라남도",
+      "cityStored": "전남 곡성군 옥과면",
+      "addressStored": "전남 곡성군 옥과면",
+      "coordinatesStored": {
+        "latitude": 35.3108232226243,
+        "longitude": 127.170434523802
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "곡성군",
+        "dong": "옥과면"
+      }
+    },
+    {
+      "id": "directory-311",
+      "name": "오리CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시",
+      "addressStored": "경기 용인시",
+      "coordinatesStored": {
+        "latitude": 37.2410299792267,
+        "longitude": 127.177482330871
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "삼가동"
+      }
+    },
+    {
+      "id": "directory-314",
+      "name": "시흥CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 시흥시",
+      "addressStored": "경기 시흥시",
+      "coordinatesStored": {
+        "latitude": 37.3801150715958,
+        "longitude": 126.802977796436
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "시흥시",
+        "dong": "장현동"
+      }
+    },
+    {
+      "id": "directory-315",
+      "name": "관악CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안양시",
+      "addressStored": "경기 안양시",
+      "coordinatesStored": {
+        "latitude": 37.394258803186,
+        "longitude": 126.956860524882
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안양시 동안구",
+        "dong": "관양동"
+      }
+    },
+    {
+      "id": "directory-318",
+      "name": "개나리CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 양주시",
+      "addressStored": "경기 양주시",
+      "coordinatesStored": {
+        "latitude": 37.7853136973153,
+        "longitude": 127.045786084702
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "양주시",
+        "dong": "남방동"
+      }
+    },
+    {
+      "id": "directory-319",
+      "name": "오색뜰CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시",
+      "addressStored": "경기 안성시",
+      "coordinatesStored": {
+        "latitude": 37.0080705033715,
+        "longitude": 127.27979032841
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "봉산동"
+      }
+    },
+    {
+      "id": "directory-320",
+      "name": "춘천CC",
+      "regionStored": "강원도",
+      "cityStored": "강원 춘천시",
+      "addressStored": "강원 춘천시",
+      "coordinatesStored": {
+        "latitude": 37.78559261960424,
+        "longitude": 127.70096059349507
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "dong": "신동면"
+      }
+    },
+    {
+      "id": "directory-321",
+      "name": "홍천CC",
+      "regionStored": "강원도",
+      "cityStored": "강원 홍천군",
+      "addressStored": "강원 홍천군",
+      "coordinatesStored": {
+        "latitude": 37.697167316273,
+        "longitude": 127.888684130433
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "홍천군",
+        "dong": "홍천읍"
+      }
+    },
+    {
+      "id": "directory-322",
+      "name": "횡성CC",
+      "regionStored": "강원도",
+      "cityStored": "강원 횡성군",
+      "addressStored": "강원 횡성군",
+      "coordinatesStored": {
+        "latitude": 37.4917832355593,
+        "longitude": 127.985070911254
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "횡성군",
+        "dong": "횡성읍"
+      }
+    },
+    {
+      "id": "directory-323",
+      "name": "철원CC",
+      "regionStored": "강원도",
+      "cityStored": "강원 철원군",
+      "addressStored": "강원 철원군",
+      "coordinatesStored": {
+        "latitude": 38.1467919880831,
+        "longitude": 127.313379851684
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "철원군",
+        "dong": "갈말읍"
+      }
+    },
+    {
+      "id": "directory-324",
+      "name": "인제CC",
+      "regionStored": "강원도",
+      "cityStored": "강원 인제군",
+      "addressStored": "강원 인제군",
+      "coordinatesStored": {
+        "latitude": 38.0697061389168,
+        "longitude": 128.170351448366
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "인제군",
+        "dong": "인제읍"
+      }
+    },
+    {
+      "id": "directory-325",
+      "name": "양구CC",
+      "regionStored": "강원도",
+      "cityStored": "강원 양구군",
+      "addressStored": "강원 양구군",
+      "coordinatesStored": {
+        "latitude": 38.1100012808234,
+        "longitude": 127.989950629015
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "양구군",
+        "dong": "양구읍"
+      }
+    },
+    {
+      "id": "directory-326",
+      "name": "화천CC",
+      "regionStored": "강원도",
+      "cityStored": "강원 화천군",
+      "addressStored": "강원 화천군",
+      "coordinatesStored": {
+        "latitude": 38.1061819512293,
+        "longitude": 127.70815057883
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "화천군",
+        "dong": "화천읍"
+      }
+    },
+    {
+      "id": "directory-333",
+      "name": "로드힐스GC",
+      "regionStored": "강원도",
+      "cityStored": "강원 춘천시 동산면",
+      "addressStored": "강원 춘천시 동산면",
+      "coordinatesStored": {
+        "latitude": 37.7523096450281,
+        "longitude": 127.796298351078
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "dong": "동산면"
+      }
+    },
+    {
+      "id": "directory-340",
+      "name": "파크밸리GC",
+      "regionStored": "강원도",
+      "cityStored": "강원 원주시 소초면",
+      "addressStored": "강원 원주시 소초면",
+      "coordinatesStored": {
+        "latitude": 37.4179628767007,
+        "longitude": 128.002389352861
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "원주시",
+        "dong": "소초면"
+      }
+    },
+    {
+      "id": "directory-342",
+      "name": "벨라45 마스터스클럽",
+      "regionStored": "강원도",
+      "cityStored": "강원 횡성군 서원면",
+      "addressStored": "강원 횡성군 서원면",
+      "coordinatesStored": {
+        "latitude": 37.4870801187572,
+        "longitude": 127.850550659118
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "횡성군",
+        "dong": "서원면"
+      }
+    },
+    {
+      "id": "directory-343",
+      "name": "메이플비치CC",
+      "regionStored": "강원도",
+      "cityStored": "강원 강릉시 강동면",
+      "addressStored": "강원 강릉시 강동면",
+      "coordinatesStored": {
+        "latitude": 37.7280943167627,
+        "longitude": 128.954226402687
+      },
+      "kakaoPlace": {
+        "placeName": "IBK기업은행365 메이플비치C.C",
+        "address": "",
+        "category": "금융,보험 > 금융서비스 > 은행 > ATM",
+        "phone": "",
+        "latitude": 37.7433306902725,
+        "longitude": 128.967241833973
+      },
+      "issues": [
+        "COORDINATE_MISMATCH_OVER_2KM"
+      ],
+      "coordinateDistanceKm": 2.041
+    },
+    {
+      "id": "directory-345",
+      "name": "설악플라자CC",
+      "regionStored": "강원도",
+      "cityStored": "강원 속초시",
+      "addressStored": "강원 속초시",
+      "coordinatesStored": {
+        "latitude": 38.20689433526,
+        "longitude": 128.591938589225
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "속초시",
+        "dong": "중앙동"
+      }
+    },
+    {
+      "id": "directory-346",
+      "name": "논산CC",
+      "regionStored": "충청남도",
+      "cityStored": "충남 논산시",
+      "addressStored": "충남 논산시",
+      "coordinatesStored": {
+        "latitude": 36.1871836043026,
+        "longitude": 127.098734690891
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "논산시",
+        "dong": "내동"
+      }
+    },
+    {
+      "id": "directory-347",
+      "name": "홍성CC",
+      "regionStored": "충청남도",
+      "cityStored": "충남 홍성군",
+      "addressStored": "충남 홍성군",
+      "coordinatesStored": {
+        "latitude": 36.6013575607948,
+        "longitude": 126.66083238915
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "홍성군",
+        "dong": "홍성읍"
+      }
+    },
+    {
+      "id": "directory-348",
+      "name": "예산CC",
+      "regionStored": "충청남도",
+      "cityStored": "충남 예산군",
+      "addressStored": "충남 예산군",
+      "coordinatesStored": {
+        "latitude": 36.6808805439497,
+        "longitude": 126.84485072281
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "예산군",
+        "dong": "예산읍"
+      }
+    },
+    {
+      "id": "directory-350",
+      "name": "태안CC",
+      "regionStored": "충청남도",
+      "cityStored": "충남 태안군",
+      "addressStored": "충남 태안군",
+      "coordinatesStored": {
+        "latitude": 36.74560468436,
+        "longitude": 126.297926066959
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "태안군",
+        "dong": "태안읍"
+      }
+    },
+    {
+      "id": "directory-351",
+      "name": "금산CC",
+      "regionStored": "충청남도",
+      "cityStored": "충남 금산군",
+      "addressStored": "충남 금산군",
+      "coordinatesStored": {
+        "latitude": 36.10233668814017,
+        "longitude": 127.4961353660187
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "금산군",
+        "dong": "금산읍"
+      }
+    },
+    {
+      "id": "directory-352",
+      "name": "서산CC",
+      "regionStored": "충청남도",
+      "cityStored": "충남 서산시",
+      "addressStored": "충남 서산시",
+      "coordinatesStored": {
+        "latitude": 36.76175108822474,
+        "longitude": 126.49950914469323
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청남도",
+        "sigungu": "서산시",
+        "dong": "음암면"
+      }
+    },
+    {
+      "id": "directory-354",
+      "name": "진천CC",
+      "regionStored": "충청북도",
+      "cityStored": "충북 진천군",
+      "addressStored": "충북 진천군",
+      "coordinatesStored": {
+        "latitude": 36.8553789918256,
+        "longitude": 127.435536085976
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청북도",
+        "sigungu": "진천군",
+        "dong": "진천읍"
+      }
+    },
+    {
+      "id": "directory-368",
+      "name": "에버힐CC",
+      "regionStored": "충청북도",
+      "cityStored": "충북 청주시",
+      "addressStored": "충북 청주시",
+      "coordinatesStored": {
+        "latitude": 36.5194326297868,
+        "longitude": 127.452201185931
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청북도",
+        "sigungu": "청주시 서원구",
+        "dong": "현도면"
+      }
+    },
+    {
+      "id": "directory-385",
+      "name": "양지파인리조트GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시",
+      "addressStored": "경기 용인시",
+      "coordinatesStored": {
+        "latitude": 37.2410299792267,
+        "longitude": 127.177482330871
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "삼가동"
+      }
+    },
+    {
+      "id": "directory-389",
+      "name": "세라지오GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 여주시",
+      "addressStored": "경기 여주시",
+      "coordinatesStored": {
+        "latitude": 37.2984233734533,
+        "longitude": 127.637058787484
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "dong": "홍문동"
+      }
+    },
+    {
+      "id": "directory-390",
+      "name": "파크뷰CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 광주시",
+      "addressStored": "경기 광주시",
+      "coordinatesStored": {
+        "latitude": 37.4293941934863,
+        "longitude": 127.255138719721
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "광주시",
+        "dong": "송정동"
+      }
+    },
+    {
+      "id": "directory-392",
+      "name": "세인트포CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 광주시",
+      "addressStored": "경기 광주시",
+      "coordinatesStored": {
+        "latitude": 37.4293941934863,
+        "longitude": 127.255138719721
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "광주시",
+        "dong": "송정동"
+      }
+    },
+    {
+      "id": "directory-398",
+      "name": "베어파인GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 포천시",
+      "addressStored": "경기 포천시",
+      "coordinatesStored": {
+        "latitude": 37.8949928340087,
+        "longitude": 127.200332890652
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "포천시",
+        "dong": "신읍동"
+      }
+    },
+    {
+      "id": "directory-399",
+      "name": "알파인GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 양평군",
+      "addressStored": "경기 양평군",
+      "coordinatesStored": {
+        "latitude": 37.4917882876855,
+        "longitude": 127.487578470072
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "dong": "양평읍"
+      }
+    },
+    {
+      "id": "directory-400",
+      "name": "현대성우리조트CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 가평군",
+      "addressStored": "경기 가평군",
+      "coordinatesStored": {
+        "latitude": 37.8314413100686,
+        "longitude": 127.509570182184
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "dong": "가평읍"
+      }
+    },
+    {
+      "id": "directory-401",
+      "name": "청평CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 가평군",
+      "addressStored": "경기 가평군",
+      "coordinatesStored": {
+        "latitude": 37.66577635076712,
+        "longitude": 127.45869635658018
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "dong": "설악면"
+      }
+    },
+    {
+      "id": "directory-402",
+      "name": "롯데스카이힐화성CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 화성시",
+      "addressStored": "경기 화성시",
+      "coordinatesStored": {
+        "latitude": 37.1995372034717,
+        "longitude": 126.831477350333
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "화성시 만세구",
+        "dong": "남양읍"
+      }
+    },
+    {
+      "id": "directory-405",
+      "name": "동부CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구 백암면",
+      "addressStored": "경기 용인시 처인구 백암면",
+      "coordinatesStored": {
+        "latitude": 37.1634709899499,
+        "longitude": 127.375348473818
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "백암면"
+      }
+    },
+    {
+      "id": "directory-406",
+      "name": "웨스턴CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구",
+      "addressStored": "경기 용인시 처인구",
+      "coordinatesStored": {
+        "latitude": 37.2343060386834,
+        "longitude": 127.201357139725
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "김량장동"
+      }
+    },
+    {
+      "id": "directory-407",
+      "name": "솔모루CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구",
+      "addressStored": "경기 용인시 처인구",
+      "coordinatesStored": {
+        "latitude": 37.2343060386834,
+        "longitude": 127.201357139725
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "김량장동"
+      }
+    },
+    {
+      "id": "directory-408",
+      "name": "한마음CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구",
+      "addressStored": "경기 용인시 처인구",
+      "coordinatesStored": {
+        "latitude": 37.2343060386834,
+        "longitude": 127.201357139725
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "김량장동"
+      }
+    },
+    {
+      "id": "directory-409",
+      "name": "더클래식CC 용인",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구",
+      "addressStored": "경기 용인시 처인구",
+      "coordinatesStored": {
+        "latitude": 37.2343060386834,
+        "longitude": 127.201357139725
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "김량장동"
+      }
+    },
+    {
+      "id": "directory-410",
+      "name": "자동차CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구",
+      "addressStored": "경기 용인시 처인구",
+      "coordinatesStored": {
+        "latitude": 37.2343060386834,
+        "longitude": 127.201357139725
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "김량장동"
+      }
+    },
+    {
+      "id": "directory-411",
+      "name": "레이크힐스CC 용인",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구 남사면",
+      "addressStored": "경기 용인시 처인구 남사면",
+      "coordinatesStored": {
+        "latitude": 37.1157126870885,
+        "longitude": 127.150478244526
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "남사읍"
+      }
+    },
+    {
+      "id": "directory-412",
+      "name": "하이포인트CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구",
+      "addressStored": "경기 용인시 처인구",
+      "coordinatesStored": {
+        "latitude": 37.2343060386834,
+        "longitude": 127.201357139725
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "김량장동"
+      }
+    },
+    {
+      "id": "directory-413",
+      "name": "블루버드GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구 원삼면",
+      "addressStored": "경기 용인시 처인구 원삼면",
+      "coordinatesStored": {
+        "latitude": 37.1666105822829,
+        "longitude": 127.313205092472
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "원삼면"
+      }
+    },
+    {
+      "id": "directory-414",
+      "name": "초당리GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구",
+      "addressStored": "경기 용인시 처인구",
+      "coordinatesStored": {
+        "latitude": 37.2343060386834,
+        "longitude": 127.201357139725
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "김량장동"
+      }
+    },
+    {
+      "id": "directory-415",
+      "name": "협곡CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 화성시 팔탄면",
+      "addressStored": "경기 화성시 팔탄면",
+      "coordinatesStored": {
+        "latitude": 37.1622647424703,
+        "longitude": 126.904852591928
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "화성시 만세구",
+        "dong": "팔탄면"
+      }
+    },
+    {
+      "id": "directory-416",
+      "name": "제왕CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 화성시 우정읍",
+      "addressStored": "경기 화성시 우정읍",
+      "coordinatesStored": {
+        "latitude": 37.0898217767454,
+        "longitude": 126.81531242615
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "화성시 만세구",
+        "dong": "우정읍"
+      }
+    },
+    {
+      "id": "directory-417",
+      "name": "동원파인힐CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 화성시 동탄면",
+      "addressStored": "경기 화성시 동탄면",
+      "coordinatesStored": {},
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ]
+    },
+    {
+      "id": "directory-418",
+      "name": "이천블루헤런CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 마장면",
+      "addressStored": "경기 이천시 마장면",
+      "coordinatesStored": {
+        "latitude": 37.2489295288459,
+        "longitude": 127.357967852826
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "마장면"
+      }
+    },
+    {
+      "id": "directory-419",
+      "name": "상록CC 이천",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 설성면",
+      "addressStored": "경기 이천시 설성면",
+      "coordinatesStored": {
+        "latitude": 37.1324673675991,
+        "longitude": 127.522027682876
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "설성면"
+      }
+    },
+    {
+      "id": "directory-420",
+      "name": "오성CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 율면",
+      "addressStored": "경기 이천시 율면",
+      "coordinatesStored": {
+        "latitude": 37.714316720972654,
+        "longitude": 126.77624454849303
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "dong": "상지석동"
+      }
+    },
+    {
+      "id": "directory-421",
+      "name": "자연과GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 대월면",
+      "addressStored": "경기 이천시 대월면",
+      "coordinatesStored": {
+        "latitude": 37.2298674873104,
+        "longitude": 127.492386468931
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "대월면"
+      }
+    },
+    {
+      "id": "directory-422",
+      "name": "장호원CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 장호원읍",
+      "addressStored": "경기 이천시 장호원읍",
+      "coordinatesStored": {
+        "latitude": 37.1150001718671,
+        "longitude": 127.616828179737
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "장호원읍"
+      }
+    },
+    {
+      "id": "directory-423",
+      "name": "코오롱하늘GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 호법면",
+      "addressStored": "경기 이천시 호법면",
+      "coordinatesStored": {
+        "latitude": 37.2231047253813,
+        "longitude": 127.424787739446
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "호법면"
+      }
+    },
+    {
+      "id": "directory-424",
+      "name": "해밀CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 백사면",
+      "addressStored": "경기 이천시 백사면",
+      "coordinatesStored": {
+        "latitude": 37.3390684492294,
+        "longitude": 127.49071965936
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "백사면"
+      }
+    },
+    {
+      "id": "directory-425",
+      "name": "리버사이드CC 이천",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 부발읍",
+      "addressStored": "경기 이천시 부발읍",
+      "coordinatesStored": {
+        "latitude": 37.283660360919,
+        "longitude": 127.486886526274
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "부발읍"
+      }
+    },
+    {
+      "id": "directory-426",
+      "name": "노블레스GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 여주시",
+      "addressStored": "경기 여주시",
+      "coordinatesStored": {
+        "latitude": 37.2984233734533,
+        "longitude": 127.637058787484
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "dong": "홍문동"
+      }
+    },
+    {
+      "id": "directory-427",
+      "name": "에버리치GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 여주시",
+      "addressStored": "경기 여주시",
+      "coordinatesStored": {
+        "latitude": 37.2984233734533,
+        "longitude": 127.637058787484
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "dong": "홍문동"
+      }
+    },
+    {
+      "id": "directory-428",
+      "name": "명지CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 여주시",
+      "addressStored": "경기 여주시",
+      "coordinatesStored": {
+        "latitude": 37.2984233734533,
+        "longitude": 127.637058787484
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "dong": "홍문동"
+      }
+    },
+    {
+      "id": "directory-429",
+      "name": "SKY72 여주GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 여주시",
+      "addressStored": "경기 여주시",
+      "coordinatesStored": {
+        "latitude": 37.2984233734533,
+        "longitude": 127.637058787484
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "dong": "홍문동"
+      }
+    },
+    {
+      "id": "directory-430",
+      "name": "청계CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 광주시",
+      "addressStored": "경기 광주시",
+      "coordinatesStored": {
+        "latitude": 37.4293941934863,
+        "longitude": 127.255138719721
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "광주시",
+        "dong": "송정동"
+      }
+    },
+    {
+      "id": "directory-431",
+      "name": "남한산성CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 광주시",
+      "addressStored": "경기 광주시",
+      "coordinatesStored": {
+        "latitude": 37.4293941934863,
+        "longitude": 127.255138719721
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "광주시",
+        "dong": "송정동"
+      }
+    },
+    {
+      "id": "directory-432",
+      "name": "한강CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 하남시",
+      "addressStored": "경기 하남시",
+      "coordinatesStored": {
+        "latitude": 37.2314341115869,
+        "longitude": 127.234337509239
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "마평동"
+      }
+    },
+    {
+      "id": "directory-433",
+      "name": "뮤즈파크GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 파주시 탄현면",
+      "addressStored": "경기 파주시 탄현면",
+      "coordinatesStored": {
+        "latitude": 37.8025424016272,
+        "longitude": 126.716245034905
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "dong": "탄현면"
+      }
+    },
+    {
+      "id": "directory-435",
+      "name": "세레나CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 파주시 광탄면",
+      "addressStored": "경기 파주시 광탄면",
+      "coordinatesStored": {
+        "latitude": 37.7761506126284,
+        "longitude": 126.851257899494
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "dong": "광탄면"
+      }
+    },
+    {
+      "id": "directory-436",
+      "name": "신원CC 파주",
+      "regionStored": "경기도",
+      "cityStored": "경기 파주시 파평면",
+      "addressStored": "경기 파주시 파평면",
+      "coordinatesStored": {
+        "latitude": 37.9219137268613,
+        "longitude": 126.837558008677
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "dong": "파평면"
+      }
+    },
+    {
+      "id": "directory-437",
+      "name": "하나CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 파주시 법원읍",
+      "addressStored": "경기 파주시 법원읍",
+      "coordinatesStored": {
+        "latitude": 35.9135329507147,
+        "longitude": 128.640829046302
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "대구광역시",
+        "sigungu": "동구",
+        "dong": "불로동"
+      }
+    },
+    {
+      "id": "directory-438",
+      "name": "가나CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 파주시 광탄면",
+      "addressStored": "경기 파주시 광탄면",
+      "coordinatesStored": {
+        "latitude": 37.7761506126284,
+        "longitude": 126.851257899494
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "dong": "광탄면"
+      }
+    },
+    {
+      "id": "directory-439",
+      "name": "파주렉스필드CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 파주시 탄현면",
+      "addressStored": "경기 파주시 탄현면",
+      "coordinatesStored": {
+        "latitude": 37.8025424016272,
+        "longitude": 126.716245034905
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "dong": "탄현면"
+      }
+    },
+    {
+      "id": "directory-440",
+      "name": "와이드앵글GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 고양시 덕양구",
+      "addressStored": "경기 고양시 덕양구",
+      "coordinatesStored": {
+        "latitude": 37.6374795939321,
+        "longitude": 126.832188086806
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "고양시 덕양구",
+        "dong": "화정동"
+      }
+    },
+    {
+      "id": "directory-441",
+      "name": "글로리아골프리조트",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시",
+      "addressStored": "경기 안성시",
+      "coordinatesStored": {
+        "latitude": 37.0080705033715,
+        "longitude": 127.27979032841
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "봉산동"
+      }
+    },
+    {
+      "id": "directory-442",
+      "name": "마스터즈CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시",
+      "addressStored": "경기 안성시",
+      "coordinatesStored": {
+        "latitude": 37.0080705033715,
+        "longitude": 127.27979032841
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "봉산동"
+      }
+    },
+    {
+      "id": "directory-443",
+      "name": "미리내CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시",
+      "addressStored": "경기 안성시",
+      "coordinatesStored": {
+        "latitude": 37.48095606623617,
+        "longitude": 127.64977211985263
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "dong": "지평면"
+      }
+    },
+    {
+      "id": "directory-444",
+      "name": "스프링밸리GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시",
+      "addressStored": "경기 안성시",
+      "coordinatesStored": {
+        "latitude": 37.0080705033715,
+        "longitude": 127.27979032841
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "봉산동"
+      }
+    },
+    {
+      "id": "directory-445",
+      "name": "한솔CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시",
+      "addressStored": "경기 안성시",
+      "coordinatesStored": {
+        "latitude": 37.0080705033715,
+        "longitude": 127.27979032841
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "봉산동"
+      }
+    },
+    {
+      "id": "directory-446",
+      "name": "아이파크GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시",
+      "addressStored": "경기 안성시",
+      "coordinatesStored": {
+        "latitude": 37.0080705033715,
+        "longitude": 127.27979032841
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "봉산동"
+      }
+    },
+    {
+      "id": "directory-448",
+      "name": "인터CC 평택",
+      "regionStored": "경기도",
+      "cityStored": "경기 평택시",
+      "addressStored": "경기 평택시",
+      "coordinatesStored": {
+        "latitude": 36.9922606745326,
+        "longitude": 127.112688386546
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "평택시",
+        "dong": "비전동"
+      }
+    },
+    {
+      "id": "directory-450",
+      "name": "운악CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 포천시 화현면",
+      "addressStored": "경기 포천시 화현면",
+      "coordinatesStored": {
+        "latitude": 37.9011497238275,
+        "longitude": 127.288121749746
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "포천시",
+        "dong": "화현면"
+      }
+    },
+    {
+      "id": "directory-453",
+      "name": "연천CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 연천군 전곡읍",
+      "addressStored": "경기 연천군 전곡읍",
+      "coordinatesStored": {
+        "latitude": 38.0280339296486,
+        "longitude": 127.063864039262
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "연천군",
+        "dong": "전곡읍"
+      }
+    },
+    {
+      "id": "directory-454",
+      "name": "반월CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안산시 상록구",
+      "addressStored": "경기 안산시 상록구",
+      "coordinatesStored": {
+        "latitude": 37.3009718344204,
+        "longitude": 126.846482563885
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안산시 상록구",
+        "dong": "사동"
+      }
+    },
+    {
+      "id": "directory-457",
+      "name": "분당CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 성남시 분당구",
+      "addressStored": "경기 성남시 분당구",
+      "coordinatesStored": {
+        "latitude": 37.3827459572284,
+        "longitude": 127.11882993291
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "성남시 분당구",
+        "dong": "수내동"
+      }
+    },
+    {
+      "id": "directory-458",
+      "name": "파주골드CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 파주시 월롱면",
+      "addressStored": "경기 파주시 월롱면",
+      "coordinatesStored": {
+        "latitude": 37.7992755143156,
+        "longitude": 126.789211868497
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "dong": "월롱면"
+      }
+    },
+    {
+      "id": "directory-459",
+      "name": "에이블GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 가평군 설악면",
+      "addressStored": "경기 가평군 설악면",
+      "coordinatesStored": {
+        "latitude": 37.675800962675,
+        "longitude": 127.494710840944
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "dong": "설악면"
+      }
+    },
+    {
+      "id": "directory-460",
+      "name": "솔빛GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 양평군 양평읍",
+      "addressStored": "경기 양평군 양평읍",
+      "coordinatesStored": {
+        "latitude": 37.4864297288723,
+        "longitude": 127.493513635969
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "dong": "양평읍"
+      }
+    },
+    {
+      "id": "directory-461",
+      "name": "파인앤서드CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 가평군 조종면",
+      "addressStored": "경기 가평군 조종면",
+      "coordinatesStored": {
+        "latitude": 37.8175158053297,
+        "longitude": 127.353241002492
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "dong": "조종면"
+      }
+    },
+    {
+      "id": "directory-462",
+      "name": "클럽D비전힐스",
+      "regionStored": "경기도",
+      "cityStored": "경기 남양주시 화도읍",
+      "addressStored": "경기 남양주시 화도읍",
+      "coordinatesStored": {
+        "latitude": 37.6578552964359,
+        "longitude": 127.300742082196
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "남양주시",
+        "dong": "화도읍"
+      }
+    },
+    {
+      "id": "directory-463",
+      "name": "스타힐스CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시 양성면",
+      "addressStored": "경기 안성시 양성면",
+      "coordinatesStored": {
+        "latitude": 37.0598978252949,
+        "longitude": 127.194477629958
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "양성면"
+      }
+    },
+    {
+      "id": "directory-464",
+      "name": "화성레이크CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 화성시 향남읍",
+      "addressStored": "경기 화성시 향남읍",
+      "coordinatesStored": {
+        "latitude": 37.1324330694414,
+        "longitude": 126.920343984223
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "화성시 만세구",
+        "dong": "향남읍"
+      }
+    },
+    {
+      "id": "directory-465",
+      "name": "엘리시안GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 화성시 남양읍",
+      "addressStored": "경기 화성시 남양읍",
+      "coordinatesStored": {
+        "latitude": 37.1930203313884,
+        "longitude": 126.821319091973
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "화성시 만세구",
+        "dong": "남양읍"
+      }
+    },
+    {
+      "id": "directory-466",
+      "name": "경기CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 성남시 수정구",
+      "addressStored": "경기 성남시 수정구",
+      "coordinatesStored": {
+        "latitude": 37.4503896755506,
+        "longitude": 127.145617389273
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "성남시 수정구",
+        "dong": "신흥동"
+      }
+    },
+    {
+      "id": "directory-467",
+      "name": "신원CC 양평",
+      "regionStored": "경기도",
+      "cityStored": "경기 양평군 지평면",
+      "addressStored": "경기 양평군 지평면",
+      "coordinatesStored": {
+        "latitude": 37.4744755232283,
+        "longitude": 127.639309823993
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "dong": "지평면"
+      }
+    },
+    {
+      "id": "directory-469",
+      "name": "에버랜드CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구 포곡읍",
+      "addressStored": "경기 용인시 처인구 포곡읍",
+      "coordinatesStored": {
+        "latitude": 37.277790572383,
+        "longitude": 127.230834605464
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "포곡읍"
+      }
+    },
+    {
+      "id": "directory-470",
+      "name": "여주솔모루GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 여주시 가남읍",
+      "addressStored": "경기 여주시 가남읍",
+      "coordinatesStored": {
+        "latitude": 37.2018014404831,
+        "longitude": 127.545159330237
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "dong": "가남읍"
+      }
+    },
+    {
+      "id": "directory-471",
+      "name": "덕평CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 호법면",
+      "addressStored": "경기 이천시 호법면",
+      "coordinatesStored": {
+        "latitude": 37.2231047253813,
+        "longitude": 127.424787739446
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "호법면"
+      }
+    },
+    {
+      "id": "directory-478",
+      "name": "태영CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구 원삼면",
+      "addressStored": "경기 용인시 처인구 원삼면",
+      "coordinatesStored": {
+        "latitude": 37.1666105822829,
+        "longitude": 127.313205092472
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "원삼면"
+      }
+    },
+    {
+      "id": "directory-480",
+      "name": "석천GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 처인구 백암면",
+      "addressStored": "경기 용인시 처인구 백암면",
+      "coordinatesStored": {
+        "latitude": 37.1634709899499,
+        "longitude": 127.375348473818
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "dong": "백암면"
+      }
+    },
+    {
+      "id": "directory-481",
+      "name": "수지CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 수지구",
+      "addressStored": "경기 용인시 수지구",
+      "coordinatesStored": {
+        "latitude": 37.3031308974622,
+        "longitude": 127.0748953159
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 수지구",
+        "dong": "상현동"
+      }
+    },
+    {
+      "id": "directory-482",
+      "name": "태광대중GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 용인시 기흥구",
+      "addressStored": "경기 용인시 기흥구",
+      "coordinatesStored": {
+        "latitude": 37.2804108784798,
+        "longitude": 127.114713232773
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 기흥구",
+        "dong": "구갈동"
+      }
+    },
+    {
+      "id": "directory-486",
+      "name": "골프클럽안성Q",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시 죽산면",
+      "addressStored": "경기 안성시 죽산면",
+      "coordinatesStored": {
+        "latitude": 37.0785624890218,
+        "longitude": 127.422482028551
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "죽산면"
+      }
+    },
+    {
+      "id": "directory-487",
+      "name": "보개CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시 보개면",
+      "addressStored": "경기 안성시 보개면",
+      "coordinatesStored": {
+        "latitude": 37.023044934813,
+        "longitude": 127.290894272217
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "보개면"
+      }
+    },
+    {
+      "id": "directory-492",
+      "name": "서울레이크CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 파주시 적성면",
+      "addressStored": "경기 파주시 적성면",
+      "coordinatesStored": {
+        "latitude": 37.9543767524195,
+        "longitude": 126.917635009286
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "파주시",
+        "dong": "적성면"
+      }
+    },
+    {
+      "id": "directory-493",
+      "name": "성남CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 성남시 수정구",
+      "addressStored": "경기 성남시 수정구",
+      "coordinatesStored": {
+        "latitude": 37.4503896755506,
+        "longitude": 127.145617389273
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "성남시 수정구",
+        "dong": "신흥동"
+      }
+    },
+    {
+      "id": "directory-497",
+      "name": "스프링필드CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 여주시",
+      "addressStored": "경기 여주시",
+      "coordinatesStored": {
+        "latitude": 37.2984233734533,
+        "longitude": 127.637058787484
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "dong": "홍문동"
+      }
+    },
+    {
+      "id": "directory-499",
+      "name": "이천베어스베스트CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 모가면",
+      "addressStored": "경기 이천시 모가면",
+      "coordinatesStored": {
+        "latitude": 37.1716633744715,
+        "longitude": 127.480176814687
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "모가면"
+      }
+    },
+    {
+      "id": "directory-501",
+      "name": "동두천CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 동두천시 하봉암동",
+      "addressStored": "경기 동두천시 하봉암동",
+      "coordinatesStored": {
+        "latitude": 37.9665340312146,
+        "longitude": 127.074153004513
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "동두천시",
+        "dong": "하봉암동"
+      }
+    },
+    {
+      "id": "directory-503",
+      "name": "포천FC CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 포천시 신북면",
+      "addressStored": "경기 포천시 신북면",
+      "coordinatesStored": {
+        "latitude": 37.9339384363111,
+        "longitude": 127.226332807245
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "포천시",
+        "dong": "신북면"
+      }
+    },
+    {
+      "id": "directory-504",
+      "name": "가평CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 가평군 가평읍",
+      "addressStored": "경기 가평군 가평읍",
+      "coordinatesStored": {
+        "latitude": 37.8253529091354,
+        "longitude": 127.516556838838
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "dong": "가평읍"
+      }
+    },
+    {
+      "id": "directory-505",
+      "name": "자라섬CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 가평군 가평읍",
+      "addressStored": "경기 가평군 가평읍",
+      "coordinatesStored": {
+        "latitude": 37.8253529091354,
+        "longitude": 127.516556838838
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "dong": "가평읍"
+      }
+    },
+    {
+      "id": "directory-506",
+      "name": "양평CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 양평군 옥천면",
+      "addressStored": "경기 양평군 옥천면",
+      "coordinatesStored": {
+        "latitude": 37.4936663295312,
+        "longitude": 127.502119064499
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "dong": "양평읍"
+      }
+    },
+    {
+      "id": "directory-507",
+      "name": "양평힐CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 양평군 강상면",
+      "addressStored": "경기 양평군 강상면",
+      "coordinatesStored": {
+        "latitude": 37.4808683931469,
+        "longitude": 127.477820547058
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "dong": "강상면"
+      }
+    },
+    {
+      "id": "directory-508",
+      "name": "아이파크CC 평택",
+      "regionStored": "경기도",
+      "cityStored": "경기 평택시",
+      "addressStored": "경기 평택시",
+      "coordinatesStored": {
+        "latitude": 36.9922606745326,
+        "longitude": 127.112688386546
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "평택시",
+        "dong": "비전동"
+      }
+    },
+    {
+      "id": "directory-509",
+      "name": "신둔CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 신둔면",
+      "addressStored": "경기 이천시 신둔면",
+      "coordinatesStored": {
+        "latitude": 37.3062420303844,
+        "longitude": 127.404039913146
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "신둔면"
+      }
+    },
+    {
+      "id": "directory-510",
+      "name": "쌍리CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 이천시 율면",
+      "addressStored": "경기 이천시 율면",
+      "coordinatesStored": {
+        "latitude": 37.0943111866069,
+        "longitude": 127.546453484555
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "dong": "율면"
+      }
+    },
+    {
+      "id": "directory-511",
+      "name": "여주솔라CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 여주시",
+      "addressStored": "경기 여주시",
+      "coordinatesStored": {
+        "latitude": 37.2984233734533,
+        "longitude": 127.637058787484
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "dong": "홍문동"
+      }
+    },
+    {
+      "id": "directory-513",
+      "name": "이글우드CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 광주시",
+      "addressStored": "경기 광주시",
+      "coordinatesStored": {
+        "latitude": 37.4293941934863,
+        "longitude": 127.255138719721
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "광주시",
+        "dong": "송정동"
+      }
+    },
+    {
+      "id": "directory-514",
+      "name": "광주CC 퍼블릭",
+      "regionStored": "경기도",
+      "cityStored": "경기 광주시",
+      "addressStored": "경기 광주시",
+      "coordinatesStored": {
+        "latitude": 37.4293941934863,
+        "longitude": 127.255138719721
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "광주시",
+        "dong": "송정동"
+      }
+    },
+    {
+      "id": "directory-515",
+      "name": "한원안성CC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시",
+      "addressStored": "경기 안성시",
+      "coordinatesStored": {
+        "latitude": 37.0080705033715,
+        "longitude": 127.27979032841
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "봉산동"
+      }
+    },
+    {
+      "id": "directory-516",
+      "name": "안성팜랜드GC",
+      "regionStored": "경기도",
+      "cityStored": "경기 안성시",
+      "addressStored": "경기 안성시",
+      "coordinatesStored": {
+        "latitude": 37.0080705033715,
+        "longitude": 127.27979032841
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "dong": "봉산동"
+      }
+    },
+    {
+      "id": "directory-524",
+      "name": "남안동CC",
+      "regionStored": "경상북도",
+      "cityStored": "경북 안동시 일직면",
+      "addressStored": "경북 안동시 일직면",
+      "coordinatesStored": {
+        "latitude": 36.47789861608677,
+        "longitude": 128.60664083893033
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "안동시",
+        "dong": "일직면"
+      }
+    },
+    {
+      "id": "applevalley",
+      "name": "애플밸리CC",
+      "regionStored": "경상북도",
+      "cityStored": "칠곡군",
+      "addressStored": "경상북도 칠곡군",
+      "coordinatesStored": {
+        "latitude": 36.220873844933145,
+        "longitude": 128.05711791669907
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "경상북도",
+        "sigungu": "김천시",
+        "dong": "어모면"
+      }
+    },
+    {
+      "id": "jecheon-ecolian",
+      "name": "제천에콜리안CC",
+      "regionStored": "충청북도",
+      "cityStored": "제천시",
+      "addressStored": "충청북도 제천시 송학주천로 102",
+      "coordinatesStored": {
+        "latitude": 37.1744542225737,
+        "longitude": 128.236615825186
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청북도",
+        "sigungu": "제천시",
+        "dong": "고암동"
+      }
+    },
+    {
+      "id": "clubd-sokrisan",
+      "name": "클럽D 속리산",
+      "regionStored": "충청북도",
+      "cityStored": "보은군",
+      "addressStored": "충청북도 보은군 탄부면 평각상장로 230",
+      "coordinatesStored": {
+        "latitude": 36.4488287329975,
+        "longitude": 127.774085233727
+      },
+      "issues": [
+        "NO_EXACT_KAKAO_PLACE_MATCH"
+      ],
+      "coordinateRegion": {
+        "sido": "충청북도",
+        "sigungu": "보은군",
+        "dong": "탄부면"
+      }
+    }
+  ]
+}
