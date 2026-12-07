@@ -5367,9 +5367,9 @@
     {
       "id": "winchester",
       "name": "윈체스트CC",
-      "region": "충청남도",
-      "city": "서산시",
-      "address": "충남 서산시",
+      "region": "경기도",
+      "city": "안성시",
+      "address": "경기도 안성시 서운면 오촌길 97-31",
       "provider": "윈체스트CC",
       "webcams": [],
       "roadCameras": [
@@ -5438,7 +5438,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "윈체스트CC"
+      "coordinatesQuery": "윈체스트CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "seosan-thehill",
@@ -12449,8 +12451,8 @@
       "id": "kgba-5-08",
       "name": "유성CC",
       "region": "충청남도",
-      "city": "대전 유성구",
-      "address": "대전 유성구 현충원로 200",
+      "city": "대전광역시 유성구",
+      "address": "대전광역시 유성구 현충원로 200",
       "provider": "유성",
       "webcams": [],
       "roadCameras": [
@@ -12522,7 +12524,9 @@
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
       "coordinatesQuery": "유성CC",
-      "addressSource": "한국골프장경영협회 회원사 주소"
+      "addressSource": "한국골프장경영협회 회원사 주소",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "kgba-5-10",
@@ -13080,8 +13084,8 @@
       "id": "kgba-6-07",
       "name": "파인비치CC",
       "region": "전라남도",
-      "city": "전남 진도군",
-      "address": "전남 진도군",
+      "city": "해남군",
+      "address": "전라남도 해남군 화원면 시아로 224",
       "provider": "파인비치",
       "webcams": [],
       "roadCameras": [],
@@ -13098,7 +13102,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "파인비치CC"
+      "coordinatesQuery": "파인비치CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "kgba-6-08",
@@ -13853,9 +13859,9 @@
     {
       "id": "kgba-7-07",
       "name": "팔공CC",
-      "region": "경상북도",
-      "city": "대구 동구",
-      "address": "대구 동구 팔공산로237길 186",
+      "region": "대구광역시",
+      "city": "동구",
+      "address": "대구광역시 동구 팔공산로237길 186",
       "provider": "팔공",
       "webcams": [],
       "roadCameras": [
@@ -13930,7 +13936,9 @@
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
       "coordinatesQuery": "팔공CC",
-      "addressSource": "한국골프장경영협회 회원사 주소"
+      "addressSource": "한국골프장경영협회 회원사 주소",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "kgba-7-08",
@@ -14173,9 +14181,9 @@
     {
       "id": "kgba-7-11",
       "name": "이지스카이CC",
-      "region": "경상북도",
-      "city": "경북 군위군",
-      "address": "경북 군위군",
+      "region": "대구광역시",
+      "city": "군위군",
+      "address": "대구광역시 군위군 군위읍 대흥1길 48-100",
       "provider": "이지스카이",
       "webcams": [],
       "roadCameras": [
@@ -14246,14 +14254,16 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "이지스카이CC"
+      "coordinatesQuery": "이지스카이CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "kgba-7-12",
       "name": "울산CC",
-      "region": "경상남도",
-      "city": "울산 울주군",
-      "address": "울산 울주군",
+      "region": "울산광역시",
+      "city": "울주군",
+      "address": "울산광역시 울주군 웅촌면 웅촌로 1",
       "provider": "울산",
       "webcams": [],
       "roadCameras": [
@@ -14324,7 +14334,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "울산CC"
+      "coordinatesQuery": "울산CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "gunwi-opel",
@@ -14496,9 +14508,9 @@
     {
       "id": "kgba-7-18",
       "name": "부산CC",
-      "region": "경상남도",
-      "city": "부산 금정구",
-      "address": "부산 금정구",
+      "region": "부산광역시",
+      "city": "금정구",
+      "address": "부산광역시 금정구 중앙대로2327번길 112",
       "provider": "부산",
       "webcams": [],
       "roadCameras": [
@@ -14569,7 +14581,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "부산CC"
+      "coordinatesQuery": "부산CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "kgba-7-19",
@@ -14653,9 +14667,9 @@
     {
       "id": "kgba-7-20",
       "name": "보라CC",
-      "region": "경상남도",
-      "city": "부산 기장군",
-      "address": "부산 기장군",
+      "region": "울산광역시",
+      "city": "울주군",
+      "address": "울산광역시 울주군 삼동면 삼동로 404",
       "provider": "보라",
       "webcams": [],
       "roadCameras": [
@@ -14726,14 +14740,16 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "보라CC"
+      "coordinatesQuery": "보라CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "kgba-7-21",
       "name": "베이사이드CC",
-      "region": "경상남도",
-      "city": "경남 창원시",
-      "address": "경남 창원시",
+      "region": "부산광역시",
+      "city": "기장군",
+      "address": "부산광역시 기장군 일광읍 이천8길 100",
       "provider": "베이사이드",
       "webcams": [],
       "roadCameras": [
@@ -14807,7 +14823,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "베이사이드CC"
+      "coordinatesQuery": "베이사이드CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "kgba-7-22",
@@ -15034,8 +15052,8 @@
       "id": "kgba-7-25",
       "name": "동부산CC",
       "region": "경상남도",
-      "city": "부산 기장군",
-      "address": "부산 기장군",
+      "city": "양산시",
+      "address": "경상남도 양산시 매곡외산로 282",
       "provider": "동부산",
       "webcams": [],
       "roadCameras": [
@@ -15109,7 +15127,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "동부산CC"
+      "coordinatesQuery": "동부산CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "kgba-7-26",
@@ -20593,9 +20613,9 @@
     {
       "id": "directory-167",
       "name": "스톤게이트CC",
-      "region": "경상남도",
-      "city": "경남 창원시",
-      "address": "경남 창원시",
+      "region": "부산광역시",
+      "city": "기장군",
+      "address": "부산광역시 기장군 일광읍 용천리 산 239",
       "provider": "스톤게이트CC",
       "webcams": [],
       "roadCameras": [
@@ -20666,7 +20686,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "스톤게이트CC"
+      "coordinatesQuery": "스톤게이트CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-168",
@@ -21323,8 +21345,8 @@
       "id": "directory-181",
       "name": "아시아드CC",
       "region": "부산광역시",
-      "city": "부산 북구",
-      "address": "부산 북구",
+      "city": "기장군",
+      "address": "부산광역시 기장군 일광읍 차양길 26",
       "provider": "아시아드CC",
       "webcams": [],
       "roadCameras": [
@@ -21395,7 +21417,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "아시아드CC"
+      "coordinatesQuery": "아시아드CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-184",
@@ -22990,9 +23014,9 @@
     {
       "id": "directory-211",
       "name": "파라지오CC",
-      "region": "경상남도",
-      "city": "경남 하동군",
-      "address": "경남 하동군",
+      "region": "경상북도",
+      "city": "의성군",
+      "address": "경상북도 의성군 봉양면 농공마전길 167",
       "provider": "파라지오CC",
       "webcams": [],
       "roadCameras": [
@@ -23063,7 +23087,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "파라지오CC"
+      "coordinatesQuery": "파라지오CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-213",
@@ -24290,9 +24316,9 @@
     {
       "id": "directory-231",
       "name": "삼삼CC",
-      "region": "경상북도",
-      "city": "경북 경주시",
-      "address": "경북 경주시",
+      "region": "경상남도",
+      "city": "사천시",
+      "address": "경상남도 사천시 축동면 화당산로 224",
       "provider": "삼삼CC",
       "webcams": [],
       "roadCameras": [
@@ -24363,7 +24389,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "삼삼CC"
+      "coordinatesQuery": "삼삼CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-232",
@@ -25028,9 +25056,9 @@
     {
       "id": "directory-248",
       "name": "구니CC",
-      "region": "경상북도",
-      "city": "경북 군위군",
-      "address": "경북 군위군",
+      "region": "대구광역시",
+      "city": "군위군",
+      "address": "대구광역시 군위군 군위읍 도군로 2450",
       "provider": "구니CC",
       "webcams": [],
       "roadCameras": [
@@ -25101,7 +25129,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "구니CC"
+      "coordinatesQuery": "구니CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-250",
@@ -25615,8 +25645,8 @@
       "id": "directory-261",
       "name": "디오션CC",
       "region": "전라남도",
-      "city": "전남 해남군",
-      "address": "전남 해남군",
+      "city": "여수시",
+      "address": "전라남도 여수시 화양면 장수안포로 142",
       "provider": "디오션CC",
       "webcams": [],
       "roadCameras": [],
@@ -25629,7 +25659,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "디오션CC"
+      "coordinatesQuery": "디오션CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-262",
@@ -26945,8 +26977,8 @@
       "id": "directory-286",
       "name": "아크로CC",
       "region": "전라남도",
-      "city": "전남 광양시",
-      "address": "전남 광양시",
+      "city": "영암군",
+      "address": "전라남도 영암군 금정면 안적동길 403",
       "provider": "아크로CC",
       "webcams": [],
       "roadCameras": [
@@ -27020,7 +27052,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "아크로CC"
+      "coordinatesQuery": "아크로CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-287",
@@ -27884,9 +27918,9 @@
     {
       "id": "directory-300",
       "name": "코스모스링스CC",
-      "region": "전북특별자치도",
-      "city": "전북 완주군",
-      "address": "전북 완주군",
+      "region": "전라남도",
+      "city": "영암군",
+      "address": "전라남도 영암군 삼호읍 난전리 2165-2",
       "provider": "코스모스링스CC",
       "webcams": [],
       "roadCameras": [],
@@ -27899,7 +27933,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "코스모스링스CC"
+      "coordinatesQuery": "코스모스링스CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-301",
@@ -34398,9 +34434,9 @@
     {
       "id": "directory-434",
       "name": "에코랜드GC",
-      "region": "경기도",
-      "city": "경기 파주시 조리읍",
-      "address": "경기 파주시 조리읍",
+      "region": "제주특별자치도",
+      "city": "제주시",
+      "address": "제주특별자치도 제주시 조천읍 대흘리 1221-1",
       "provider": "에코랜드GC",
       "webcams": [],
       "roadCameras": [],
@@ -34413,7 +34449,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "에코랜드GC"
+      "coordinatesQuery": "에코랜드GC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-435",
@@ -35336,9 +35374,9 @@
     {
       "id": "directory-449",
       "name": "가산CC",
-      "region": "경기도",
-      "city": "경기 포천시 가산면",
-      "address": "경기 포천시 가산면",
+      "region": "경상북도",
+      "city": "칠곡군",
+      "address": "경상북도 칠곡군 가산면 학하2길 54-171",
       "provider": "가산CC",
       "webcams": [],
       "roadCameras": [
@@ -35409,7 +35447,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "가산CC"
+      "coordinatesQuery": "가산CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-450",
@@ -35492,9 +35532,9 @@
     {
       "id": "directory-452",
       "name": "아덴힐CC",
-      "region": "경기도",
-      "city": "경기 남양주시",
-      "address": "경기 남양주시",
+      "region": "제주특별자치도",
+      "city": "제주시",
+      "address": "제주특별자치도 제주시 한림읍 화전길 82",
       "provider": "아덴힐CC",
       "webcams": [],
       "roadCameras": [],
@@ -35510,7 +35550,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "아덴힐CC"
+      "coordinatesQuery": "아덴힐CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "좌표 기반 역주소 + 골프장명 일치 후보 대조"
     },
     {
       "id": "directory-453",
@@ -41201,5 +41243,5 @@
       "rule": "실제 카메라 좌표/설치 위치 또는 검증된 외부 페이지에 골프장 기준 거리값이 표시되는 경우만 등록. CCTV가 존재한다는 일반 보안정책, 지자체 CCTV 지도 전체 링크, 로딩 실패 페이지는 개별 도로 CCTV로 등록하지 않음."
     }
   },
-  "notes": "\n2026-11-30 데이터 전수 점검: roadCameras는 실질적으로 1개 골프장에만 존재했고 골드나인CC 링크는 CCTV 로딩 실패라 등록 해제. 베어크리크 포천은 외부 조회 페이지에서 국도37호선 포천 SK셀프주유소 부근 1.2km 채널 확인되어 거리 포함 등록. 주소의 상세도 부족으로 전국 골프장 주소 보완이 선행되어야 함.\n2026-12-02 ITS CCTV API 실응답 확인: 레이크사이드CC 주소 좌표(경도 127.1752676, 위도 37.3241162)를 기준으로 3km 이내 ITS 국도 CCTV 3대(능원1교 1.631km, 양촌교 1.651km, 동림리 1.945km)를 직선거리로 등록. 영상 재생은 Worker allowlist 배포 및 브라우저 재생 확인 후 최종 검증.\n2026-12-02: 레이크사이드CC 주소 좌표를 주소 지오코딩 자료로 재확인하고 직선거리를 보정(능원1교 1.579km, 양촌교 1.626km, 동림리 1.891km).\n2026-12-07 브랜드 단위 중복 정리: 오펠CC 단일 후보를 영천·군위·고령오펠CC 3개 개별 골프장으로 분리하고, 노벨CC 단일 후보를 고성·밀양노벨CC 2개 개별 골프장으로 분리. 군위군은 2023-07-01부터 대구광역시 관할이므로 대구광역시로 분류. 기존 영천오펠·고성노벨의 CCTV 데이터는 유지하고 상세 주소를 보완."
+  "notes": "\n2026-11-30 데이터 전수 점검: roadCameras는 실질적으로 1개 골프장에만 존재했고 골드나인CC 링크는 CCTV 로딩 실패라 등록 해제. 베어크리크 포천은 외부 조회 페이지에서 국도37호선 포천 SK셀프주유소 부근 1.2km 채널 확인되어 거리 포함 등록. 주소의 상세도 부족으로 전국 골프장 주소 보완이 선행되어야 함.\n2026-12-02 ITS CCTV API 실응답 확인: 레이크사이드CC 주소 좌표(경도 127.1752676, 위도 37.3241162)를 기준으로 3km 이내 ITS 국도 CCTV 3대(능원1교 1.631km, 양촌교 1.651km, 동림리 1.945km)를 직선거리로 등록. 영상 재생은 Worker allowlist 배포 및 브라우저 재생 확인 후 최종 검증.\n2026-12-02: 레이크사이드CC 주소 좌표를 주소 지오코딩 자료로 재확인하고 직선거리를 보정(능원1교 1.579km, 양촌교 1.626km, 동림리 1.891km).\n2026-12-07 브랜드 단위 중복 정리: 오펠CC 단일 후보를 영천·군위·고령오펠CC 3개 개별 골프장으로 분리하고, 노벨CC 단일 후보를 고성·밀양노벨CC 2개 개별 골프장으로 분리. 군위군은 2023-07-01부터 대구광역시 관할이므로 대구광역시로 분류. 기존 영천오펠·고성노벨의 CCTV 데이터는 유지하고 상세 주소를 보완.\n2026-12-07 주소 전수검증 2차: 좌표 기반 역주소와 골프장명 일치가 확인된 20개 항목의 광역시·시군구·도로명주소를 보정. 팔공CC는 대구 동구, 군위권 이지스카이·구니는 대구 군위군, 울산CC·보라CC는 울산 울주군, 부산권 베이사이드·아시아드·스톤게이트는 부산 기장군 등으로 수정. 좌표와 이름이 불일치하거나 후보가 모호한 항목은 자동 수정하지 않고 감사 대상으로 유지."
 }
