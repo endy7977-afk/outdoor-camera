@@ -2348,7 +2348,7 @@
       "id": "arista",
       "name": "아리스타CC",
       "region": "충청남도",
-      "city": "논산시",
+      "city": "충남 논산시 연무읍",
       "provider": "아리스타CC",
       "webcams": [],
       "roadCameras": [
@@ -2411,14 +2411,15 @@
         }
       ],
       "cameraStatus": "nearby-road-cctv",
-      "address": "경남 창원시",
+      "address": "충남 논산시 연무읍 연무로 810",
       "coordinates": {
         "latitude": 36.08759143415373,
         "longitude": 127.1307938021292
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "아리스타CC"
+      "coordinatesQuery": "아리스타CC",
+      "addressSource": "아리스타CC 공식 홈페이지"
     },
     {
       "id": "stonebeach",
@@ -5010,8 +5011,8 @@
       "id": "kgba-1-14",
       "name": "오크밸리CC",
       "region": "강원도",
-      "city": "경기 여주시",
-      "address": "경기 여주시",
+      "city": "강원 원주시 지정면",
+      "address": "강원 원주시 지정면 오크밸리1길 66",
       "provider": "오크밸리",
       "webcams": [],
       "roadCameras": [],
@@ -5028,7 +5029,8 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "오크밸리CC"
+      "coordinatesQuery": "오크밸리CC",
+      "addressSource": "오크밸리 공식 주소"
     },
     {
       "id": "kgba-1-15",
@@ -9851,7 +9853,7 @@
     {
       "id": "kgba-5-05",
       "name": "코스카CC",
-      "region": "충청남도",
+      "region": "충청북도",
       "city": "충북 음성군 음성읍",
       "address": "충북 음성군 음성읍",
       "provider": "코스카",
@@ -9930,8 +9932,8 @@
       "id": "kgba-5-08",
       "name": "유성CC",
       "region": "충청남도",
-      "city": "경기 평택시",
-      "address": "경기 평택시",
+      "city": "대전 유성구",
+      "address": "대전 유성구 현충원로 200",
       "provider": "유성",
       "webcams": [],
       "roadCameras": [
@@ -10002,7 +10004,8 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "유성CC"
+      "coordinatesQuery": "유성CC",
+      "addressSource": "한국골프장경영협회 회원사 주소"
     },
     {
       "id": "kgba-5-10",
@@ -10129,7 +10132,7 @@
     {
       "id": "kgba-5-16",
       "name": "센테리움CC",
-      "region": "충청남도",
+      "region": "충청북도",
       "city": "충북 충주시 노은면",
       "address": "충북 충주시 노은면",
       "provider": "센테리움",
@@ -10185,7 +10188,7 @@
     {
       "id": "kgba-6-01",
       "name": "포세븐금강CC",
-      "region": "전라남도",
+      "region": "전북특별자치도",
       "city": "전북 익산시 웅포면",
       "address": "전북 익산시 웅포면",
       "provider": "포세븐금강",
@@ -10479,8 +10482,8 @@
       "id": "kgba-6-08",
       "name": "어등산CC",
       "region": "전라남도",
-      "city": "광주 북구",
-      "address": "광주 북구",
+      "city": "광주 광산구",
+      "address": "광주 광산구",
       "provider": "어등산",
       "webcams": [],
       "roadCameras": [],
@@ -10521,7 +10524,7 @@
     {
       "id": "kgba-6-10",
       "name": "석정힐CC",
-      "region": "전라남도",
+      "region": "전북특별자치도",
       "city": "전북 정읍시",
       "address": "전북 정읍시",
       "provider": "석정힐",
@@ -10580,7 +10583,7 @@
     {
       "id": "kgba-6-11",
       "name": "무주덕유산CC",
-      "region": "전라남도",
+      "region": "전북특별자치도",
       "city": "전북 무주군",
       "address": "전북 무주군",
       "provider": "무주덕유산",
@@ -10713,7 +10716,7 @@
     {
       "id": "kgba-6-15",
       "name": "남원상록CC",
-      "region": "전라남도",
+      "region": "전북특별자치도",
       "city": "전북 남원시",
       "address": "전북 남원시",
       "provider": "남원상록",
@@ -10795,8 +10798,8 @@
       "id": "kgba-6-16",
       "name": "광주CC",
       "region": "전라남도",
-      "city": "경기 광주시",
-      "address": "경기 광주시",
+      "city": "전남 곡성군 옥과면",
+      "address": "전남 곡성군 옥과면 합강리 410",
       "provider": "광주",
       "webcams": [],
       "roadCameras": [
@@ -10867,12 +10870,13 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "광주CC"
+      "coordinatesQuery": "광주CC",
+      "addressSource": "골프장 주소 공개자료"
     },
     {
       "id": "kgba-6-17",
       "name": "골프존카운티 선운CC",
-      "region": "전라남도",
+      "region": "전북특별자치도",
       "city": "전북 고창군",
       "address": "전북 고창군",
       "provider": "골프존카운티 선운",
@@ -10912,7 +10916,7 @@
     {
       "id": "kgba-6-19",
       "name": "고창CC",
-      "region": "전라남도",
+      "region": "전북특별자치도",
       "city": "전북 고창군",
       "address": "전북 고창군",
       "provider": "고창",
@@ -10945,7 +10949,7 @@
     {
       "id": "kgba-7-02",
       "name": "세븐밸리CC",
-      "region": "경상남도",
+      "region": "경상북도",
       "city": "경북 칠곡군",
       "address": "경북 칠곡군",
       "provider": "세븐밸리",
@@ -11075,7 +11079,7 @@
     {
       "id": "kgba-7-06",
       "name": "해내다CC",
-      "region": "경상남도",
+      "region": "경상북도",
       "city": "경북 경산시",
       "address": "경북 경산시",
       "provider": "해내다",
@@ -11153,9 +11157,9 @@
     {
       "id": "kgba-7-07",
       "name": "팔공CC",
-      "region": "경상남도",
+      "region": "경상북도",
       "city": "대구 동구",
-      "address": "대구 동구",
+      "address": "대구 동구 팔공산로237길 186",
       "provider": "팔공",
       "webcams": [],
       "roadCameras": [
@@ -11229,7 +11233,8 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "팔공CC"
+      "coordinatesQuery": "팔공CC",
+      "addressSource": "한국골프장경영협회 회원사 주소"
     },
     {
       "id": "kgba-7-08",
@@ -11468,7 +11473,7 @@
     {
       "id": "kgba-7-11",
       "name": "이지스카이CC",
-      "region": "경상남도",
+      "region": "경상북도",
       "city": "경북 군위군",
       "address": "경북 군위군",
       "provider": "이지스카이",
@@ -11756,7 +11761,7 @@
     {
       "id": "kgba-7-17",
       "name": "블루원상주CC",
-      "region": "경상남도",
+      "region": "경상북도",
       "city": "경북 상주시",
       "address": "경북 상주시",
       "provider": "블루원상주",
@@ -11858,8 +11863,8 @@
       "id": "kgba-7-19",
       "name": "부곡CC",
       "region": "경상남도",
-      "city": "경기 수원시 권선구",
-      "address": "경기 수원시 권선구",
+      "city": "경남 창녕군 부곡면",
+      "address": "경남 창녕군 부곡면 온천로 445",
       "provider": "부곡",
       "webcams": [],
       "roadCameras": [
@@ -11930,7 +11935,8 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "부곡CC"
+      "coordinatesQuery": "부곡CC",
+      "addressSource": "공개 골프장 주소자료"
     },
     {
       "id": "kgba-7-20",
@@ -12094,7 +12100,7 @@
     {
       "id": "kgba-7-22",
       "name": "문경CC",
-      "region": "경상남도",
+      "region": "경상북도",
       "city": "경북 문경시 마성면",
       "address": "경북 문경시 마성면",
       "provider": "문경",
@@ -12117,7 +12123,7 @@
     {
       "id": "kgba-7-23",
       "name": "마우나오션CC",
-      "region": "경상남도",
+      "region": "경상북도",
       "city": "경북 경주시",
       "address": "경북 경주시",
       "provider": "마우나오션",
@@ -12438,7 +12444,7 @@
     {
       "id": "kgba-7-27",
       "name": "대구CC",
-      "region": "경상남도",
+      "region": "경상북도",
       "city": "경북 경산시 진량읍",
       "address": "경북 경산시 진량읍",
       "provider": "대구",
@@ -12607,7 +12613,7 @@
     {
       "id": "kgba-7-30",
       "name": "구미CC",
-      "region": "경상남도",
+      "region": "경상북도",
       "city": "경북 구미시",
       "address": "경북 구미시",
       "provider": "구미",
@@ -12666,7 +12672,7 @@
     {
       "id": "kgba-7-31",
       "name": "골프존카운티 선산CC",
-      "region": "경상남도",
+      "region": "경상북도",
       "city": "경북 구미시",
       "address": "경북 구미시",
       "provider": "골프존카운티 선산",
@@ -31892,7 +31898,7 @@
           "sourceUrl": "http://cctvsec.ktict.co.kr/5400/NR+ZoEkb7dEyeJJp0IlWjtukARgirVCTKScmjt0O/e8+yYX+uJVmqYRrFLdiUc3n2cJPRtK24NXrPOeM2D57bA9GyC70KnHewuXgZ9n9Lfo=/ZS/ZSze!hls",
           "sourceLabel": "국토교통부 ITS API · 국도 실시간 CCTV",
           "sourcePageUrl": "https://www.its.go.kr/map/cctv",
-          "distanceKm": 2.0,
+          "distanceKm": 2,
           "coordinates": {
             "longitude": 127.202,
             "latitude": 37.2013
