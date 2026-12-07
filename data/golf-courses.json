@@ -14327,17 +14327,25 @@
       "coordinatesQuery": "울산CC"
     },
     {
-      "id": "kgba-7-13",
-      "name": "오펠CC",
-      "region": "경상남도",
-      "city": "",
-      "address": "",
-      "provider": "오펠",
+      "id": "gunwi-opel",
+      "name": "군위오펠CC",
+      "region": "대구광역시",
+      "city": "군위군",
+      "address": "대구광역시 군위군 산성면 부흥로 227",
+      "provider": "군위오펠골프클럽",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "registrySource": "골프장별 실명 확인 · 오펠골프클럽 공식 홈페이지 및 주소 확인",
+      "directoryStatus": "user-confirmed-distinct-course",
+      "officialUrl": "https://www.ophelgc.com/_Gunwi/",
+      "coordinates": {
+        "latitude": 36.112540840043245,
+        "longitude": 128.68086996260155
+      },
+      "coordinatesSource": "Kakao Local golf-category keyword search",
+      "coordinatesQuality": "golf-place-name-match",
+      "coordinatesQuery": "군위오펠GC"
     },
     {
       "id": "kgba-7-14",
@@ -15263,17 +15271,25 @@
       "coordinatesQuery": "대구CC"
     },
     {
-      "id": "kgba-7-28",
-      "name": "노벨CC",
+      "id": "miryang-nobel",
+      "name": "밀양노벨CC",
       "region": "경상남도",
-      "city": "",
-      "address": "",
-      "provider": "노벨",
+      "city": "밀양시",
+      "address": "경상남도 밀양시 단장면 단장로 944",
+      "provider": "밀양노벨컨트리클럽",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "registrySource": "골프장별 실명 확인 · 밀양노벨CC 공식 홈페이지 및 주소 확인",
+      "directoryStatus": "user-confirmed-distinct-course",
+      "officialUrl": "https://miryangnobelcc.co.kr/",
+      "coordinates": {
+        "latitude": 35.476063966295946,
+        "longitude": 128.86345504382965
+      },
+      "coordinatesSource": "Kakao Local golf-category keyword search",
+      "coordinatesQuality": "golf-place-name-match",
+      "coordinatesQuery": "밀양노벨CC"
     },
     {
       "id": "kgba-7-29",
@@ -21951,9 +21967,9 @@
       "id": "directory-196",
       "name": "고성노벨CC",
       "region": "경상남도",
-      "city": "경남 고성군",
-      "address": "경남 고성군",
-      "provider": "고성노벨CC",
+      "city": "고성군",
+      "address": "경상남도 고성군 회화면 회진로 567",
+      "provider": "고성노벨컨트리클럽",
       "webcams": [],
       "roadCameras": [
         {
@@ -22016,13 +22032,13 @@
       ],
       "cameraStatus": "nearby-road-cctv",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified",
+      "directoryStatus": "user-confirmed-distinct-course",
       "coordinates": {
         "latitude": 35.06985959885955,
         "longitude": 128.40528858293743
       },
-      "coordinatesSource": "Kakao Local keyword search",
-      "coordinatesQuality": "kakao-place-name-match",
+      "coordinatesSource": "Kakao Local golf-category keyword search",
+      "coordinatesQuality": "golf-place-name-match",
       "coordinatesQuery": "고성노벨CC"
     },
     {
@@ -24776,11 +24792,11 @@
     },
     {
       "id": "directory-245",
-      "name": "영천오펠GC",
+      "name": "영천오펠CC",
       "region": "경상북도",
-      "city": "경북 영천시 고경면",
-      "address": "경북 영천시 고경면",
-      "provider": "영천오펠GC",
+      "city": "영천시",
+      "address": "경상북도 영천시 고경면 호국로 1221-24",
+      "provider": "영천오펠골프클럽",
       "webcams": [],
       "roadCameras": [
         {
@@ -24843,14 +24859,15 @@
       ],
       "cameraStatus": "nearby-road-cctv",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified",
+      "directoryStatus": "user-confirmed-distinct-course",
       "coordinates": {
         "latitude": 36.00924793583982,
         "longitude": 129.0577823138791
       },
-      "coordinatesSource": "Kakao Local keyword search",
-      "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "영천오펠GC"
+      "coordinatesSource": "Kakao Local golf-category keyword search",
+      "coordinatesQuality": "golf-place-name-match",
+      "coordinatesQuery": "영천오펠GC",
+      "officialUrl": "https://www.ophelgc.com/_YeongCheon/"
     },
     {
       "id": "directory-246",
@@ -41039,6 +41056,27 @@
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
       "coordinatesQuery": "플라자CC 제주"
+    },
+    {
+      "id": "goryeong-opel",
+      "name": "고령오펠CC",
+      "region": "경상북도",
+      "city": "고령군",
+      "address": "경상북도 고령군 다산면 벌지로 175-115",
+      "provider": "고령오펠골프클럽",
+      "officialUrl": "https://www.ophelgc.com/_Goryeong/",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
+      "registrySource": "골프장별 실명 확인 · 오펠골프클럽 공식 홈페이지 및 주소 확인",
+      "directoryStatus": "user-confirmed-distinct-course",
+      "coordinates": {
+        "latitude": 35.81500384633969,
+        "longitude": 128.38314579409706
+      },
+      "coordinatesSource": "Kakao Local golf-category keyword search",
+      "coordinatesQuality": "golf-place-name-match",
+      "coordinatesQuery": "고령오펠GC"
     }
   ],
   "registryMetadata": {
@@ -41163,5 +41201,5 @@
       "rule": "실제 카메라 좌표/설치 위치 또는 검증된 외부 페이지에 골프장 기준 거리값이 표시되는 경우만 등록. CCTV가 존재한다는 일반 보안정책, 지자체 CCTV 지도 전체 링크, 로딩 실패 페이지는 개별 도로 CCTV로 등록하지 않음."
     }
   },
-  "notes": "\n2026-11-30 데이터 전수 점검: roadCameras는 실질적으로 1개 골프장에만 존재했고 골드나인CC 링크는 CCTV 로딩 실패라 등록 해제. 베어크리크 포천은 외부 조회 페이지에서 국도37호선 포천 SK셀프주유소 부근 1.2km 채널 확인되어 거리 포함 등록. 주소의 상세도 부족으로 전국 골프장 주소 보완이 선행되어야 함.\n2026-12-02 ITS CCTV API 실응답 확인: 레이크사이드CC 주소 좌표(경도 127.1752676, 위도 37.3241162)를 기준으로 3km 이내 ITS 국도 CCTV 3대(능원1교 1.631km, 양촌교 1.651km, 동림리 1.945km)를 직선거리로 등록. 영상 재생은 Worker allowlist 배포 및 브라우저 재생 확인 후 최종 검증.\n2026-12-02: 레이크사이드CC 주소 좌표를 주소 지오코딩 자료로 재확인하고 직선거리를 보정(능원1교 1.579km, 양촌교 1.626km, 동림리 1.891km)."
+  "notes": "\n2026-11-30 데이터 전수 점검: roadCameras는 실질적으로 1개 골프장에만 존재했고 골드나인CC 링크는 CCTV 로딩 실패라 등록 해제. 베어크리크 포천은 외부 조회 페이지에서 국도37호선 포천 SK셀프주유소 부근 1.2km 채널 확인되어 거리 포함 등록. 주소의 상세도 부족으로 전국 골프장 주소 보완이 선행되어야 함.\n2026-12-02 ITS CCTV API 실응답 확인: 레이크사이드CC 주소 좌표(경도 127.1752676, 위도 37.3241162)를 기준으로 3km 이내 ITS 국도 CCTV 3대(능원1교 1.631km, 양촌교 1.651km, 동림리 1.945km)를 직선거리로 등록. 영상 재생은 Worker allowlist 배포 및 브라우저 재생 확인 후 최종 검증.\n2026-12-02: 레이크사이드CC 주소 좌표를 주소 지오코딩 자료로 재확인하고 직선거리를 보정(능원1교 1.579km, 양촌교 1.626km, 동림리 1.891km).\n2026-12-07 브랜드 단위 중복 정리: 오펠CC 단일 후보를 영천·군위·고령오펠CC 3개 개별 골프장으로 분리하고, 노벨CC 단일 후보를 고성·밀양노벨CC 2개 개별 골프장으로 분리. 군위군은 2023-07-01부터 대구광역시 관할이므로 대구광역시로 분류. 기존 영천오펠·고성노벨의 CCTV 데이터는 유지하고 상세 주소를 보완."
 }
