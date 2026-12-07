@@ -12835,8 +12835,8 @@
       "id": "kgba-6-02",
       "name": "르오네뜨CC",
       "region": "전라남도",
-      "city": "전남 영암군",
-      "address": "전남 영암군",
+      "city": "곡성군",
+      "address": "전라남도 곡성군 오산면 오산로 819-126",
       "provider": "르오네뜨",
       "webcams": [],
       "roadCameras": [
@@ -12907,14 +12907,16 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "르오네뜨CC"
+      "coordinatesQuery": "르오네뜨CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "kgba-6-03",
       "name": "화순CC",
       "region": "전라남도",
-      "city": "전남 화순군",
-      "address": "전남 화순군",
+      "city": "화순군",
+      "address": "전라남도 화순군 도곡면 천태로 1000-151",
       "provider": "화순",
       "webcams": [],
       "roadCameras": [
@@ -12947,14 +12949,16 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "화순CC"
+      "coordinatesQuery": "화순CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "kgba-6-04",
       "name": "해피니스CC",
       "region": "전라남도",
-      "city": "전남 나주시 다도면",
-      "address": "전남 나주시 다도면",
+      "city": "나주시",
+      "address": "전라남도 나주시 다도면 다도로 171-60",
       "provider": "해피니스",
       "webcams": [],
       "roadCameras": [
@@ -12987,7 +12991,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "해피니스CC"
+      "coordinatesQuery": "해피니스CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "kgba-6-05",
@@ -13109,9 +13115,9 @@
     {
       "id": "kgba-6-08",
       "name": "어등산CC",
-      "region": "전라남도",
-      "city": "광주 광산구",
-      "address": "광주 광산구",
+      "region": "광주광역시",
+      "city": "광산구",
+      "address": "광주광역시 광산구 무진대로 31",
       "provider": "어등산",
       "webcams": [],
       "roadCameras": [],
@@ -13124,7 +13130,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "어등산CC"
+      "coordinatesQuery": "어등산CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "kgba-6-09",
@@ -13255,8 +13263,8 @@
       "id": "kgba-6-13",
       "name": "담양레이나CC",
       "region": "전라남도",
-      "city": "전남 담양군",
-      "address": "전남 담양군",
+      "city": "담양군",
+      "address": "전라남도 담양군 담양읍 깊은실길 169",
       "provider": "담양레이나",
       "webcams": [],
       "roadCameras": [
@@ -13327,7 +13335,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "담양레이나CC"
+      "coordinatesQuery": "담양레이나CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "kgba-6-14",
@@ -13434,8 +13444,8 @@
       "id": "kgba-6-16",
       "name": "광주CC",
       "region": "전라남도",
-      "city": "전남 곡성군 옥과면",
-      "address": "전남 곡성군 옥과면 합강리 410",
+      "city": "곡성군",
+      "address": "전라남도 곡성군 옥과면 입면로 455",
       "provider": "광주",
       "webcams": [],
       "roadCameras": [
@@ -13507,7 +13517,9 @@
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
       "coordinatesQuery": "광주CC",
-      "addressSource": "골프장 주소 공개자료"
+      "addressSource": "골프장 주소 공개자료",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "kgba-6-17",
@@ -13703,9 +13715,9 @@
     {
       "id": "kgba-7-05",
       "name": "해운대CC",
-      "region": "경상남도",
-      "city": "부산 기장군",
-      "address": "부산 기장군",
+      "region": "부산광역시",
+      "city": "기장군",
+      "address": "부산광역시 기장군 정관읍 병산리 산 2-1",
       "provider": "해운대",
       "webcams": [],
       "roadCameras": [
@@ -13776,7 +13788,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "해운대CC"
+      "coordinatesQuery": "해운대CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "kgba-7-06",
@@ -13944,7 +13958,7 @@
       "id": "kgba-7-08",
       "name": "파미힐스CC",
       "region": "경상북도",
-      "city": "경북 칠곡군 왜관읍",
+      "city": "칠곡군",
       "address": "경상북도 칠곡군 왜관읍 봉계로 263",
       "provider": "파미힐스",
       "webcams": [],
@@ -14020,7 +14034,9 @@
       "coords": {
         "latitude": 36.002945038790706,
         "longitude": 128.44627548874223
-      }
+      },
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "kgba-7-09",
@@ -15134,9 +15150,9 @@
     {
       "id": "kgba-7-26",
       "name": "동래베네스트CC",
-      "region": "경상남도",
-      "city": "부산 금정구",
-      "address": "부산 금정구",
+      "region": "부산광역시",
+      "city": "금정구",
+      "address": "부산광역시 금정구 선동 1052",
       "provider": "동래베네스트",
       "webcams": [],
       "roadCameras": [
@@ -15210,7 +15226,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "동래베네스트CC"
+      "coordinatesQuery": "동래베네스트CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "kgba-7-27",
@@ -15589,7 +15607,7 @@
       "id": "kgba-7-33",
       "name": "강동 디아너스CC",
       "region": "경상북도",
-      "city": "경북 경주시",
+      "city": "경주시",
       "address": "경상북도 경주시 보불로 391",
       "provider": "강동 디아너스",
       "webcams": [],
@@ -15607,7 +15625,9 @@
       "coords": {
         "latitude": 35.822719048345746,
         "longitude": 129.2955928124428
-      }
+      },
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "kgba-7-34",
@@ -18953,8 +18973,8 @@
       "id": "directory-111",
       "name": "포라이즌CC",
       "region": "전라남도",
-      "city": "전남 순천시",
-      "address": "전남 순천시",
+      "city": "순천시",
+      "address": "전라남도 순천시 별량면 오실길 333",
       "provider": "포라이즌CC",
       "webcams": [],
       "roadCameras": [
@@ -19029,7 +19049,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "포라이즌CC"
+      "coordinatesQuery": "포라이즌CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-113",
@@ -19055,8 +19077,8 @@
       "id": "directory-114",
       "name": "골드레이크CC 나주",
       "region": "전라남도",
-      "city": "전남 나주시",
-      "address": "전남 나주시",
+      "city": "나주시",
+      "address": "전라남도 나주시 남평읍 나주호로 442-129",
       "provider": "골드레이크CC 나주",
       "webcams": [],
       "roadCameras": [],
@@ -19069,7 +19091,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "골드레이크CC 나주"
+      "coordinatesQuery": "골드레이크CC 나주",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-115",
@@ -25411,8 +25435,8 @@
       "id": "directory-258",
       "name": "나주힐스CC",
       "region": "전라남도",
-      "city": "전남 나주시",
-      "address": "전남 나주시",
+      "city": "나주시",
+      "address": "전라남도 나주시 세지면 신지로 806",
       "provider": "나주힐스CC",
       "webcams": [],
       "roadCameras": [
@@ -25483,14 +25507,16 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "나주힐스CC"
+      "coordinatesQuery": "나주힐스CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-259",
       "name": "에콜리안 영광CC",
       "region": "전라남도",
-      "city": "전남 영광군",
-      "address": "전남 영광군",
+      "city": "영광군",
+      "address": "전라남도 영광군 영광읍 월현로1길 40",
       "provider": "에콜리안 영광CC",
       "webcams": [],
       "roadCameras": [
@@ -25561,7 +25587,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "에콜리안 영광CC"
+      "coordinatesQuery": "에콜리안 영광CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-260",
@@ -25667,8 +25695,8 @@
       "id": "directory-262",
       "name": "솔라시도CC",
       "region": "전라남도",
-      "city": "전남 해남군",
-      "address": "전남 해남군",
+      "city": "해남군",
+      "address": "전라남도 해남군 산이면 구성리 659",
       "provider": "솔라시도CC",
       "webcams": [],
       "roadCameras": [],
@@ -25684,7 +25712,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "솔라시도CC"
+      "coordinatesQuery": "솔라시도CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-264",
@@ -26133,8 +26163,8 @@
       "id": "directory-273",
       "name": "골프존카운티 영암45",
       "region": "전라남도",
-      "city": "전남 영암군",
-      "address": "전남 영암군",
+      "city": "영암군",
+      "address": "전라남도 영암군 삼호읍 난전리 2156-8",
       "provider": "골프존카운티 영암45",
       "webcams": [],
       "roadCameras": [],
@@ -26150,14 +26180,16 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "골프존카운티 영암45"
+      "coordinatesQuery": "골프존카운티 영암45",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-274",
       "name": "골프존카운티 순천",
       "region": "전라남도",
-      "city": "전남 순천시",
-      "address": "전남 순천시",
+      "city": "순천시",
+      "address": "전라남도 순천시 주암면 행정1길 77",
       "provider": "골프존카운티 순천",
       "webcams": [],
       "roadCameras": [
@@ -26232,7 +26264,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "골프존카운티 순천"
+      "coordinatesQuery": "골프존카운티 순천",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-275",
@@ -26397,8 +26431,8 @@
       "id": "directory-277",
       "name": "순천부영CC",
       "region": "전라남도",
-      "city": "전남 순천시",
-      "address": "전남 순천시",
+      "city": "순천시",
+      "address": "전라남도 순천시 해룡면 신대로 188",
       "provider": "순천부영CC",
       "webcams": [],
       "roadCameras": [
@@ -26472,7 +26506,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "순천부영CC"
+      "coordinatesQuery": "순천부영CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-278",
@@ -26556,8 +26592,8 @@
       "id": "directory-279",
       "name": "순천CC",
       "region": "전라남도",
-      "city": "전남 순천시 별량면",
-      "address": "전남 순천시 별량면",
+      "city": "순천시",
+      "address": "전라남도 순천시 별량면 동화사길 85",
       "provider": "순천CC",
       "webcams": [],
       "roadCameras": [
@@ -26628,14 +26664,16 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "순천CC"
+      "coordinatesQuery": "순천CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-280",
       "name": "보성CC",
       "region": "전라남도",
-      "city": "전남 보성군",
-      "address": "전남 보성군",
+      "city": "보성군",
+      "address": "전라남도 보성군 조성면 조성3길 338",
       "provider": "보성CC",
       "webcams": [],
       "roadCameras": [
@@ -26706,14 +26744,16 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "보성CC"
+      "coordinatesQuery": "보성CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-281",
       "name": "무안CC",
       "region": "전라남도",
-      "city": "전남 무안군",
-      "address": "전남 무안군",
+      "city": "무안군",
+      "address": "전라남도 무안군 청계면 서호로 162",
       "provider": "무안CC",
       "webcams": [],
       "roadCameras": [
@@ -26749,7 +26789,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "무안CC"
+      "coordinatesQuery": "무안CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-282",
@@ -26778,8 +26820,8 @@
       "id": "directory-283",
       "name": "함평엘리체CC",
       "region": "전라남도",
-      "city": "전남 함평군",
-      "address": "전남 함평군",
+      "city": "함평군",
+      "address": "전라남도 함평군 학교면 서당매길 242",
       "provider": "함평엘리체CC",
       "webcams": [],
       "roadCameras": [
@@ -26853,7 +26895,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "함평엘리체CC"
+      "coordinatesQuery": "함평엘리체CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-284",
@@ -27216,8 +27260,8 @@
       "id": "directory-289",
       "name": "옥과기안CC",
       "region": "전라남도",
-      "city": "전남 곡성군",
-      "address": "전남 곡성군",
+      "city": "곡성군",
+      "address": "전라남도 곡성군 옥과면 입면로 197",
       "provider": "옥과기안CC",
       "webcams": [],
       "roadCameras": [
@@ -27288,7 +27332,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "옥과기안CC"
+      "coordinatesQuery": "옥과기안CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-290",
@@ -27607,8 +27653,8 @@
       "id": "directory-296",
       "name": "광양CC",
       "region": "전라남도",
-      "city": "전남 광양시",
-      "address": "전남 광양시",
+      "city": "광양시",
+      "address": "전라남도 광양시 가야로 223",
       "provider": "광양CC",
       "webcams": [],
       "roadCameras": [
@@ -27679,7 +27725,9 @@
       },
       "coordinatesSource": "Kakao Local keyword search",
       "coordinatesQuality": "kakao-place-name-match",
-      "coordinatesQuery": "광양CC"
+      "coordinatesQuery": "광양CC",
+      "addressVerifiedAt": "2026-12-07",
+      "addressVerificationSource": "골프장 공식 홈페이지·골프장업협회 자료·골프장 카테고리 좌표 대조"
     },
     {
       "id": "directory-297",
@@ -41243,5 +41291,5 @@
       "rule": "실제 카메라 좌표/설치 위치 또는 검증된 외부 페이지에 골프장 기준 거리값이 표시되는 경우만 등록. CCTV가 존재한다는 일반 보안정책, 지자체 CCTV 지도 전체 링크, 로딩 실패 페이지는 개별 도로 CCTV로 등록하지 않음."
     }
   },
-  "notes": "\n2026-11-30 데이터 전수 점검: roadCameras는 실질적으로 1개 골프장에만 존재했고 골드나인CC 링크는 CCTV 로딩 실패라 등록 해제. 베어크리크 포천은 외부 조회 페이지에서 국도37호선 포천 SK셀프주유소 부근 1.2km 채널 확인되어 거리 포함 등록. 주소의 상세도 부족으로 전국 골프장 주소 보완이 선행되어야 함.\n2026-12-02 ITS CCTV API 실응답 확인: 레이크사이드CC 주소 좌표(경도 127.1752676, 위도 37.3241162)를 기준으로 3km 이내 ITS 국도 CCTV 3대(능원1교 1.631km, 양촌교 1.651km, 동림리 1.945km)를 직선거리로 등록. 영상 재생은 Worker allowlist 배포 및 브라우저 재생 확인 후 최종 검증.\n2026-12-02: 레이크사이드CC 주소 좌표를 주소 지오코딩 자료로 재확인하고 직선거리를 보정(능원1교 1.579km, 양촌교 1.626km, 동림리 1.891km).\n2026-12-07 브랜드 단위 중복 정리: 오펠CC 단일 후보를 영천·군위·고령오펠CC 3개 개별 골프장으로 분리하고, 노벨CC 단일 후보를 고성·밀양노벨CC 2개 개별 골프장으로 분리. 군위군은 2023-07-01부터 대구광역시 관할이므로 대구광역시로 분류. 기존 영천오펠·고성노벨의 CCTV 데이터는 유지하고 상세 주소를 보완.\n2026-12-07 주소 전수검증 2차: 좌표 기반 역주소와 골프장명 일치가 확인된 20개 항목의 광역시·시군구·도로명주소를 보정. 팔공CC는 대구 동구, 군위권 이지스카이·구니는 대구 군위군, 울산CC·보라CC는 울산 울주군, 부산권 베이사이드·아시아드·스톤게이트는 부산 기장군 등으로 수정. 좌표와 이름이 불일치하거나 후보가 모호한 항목은 자동 수정하지 않고 감사 대상으로 유지."
+  "notes": "\n2026-11-30 데이터 전수 점검: roadCameras는 실질적으로 1개 골프장에만 존재했고 골드나인CC 링크는 CCTV 로딩 실패라 등록 해제. 베어크리크 포천은 외부 조회 페이지에서 국도37호선 포천 SK셀프주유소 부근 1.2km 채널 확인되어 거리 포함 등록. 주소의 상세도 부족으로 전국 골프장 주소 보완이 선행되어야 함.\n2026-12-02 ITS CCTV API 실응답 확인: 레이크사이드CC 주소 좌표(경도 127.1752676, 위도 37.3241162)를 기준으로 3km 이내 ITS 국도 CCTV 3대(능원1교 1.631km, 양촌교 1.651km, 동림리 1.945km)를 직선거리로 등록. 영상 재생은 Worker allowlist 배포 및 브라우저 재생 확인 후 최종 검증.\n2026-12-02: 레이크사이드CC 주소 좌표를 주소 지오코딩 자료로 재확인하고 직선거리를 보정(능원1교 1.579km, 양촌교 1.626km, 동림리 1.891km).\n2026-12-07 브랜드 단위 중복 정리: 오펠CC 단일 후보를 영천·군위·고령오펠CC 3개 개별 골프장으로 분리하고, 노벨CC 단일 후보를 고성·밀양노벨CC 2개 개별 골프장으로 분리. 군위군은 2023-07-01부터 대구광역시 관할이므로 대구광역시로 분류. 기존 영천오펠·고성노벨의 CCTV 데이터는 유지하고 상세 주소를 보완.\n2026-12-07 주소 전수검증 2차: 좌표 기반 역주소와 골프장명 일치가 확인된 20개 항목의 광역시·시군구·도로명주소를 보정. 팔공CC는 대구 동구, 군위권 이지스카이·구니는 대구 군위군, 울산CC·보라CC는 울산 울주군, 부산권 베이사이드·아시아드·스톤게이트는 부산 기장군 등으로 수정. 좌표와 이름이 불일치하거나 후보가 모호한 항목은 자동 수정하지 않고 감사 대상으로 유지.\n2026-12-07 주소 전수검증 3차: 공식 홈페이지 또는 골프장업협회 주소자료, 동일 골프장 카테고리 좌표가 일치하는 24개 골프장의 지역·시군구·주소를 보정. 전남 곡성 르오네뜨CC 등 호남권 주소와 부산·경북 경계지역 주소를 확인. 파크골프장/시청 등 잘못된 역주소 후보 및 좌표가 다른 항목은 자동 수정하지 않음."
 }
