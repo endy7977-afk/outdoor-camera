@@ -1,4 +1,4 @@
-name: Audit and geocode golf course locations (CCTV discovery paused)
+name: Audit golf course locations (geocoding and CCTV paused)
 
 on:
   workflow_dispatch:
@@ -29,29 +29,24 @@ jobs:
         env:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
         run: python scripts/audit-golf-course-addresses.py
-      - name: Enrich missing golf course coordinates
-        env:
-          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
-        run: python scripts/geocode-golf-course-coordinates.py
       - name: Commit discovered CCTV registrations and geocoding
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/golf-courses.json golf-course-geocoding-results.json golf-course-address-audit.json
+          git add golf-course-address-audit.json
           if git diff --cached --quiet; then
             echo "No data changes to commit."
           else
-            git commit -m "Update golf course location audit and geocoding report"
+            git commit -m "Refresh golf course address audit report"
             git push
           fi
       - name: Upload discovery report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: golf-course-location-audit
+          name: golf-course-address-audit
           path: |
-            golf-course-geocoding-results.json
             golf-course-address-audit.json
           if-no-files-found: warn
           retention-days: 14
