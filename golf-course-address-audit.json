@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T03:27:43.487077+00:00",
+  "generatedAt": "2026-12-07T07:22:10.674115+00:00",
   "provider": "Kakao Local golf-category keyword search + coordinate reverse geocoding",
   "totalCourses": 629,
-  "flaggedCount": 277,
+  "flaggedCount": 267,
   "flagged": [
     {
       "id": "taegisan-nine",
@@ -35,8 +35,8 @@
       "id": "ananticentral",
       "name": "아난티 중앙GC",
       "regionStored": "충청북도",
-      "cityStored": "진천군",
-      "addressStored": "충북 진천군 백곡면",
+      "cityStored": "충북 진천군 백곡면",
+      "addressStored": "충청북도 진천군 백곡면 배티로 818-105",
       "coordinatesStored": {
         "latitude": 36.8834463138955,
         "longitude": 127.376450133252
@@ -52,7 +52,7 @@
           "phone": "043-533-6666",
           "latitude": 36.9394897697318,
           "longitude": 127.337108490067,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 7.134
         }
       ],
@@ -62,8 +62,20 @@
         "phone": "043-533-6666",
         "latitude": 36.9394897697318,
         "longitude": 127.337108490067,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 7.134
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청북도 진천군 백곡면 배티로 818-105",
+        "parcelAddress": "충북 진천군 백곡면 성대리 산 103-1",
+        "sido": "충북",
+        "sigungu": "진천군",
+        "eupmyeondong": "백곡면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청북도",
+        "sigungu": "진천군",
+        "eupmyeondong": "백곡면"
       },
       "coordinateDistanceKm": 7.134,
       "coordinateAddress": {
@@ -84,8 +96,8 @@
       "id": "elevencc",
       "name": "일레븐CC",
       "regionStored": "충청북도",
-      "cityStored": "충주시",
-      "addressStored": "",
+      "cityStored": "충주시 앙성면",
+      "addressStored": "충청북도 충주시 앙성면 북부로 980",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -97,7 +109,7 @@
           "phone": "043-880-3500",
           "latitude": 37.09362079025461,
           "longitude": 127.73566843596551,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -106,7 +118,19 @@
         "phone": "043-880-3500",
         "latitude": 37.09362079025461,
         "longitude": 127.73566843596551,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청북도 충주시 앙성면 북부로 980",
+        "parcelAddress": "충북 충주시 앙성면 본평리 984",
+        "sido": "충북",
+        "sigungu": "충주시",
+        "eupmyeondong": "앙성면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청북도",
+        "sigungu": "충주시",
+        "eupmyeondong": "앙성면"
       },
       "suggestedCoordinates": {
         "latitude": 37.09362079025461,
@@ -124,8 +148,8 @@
       "id": "grandcc",
       "name": "그랜드CC",
       "regionStored": "충청북도",
-      "cityStored": "청주시",
-      "addressStored": "",
+      "cityStored": "청주시 청원구 오창읍",
+      "addressStored": "충청북도 청주시 청원구 오창읍 꽃화산길 51-20(花山)",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -137,7 +161,7 @@
           "phone": "043-212-7111",
           "latitude": 36.72191611326156,
           "longitude": 127.38337956461453,
-          "score": 1
+          "score": 1.0
         },
         {
           "placeName": "인천그랜드CC",
@@ -154,7 +178,19 @@
         "phone": "043-212-7111",
         "latitude": 36.72191611326156,
         "longitude": 127.38337956461453,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청북도 청주시 청원구 오창읍 꽃화산길 51-20(花山)",
+        "parcelAddress": "충북 청주시 청원구 오창읍 화산리(花山) 163-2",
+        "sido": "충북",
+        "sigungu": "청주시 청원구",
+        "eupmyeondong": "오창읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청북도",
+        "sigungu": "청주시 청원구",
+        "eupmyeondong": "오창읍"
       },
       "suggestedCoordinates": {
         "latitude": 36.72191611326156,
@@ -172,8 +208,8 @@
       "id": "goldnine",
       "name": "골드나인CC",
       "regionStored": "충청북도",
-      "cityStored": "청주시",
-      "addressStored": "",
+      "cityStored": "청주시 상당구 낭성면",
+      "addressStored": "충청북도 청주시 상당구 낭성면 산성로 1520-71",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -185,7 +221,7 @@
           "phone": "043-229-1000",
           "latitude": 36.61643622861368,
           "longitude": 127.618228034197,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -194,7 +230,19 @@
         "phone": "043-229-1000",
         "latitude": 36.61643622861368,
         "longitude": 127.618228034197,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청북도 청주시 상당구 낭성면 산성로 1520-71",
+        "parcelAddress": "충북 청주시 상당구 낭성면 호정리 170-1",
+        "sido": "충북",
+        "sigungu": "청주시 상당구",
+        "eupmyeondong": "낭성면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청북도",
+        "sigungu": "청주시 상당구",
+        "eupmyeondong": "낭성면"
       },
       "suggestedCoordinates": {
         "latitude": 36.61643622861368,
@@ -212,8 +260,8 @@
       "id": "goldenbay",
       "name": "골든베이 골프&리조트",
       "regionStored": "충청남도",
-      "cityStored": "태안군",
-      "addressStored": "",
+      "cityStored": "태안군 근흥면",
+      "addressStored": "충청남도 태안군 근흥면 정산포로 217",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -225,7 +273,7 @@
           "phone": "041-671-8000",
           "latitude": 36.710103009972,
           "longitude": 126.172537879751,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -234,7 +282,19 @@
         "phone": "041-671-8000",
         "latitude": 36.710103009972,
         "longitude": 126.172537879751,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청남도 태안군 근흥면 정산포로 217",
+        "parcelAddress": "충남 태안군 근흥면 정죽리 386-1",
+        "sido": "충남",
+        "sigungu": "태안군",
+        "eupmyeondong": "근흥면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "태안군",
+        "eupmyeondong": "근흥면"
       },
       "suggestedCoordinates": {
         "latitude": 36.710103009972,
@@ -252,8 +312,8 @@
       "id": "maron",
       "name": "마론CC",
       "regionStored": "충청남도",
-      "cityStored": "천안시",
-      "addressStored": "",
+      "cityStored": "천안시 동남구 북면",
+      "addressStored": "충청남도 천안시 동남구 북면 납안5길 74",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -265,7 +325,7 @@
           "phone": "041-623-5555",
           "latitude": 36.866063540549725,
           "longitude": 127.25697663977346,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -274,7 +334,19 @@
         "phone": "041-623-5555",
         "latitude": 36.866063540549725,
         "longitude": 127.25697663977346,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청남도 천안시 동남구 북면 납안5길 74",
+        "parcelAddress": "충남 천안시 동남구 북면 운용리 489",
+        "sido": "충남",
+        "sigungu": "천안시 동남구",
+        "eupmyeondong": "북면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "천안시 동남구",
+        "eupmyeondong": "북면"
       },
       "suggestedCoordinates": {
         "latitude": 36.866063540549725,
@@ -454,8 +526,8 @@
       "id": "kgba-1-02",
       "name": "라비에벨 듄스코스",
       "regionStored": "강원도",
-      "cityStored": "강원 춘천시",
-      "addressStored": "강원 춘천시",
+      "cityStored": "강원 춘천시 동산면",
+      "addressStored": "강원특별자치도 춘천시 동산면 종자리로 436",
       "coordinatesStored": {
         "latitude": 37.8814016908642,
         "longitude": 127.729772096166
@@ -471,7 +543,7 @@
           "phone": "033-245-7100",
           "latitude": 37.74378122867093,
           "longitude": 127.76668549843224,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 15.614
         }
       ],
@@ -481,8 +553,20 @@
         "phone": "033-245-7100",
         "latitude": 37.74378122867093,
         "longitude": 127.76668549843224,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 15.614
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 춘천시 동산면 종자리로 436",
+        "parcelAddress": "강원특별자치도 춘천시 동산면 조양리 산 199",
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "동산면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "동산면"
       },
       "coordinateDistanceKm": 15.614,
       "coordinateAddress": {
@@ -536,6 +620,18 @@
         "longitude": 128.33557675866044,
         "score": 0.769
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 평창군 봉평면 태기로 227",
+        "parcelAddress": "강원특별자치도 평창군 봉평면 면온리 1018-2",
+        "sido": "강원특별자치도",
+        "sigungu": "평창군",
+        "eupmyeondong": "봉평면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "평창군",
+        "eupmyeondong": "봉평면"
+      },
       "suggestedCoordinates": {
         "latitude": 37.589263238945314,
         "longitude": 128.33557675866044
@@ -552,8 +648,8 @@
       "id": "kgba-1-07",
       "name": "플라자CC 설악",
       "regionStored": "강원도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "속초시 장사동",
+      "addressStored": "강원특별자치도 속초시 미시령로2983번길 56-20",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -565,7 +661,7 @@
           "phone": "033-630-5511",
           "latitude": 38.208101442480086,
           "longitude": 128.53085842925407,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -574,7 +670,19 @@
         "phone": "033-630-5511",
         "latitude": 38.208101442480086,
         "longitude": 128.53085842925407,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 속초시 미시령로2983번길 56-20",
+        "parcelAddress": "강원특별자치도 속초시 장사동 11",
+        "sido": "강원특별자치도",
+        "sigungu": "속초시",
+        "eupmyeondong": "장사동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "속초시",
+        "eupmyeondong": "장사동"
       },
       "suggestedCoordinates": {
         "latitude": 38.208101442480086,
@@ -608,7 +716,7 @@
           "phone": "033-260-8000",
           "latitude": 37.83087727293093,
           "longitude": 127.54849185070542,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 0.03
         },
         {
@@ -617,7 +725,7 @@
           "phone": "033-260-8000",
           "latitude": 37.8373211309186,
           "longitude": 127.542200606915,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 0.895
         }
       ],
@@ -627,8 +735,20 @@
         "phone": "033-260-8000",
         "latitude": 37.83087727293093,
         "longitude": 127.54849185070542,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 0.03
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 춘천시 남산면 경춘로 212-30",
+        "parcelAddress": "강원특별자치도 춘천시 남산면 서천리 121-19",
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "남산면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "남산면"
       },
       "coordinateDistanceKm": 0.03,
       "coordinateAddress": {
@@ -649,8 +769,8 @@
       "id": "kgba-1-11",
       "name": "용평CC",
       "regionStored": "강원도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "평창군 대관령면",
+      "addressStored": "강원특별자치도 평창군 대관령면 올림픽로 715",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -662,7 +782,7 @@
           "phone": "1522-3111",
           "latitude": 37.6457500334068,
           "longitude": 128.70212171836425,
-          "score": 1
+          "score": 1.0
         },
         {
           "placeName": "용평파크골프장",
@@ -687,7 +807,19 @@
         "phone": "1522-3111",
         "latitude": 37.6457500334068,
         "longitude": 128.70212171836425,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 평창군 대관령면 올림픽로 715",
+        "parcelAddress": "강원특별자치도 평창군 대관령면 용산리 130",
+        "sido": "강원특별자치도",
+        "sigungu": "평창군",
+        "eupmyeondong": "대관령면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "평창군",
+        "eupmyeondong": "대관령면"
       },
       "suggestedCoordinates": {
         "latitude": 37.6457500334068,
@@ -729,6 +861,18 @@
         "longitude": 127.842327906754,
         "score": 0.727
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 횡성군 서원면 경강로유현6길 28",
+        "parcelAddress": "강원특별자치도 횡성군 서원면 유현리 638",
+        "sido": "강원특별자치도",
+        "sigungu": "횡성군",
+        "eupmyeondong": "서원면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "횡성군",
+        "eupmyeondong": "서원면"
+      },
       "suggestedCoordinates": {
         "latitude": 37.5232683269508,
         "longitude": 127.842327906754
@@ -745,8 +889,8 @@
       "id": "kgba-1-16",
       "name": "알펜시아CC",
       "regionStored": "강원도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "평창군 대관령면",
+      "addressStored": "강원특별자치도 평창군 대관령면 솔봉로 325",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -758,7 +902,7 @@
           "phone": "033-339-0000",
           "latitude": 37.65483046648458,
           "longitude": 128.6644093419753,
-          "score": 1
+          "score": 1.0
         },
         {
           "placeName": "알펜시아700GC",
@@ -775,7 +919,19 @@
         "phone": "033-339-0000",
         "latitude": 37.65483046648458,
         "longitude": 128.6644093419753,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 평창군 대관령면 솔봉로 325",
+        "parcelAddress": "강원특별자치도 평창군 대관령면 용산리 425",
+        "sido": "강원특별자치도",
+        "sigungu": "평창군",
+        "eupmyeondong": "대관령면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "평창군",
+        "eupmyeondong": "대관령면"
       },
       "suggestedCoordinates": {
         "latitude": 37.65483046648458,
@@ -849,6 +1005,18 @@
         "longitude": 128.4946808864959,
         "score": 0.769
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 고성군 토성면 미시령옛길 1153",
+        "parcelAddress": "강원특별자치도 고성군 토성면 원암리 403-1",
+        "sido": "강원특별자치도",
+        "sigungu": "고성군",
+        "eupmyeondong": "토성면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "고성군",
+        "eupmyeondong": "토성면"
+      },
       "suggestedCoordinates": {
         "latitude": 38.20987391492742,
         "longitude": 128.4946808864959
@@ -865,8 +1033,8 @@
       "id": "kgba-1-18",
       "name": "센추리21CC",
       "regionStored": "강원도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "원주시 문막읍",
+      "addressStored": "강원특별자치도 원주시 문막읍 궁말길 193",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -878,7 +1046,7 @@
           "phone": "033-733-2114",
           "latitude": 37.281188351101875,
           "longitude": 127.85372502377466,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -887,7 +1055,19 @@
         "phone": "033-733-2114",
         "latitude": 37.281188351101875,
         "longitude": 127.85372502377466,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 원주시 문막읍 궁말길 193",
+        "parcelAddress": "강원특별자치도 원주시 문막읍 궁촌리 108-3",
+        "sido": "강원특별자치도",
+        "sigungu": "원주시",
+        "eupmyeondong": "문막읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "원주시",
+        "eupmyeondong": "문막읍"
       },
       "suggestedCoordinates": {
         "latitude": 37.281188351101875,
@@ -905,8 +1085,8 @@
       "id": "kgba-1-21",
       "name": "샌드파인CC",
       "regionStored": "강원도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "강릉시 저동",
+      "addressStored": "강원특별자치도 강릉시 저동등길 53",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -918,7 +1098,7 @@
           "phone": "1644-3001",
           "latitude": 37.797101457943704,
           "longitude": 128.881841328222,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -927,7 +1107,19 @@
         "phone": "1644-3001",
         "latitude": 37.797101457943704,
         "longitude": 128.881841328222,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 강릉시 저동등길 53",
+        "parcelAddress": "강원특별자치도 강릉시 저동 522",
+        "sido": "강원특별자치도",
+        "sigungu": "강릉시",
+        "eupmyeondong": "저동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "강릉시",
+        "eupmyeondong": "저동"
       },
       "suggestedCoordinates": {
         "latitude": 37.797101457943704,
@@ -945,8 +1137,8 @@
       "id": "kgba-1-24",
       "name": "베어크리크 춘천CC",
       "regionStored": "강원도",
-      "cityStored": "강원 춘천시",
-      "addressStored": "강원 춘천시",
+      "cityStored": "강원 춘천시 신동면",
+      "addressStored": "강원특별자치도 춘천시 신동면 김유정로 730",
       "coordinatesStored": {
         "latitude": 37.8814016908642,
         "longitude": 127.729772096166
@@ -962,7 +1154,7 @@
           "phone": "1899-0115",
           "latitude": 37.76900073493675,
           "longitude": 127.71920955832778,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 12.511
         }
       ],
@@ -972,8 +1164,20 @@
         "phone": "1899-0115",
         "latitude": 37.76900073493675,
         "longitude": 127.71920955832778,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 12.511
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 춘천시 신동면 김유정로 730",
+        "parcelAddress": "강원특별자치도 춘천시 신동면 혈동리 산 123",
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "신동면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "신동면"
       },
       "coordinateDistanceKm": 12.511,
       "coordinateAddress": {
@@ -1011,7 +1215,7 @@
           "phone": "033-245-7000",
           "latitude": 37.74134248203846,
           "longitude": 127.75789040691461,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 15.741
         }
       ],
@@ -1021,8 +1225,20 @@
         "phone": "033-245-7000",
         "latitude": 37.74134248203846,
         "longitude": 127.75789040691461,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 15.741
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 춘천시 동산면 종자리로 436",
+        "parcelAddress": "강원특별자치도 춘천시 동산면 조양리 산 199",
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "동산면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "동산면"
       },
       "coordinateDistanceKm": 15.741,
       "coordinateAddress": {
@@ -1060,7 +1276,7 @@
           "latitude": 37.657015398716595,
           "longitude": 126.8544197297553,
           "score": 0.667,
-          "distanceFromStoredKm": 0
+          "distanceFromStoredKm": 0.0
         },
         {
           "placeName": "한양파인CC",
@@ -1079,9 +1295,21 @@
         "latitude": 37.657015398716595,
         "longitude": 126.8544197297553,
         "score": 0.667,
-        "distanceFromStoredKm": 0
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 고양시 덕양구 고양대로1643번길 164",
+        "parcelAddress": "경기 고양시 덕양구 원당동 198-114",
+        "sido": "경기",
+        "sigungu": "고양시 덕양구",
+        "eupmyeondong": "원당동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "고양시 덕양구",
+        "eupmyeondong": "원당동"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "경기도 고양시 덕양구 고양대로1643번길 164",
         "parcelAddress": "경기 고양시 덕양구 원당동 198-114",
@@ -1117,7 +1345,7 @@
           "phone": "031-589-2000",
           "latitude": 37.65619848379498,
           "longitude": 127.45088371818504,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 4.423
         }
       ],
@@ -1127,8 +1355,20 @@
         "phone": "031-589-2000",
         "latitude": 37.65619848379498,
         "longitude": 127.45088371818504,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 4.423
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 가평군 설악면 유명로 1243-199",
+        "parcelAddress": "경기 가평군 설악면 이천리 산 2-12",
+        "sido": "경기",
+        "sigungu": "가평군",
+        "eupmyeondong": "설악면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "eupmyeondong": "설악면"
       },
       "coordinateDistanceKm": 4.423,
       "coordinateAddress": {
@@ -1166,7 +1406,7 @@
           "phone": "031-850-3000",
           "latitude": 37.84171666376665,
           "longitude": 127.23469180295304,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 4.29
         }
       ],
@@ -1176,8 +1416,20 @@
         "phone": "031-850-3000",
         "latitude": 37.84171666376665,
         "longitude": 127.23469180295304,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 4.29
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 포천시 가산면 금우로 276",
+        "parcelAddress": "경기 포천시 가산면 우금리 88-5",
+        "sido": "경기",
+        "sigungu": "포천시",
+        "eupmyeondong": "가산면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "포천시",
+        "eupmyeondong": "가산면"
       },
       "coordinateDistanceKm": 4.29,
       "coordinateAddress": {
@@ -1242,7 +1494,7 @@
           "phone": "1577-9727",
           "latitude": 37.797179627607626,
           "longitude": 127.30548204663428,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 18.292
         }
       ],
@@ -1252,8 +1504,20 @@
         "phone": "1577-9727",
         "latitude": 37.797179627607626,
         "longitude": 127.30548204663428,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 18.292
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 가평군 상면 둔덕말길 232",
+        "parcelAddress": "경기 가평군 상면 상동리 산 52",
+        "sido": "경기",
+        "sigungu": "가평군",
+        "eupmyeondong": "상면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "eupmyeondong": "상면"
       },
       "coordinateDistanceKm": 18.292,
       "coordinateAddress": {
@@ -1312,6 +1576,18 @@
         "longitude": 127.16910969472784,
         "score": 0.8,
         "distanceFromStoredKm": 6.182
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 하남시 감이로 317",
+        "parcelAddress": "경기 하남시 감이동 260-1",
+        "sido": "경기",
+        "sigungu": "하남시",
+        "eupmyeondong": "감이동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "하남시",
+        "eupmyeondong": "감이동"
       },
       "coordinateDistanceKm": 6.182,
       "coordinateAddress": {
@@ -1403,7 +1679,7 @@
           "phone": "031-643-2000",
           "latitude": 37.16161140349128,
           "longitude": 127.61785294648605,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 5.175
         }
       ],
@@ -1413,8 +1689,20 @@
         "phone": "031-643-2000",
         "latitude": 37.16161140349128,
         "longitude": 127.61785294648605,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 5.175
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 이천시 장호원읍 장여로 459-160",
+        "parcelAddress": "경기 이천시 장호원읍 풍계리 41-41",
+        "sido": "경기",
+        "sigungu": "이천시",
+        "eupmyeondong": "장호원읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "eupmyeondong": "장호원읍"
       },
       "coordinateDistanceKm": 5.175,
       "coordinateAddress": {
@@ -1479,7 +1767,7 @@
           "phone": "031-770-9900",
           "latitude": 37.47574888883979,
           "longitude": 127.70120707081074,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 7.142
         }
       ],
@@ -1489,8 +1777,20 @@
         "phone": "031-770-9900",
         "latitude": 37.47574888883979,
         "longitude": 127.70120707081074,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 7.142
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 양평군 양동면 양동로 756",
+        "parcelAddress": "경기 양평군 양동면 고송리 산 143",
+        "sido": "경기",
+        "sigungu": "양평군",
+        "eupmyeondong": "양동면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "eupmyeondong": "양동면"
       },
       "coordinateDistanceKm": 7.142,
       "coordinateAddress": {
@@ -1511,8 +1811,8 @@
       "id": "kgba-4-01",
       "name": "화성상록CC",
       "regionStored": "경기도",
-      "cityStored": "화성시 동탄면",
-      "addressStored": "경기도 화성시 동탄면",
+      "cityStored": "화성시 동탄구 중동",
+      "addressStored": "경기도 화성시 동탄구 풀무골로60번길 80",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -1524,7 +1824,7 @@
           "phone": "031-371-0100",
           "latitude": 37.197114911430006,
           "longitude": 127.13337253892449,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -1533,7 +1833,19 @@
         "phone": "031-371-0100",
         "latitude": 37.197114911430006,
         "longitude": 127.13337253892449,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 화성시 동탄구 풀무골로60번길 80",
+        "parcelAddress": "경기 화성시 동탄구 중동 341",
+        "sido": "경기",
+        "sigungu": "화성시 동탄구",
+        "eupmyeondong": "중동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "화성시 동탄구",
+        "eupmyeondong": "중동"
       },
       "suggestedCoordinates": {
         "latitude": 37.197114911430006,
@@ -1568,7 +1880,7 @@
           "phone": "031-329-9500",
           "latitude": 37.21790719543672,
           "longitude": 127.29500730253754,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 2.366
         }
       ],
@@ -1578,8 +1890,20 @@
         "phone": "031-329-9500",
         "latitude": 37.21790719543672,
         "longitude": 127.29500730253754,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 2.366
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 용인시 처인구 양지읍 남평로 112",
+        "parcelAddress": "경기 용인시 처인구 양지읍 남곡리 34-1",
+        "sido": "경기",
+        "sigungu": "용인시 처인구",
+        "eupmyeondong": "양지읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "eupmyeondong": "양지읍"
       },
       "coordinateDistanceKm": 2.366,
       "coordinateAddress": {
@@ -1600,8 +1924,8 @@
       "id": "kgba-5-01",
       "name": "예미지CC",
       "regionStored": "충청남도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "청양군 대치면 주정리",
+      "addressStored": "충남 청양군 대치면 주정리 65-17",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -1613,7 +1937,7 @@
           "phone": "041-943-8777",
           "latitude": 36.460160014558966,
           "longitude": 126.84211766871177,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -1622,7 +1946,19 @@
         "phone": "041-943-8777",
         "latitude": 36.460160014558966,
         "longitude": 126.84211766871177,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "충남 청양군 대치면 주정리 65-17",
+        "sido": "충남",
+        "sigungu": "청양군",
+        "eupmyeondong": "대치면 주정리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "청양군",
+        "eupmyeondong": "대치면"
       },
       "suggestedCoordinates": {
         "latitude": 36.460160014558966,
@@ -1640,8 +1976,8 @@
       "id": "kgba-5-02",
       "name": "포웰CC 프린세스",
       "regionStored": "충청남도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "공주시 정안면",
+      "addressStored": "충청남도 공주시 정안면 방자들길 81-50",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -1653,7 +1989,7 @@
           "phone": "041-851-6300",
           "latitude": 36.6493645698447,
           "longitude": 127.11617810668396,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -1662,7 +1998,19 @@
         "phone": "041-851-6300",
         "latitude": 36.6493645698447,
         "longitude": 127.11617810668396,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청남도 공주시 정안면 방자들길 81-50",
+        "parcelAddress": "충남 공주시 정안면 인풍리 330-7",
+        "sido": "충남",
+        "sigungu": "공주시",
+        "eupmyeondong": "정안면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "공주시",
+        "eupmyeondong": "정안면"
       },
       "suggestedCoordinates": {
         "latitude": 36.6493645698447,
@@ -1677,6 +2025,75 @@
       }
     },
     {
+      "id": "kgba-5-08",
+      "name": "유성CC",
+      "regionStored": "충청남도",
+      "cityStored": "대전광역시 유성구",
+      "addressStored": "대전광역시 유성구 현충원로 200",
+      "coordinatesStored": {
+        "latitude": 36.35459894823412,
+        "longitude": 127.29069469151182
+      },
+      "issues": [
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE"
+      ],
+      "golfPlaceCandidates": [
+        {
+          "placeName": "유성CC",
+          "category": "스포츠,레저 > 골프 > 골프장",
+          "phone": "042-822-7103",
+          "latitude": 36.35459894823412,
+          "longitude": 127.29069469151182,
+          "score": 1.0,
+          "distanceFromStoredKm": 0.0
+        },
+        {
+          "placeName": "유성관광",
+          "category": "스포츠,레저 > 골프 > 골프장",
+          "phone": "042-823-7103",
+          "latitude": 36.353733843237,
+          "longitude": 127.290313799755,
+          "score": 0.667,
+          "distanceFromStoredKm": 0.102
+        }
+      ],
+      "matchedGolfPlace": {
+        "placeName": "유성CC",
+        "category": "스포츠,레저 > 골프 > 골프장",
+        "phone": "042-822-7103",
+        "latitude": 36.35459894823412,
+        "longitude": 127.29069469151182,
+        "score": 1.0,
+        "distanceFromStoredKm": 0.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "대전광역시 유성구 현충원로 200",
+        "parcelAddress": "대전 유성구 덕명동 215-7",
+        "sido": "대전",
+        "sigungu": "유성구",
+        "eupmyeondong": "덕명동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "대전광역시",
+        "sigungu": "유성구",
+        "eupmyeondong": "덕명동"
+      },
+      "coordinateDistanceKm": 0.0,
+      "coordinateAddress": {
+        "roadAddress": "대전광역시 유성구 현충원로 200",
+        "parcelAddress": "대전 유성구 덕명동 215-7",
+        "sido": "대전",
+        "sigungu": "유성구",
+        "eupmyeondong": "덕명동"
+      },
+      "coordinateRegion": {
+        "sido": "대전광역시",
+        "sigungu": "유성구",
+        "eupmyeondong": "덕명동"
+      },
+      "coordinateAddressText": "대전광역시 유성구 현충원로 200"
+    },
+    {
       "id": "kgba-5-10",
       "name": "올데이 임페리얼레이크CC",
       "regionStored": "충청남도",
@@ -1684,6 +2101,7 @@
       "addressStored": "",
       "coordinatesStored": {},
       "issues": [
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "MISSING_COORDINATES"
       ],
       "golfPlaceCandidates": [
@@ -1703,6 +2121,18 @@
         "latitude": 37.02871692586883,
         "longitude": 127.8677203341639,
         "score": 0.824
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청북도 충주시 금가면 다래울길 52",
+        "parcelAddress": "충북 충주시 금가면 월상리 산 89",
+        "sido": "충북",
+        "sigungu": "충주시",
+        "eupmyeondong": "금가면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청북도",
+        "sigungu": "충주시",
+        "eupmyeondong": "금가면"
       },
       "suggestedCoordinates": {
         "latitude": 37.02871692586883,
@@ -1724,6 +2154,7 @@
       "addressStored": "",
       "coordinatesStored": {},
       "issues": [
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "MISSING_COORDINATES"
       ],
       "golfPlaceCandidates": [
@@ -1744,6 +2175,18 @@
         "longitude": 127.67787187311177,
         "score": 0.727
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청북도 충주시 신니면 화치3길 35",
+        "parcelAddress": "충북 충주시 신니면 대화리 182",
+        "sido": "충북",
+        "sigungu": "충주시",
+        "eupmyeondong": "신니면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청북도",
+        "sigungu": "충주시",
+        "eupmyeondong": "신니면"
+      },
       "suggestedCoordinates": {
         "latitude": 36.99481191968684,
         "longitude": 127.67787187311177
@@ -1759,9 +2202,9 @@
     {
       "id": "kgba-5-15",
       "name": "썬밸리CC",
-      "regionStored": "충청남도",
-      "cityStored": "",
-      "addressStored": "",
+      "regionStored": "충청북도",
+      "cityStored": "음성군 삼성면",
+      "addressStored": "충청북도 음성군 삼성면 범말길 49",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -1773,7 +2216,7 @@
           "phone": "043-881-5307",
           "latitude": 37.03597543990849,
           "longitude": 127.4648736095017,
-          "score": 1
+          "score": 1.0
         },
         {
           "placeName": "동원썬밸리CC",
@@ -1806,7 +2249,19 @@
         "phone": "043-881-5307",
         "latitude": 37.03597543990849,
         "longitude": 127.4648736095017,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청북도 음성군 삼성면 범말길 49",
+        "parcelAddress": "충북 음성군 삼성면 대사리 392",
+        "sido": "충북",
+        "sigungu": "음성군",
+        "eupmyeondong": "삼성면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청북도",
+        "sigungu": "음성군",
+        "eupmyeondong": "삼성면"
       },
       "suggestedCoordinates": {
         "latitude": 37.03597543990849,
@@ -1824,8 +2279,8 @@
       "id": "kgba-5-26",
       "name": "계룡대CC",
       "regionStored": "충청남도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "계룡시 신도안면",
+      "addressStored": "충청남도 계룡시 신도안면 계룡대로 976",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -1837,7 +2292,7 @@
           "phone": "",
           "latitude": 36.3232101764454,
           "longitude": 127.247797123608,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -1846,7 +2301,19 @@
         "phone": "",
         "latitude": 36.3232101764454,
         "longitude": 127.247797123608,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청남도 계룡시 신도안면 계룡대로 976",
+        "parcelAddress": "충남 계룡시 신도안면 남선리 599",
+        "sido": "충남",
+        "sigungu": "계룡시",
+        "eupmyeondong": "신도안면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "계룡시",
+        "eupmyeondong": "신도안면"
       },
       "suggestedCoordinates": {
         "latitude": 36.3232101764454,
@@ -1872,7 +2339,6 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -1882,7 +2348,7 @@
           "phone": "061-399-6000",
           "latitude": 35.25267463765086,
           "longitude": 126.71603545843266,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 4.07
         }
       ],
@@ -1892,8 +2358,20 @@
         "phone": "061-399-6000",
         "latitude": 35.25267463765086,
         "longitude": 126.71603545843266,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 4.07
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "전남광주통합특별시 장성군 동화면 임정로 155",
+        "parcelAddress": "전남광주통합특별시 장성군 동화면 남산리 874",
+        "sido": "전남광주통합특별시",
+        "sigungu": "장성군",
+        "eupmyeondong": "동화면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "장성군",
+        "eupmyeondong": "동화면"
       },
       "coordinateDistanceKm": 4.07,
       "coordinateAddress": {
@@ -1938,6 +2416,18 @@
         "longitude": 127.44874363311183,
         "score": 0.727
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "전남광주통합특별시 순천시 별량면 오실길 333",
+        "parcelAddress": "전남광주통합특별시 순천시 별량면 덕정리 산 90-1",
+        "sido": "전남광주통합특별시",
+        "sigungu": "순천시",
+        "eupmyeondong": "별량면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "순천시",
+        "eupmyeondong": "별량면"
+      },
       "suggestedCoordinates": {
         "latitude": 34.90182248871408,
         "longitude": 127.44874363311183
@@ -1951,59 +2441,11 @@
       }
     },
     {
-      "id": "kgba-6-09",
-      "name": "세이지우드 여수경도CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 여수시",
-      "addressStored": "전남 여수시",
-      "coordinatesStored": {
-        "latitude": 34.71391366830244,
-        "longitude": 127.72553623775642
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "세이지우드CC 여수경도",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "061-660-1000",
-          "latitude": 34.70788438450527,
-          "longitude": 127.73033328278399,
-          "score": 1,
-          "distanceFromStoredKm": 0.8
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "세이지우드CC 여수경도",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "061-660-1000",
-        "latitude": 34.70788438450527,
-        "longitude": 127.73033328278399,
-        "score": 1,
-        "distanceFromStoredKm": 0.8
-      },
-      "coordinateDistanceKm": 0.8,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 여수시 대경도길 111",
-        "parcelAddress": "전남광주통합특별시 여수시 경호동 1024",
-        "sido": "전남광주통합특별시",
-        "sigungu": "여수시",
-        "eupmyeondong": "경호동"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "여수시",
-        "eupmyeondong": "경호동"
-      },
-      "coordinateAddressText": "전남광주통합특별시 여수시 대경도길 111"
-    },
-    {
       "id": "kgba-6-12",
       "name": "무등산CC",
       "regionStored": "전라남도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "화순군 화순읍",
+      "addressStored": "전남광주통합특별시 화순군 화순읍 오성로 292-90",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -2015,7 +2457,7 @@
           "phone": "061-379-1000",
           "latitude": 35.047410191787044,
           "longitude": 126.9358254124728,
-          "score": 1
+          "score": 1.0
         },
         {
           "placeName": "무등산파크골프장",
@@ -2032,7 +2474,19 @@
         "phone": "061-379-1000",
         "latitude": 35.047410191787044,
         "longitude": 126.9358254124728,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "전남광주통합특별시 화순군 화순읍 오성로 292-90",
+        "parcelAddress": "전남광주통합특별시 화순군 화순읍 서태리 산 72",
+        "sido": "전남광주통합특별시",
+        "sigungu": "화순군",
+        "eupmyeondong": "화순읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "화순군",
+        "eupmyeondong": "화순읍"
       },
       "suggestedCoordinates": {
         "latitude": 35.047410191787044,
@@ -2050,8 +2504,8 @@
       "id": "kgba-6-14",
       "name": "다산베아채CC",
       "regionStored": "전라남도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "강진군 도암면",
+      "addressStored": "전남광주통합특별시 강진군 도암면 학장용산길 101",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -2063,7 +2517,7 @@
           "phone": "061-430-9999",
           "latitude": 34.54803519378948,
           "longitude": 126.75852886958688,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -2072,7 +2526,19 @@
         "phone": "061-430-9999",
         "latitude": 34.54803519378948,
         "longitude": 126.75852886958688,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "전남광주통합특별시 강진군 도암면 학장용산길 101",
+        "parcelAddress": "전남광주통합특별시 강진군 도암면 학장리 산 87-1",
+        "sido": "전남광주통합특별시",
+        "sigungu": "강진군",
+        "eupmyeondong": "도암면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "강진군",
+        "eupmyeondong": "도암면"
       },
       "suggestedCoordinates": {
         "latitude": 34.54803519378948,
@@ -2107,7 +2573,7 @@
           "phone": "063-630-1300",
           "latitude": 35.41717356518964,
           "longitude": 127.29711007130082,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 8.439
         }
       ],
@@ -2117,8 +2583,20 @@
         "phone": "063-630-1300",
         "latitude": 35.41717356518964,
         "longitude": 127.29711007130082,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 8.439
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "전북특별자치도 남원시 대산면 월계길 11",
+        "parcelAddress": "전북특별자치도 남원시 대산면 대곡리 1059-1",
+        "sido": "전북특별자치도",
+        "sigungu": "남원시",
+        "eupmyeondong": "대산면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "남원시",
+        "eupmyeondong": "대산면"
       },
       "coordinateDistanceKm": 8.439,
       "coordinateAddress": {
@@ -2139,8 +2617,8 @@
       "id": "kgba-6-18",
       "name": "골드레이크CC",
       "regionStored": "전라남도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "나주시 남평읍",
+      "addressStored": "전남광주통합특별시 나주시 남평읍 나주호로 442-129",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -2152,7 +2630,7 @@
           "phone": "061-339-3000",
           "latitude": 34.9579497970781,
           "longitude": 126.875533847308,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -2161,7 +2639,19 @@
         "phone": "061-339-3000",
         "latitude": 34.9579497970781,
         "longitude": 126.875533847308,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "전남광주통합특별시 나주시 남평읍 나주호로 442-129",
+        "parcelAddress": "전남광주통합특별시 나주시 남평읍 우산리 2356-4",
+        "sido": "전남광주통합특별시",
+        "sigungu": "나주시",
+        "eupmyeondong": "남평읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "나주시",
+        "eupmyeondong": "남평읍"
       },
       "suggestedCoordinates": {
         "latitude": 34.9579497970781,
@@ -2202,9 +2692,9 @@
     {
       "id": "kgba-7-04",
       "name": "해운대비치CC",
-      "regionStored": "경상남도",
-      "cityStored": "",
-      "addressStored": "",
+      "regionStored": "부산광역시",
+      "cityStored": "기장군 기장읍",
+      "addressStored": "부산광역시 기장군 기장읍 대변로 74",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -2216,7 +2706,7 @@
           "phone": "051-726-0707",
           "latitude": 35.22492938715379,
           "longitude": 129.22032211500095,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -2225,7 +2715,19 @@
         "phone": "051-726-0707",
         "latitude": 35.22492938715379,
         "longitude": 129.22032211500095,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "부산광역시 기장군 기장읍 대변로 74",
+        "parcelAddress": "부산 기장군 기장읍 연화리 509",
+        "sido": "부산",
+        "sigungu": "기장군",
+        "eupmyeondong": "기장읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "부산광역시",
+        "sigungu": "기장군",
+        "eupmyeondong": "기장읍"
       },
       "suggestedCoordinates": {
         "latitude": 35.22492938715379,
@@ -2255,8 +2757,8 @@
       "id": "kgba-7-16",
       "name": "서경타니CC",
       "regionStored": "경상남도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "사천시 곤양면",
+      "addressStored": "경상남도 사천시 곤양면 흥신로 210",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -2268,7 +2770,7 @@
           "phone": "055-831-7007",
           "latitude": 35.099511135977615,
           "longitude": 128.0158901800214,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -2277,7 +2779,19 @@
         "phone": "055-831-7007",
         "latitude": 35.099511135977615,
         "longitude": 128.0158901800214,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경상남도 사천시 곤양면 흥신로 210",
+        "parcelAddress": "경남 사천시 곤양면 가화리 312",
+        "sido": "경남",
+        "sigungu": "사천시",
+        "eupmyeondong": "곤양면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상남도",
+        "sigungu": "사천시",
+        "eupmyeondong": "곤양면"
       },
       "suggestedCoordinates": {
         "latitude": 35.099511135977615,
@@ -2312,7 +2826,7 @@
           "phone": "055-340-1400",
           "latitude": 35.27229646276029,
           "longitude": 128.79763675422782,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 9.63
         }
       ],
@@ -2322,8 +2836,20 @@
         "phone": "055-340-1400",
         "latitude": 35.27229646276029,
         "longitude": 128.79763675422782,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 9.63
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경상남도 김해시 한림면 김해대로974번길 198",
+        "parcelAddress": "경남 김해시 한림면 병동리 1193",
+        "sido": "경남",
+        "sigungu": "김해시",
+        "eupmyeondong": "한림면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상남도",
+        "sigungu": "김해시",
+        "eupmyeondong": "한림면"
       },
       "coordinateDistanceKm": 9.63,
       "coordinateAddress": {
@@ -2388,7 +2914,7 @@
           "phone": "064-766-6220",
           "latitude": 33.35890457701024,
           "longitude": 126.72731127079386,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 10.257
         }
       ],
@@ -2398,8 +2924,20 @@
         "phone": "064-766-6220",
         "latitude": 33.35890457701024,
         "longitude": 126.72731127079386,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 10.257
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "제주특별자치도 서귀포시 남원읍 원님로399번길 319",
+        "parcelAddress": "제주특별자치도 서귀포시 남원읍 신흥리 산 30",
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "eupmyeondong": "남원읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "eupmyeondong": "남원읍"
       },
       "coordinateDistanceKm": 10.257,
       "coordinateAddress": {
@@ -2437,7 +2975,7 @@
           "phone": "064-792-8000",
           "latitude": 33.31532779732929,
           "longitude": 126.38862809091401,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 8.364
         }
       ],
@@ -2447,8 +2985,20 @@
         "phone": "064-792-8000",
         "latitude": 33.31532779732929,
         "longitude": 126.38862809091401,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 8.364
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "제주특별자치도 서귀포시 안덕면 산록남로 863",
+        "parcelAddress": "제주특별자치도 서귀포시 안덕면 상천리 산 62-3",
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "eupmyeondong": "안덕면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "eupmyeondong": "안덕면"
       },
       "coordinateDistanceKm": 8.364,
       "coordinateAddress": {
@@ -2496,8 +3046,8 @@
       "id": "kgba-8-12",
       "name": "볼카노CC",
       "regionStored": "제주특별자치도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "서귀포시 중문동",
+      "addressStored": "제주특별자치도 서귀포시 산록남로 1391",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -2509,7 +3059,7 @@
           "phone": "1533-3888",
           "latitude": 33.30183317309766,
           "longitude": 126.43546374597676,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -2518,7 +3068,19 @@
         "phone": "1533-3888",
         "latitude": 33.30183317309766,
         "longitude": 126.43546374597676,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "제주특별자치도 서귀포시 산록남로 1391",
+        "parcelAddress": "제주특별자치도 서귀포시 중문동 산 5",
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "eupmyeondong": "중문동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "eupmyeondong": "중문동"
       },
       "suggestedCoordinates": {
         "latitude": 33.30183317309766,
@@ -2536,8 +3098,8 @@
       "id": "kgba-8-15",
       "name": "그린필드CC",
       "regionStored": "제주특별자치도",
-      "cityStored": "",
-      "addressStored": "",
+      "cityStored": "제주시 조천읍",
+      "addressStored": "제주특별자치도 제주시 조천읍 번영로 1040-70",
       "coordinatesStored": {},
       "issues": [
         "MISSING_COORDINATES"
@@ -2549,7 +3111,7 @@
           "phone": "064-720-7000",
           "latitude": 33.4638317398555,
           "longitude": 126.645392616648,
-          "score": 1
+          "score": 1.0
         }
       ],
       "matchedGolfPlace": {
@@ -2558,7 +3120,19 @@
         "phone": "064-720-7000",
         "latitude": 33.4638317398555,
         "longitude": 126.645392616648,
-        "score": 1
+        "score": 1.0
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "제주특별자치도 제주시 조천읍 번영로 1040-70",
+        "parcelAddress": "제주특별자치도 제주시 조천읍 와흘리 2927-4",
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "eupmyeondong": "조천읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "eupmyeondong": "조천읍"
       },
       "suggestedCoordinates": {
         "latitude": 33.4638317398555,
@@ -2592,8 +3166,8 @@
           "phone": "032-745-3000",
           "latitude": 37.43446486081986,
           "longitude": 126.455114630229,
-          "score": 1,
-          "distanceFromStoredKm": 0
+          "score": 1.0,
+          "distanceFromStoredKm": 0.0
         }
       ],
       "matchedGolfPlace": {
@@ -2602,10 +3176,22 @@
         "phone": "032-745-3000",
         "latitude": 37.43446486081986,
         "longitude": 126.455114630229,
-        "score": 1,
-        "distanceFromStoredKm": 0
+        "score": 1.0,
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "인천광역시 영종구 영종해안남로321번길 184",
+        "parcelAddress": "인천 영종구 운서동 3215",
+        "sido": "인천",
+        "sigungu": "영종구",
+        "eupmyeondong": "운서동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "인천광역시",
+        "sigungu": "영종구",
+        "eupmyeondong": "운서동"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 영종해안남로321번길 184",
         "parcelAddress": "인천 영종구 운서동 3215",
@@ -2640,8 +3226,8 @@
           "phone": "032-560-2000",
           "latitude": 37.5447271810818,
           "longitude": 126.63467843871203,
-          "score": 1,
-          "distanceFromStoredKm": 0
+          "score": 1.0,
+          "distanceFromStoredKm": 0.0
         }
       ],
       "matchedGolfPlace": {
@@ -2650,10 +3236,22 @@
         "phone": "032-560-2000",
         "latitude": 37.5447271810818,
         "longitude": 126.63467843871203,
-        "score": 1,
-        "distanceFromStoredKm": 0
+        "score": 1.0,
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "인천 서해구 청라동 9-90",
+        "sido": "인천",
+        "sigungu": "서해구",
+        "eupmyeondong": "청라동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "인천광역시",
+        "sigungu": "서해구",
+        "eupmyeondong": "청라동"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "인천 서해구 청라동 9-90",
@@ -2701,6 +3299,18 @@
         "longitude": 127.22390457409288,
         "score": 0.75,
         "distanceFromStoredKm": 10.653
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 포천시 영중면 금화봉4길 77",
+        "parcelAddress": "경기 포천시 영중면 거사리 산 105",
+        "sido": "경기",
+        "sigungu": "포천시",
+        "eupmyeondong": "영중면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "포천시",
+        "eupmyeondong": "영중면"
       },
       "coordinateDistanceKm": 10.653,
       "coordinateAddress": {
@@ -2951,6 +3561,18 @@
         "score": 0.571,
         "distanceFromStoredKm": 10.328
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "전북특별자치도 전주시 덕진구 온고을로 672",
+        "parcelAddress": "전북특별자치도 전주시 덕진구 장동 531-1",
+        "sido": "전북특별자치도",
+        "sigungu": "전주시 덕진구",
+        "eupmyeondong": "장동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "전주시 덕진구",
+        "eupmyeondong": "장동"
+      },
       "coordinateDistanceKm": 10.328,
       "coordinateAddress": {
         "roadAddress": "전북특별자치도 전주시 덕진구 금상길 34",
@@ -2977,8 +3599,7 @@
         "longitude": 126.793633444381
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 광산구 광산로29번길 15",
@@ -3005,8 +3626,7 @@
         "longitude": 127.488373152638
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 순천시 장명로 30",
@@ -3042,8 +3662,8 @@
           "phone": "1599-0072",
           "latitude": 37.44702829588575,
           "longitude": 126.48295358915436,
-          "score": 1,
-          "distanceFromStoredKm": 0
+          "score": 1.0,
+          "distanceFromStoredKm": 0.0
         }
       ],
       "matchedGolfPlace": {
@@ -3052,10 +3672,22 @@
         "phone": "1599-0072",
         "latitude": 37.44702829588575,
         "longitude": 126.48295358915436,
-        "score": 1,
-        "distanceFromStoredKm": 0
+        "score": 1.0,
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "인천광역시 영종구 공항동로135번길 267",
+        "parcelAddress": "인천 영종구 운서동 2586-8",
+        "sido": "인천",
+        "sigungu": "영종구",
+        "eupmyeondong": "운서동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "인천광역시",
+        "sigungu": "영종구",
+        "eupmyeondong": "운서동"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 공항동로135번길 267",
         "parcelAddress": "인천 영종구 운서동 2586-8",
@@ -3090,8 +3722,8 @@
           "phone": "1599-0072",
           "latitude": 37.483442725669185,
           "longitude": 126.46883552315005,
-          "score": 1,
-          "distanceFromStoredKm": 0
+          "score": 1.0,
+          "distanceFromStoredKm": 0.0
         }
       ],
       "matchedGolfPlace": {
@@ -3100,10 +3732,22 @@
         "phone": "1599-0072",
         "latitude": 37.483442725669185,
         "longitude": 126.46883552315005,
-        "score": 1,
-        "distanceFromStoredKm": 0
+        "score": 1.0,
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "인천광역시 영종구 공항동로 392",
+        "parcelAddress": "인천 영종구 운서동 3238",
+        "sido": "인천",
+        "sigungu": "영종구",
+        "eupmyeondong": "운서동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "인천광역시",
+        "sigungu": "영종구",
+        "eupmyeondong": "운서동"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 공항동로 392",
         "parcelAddress": "인천 영종구 운서동 3238",
@@ -3138,8 +3782,8 @@
           "phone": "1599-0072",
           "latitude": 37.483451735367545,
           "longitude": 126.46883545936618,
-          "score": 1,
-          "distanceFromStoredKm": 0
+          "score": 1.0,
+          "distanceFromStoredKm": 0.0
         }
       ],
       "matchedGolfPlace": {
@@ -3148,10 +3792,22 @@
         "phone": "1599-0072",
         "latitude": 37.483451735367545,
         "longitude": 126.46883545936618,
-        "score": 1,
-        "distanceFromStoredKm": 0
+        "score": 1.0,
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "인천광역시 영종구 공항동로 392",
+        "parcelAddress": "인천 영종구 운서동 3238",
+        "sido": "인천",
+        "sigungu": "영종구",
+        "eupmyeondong": "운서동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "인천광역시",
+        "sigungu": "영종구",
+        "eupmyeondong": "운서동"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 공항동로 392",
         "parcelAddress": "인천 영종구 운서동 3238",
@@ -3186,8 +3842,8 @@
           "phone": "",
           "latitude": 37.48347403086371,
           "longitude": 126.46878442298342,
-          "score": 1,
-          "distanceFromStoredKm": 0
+          "score": 1.0,
+          "distanceFromStoredKm": 0.0
         }
       ],
       "matchedGolfPlace": {
@@ -3196,10 +3852,22 @@
         "phone": "",
         "latitude": 37.48347403086371,
         "longitude": 126.46878442298342,
-        "score": 1,
-        "distanceFromStoredKm": 0
+        "score": 1.0,
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "인천광역시 영종구 공항동로 392",
+        "parcelAddress": "인천 영종구 운서동 3238",
+        "sido": "인천",
+        "sigungu": "영종구",
+        "eupmyeondong": "운서동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "인천광역시",
+        "sigungu": "영종구",
+        "eupmyeondong": "운서동"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 공항동로 392",
         "parcelAddress": "인천 영종구 운서동 3238",
@@ -3262,8 +3930,8 @@
           "phone": "032-560-1700",
           "latitude": 37.572662627569315,
           "longitude": 126.64357868600555,
-          "score": 1,
-          "distanceFromStoredKm": 0
+          "score": 1.0,
+          "distanceFromStoredKm": 0.0
         }
       ],
       "matchedGolfPlace": {
@@ -3272,10 +3940,22 @@
         "phone": "032-560-1700",
         "latitude": 37.572662627569315,
         "longitude": 126.64357868600555,
-        "score": 1,
-        "distanceFromStoredKm": 0
+        "score": 1.0,
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "인천광역시 검단구 자원순환로260번길 46",
+        "parcelAddress": "인천 검단구 백석동 0",
+        "sido": "인천",
+        "sigungu": "검단구",
+        "eupmyeondong": "백석동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "인천광역시",
+        "sigungu": "서해구",
+        "eupmyeondong": "경서동"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 검단구 자원순환로260번길 46",
         "parcelAddress": "인천 검단구 백석동 0",
@@ -3310,8 +3990,8 @@
           "phone": "032-584-3111",
           "latitude": 37.51374380990363,
           "longitude": 126.64118062962669,
-          "score": 1,
-          "distanceFromStoredKm": 0
+          "score": 1.0,
+          "distanceFromStoredKm": 0.0
         }
       ],
       "matchedGolfPlace": {
@@ -3320,10 +4000,22 @@
         "phone": "032-584-3111",
         "latitude": 37.51374380990363,
         "longitude": 126.64118062962669,
-        "score": 1,
-        "distanceFromStoredKm": 0
+        "score": 1.0,
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "인천광역시 서해구 원석로 195",
+        "parcelAddress": "인천 서해구 원창동 380",
+        "sido": "인천",
+        "sigungu": "서해구",
+        "eupmyeondong": "원창동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "인천광역시",
+        "sigungu": "서해구",
+        "eupmyeondong": "원창동"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 서해구 원석로 195",
         "parcelAddress": "인천 서해구 원창동 380",
@@ -3373,6 +4065,18 @@
         "score": 0.632,
         "distanceFromStoredKm": 6.073
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "인천광역시 강화군 삼산면 어류정길177번길 15",
+        "parcelAddress": "인천 강화군 삼산면 매음리 1168",
+        "sido": "인천",
+        "sigungu": "강화군",
+        "eupmyeondong": "삼산면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "인천광역시",
+        "sigungu": "강화군",
+        "eupmyeondong": "삼산면"
+      },
       "coordinateDistanceKm": 6.073,
       "coordinateAddress": {
         "roadAddress": "인천광역시 강화군 삼산면 삼산북로 475",
@@ -3408,7 +4112,7 @@
           "phone": "02-6395-8000",
           "latitude": 37.54671776022477,
           "longitude": 126.79583202505603,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 0.078
         }
       ],
@@ -3418,8 +4122,20 @@
         "phone": "02-6395-8000",
         "latitude": 37.54671776022477,
         "longitude": 126.79583202505603,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 0.078
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "서울특별시 강서구 오정로 443-198",
+        "parcelAddress": "서울 강서구 오곡동 1-6",
+        "sido": "서울",
+        "sigungu": "강서구",
+        "eupmyeondong": "오곡동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "서울특별시",
+        "sigungu": "강서구",
+        "eupmyeondong": "오쇠동"
       },
       "coordinateDistanceKm": 0.078,
       "coordinateAddress": {
@@ -3467,8 +4183,8 @@
       "id": "directory-079",
       "name": "클럽모우GC",
       "regionStored": "강원도",
-      "cityStored": "강원 홍천군",
-      "addressStored": "강원 홍천군",
+      "cityStored": "강원 홍천군 서면",
+      "addressStored": "강원도 홍천군 서면 장락동길 111",
       "coordinatesStored": {
         "latitude": 37.697167316273,
         "longitude": 127.888684130433
@@ -3484,7 +4200,7 @@
           "phone": "033-439-9000",
           "latitude": 37.692296770836805,
           "longitude": 127.56659661475858,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 28.294
         }
       ],
@@ -3494,8 +4210,20 @@
         "phone": "033-439-9000",
         "latitude": 37.692296770836805,
         "longitude": 127.56659661475858,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 28.294
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 홍천군 서면 장락동길 111",
+        "parcelAddress": "강원특별자치도 홍천군 서면 모곡리 1533",
+        "sido": "강원특별자치도",
+        "sigungu": "홍천군",
+        "eupmyeondong": "서면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "홍천군",
+        "eupmyeondong": "서면"
       },
       "coordinateDistanceKm": 28.294,
       "coordinateAddress": {
@@ -3573,6 +4301,18 @@
         "score": 0.706,
         "distanceFromStoredKm": 16.559
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경남 남해군 창선면 진동리 1361",
+        "sido": "경남",
+        "sigungu": "남해군",
+        "eupmyeondong": "창선면 진동리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상남도",
+        "sigungu": "남해군",
+        "eupmyeondong": "창선면"
+      },
       "coordinateDistanceKm": 16.559,
       "coordinateAddress": {
         "roadAddress": "경상남도 남해군 남해읍 망운로9번길 12",
@@ -3609,7 +4349,7 @@
           "phone": "1877-8448",
           "latitude": 34.77672764596254,
           "longitude": 127.8518338521368,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 7.723
         }
       ],
@@ -3619,8 +4359,20 @@
         "phone": "1877-8448",
         "latitude": 34.77672764596254,
         "longitude": 127.8518338521368,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 7.723
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경상남도 남해군 남면 남서대로1179번길 40-109",
+        "parcelAddress": "경남 남해군 남면 덕월리 316",
+        "sido": "경남",
+        "sigungu": "남해군",
+        "eupmyeondong": "남면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상남도",
+        "sigungu": "남해군",
+        "eupmyeondong": "남면"
       },
       "coordinateDistanceKm": 7.723,
       "coordinateAddress": {
@@ -3720,54 +4472,6 @@
       "coordinateAddressText": "경상북도 경주시 양정로 260"
     },
     {
-      "id": "directory-113",
-      "name": "빛고을CC",
-      "regionStored": "광주광역시",
-      "cityStored": "광주 남구",
-      "addressStored": "광주 남구",
-      "coordinatesStored": {
-        "latitude": 35.1007099529907,
-        "longitude": 126.899679955355
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "빛고을컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "062-672-7400",
-          "latitude": 35.1007099529907,
-          "longitude": 126.899679955355,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "빛고을컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "062-672-7400",
-        "latitude": 35.1007099529907,
-        "longitude": 126.899679955355,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 남구 효우로 153",
-        "parcelAddress": "전남광주통합특별시 남구 노대동 879",
-        "sido": "전남광주통합특별시",
-        "sigungu": "남구",
-        "eupmyeondong": "노대동"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "남구",
-        "eupmyeondong": "노대동"
-      },
-      "coordinateAddressText": "전남광주통합특별시 남구 효우로 153"
-    },
-    {
       "id": "directory-116",
       "name": "더클래식GC 제주",
       "regionStored": "제주특별자치도",
@@ -3800,6 +4504,18 @@
         "longitude": 126.679916480405,
         "score": 0.8,
         "distanceFromStoredKm": 17.095
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "제주특별자치도 서귀포시 남원읍 남조로 1105",
+        "parcelAddress": "제주특별자치도 서귀포시 남원읍 수망리 산 191",
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "eupmyeondong": "남원읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "eupmyeondong": "남원읍"
       },
       "coordinateDistanceKm": 17.095,
       "coordinateAddress": {
@@ -3849,6 +4565,18 @@
         "longitude": 126.666986364556,
         "score": 0.8,
         "distanceFromStoredKm": 9.162
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "제주특별자치도 제주시 조천읍 대흘리 1221-1",
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "eupmyeondong": "조천읍 대흘리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "eupmyeondong": "조천읍"
       },
       "coordinateDistanceKm": 9.162,
       "coordinateAddress": {
@@ -3926,6 +4654,18 @@
         "score": 0.833,
         "distanceFromStoredKm": 11.129
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "제주특별자치도 서귀포시 남원읍 서성로 459",
+        "parcelAddress": "제주특별자치도 서귀포시 남원읍 위미리 4625",
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "eupmyeondong": "남원읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "서귀포시",
+        "eupmyeondong": "남원읍"
+      },
       "coordinateDistanceKm": 11.129,
       "coordinateAddress": {
         "roadAddress": "제주특별자치도 서귀포시 중앙로 105",
@@ -4002,6 +4742,18 @@
         "score": 0.75,
         "distanceFromStoredKm": 22.681
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "제주특별자치도 제주시 명림로 374",
+        "parcelAddress": "제주특별자치도 제주시 봉개동 237-12",
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "eupmyeondong": "봉개동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "eupmyeondong": "봉개동"
+      },
       "coordinateDistanceKm": 22.681,
       "coordinateAddress": {
         "roadAddress": "제주특별자치도 서귀포시 중앙로 105",
@@ -4050,6 +4802,18 @@
         "longitude": 127.373011089799,
         "score": 0.727,
         "distanceFromStoredKm": 11.472
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 광주시 곤지암읍 오향길 180",
+        "parcelAddress": "경기 광주시 곤지암읍 오향리 156-1",
+        "sido": "경기",
+        "sigungu": "광주시",
+        "eupmyeondong": "곤지암읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "광주시",
+        "eupmyeondong": "곤지암읍"
       },
       "coordinateDistanceKm": 11.472,
       "coordinateAddress": {
@@ -4126,6 +4890,18 @@
         "longitude": 127.70120707081074,
         "score": 0.8,
         "distanceFromStoredKm": 18.899
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 양평군 양동면 양동로 756",
+        "parcelAddress": "경기 양평군 양동면 고송리 산 143",
+        "sido": "경기",
+        "sigungu": "양평군",
+        "eupmyeondong": "양동면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "양평군",
+        "eupmyeondong": "양동면"
       },
       "coordinateDistanceKm": 18.899,
       "coordinateAddress": {
@@ -4239,6 +5015,18 @@
         "score": 0.333,
         "distanceFromStoredKm": 12.672
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경기 이천시 모가면 두미리 731",
+        "sido": "경기",
+        "sigungu": "이천시",
+        "eupmyeondong": "모가면 두미리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "eupmyeondong": "모가면"
+      },
       "coordinateDistanceKm": 12.672,
       "coordinateAddress": {
         "roadAddress": "경기도 이천시 부악로 40",
@@ -4327,6 +5115,18 @@
         "score": 0.8,
         "distanceFromStoredKm": 13.202
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청남도 당진시 신평면 계명길 33",
+        "parcelAddress": "충남 당진시 신평면 도성리 483-2",
+        "sido": "충남",
+        "sigungu": "당진시",
+        "eupmyeondong": "신평면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "당진시",
+        "eupmyeondong": "신평면"
+      },
       "coordinateDistanceKm": 13.202,
       "coordinateAddress": {
         "roadAddress": "충청남도 당진시 시청1로 1",
@@ -4384,6 +5184,18 @@
         "longitude": 128.590635152289,
         "score": 0.8,
         "distanceFromStoredKm": 2.777
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경상남도 거제시 거제면 두동로 259-80",
+        "parcelAddress": "경남 거제시 거제면 옥산리 산 2-3",
+        "sido": "경남",
+        "sigungu": "거제시",
+        "eupmyeondong": "거제면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상남도",
+        "sigungu": "거제시",
+        "eupmyeondong": "거제면"
       },
       "coordinateDistanceKm": 2.777,
       "coordinateAddress": {
@@ -4455,54 +5267,6 @@
       "coordinateAddressText": "전북특별자치도 전주시 완산구 노송광장로 10"
     },
     {
-      "id": "directory-175",
-      "name": "목포CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 목포시",
-      "addressStored": "전남 목포시",
-      "coordinatesStored": {
-        "latitude": 34.82623319482089,
-        "longitude": 126.39364132796352
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "목포파크골프장",
-          "category": "스포츠,레저 > 골프 > 파크골프장",
-          "phone": "061-274-5300",
-          "latitude": 34.8254070145743,
-          "longitude": 126.392455910995,
-          "score": 0.667,
-          "distanceFromStoredKm": 0.142
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "목포파크골프장",
-        "category": "스포츠,레저 > 골프 > 파크골프장",
-        "phone": "061-274-5300",
-        "latitude": 34.8254070145743,
-        "longitude": 126.392455910995,
-        "score": 0.667,
-        "distanceFromStoredKm": 0.142
-      },
-      "coordinateDistanceKm": 0.142,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 목포시 대양로109번길 45",
-        "parcelAddress": "전남광주통합특별시 목포시 연산동 614-194",
-        "sido": "전남광주통합특별시",
-        "sigungu": "목포시",
-        "eupmyeondong": "연산동"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "목포시",
-        "eupmyeondong": "연산동"
-      },
-      "coordinateAddressText": "전남광주통합특별시 목포시 대양로109번길 45"
-    },
-    {
       "id": "directory-176",
       "name": "여수CC",
       "regionStored": "전라남도",
@@ -4514,7 +5278,6 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -4536,6 +5299,18 @@
         "longitude": 127.73033328278399,
         "score": 0.364,
         "distanceFromStoredKm": 8.511
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "전남광주통합특별시 여수시 대경도길 232",
+        "parcelAddress": "전남광주통합특별시 여수시 경호동 1013",
+        "sido": "전남광주통합특별시",
+        "sigungu": "여수시",
+        "eupmyeondong": "경호동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "여수시",
+        "eupmyeondong": "경호동"
       },
       "coordinateDistanceKm": 8.511,
       "coordinateAddress": {
@@ -4563,8 +5338,7 @@
         "longitude": 126.263446186439
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 진도군 진도읍 철마길 25",
@@ -4601,7 +5375,7 @@
           "latitude": 35.28362125265761,
           "longitude": 129.20148323836165,
           "score": 0.833,
-          "distanceFromStoredKm": 0
+          "distanceFromStoredKm": 0.0
         }
       ],
       "matchedGolfPlace": {
@@ -4611,9 +5385,21 @@
         "latitude": 35.28362125265761,
         "longitude": 129.20148323836165,
         "score": 0.833,
-        "distanceFromStoredKm": 0
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "부산 기장군 일광읍 용천리 산 239",
+        "sido": "부산",
+        "sigungu": "기장군",
+        "eupmyeondong": "일광읍 용천리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "부산광역시",
+        "sigungu": "기장군",
+        "eupmyeondong": "일광읍"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "",
         "parcelAddress": "부산 기장군 일광읍 용천리 산 239",
@@ -4640,6 +5426,7 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
@@ -4662,6 +5449,18 @@
         "longitude": 127.97456063967397,
         "score": 0.667,
         "distanceFromStoredKm": 184.513
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 원주시 동부순환로 200",
+        "parcelAddress": "강원특별자치도 원주시 반곡동 1809-1",
+        "sido": "강원특별자치도",
+        "sigungu": "원주시",
+        "eupmyeondong": "반곡동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "원주시",
+        "eupmyeondong": "반곡동"
       },
       "coordinateDistanceKm": 184.513,
       "coordinateAddress": {
@@ -4699,7 +5498,7 @@
           "phone": "054-773-7000",
           "latitude": 35.6930156576215,
           "longitude": 129.274180028684,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 18.653
         }
       ],
@@ -4709,8 +5508,20 @@
         "phone": "054-773-7000",
         "latitude": 35.6930156576215,
         "longitude": 129.274180028684,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 18.653
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경상북도 경주시 외동읍 내외로 577-189",
+        "parcelAddress": "경북 경주시 외동읍 석계리 산 1",
+        "sido": "경북",
+        "sigungu": "경주시",
+        "eupmyeondong": "외동읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상북도",
+        "sigungu": "경주시",
+        "eupmyeondong": "외동읍"
       },
       "coordinateDistanceKm": 18.653,
       "coordinateAddress": {
@@ -4792,6 +5603,7 @@
         "longitude": 128.81212144646315
       },
       "issues": [
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
       ],
       "golfPlaceCandidates": [
@@ -4828,7 +5640,7 @@
           "phone": "054-260-7000",
           "latitude": 36.2449774615428,
           "longitude": 129.349942318899,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 79.597
         }
       ],
@@ -4840,6 +5652,18 @@
         "longitude": 128.8121414057174,
         "score": 0.8,
         "distanceFromStoredKm": 0.049
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경상북도 청도군 매전면 곰티로 370-204",
+        "parcelAddress": "경북 청도군 매전면 용산리 114",
+        "sido": "경북",
+        "sigungu": "청도군",
+        "eupmyeondong": "매전면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상북도",
+        "sigungu": "청도군",
+        "eupmyeondong": "매전면"
       },
       "coordinateDistanceKm": 0.049,
       "coordinateAddress": {
@@ -4907,6 +5731,18 @@
         "longitude": 128.0855179658059,
         "score": 0.4,
         "distanceFromStoredKm": 7.472
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경남 사천시 정동면 예수리 420",
+        "sido": "경남",
+        "sigungu": "사천시",
+        "eupmyeondong": "정동면 예수리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상남도",
+        "sigungu": "사천시",
+        "eupmyeondong": "정동면"
       },
       "coordinateDistanceKm": 7.472,
       "coordinateAddress": {
@@ -4984,6 +5820,18 @@
         "score": 0.667,
         "distanceFromStoredKm": 9.221
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경남 창녕군 유어면 미구리 588",
+        "sido": "경남",
+        "sigungu": "창녕군",
+        "eupmyeondong": "유어면 미구리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상남도",
+        "sigungu": "창녕군",
+        "eupmyeondong": "유어면"
+      },
       "coordinateDistanceKm": 9.221,
       "coordinateAddress": {
         "roadAddress": "경상남도 창녕군 창녕읍 군청길 1",
@@ -5042,6 +5890,18 @@
         "score": 0.4,
         "distanceFromStoredKm": 4.303
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경남 함안군 군북면 소포리 1636",
+        "sido": "경남",
+        "sigungu": "함안군",
+        "eupmyeondong": "군북면 소포리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상남도",
+        "sigungu": "함안군",
+        "eupmyeondong": "군북면"
+      },
       "coordinateDistanceKm": 4.303,
       "coordinateAddress": {
         "roadAddress": "경상남도 함안군 가야읍 말산로 1",
@@ -5090,6 +5950,18 @@
         "longitude": 127.84741915999,
         "score": 0.667,
         "distanceFromStoredKm": 15.788
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경남 산청군 시천면 사리 900-48",
+        "sido": "경남",
+        "sigungu": "산청군",
+        "eupmyeondong": "시천면 사리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상남도",
+        "sigungu": "산청군",
+        "eupmyeondong": "시천면"
       },
       "coordinateDistanceKm": 15.788,
       "coordinateAddress": {
@@ -5232,6 +6104,18 @@
         "score": 0.5,
         "distanceFromStoredKm": 82.267
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경북 성주군 선남면 소학리 4-1",
+        "sido": "경북",
+        "sigungu": "성주군",
+        "eupmyeondong": "선남면 소학리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상북도",
+        "sigungu": "성주군",
+        "eupmyeondong": "선남면"
+      },
       "coordinateDistanceKm": 82.267,
       "coordinateAddress": {
         "roadAddress": "경상남도 창원시 성산구 삼정자로43번길 2",
@@ -5289,6 +6173,18 @@
         "longitude": 128.77033106097,
         "score": 0.571,
         "distanceFromStoredKm": 5.04
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경상북도 청도군 청도읍 사기점길 24",
+        "parcelAddress": "경북 청도군 청도읍 원리 192",
+        "sido": "경북",
+        "sigungu": "청도군",
+        "eupmyeondong": "청도읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상북도",
+        "sigungu": "청도군",
+        "eupmyeondong": "청도읍"
       },
       "coordinateDistanceKm": 5.04,
       "coordinateAddress": {
@@ -5348,6 +6244,18 @@
         "score": 0.4,
         "distanceFromStoredKm": 15.681
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경북 경산시 옥곡동 751-77",
+        "sido": "경북",
+        "sigungu": "경산시",
+        "eupmyeondong": "옥곡동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상북도",
+        "sigungu": "경산시",
+        "eupmyeondong": "옥곡동"
+      },
       "coordinateDistanceKm": 15.681,
       "coordinateAddress": {
         "roadAddress": "경상북도 경산시 용성면 용림로 17",
@@ -5405,6 +6313,18 @@
         "longitude": 128.3769487092413,
         "score": 0.5,
         "distanceFromStoredKm": 5.928
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경상북도 칠곡군 기산면 도고산길 109",
+        "parcelAddress": "경북 칠곡군 기산면 노석리 992",
+        "sido": "경북",
+        "sigungu": "칠곡군",
+        "eupmyeondong": "기산면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상북도",
+        "sigungu": "칠곡군",
+        "eupmyeondong": "기산면"
       },
       "coordinateDistanceKm": 5.928,
       "coordinateAddress": {
@@ -5496,7 +6416,7 @@
           "phone": "054-821-9191",
           "latitude": 36.567358739103376,
           "longitude": 128.77349097693178,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 3.916
         }
       ],
@@ -5506,8 +6426,20 @@
         "phone": "054-821-9191",
         "latitude": 36.567358739103376,
         "longitude": 128.77349097693178,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 3.916
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경북 안동시 성곡동 1572",
+        "sido": "경북",
+        "sigungu": "안동시",
+        "eupmyeondong": "성곡동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상북도",
+        "sigungu": "안동시",
+        "eupmyeondong": "성곡동"
       },
       "coordinateDistanceKm": 3.916,
       "coordinateAddress": {
@@ -5579,207 +6511,6 @@
       "coordinateAddressText": "경상북도 경주시 보불로 391"
     },
     {
-      "id": "directory-257",
-      "name": "광산CC",
-      "regionStored": "광주광역시",
-      "cityStored": "광주 광산구",
-      "addressStored": "광주 광산구",
-      "coordinatesStored": {
-        "latitude": 35.1068392802693,
-        "longitude": 126.741809373343
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "광산CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "062-616-5870",
-          "latitude": 35.1068392802693,
-          "longitude": 126.741809373343,
-          "score": 1,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "광산CC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "062-616-5870",
-        "latitude": 35.1068392802693,
-        "longitude": 126.741809373343,
-        "score": 1,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 광산구 오목내길 26",
-        "parcelAddress": "전남광주통합특별시 광산구 연산동 1111",
-        "sido": "전남광주통합특별시",
-        "sigungu": "광산구",
-        "eupmyeondong": "연산동"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "광산구",
-        "eupmyeondong": "연산동"
-      },
-      "coordinateAddressText": "전남광주통합특별시 광산구 오목내길 26"
-    },
-    {
-      "id": "directory-264",
-      "name": "여수시티파크CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 여수시",
-      "addressStored": "전남 여수시",
-      "coordinatesStored": {
-        "latitude": 34.77705819382987,
-        "longitude": 127.69051846836999
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "시티파크골프&리조트",
-          "category": "스포츠,레저 > 골프 > 파크골프장",
-          "phone": "061-808-8000",
-          "latitude": 34.77758145703071,
-          "longitude": 127.6899613054944,
-          "score": 0.8,
-          "distanceFromStoredKm": 0.077
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "시티파크골프&리조트",
-        "category": "스포츠,레저 > 골프 > 파크골프장",
-        "phone": "061-808-8000",
-        "latitude": 34.77758145703071,
-        "longitude": 127.6899613054944,
-        "score": 0.8,
-        "distanceFromStoredKm": 0.077
-      },
-      "coordinateDistanceKm": 0.077,
-      "coordinateAddress": {
-        "roadAddress": "",
-        "parcelAddress": "전남광주통합특별시 여수시 봉계동 122-30",
-        "sido": "전남광주통합특별시",
-        "sigungu": "여수시",
-        "eupmyeondong": "봉계동"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "여수시",
-        "eupmyeondong": "봉계동"
-      },
-      "coordinateAddressText": "전남광주통합특별시 여수시 봉계동 122-30"
-    },
-    {
-      "id": "directory-267",
-      "name": "담양CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 담양군",
-      "addressStored": "전남 담양군",
-      "coordinatesStored": {
-        "latitude": 35.3212107735494,
-        "longitude": 126.988210711052
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "담양파크골프장",
-          "category": "스포츠,레저 > 골프 > 파크골프장",
-          "phone": "010-9234-4534",
-          "latitude": 35.317023118484634,
-          "longitude": 126.96802100342643,
-          "score": 0.667,
-          "distanceFromStoredKm": 1.887
-        },
-        {
-          "placeName": "담양레이나CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "061-380-7500",
-          "latitude": 35.31031565857374,
-          "longitude": 127.01729450279615,
-          "score": 0.571,
-          "distanceFromStoredKm": 2.898
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "담양파크골프장",
-        "category": "스포츠,레저 > 골프 > 파크골프장",
-        "phone": "010-9234-4534",
-        "latitude": 35.317023118484634,
-        "longitude": 126.96802100342643,
-        "score": 0.667,
-        "distanceFromStoredKm": 1.887
-      },
-      "coordinateDistanceKm": 1.887,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 담양군 담양읍 추성로 1371",
-        "parcelAddress": "전남광주통합특별시 담양군 담양읍 객사리 99-1",
-        "sido": "전남광주통합특별시",
-        "sigungu": "담양군",
-        "eupmyeondong": "담양읍"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "담양군",
-        "eupmyeondong": "담양읍"
-      },
-      "coordinateAddressText": "전남광주통합특별시 담양군 담양읍 추성로 1371"
-    },
-    {
-      "id": "directory-268",
-      "name": "화순엘리체CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 화순군",
-      "addressStored": "전남 화순군",
-      "coordinatesStored": {
-        "latitude": 34.9538720027423,
-        "longitude": 126.925061894667
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "엘리체컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "061-373-5511",
-          "latitude": 34.9538720027423,
-          "longitude": 126.925061894667,
-          "score": 0.75,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "엘리체컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "061-373-5511",
-        "latitude": 34.9538720027423,
-        "longitude": 126.925061894667,
-        "score": 0.75,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 화순군 춘양면 장곡길 55",
-        "parcelAddress": "전남광주통합특별시 화순군 춘양면 양곡리 산 67-83",
-        "sido": "전남광주통합특별시",
-        "sigungu": "화순군",
-        "eupmyeondong": "춘양면"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "화순군",
-        "eupmyeondong": "춘양면"
-      },
-      "coordinateAddressText": "전남광주통합특별시 화순군 춘양면 장곡길 55"
-    },
-    {
       "id": "directory-270",
       "name": "케이밸리CC",
       "regionStored": "전북특별자치도",
@@ -5817,8 +6548,7 @@
         "longitude": 127.488373152638
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 순천시 장명로 30",
@@ -5833,63 +6563,6 @@
         "eupmyeondong": "장천동"
       },
       "coordinateAddressText": "전남광주통합특별시 순천시 장명로 30"
-    },
-    {
-      "id": "directory-276",
-      "name": "파인힐스CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 순천시",
-      "addressStored": "전남 순천시",
-      "coordinatesStored": {
-        "latitude": 35.0341474781283,
-        "longitude": 127.271779789068
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "파인힐스골프&호텔",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "061-750-9000",
-          "latitude": 35.03465131087175,
-          "longitude": 127.27219789537146,
-          "score": 0.667,
-          "distanceFromStoredKm": 0.068
-        },
-        {
-          "placeName": "신동파인힐스",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "054-976-0075",
-          "latitude": 35.9618849825189,
-          "longitude": 128.47582017358823,
-          "score": 0.8,
-          "distanceFromStoredKm": 150.267
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "파인힐스골프&호텔",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "061-750-9000",
-        "latitude": 35.03465131087175,
-        "longitude": 127.27219789537146,
-        "score": 0.667,
-        "distanceFromStoredKm": 0.068
-      },
-      "coordinateDistanceKm": 0.068,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 순천시 주암면 송광사길 99",
-        "parcelAddress": "전남광주통합특별시 순천시 주암면 복다리 산 27",
-        "sido": "전남광주통합특별시",
-        "sigungu": "순천시",
-        "eupmyeondong": "주암면"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "순천시",
-        "eupmyeondong": "주암면"
-      },
-      "coordinateAddressText": "전남광주통합특별시 순천시 주암면 송광사길 99"
     },
     {
       "id": "directory-278",
@@ -5902,8 +6575,7 @@
         "longitude": 127.488373152638
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 순천시 장명로 30",
@@ -5920,54 +6592,6 @@
       "coordinateAddressText": "전남광주통합특별시 순천시 장명로 30"
     },
     {
-      "id": "directory-282",
-      "name": "웨스트오션CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 무안군",
-      "addressStored": "전남 무안군",
-      "coordinatesStored": {
-        "latitude": 35.35537010756762,
-        "longitude": 126.41143509783358
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "영광 웨스트오션CC",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "061-350-2000",
-          "latitude": 35.35537010756762,
-          "longitude": 126.41143509783358,
-          "score": 0.833,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "영광 웨스트오션CC",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "061-350-2000",
-        "latitude": 35.35537010756762,
-        "longitude": 126.41143509783358,
-        "score": 0.833,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 영광군 백수읍 해안로 1362-70",
-        "parcelAddress": "전남광주통합특별시 영광군 백수읍 구수리 산 40-18",
-        "sido": "전남광주통합특별시",
-        "sigungu": "영광군",
-        "eupmyeondong": "백수읍"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "영광군",
-        "eupmyeondong": "백수읍"
-      },
-      "coordinateAddressText": "전남광주통합특별시 영광군 백수읍 해안로 1362-70"
-    },
-    {
       "id": "directory-284",
       "name": "함평나비CC",
       "regionStored": "전라남도",
@@ -5978,8 +6602,7 @@
         "longitude": 126.516624840635
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 함평군 함평읍 중앙길 200",
@@ -6006,8 +6629,7 @@
         "longitude": 126.71082925505
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 나주시 시청길 22",
@@ -6034,8 +6656,7 @@
         "longitude": 126.907058431105
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 장흥군 장흥읍 장흥로 21",
@@ -6062,8 +6683,7 @@
         "longitude": 127.275461659475
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 고흥군 고흥읍 고흥군청로 1",
@@ -6090,6 +6710,7 @@
         "longitude": 126.56271308760988
       },
       "issues": [
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
       ],
       "golfPlaceCandidates": [
@@ -6100,7 +6721,7 @@
           "latitude": 37.52595366617864,
           "longitude": 126.56271308760988,
           "score": 0.75,
-          "distanceFromStoredKm": 0
+          "distanceFromStoredKm": 0.0
         },
         {
           "placeName": "베르힐CC 함평",
@@ -6119,9 +6740,21 @@
         "latitude": 37.52595366617864,
         "longitude": 126.56271308760988,
         "score": 0.75,
-        "distanceFromStoredKm": 0
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "인천광역시 영종구 한상중앙로 66",
+        "parcelAddress": "인천 영종구 중산동 1995",
+        "sido": "인천",
+        "sigungu": "영종구",
+        "eupmyeondong": "중산동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "인천광역시",
+        "sigungu": "영종구",
+        "eupmyeondong": "중산동"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "인천광역시 영종구 한상중앙로 66",
         "parcelAddress": "인천 영종구 중산동 1995",
@@ -6148,7 +6781,6 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -6198,6 +6830,18 @@
         "score": 0.211,
         "distanceFromStoredKm": 2.763
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "전남광주통합특별시 영암군 삼호읍 난전리 2158-1",
+        "sido": "전남광주통합특별시",
+        "sigungu": "영암군",
+        "eupmyeondong": "삼호읍 난전리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "영암군",
+        "eupmyeondong": "삼호읍"
+      },
       "coordinateDistanceKm": 2.763,
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 영암군 삼호읍 에프원로 121-4",
@@ -6224,8 +6868,7 @@
         "longitude": 126.599643083332
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 해남군 해남읍 군청길 4",
@@ -6252,8 +6895,7 @@
         "longitude": 126.767213471898
       },
       "issues": [
-        "NO_VERIFIED_GOLF_CATEGORY_MATCH",
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
+        "NO_VERIFIED_GOLF_CATEGORY_MATCH"
       ],
       "coordinateAddress": {
         "roadAddress": "전남광주통합특별시 강진군 강진읍 탐진로 111",
@@ -6268,54 +6910,6 @@
         "eupmyeondong": "강진읍"
       },
       "coordinateAddressText": "전남광주통합특별시 강진군 강진읍 탐진로 111"
-    },
-    {
-      "id": "directory-295",
-      "name": "구례CC",
-      "regionStored": "전라남도",
-      "cityStored": "전남 구례군",
-      "addressStored": "전남 구례군",
-      "coordinatesStored": {
-        "latitude": 35.2024963617061,
-        "longitude": 127.46270363657
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "구례파크골프장",
-          "category": "스포츠,레저 > 골프 > 파크골프장",
-          "phone": "",
-          "latitude": 35.2166170044692,
-          "longitude": 127.466873907892,
-          "score": 0.667,
-          "distanceFromStoredKm": 1.612
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "구례파크골프장",
-        "category": "스포츠,레저 > 골프 > 파크골프장",
-        "phone": "",
-        "latitude": 35.2166170044692,
-        "longitude": 127.466873907892,
-        "score": 0.667,
-        "distanceFromStoredKm": 1.612
-      },
-      "coordinateDistanceKm": 1.612,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 구례군 구례읍 봉성로 1",
-        "parcelAddress": "전남광주통합특별시 구례군 구례읍 봉남리 51",
-        "sido": "전남광주통합특별시",
-        "sigungu": "구례군",
-        "eupmyeondong": "구례읍"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "구례군",
-        "eupmyeondong": "구례읍"
-      },
-      "coordinateAddressText": "전남광주통합특별시 구례군 구례읍 봉성로 1"
     },
     {
       "id": "directory-298",
@@ -6378,6 +6972,18 @@
         "score": 0.571,
         "distanceFromStoredKm": 4.344
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "전북특별자치도 진안군 진안읍 운산리 74-3",
+        "sido": "전북특별자치도",
+        "sigungu": "진안군",
+        "eupmyeondong": "진안읍 운산리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "전북특별자치도",
+        "sigungu": "진안군",
+        "eupmyeondong": "진안읍"
+      },
       "coordinateDistanceKm": 4.344,
       "coordinateAddress": {
         "roadAddress": "전북특별자치도 진안군 진안읍 중앙로 67",
@@ -6419,54 +7025,6 @@
         "eupmyeondong": "용진읍"
       },
       "coordinateAddressText": "전북특별자치도 완주군 용진읍 지암로 61"
-    },
-    {
-      "id": "directory-305",
-      "name": "광주CC 곡성",
-      "regionStored": "전라남도",
-      "cityStored": "전남 곡성군 옥과면",
-      "addressStored": "전남 곡성군 옥과면",
-      "coordinatesStored": {
-        "latitude": 35.3108232226243,
-        "longitude": 127.170434523802
-      },
-      "issues": [
-        "STORED_ADDRESS_DOES_NOT_MATCH_COORDINATE_REGION"
-      ],
-      "golfPlaceCandidates": [
-        {
-          "placeName": "광주컨트리클럽",
-          "category": "스포츠,레저 > 골프 > 골프장",
-          "phone": "061-339-7100",
-          "latitude": 35.3108232226243,
-          "longitude": 127.170434523802,
-          "score": 0.667,
-          "distanceFromStoredKm": 0
-        }
-      ],
-      "matchedGolfPlace": {
-        "placeName": "광주컨트리클럽",
-        "category": "스포츠,레저 > 골프 > 골프장",
-        "phone": "061-339-7100",
-        "latitude": 35.3108232226243,
-        "longitude": 127.170434523802,
-        "score": 0.667,
-        "distanceFromStoredKm": 0
-      },
-      "coordinateDistanceKm": 0,
-      "coordinateAddress": {
-        "roadAddress": "전남광주통합특별시 곡성군 옥과면 입면로 455",
-        "parcelAddress": "전남광주통합특별시 곡성군 옥과면 합강리 410-12",
-        "sido": "전남광주통합특별시",
-        "sigungu": "곡성군",
-        "eupmyeondong": "옥과면"
-      },
-      "coordinateRegion": {
-        "sido": "전남광주통합특별시",
-        "sigungu": "곡성군",
-        "eupmyeondong": "옥과면"
-      },
-      "coordinateAddressText": "전남광주통합특별시 곡성군 옥과면 입면로 455"
     },
     {
       "id": "directory-311",
@@ -6534,6 +7092,7 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -6555,6 +7114,18 @@
         "longitude": 126.917928306713,
         "score": 0.667,
         "distanceFromStoredKm": 8.794
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "서울 관악구 신림동 산 108-10",
+        "sido": "서울",
+        "sigungu": "관악구",
+        "eupmyeondong": "신림동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "서울특별시",
+        "sigungu": "관악구",
+        "eupmyeondong": "신림동"
       },
       "coordinateDistanceKm": 8.794,
       "coordinateAddress": {
@@ -6658,6 +7229,18 @@
         "longitude": 128.019906038438,
         "score": 0.5,
         "distanceFromStoredKm": 3.926
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "강원특별자치도 횡성군 횡성읍 정암리 514-16",
+        "sido": "강원특별자치도",
+        "sigungu": "횡성군",
+        "eupmyeondong": "횡성읍 정암리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "횡성군",
+        "eupmyeondong": "횡성읍"
       },
       "coordinateDistanceKm": 3.926,
       "coordinateAddress": {
@@ -6772,6 +7355,18 @@
         "score": 0.333,
         "distanceFromStoredKm": 3.782
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 화천군 하남면 춘화로 3061-17",
+        "parcelAddress": "강원특별자치도 화천군 하남면 거례리 473-3",
+        "sido": "강원특별자치도",
+        "sigungu": "화천군",
+        "eupmyeondong": "하남면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "화천군",
+        "eupmyeondong": "하남면"
+      },
       "coordinateDistanceKm": 3.782,
       "coordinateAddress": {
         "roadAddress": "강원특별자치도 화천군 화천읍 화천새싹길 45",
@@ -6808,7 +7403,7 @@
           "phone": "033-269-8888",
           "latitude": 37.740755087227555,
           "longitude": 127.72757558874088,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 6.166
         }
       ],
@@ -6818,8 +7413,20 @@
         "phone": "033-269-8888",
         "latitude": 37.740755087227555,
         "longitude": 127.72757558874088,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 6.166
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 춘천시 동산면 종자리로 136",
+        "parcelAddress": "강원특별자치도 춘천시 동산면 군자리 1438",
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "동산면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "동산면"
       },
       "coordinateDistanceKm": 6.166,
       "coordinateAddress": {
@@ -6884,7 +7491,7 @@
           "phone": "033-744-4000",
           "latitude": 37.3889320503913,
           "longitude": 128.013091211777,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 3.358
         }
       ],
@@ -6894,8 +7501,20 @@
         "phone": "033-744-4000",
         "latitude": 37.3889320503913,
         "longitude": 128.013091211777,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 3.358
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 원주시 소초면 바우실길 281",
+        "parcelAddress": "강원특별자치도 원주시 소초면 수암리 124",
+        "sido": "강원특별자치도",
+        "sigungu": "원주시",
+        "eupmyeondong": "소초면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "원주시",
+        "eupmyeondong": "소초면"
       },
       "coordinateDistanceKm": 3.358,
       "coordinateAddress": {
@@ -6960,7 +7579,7 @@
           "phone": "033-650-0000",
           "latitude": 37.74644257904671,
           "longitude": 128.96872757019057,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 2.402
         }
       ],
@@ -6970,8 +7589,20 @@
         "phone": "033-650-0000",
         "latitude": 37.74644257904671,
         "longitude": 128.96872757019057,
-        "score": 1,
+        "score": 1.0,
         "distanceFromStoredKm": 2.402
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "강원특별자치도 강릉시 강동면 하시동리 1407",
+        "sido": "강원특별자치도",
+        "sigungu": "강릉시",
+        "eupmyeondong": "강동면 하시동리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "강릉시",
+        "eupmyeondong": "강동면"
       },
       "coordinateDistanceKm": 2.402,
       "coordinateAddress": {
@@ -7049,6 +7680,18 @@
         "score": 0.571,
         "distanceFromStoredKm": 2.964
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "충남 논산시 대교동 319-39",
+        "sido": "충남",
+        "sigungu": "논산시",
+        "eupmyeondong": "대교동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "논산시",
+        "eupmyeondong": "대교동"
+      },
       "coordinateDistanceKm": 2.964,
       "coordinateAddress": {
         "roadAddress": "충청남도 논산시 시민로210번길 9",
@@ -7097,6 +7740,18 @@
         "longitude": 126.69470843287708,
         "score": 0.571,
         "distanceFromStoredKm": 3.242
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청남도 홍성군 홍성읍 충서로1707번길 42-263",
+        "parcelAddress": "충남 홍성군 홍성읍 내법리 34-2",
+        "sido": "충남",
+        "sigungu": "홍성군",
+        "eupmyeondong": "홍성읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "홍성군",
+        "eupmyeondong": "홍성읍"
       },
       "coordinateDistanceKm": 3.242,
       "coordinateAddress": {
@@ -7174,6 +7829,18 @@
         "score": 0.667,
         "distanceFromStoredKm": 4.649
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "충남 태안군 태안읍 반곡리 1160-7",
+        "sido": "충남",
+        "sigungu": "태안군",
+        "eupmyeondong": "태안읍 반곡리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "태안군",
+        "eupmyeondong": "태안읍"
+      },
       "coordinateDistanceKm": 4.649,
       "coordinateAddress": {
         "roadAddress": "충청남도 태안군 태안읍 군청로 1",
@@ -7231,6 +7898,18 @@
         "longitude": 127.53268425026208,
         "score": 0.571,
         "distanceFromStoredKm": 3.285
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "충남 금산군 제원면 수당리 986-1",
+        "sido": "충남",
+        "sigungu": "금산군",
+        "eupmyeondong": "제원면 수당리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "금산군",
+        "eupmyeondong": "제원면"
       },
       "coordinateDistanceKm": 3.285,
       "coordinateAddress": {
@@ -7308,6 +7987,18 @@
         "score": 0.667,
         "distanceFromStoredKm": 3.842
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "충남 서산시 양대동 753-3",
+        "sido": "충남",
+        "sigungu": "서산시",
+        "eupmyeondong": "양대동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "서산시",
+        "eupmyeondong": "양대동"
+      },
       "coordinateDistanceKm": 3.842,
       "coordinateAddress": {
         "roadAddress": "충청남도 서산시 음암면 홍안벌로 168",
@@ -7366,6 +8057,18 @@
         "score": 0.571,
         "distanceFromStoredKm": 2.66
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청남도 보령시 옥마벚길 64",
+        "parcelAddress": "충남 보령시 명천동 5-32",
+        "sido": "충남",
+        "sigungu": "보령시",
+        "eupmyeondong": "명천동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "보령시",
+        "eupmyeondong": "명천동"
+      },
       "coordinateDistanceKm": 2.66,
       "coordinateAddress": {
         "roadAddress": "충청남도 보령시 작은오랏1길 29",
@@ -7414,6 +8117,18 @@
         "longitude": 127.40572717075334,
         "score": 0.4,
         "distanceFromStoredKm": 4.876
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "충청북도 진천군 진천읍 송강로 783-51",
+        "parcelAddress": "충북 진천군 진천읍 지암리 310",
+        "sido": "충북",
+        "sigungu": "진천군",
+        "eupmyeondong": "진천읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청북도",
+        "sigungu": "진천군",
+        "eupmyeondong": "진천읍"
       },
       "coordinateDistanceKm": 4.876,
       "coordinateAddress": {
@@ -7482,6 +8197,18 @@
         "score": 0.333,
         "distanceFromStoredKm": 5.291
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "충남 아산시 권곡동 353-3",
+        "sido": "충남",
+        "sigungu": "아산시",
+        "eupmyeondong": "권곡동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청남도",
+        "sigungu": "아산시",
+        "eupmyeondong": "권곡동"
+      },
       "coordinateDistanceKm": 5.291,
       "coordinateAddress": {
         "roadAddress": "충청남도 아산시 음봉면 음봉로 52-38",
@@ -7517,8 +8244,8 @@
           "phone": "043-740-0000",
           "latitude": 36.15678415309732,
           "longitude": 127.79183639853423,
-          "score": 1,
-          "distanceFromStoredKm": 0
+          "score": 1.0,
+          "distanceFromStoredKm": 0.0
         },
         {
           "placeName": "일라이트 골프&리조트",
@@ -7526,7 +8253,7 @@
           "phone": "043-740-0000",
           "latitude": 36.1567925764548,
           "longitude": 127.791925384463,
-          "score": 1,
+          "score": 1.0,
           "distanceFromStoredKm": 0.008
         }
       ],
@@ -7536,10 +8263,22 @@
         "phone": "043-740-0000",
         "latitude": 36.15678415309732,
         "longitude": 127.79183639853423,
-        "score": 1,
-        "distanceFromStoredKm": 0
+        "score": 1.0,
+        "distanceFromStoredKm": 0.0
       },
-      "coordinateDistanceKm": 0,
+      "matchedPlaceAddress": {
+        "roadAddress": "충청북도 영동군 영동읍 영동힐링로 161",
+        "parcelAddress": "충북 영동군 영동읍 매천리 산 37-34",
+        "sido": "충북",
+        "sigungu": "영동군",
+        "eupmyeondong": "영동읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "충청북도",
+        "sigungu": "영동군",
+        "eupmyeondong": "영동읍"
+      },
+      "coordinateDistanceKm": 0.0,
       "coordinateAddress": {
         "roadAddress": "충청북도 영동군 영동읍 영동힐링로 161",
         "parcelAddress": "충북 영동군 영동읍 매천리 산 37-34",
@@ -7587,6 +8326,18 @@
         "longitude": 127.29500730253754,
         "score": 0.727,
         "distanceFromStoredKm": 10.698
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 용인시 처인구 양지읍 남평로 112",
+        "parcelAddress": "경기 용인시 처인구 양지읍 남곡리 34-1",
+        "sido": "경기",
+        "sigungu": "용인시 처인구",
+        "eupmyeondong": "양지읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "용인시 처인구",
+        "eupmyeondong": "양지읍"
       },
       "coordinateDistanceKm": 10.698,
       "coordinateAddress": {
@@ -7654,6 +8405,18 @@
         "longitude": 127.62745856712203,
         "score": 0.8,
         "distanceFromStoredKm": 5.982
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 여주시 가여로 532",
+        "parcelAddress": "경기 여주시 하거동 산 40",
+        "sido": "경기",
+        "sigungu": "여주시",
+        "eupmyeondong": "하거동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "여주시",
+        "eupmyeondong": "하거동"
       },
       "coordinateDistanceKm": 5.982,
       "coordinateAddress": {
@@ -7871,6 +8634,7 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -7910,6 +8674,18 @@
         "longitude": 128.286925866956,
         "score": 0.444,
         "distanceFromStoredKm": 233.967
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경남 진주시 사봉면 사곡리 1853",
+        "sido": "경남",
+        "sigungu": "진주시",
+        "eupmyeondong": "사봉면 사곡리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상남도",
+        "sigungu": "진주시",
+        "eupmyeondong": "사봉면"
       },
       "coordinateDistanceKm": 233.967,
       "coordinateAddress": {
@@ -8409,6 +9185,7 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -8430,6 +9207,18 @@
         "longitude": 128.30738923444972,
         "score": 0.727,
         "distanceFromStoredKm": 150.943
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경상북도 칠곡군 북삼읍 칠곡대로 96-57",
+        "parcelAddress": "경북 칠곡군 북삼읍 보손리 산 34-2",
+        "sido": "경북",
+        "sigungu": "칠곡군",
+        "eupmyeondong": "북삼읍"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경상북도",
+        "sigungu": "칠곡군",
+        "eupmyeondong": "북삼읍"
       },
       "coordinateDistanceKm": 150.943,
       "coordinateAddress": {
@@ -8593,6 +9382,7 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -8623,6 +9413,18 @@
         "longitude": 127.061105968005,
         "score": 0.333,
         "distanceFromStoredKm": 36.73
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "서울 광진구 자양동 158-17",
+        "sido": "서울",
+        "sigungu": "광진구",
+        "eupmyeondong": "자양동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "서울특별시",
+        "sigungu": "광진구",
+        "eupmyeondong": "자양동"
       },
       "coordinateDistanceKm": 36.73,
       "coordinateAddress": {
@@ -8895,6 +9697,7 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -8916,6 +9719,18 @@
         "longitude": 126.47970373786929,
         "score": 0.5,
         "distanceFromStoredKm": 458.122
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "제주특별자치도 제주시 노형동 402",
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "eupmyeondong": "노형동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "제주특별자치도",
+        "sigungu": "제주시",
+        "eupmyeondong": "노형동"
       },
       "coordinateDistanceKm": 458.122,
       "coordinateAddress": {
@@ -8971,6 +9786,7 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -8992,6 +9808,18 @@
         "longitude": 127.244745968935,
         "score": 0.667,
         "distanceFromStoredKm": 58.809
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "세종특별자치시 가람동 산 1",
+        "sido": "세종특별자치시",
+        "sigungu": "세종시",
+        "eupmyeondong": "가람동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "세종특별자치시",
+        "sigungu": "",
+        "eupmyeondong": "새롬동"
       },
       "coordinateDistanceKm": 58.809,
       "coordinateAddress": {
@@ -9122,6 +9950,18 @@
         "longitude": 127.02113562807936,
         "score": 0.667,
         "distanceFromStoredKm": 4.806
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경기 연천군 군남면 진상리 610",
+        "sido": "경기",
+        "sigungu": "연천군",
+        "eupmyeondong": "군남면 진상리"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "연천군",
+        "eupmyeondong": "군남면"
       },
       "coordinateDistanceKm": 4.806,
       "coordinateAddress": {
@@ -9393,6 +10233,7 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -9423,6 +10264,18 @@
         "longitude": 127.57857496075637,
         "score": 0.8,
         "distanceFromStoredKm": 97.375
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "강원특별자치도 춘천시 남산면 북한강변길 688",
+        "parcelAddress": "강원특별자치도 춘천시 남산면 백양리 29-1",
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "남산면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "eupmyeondong": "남산면"
       },
       "coordinateDistanceKm": 97.375,
       "coordinateAddress": {
@@ -9640,6 +10493,7 @@
       },
       "issues": [
         "COURSE_COORDINATE_DIFFERS_FROM_MATCHED_PLACE",
+        "STORED_REGION_DIFFERS_FROM_MATCHED_GOLF_PLACE",
         "REQUIRES_MANUAL_COORDINATE_REVIEW"
       ],
       "golfPlaceCandidates": [
@@ -9661,6 +10515,18 @@
         "longitude": 129.069983103951,
         "score": 0.4,
         "distanceFromStoredKm": 295.455
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "부산광역시 부산진구 진남로 472",
+        "parcelAddress": "부산 부산진구 전포동 10-35",
+        "sido": "부산",
+        "sigungu": "부산진구",
+        "eupmyeondong": "전포동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "부산광역시",
+        "sigungu": "부산진구",
+        "eupmyeondong": "전포동"
       },
       "coordinateDistanceKm": 295.455,
       "coordinateAddress": {
@@ -9737,6 +10603,18 @@
         "longitude": 127.38962558747431,
         "score": 0.5,
         "distanceFromStoredKm": 4.565
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 안성시 죽산면 장계길 20-229",
+        "parcelAddress": "경기 안성시 죽산면 장계리 711",
+        "sido": "경기",
+        "sigungu": "안성시",
+        "eupmyeondong": "죽산면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "안성시",
+        "eupmyeondong": "죽산면"
       },
       "coordinateDistanceKm": 4.565,
       "coordinateAddress": {
@@ -9887,6 +10765,18 @@
         "score": 0.364,
         "distanceFromStoredKm": 4.205
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경기 성남시 수정구 고등동 336",
+        "sido": "경기",
+        "sigungu": "성남시 수정구",
+        "eupmyeondong": "고등동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "성남시 수정구",
+        "eupmyeondong": "고등동"
+      },
       "coordinateDistanceKm": 4.205,
       "coordinateAddress": {
         "roadAddress": "경기도 성남시 수정구 수정로 283",
@@ -9935,6 +10825,18 @@
         "longitude": 126.99920156845067,
         "score": 0.444,
         "distanceFromStoredKm": 10.838
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 평택시 서탄면 용소금각로 360",
+        "parcelAddress": "경기 평택시 서탄면 황구지리 244",
+        "sido": "경기",
+        "sigungu": "평택시",
+        "eupmyeondong": "서탄면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "평택시",
+        "eupmyeondong": "서탄면"
       },
       "coordinateDistanceKm": 10.838,
       "coordinateAddress": {
@@ -10066,6 +10968,18 @@
         "score": 0.667,
         "distanceFromStoredKm": 3.16
       },
+      "matchedPlaceAddress": {
+        "roadAddress": "",
+        "parcelAddress": "경기 구리시 인창동 22-5",
+        "sido": "경기",
+        "sigungu": "구리시",
+        "eupmyeondong": "인창동"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "구리시",
+        "eupmyeondong": "인창동"
+      },
       "coordinateDistanceKm": 3.16,
       "coordinateAddress": {
         "roadAddress": "경기도 구리시 검배로60번길 40",
@@ -10141,6 +11055,18 @@
         "longitude": 127.30548204663428,
         "score": 0.5,
         "distanceFromStoredKm": 18.769
+      },
+      "matchedPlaceAddress": {
+        "roadAddress": "경기도 가평군 상면 둔덕말길 232",
+        "parcelAddress": "경기 가평군 상면 상동리 산 52",
+        "sido": "경기",
+        "sigungu": "가평군",
+        "eupmyeondong": "상면"
+      },
+      "matchedPlaceRegion": {
+        "sido": "경기도",
+        "sigungu": "가평군",
+        "eupmyeondong": "상면"
       },
       "coordinateDistanceKm": 18.769,
       "coordinateAddress": {
@@ -10481,7 +11407,5 @@
       },
       "coordinateAddressText": "충청북도 보은군 탄부면 평각상장로 230"
     }
-  ],
-  "resolvedAt": "2026-12-07",
-  "resolutionNote": "브랜드 단위로만 등록되어 있던 오펠CC 및 노벨CC 후보 2건을 영천·군위·고령오펠CC와 고성·밀양노벨CC 개별 골프장으로 분리하여 감사 대상의 모호한 후보에서 제외함. 군위오펠은 대구광역시 군위군으로 행정구역 수정. 2026-12-07 2차 검증에서 골프장명과 좌표 일치가 확인된 주소·지역 불일치 20건을 본 데이터에서 보정하고 감사목록에서 제외함. 모호한 좌표·이름 불일치 건은 유지. 2026-12-07 3차: 골프장 공식 사이트·협회 자료·정확한 골프장 카테고리 좌표로 확인된 24건의 주소/지역 수정 완료. 근거가 약한 자동 역주소 및 위치 불일치 건은 미해결로 유지."
+  ]
 }
