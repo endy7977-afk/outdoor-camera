@@ -1,4 +1,4 @@
-name: Audit golf course locations (geocoding and CCTV paused)
+name: Audit golf course locations (CCTV discovery paused)
 
 on:
   workflow_dispatch:
@@ -7,6 +7,7 @@ on:
       - 'scripts/discover-national-cctv.py'
       - 'scripts/geocode-golf-course-coordinates.py'
       - 'scripts/audit-golf-course-addresses.py'
+      - 'data/golf-courses.json'
       - '.github/workflows/discover-national-cctv.yml'
 
 permissions:
@@ -29,7 +30,7 @@ jobs:
         env:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
         run: python scripts/audit-golf-course-addresses.py
-      - name: Commit discovered CCTV registrations and geocoding
+      - name: Commit refreshed golf course address audit
         if: always()
         run: |
           git config user.name "github-actions[bot]"
