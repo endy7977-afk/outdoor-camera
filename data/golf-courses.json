@@ -1956,14 +1956,19 @@
       "id": "elevencc",
       "name": "일레븐CC",
       "region": "충청북도",
-      "city": "충주시",
+      "city": "충주시 앙성면",
       "provider": "일레븐CC",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "address": "충청북도 충주시 앙성면 북부로 980",
+      "coords": {
+        "latitude": 37.09362079025461,
+        "longitude": 127.73566843596551
+      }
     },
     {
       "id": "kingsdale",
@@ -2127,21 +2132,31 @@
       "id": "grandcc",
       "name": "그랜드CC",
       "region": "충청북도",
-      "city": "청주시",
+      "city": "청주시 청원구 오창읍",
       "provider": "그랜드CC",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending"
+      "cameraStatus": "camera-research-pending",
+      "address": "충청북도 청주시 청원구 오창읍 꽃화산길 51-20(花山)",
+      "coords": {
+        "latitude": 36.72191611326156,
+        "longitude": 127.38337956461453
+      }
     },
     {
       "id": "goldnine",
       "name": "골드나인CC",
       "region": "충청북도",
-      "city": "청주시",
+      "city": "청주시 상당구 낭성면",
       "provider": "골드나인CC",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "road-cctv-browser-check"
+      "cameraStatus": "road-cctv-browser-check",
+      "address": "충청북도 청주시 상당구 낭성면 산성로 1520-71",
+      "coords": {
+        "latitude": 36.61643622861368,
+        "longitude": 127.618228034197
+      }
     },
     {
       "id": "dongchon",
@@ -2460,11 +2475,16 @@
       "id": "goldenbay",
       "name": "골든베이 골프&리조트",
       "region": "충청남도",
-      "city": "태안군",
+      "city": "태안군 근흥면",
       "provider": "골든베이 골프&리조트",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending"
+      "cameraStatus": "camera-research-pending",
+      "address": "충청남도 태안군 근흥면 정산포로 217",
+      "coords": {
+        "latitude": 36.710103009972,
+        "longitude": 126.172537879751
+      }
     },
     {
       "id": "woojunghills",
@@ -2941,11 +2961,16 @@
       "id": "maron",
       "name": "마론CC",
       "region": "충청남도",
-      "city": "천안시",
+      "city": "천안시 동남구 북면",
       "provider": "마론CC",
       "webcams": [],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending"
+      "cameraStatus": "camera-research-pending",
+      "address": "충청남도 천안시 동남구 북면 납안5길 74",
+      "coords": {
+        "latitude": 36.866063540549725,
+        "longitude": 127.25697663977346
+      }
     },
     {
       "id": "arista",
@@ -5997,8 +6022,8 @@
       "id": "kgba-1-07",
       "name": "플라자CC 설악",
       "region": "강원도",
-      "city": "",
-      "address": "",
+      "city": "속초시 장사동",
+      "address": "강원특별자치도 속초시 미시령로2983번길 56-20",
       "provider": "플라자CC 설악",
       "webcams": [],
       "roadCameras": [],
@@ -6007,7 +6032,11 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "coords": {
+        "latitude": 38.208101442480086,
+        "longitude": 128.53085842925407
+      }
     },
     {
       "id": "kgba-1-08",
@@ -6258,8 +6287,8 @@
       "id": "kgba-1-11",
       "name": "용평CC",
       "region": "강원도",
-      "city": "",
-      "address": "",
+      "city": "평창군 대관령면",
+      "address": "강원특별자치도 평창군 대관령면 올림픽로 715",
       "provider": "용평",
       "webcams": [],
       "roadCameras": [],
@@ -6268,7 +6297,11 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "coords": {
+        "latitude": 37.6457500334068,
+        "longitude": 128.70212171836425
+      }
     },
     {
       "id": "kgba-1-12",
@@ -6536,8 +6569,8 @@
       "id": "kgba-1-16",
       "name": "알펜시아CC",
       "region": "강원도",
-      "city": "",
-      "address": "",
+      "city": "평창군 대관령면",
+      "address": "강원특별자치도 평창군 대관령면 솔봉로 325",
       "provider": "알펜시아",
       "webcams": [],
       "roadCameras": [],
@@ -6546,7 +6579,11 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "coords": {
+        "latitude": 37.65483046648458,
+        "longitude": 128.6644093419753
+      }
     },
     {
       "id": "kgba-1-17",
@@ -6568,14 +6605,18 @@
       "id": "kgba-1-18",
       "name": "센추리21CC",
       "region": "강원도",
-      "city": "",
-      "address": "",
+      "city": "원주시 문막읍",
+      "address": "강원특별자치도 원주시 문막읍 궁말길 193",
       "provider": "센추리21",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "coords": {
+        "latitude": 37.281188351101875,
+        "longitude": 127.85372502377466
+      }
     },
     {
       "id": "kgba-1-19",
@@ -6682,8 +6723,8 @@
       "id": "kgba-1-21",
       "name": "샌드파인CC",
       "region": "강원도",
-      "city": "",
-      "address": "",
+      "city": "강릉시 저동",
+      "address": "강원특별자치도 강릉시 저동등길 53",
       "provider": "샌드파인",
       "webcams": [],
       "roadCameras": [],
@@ -6692,7 +6733,11 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "coords": {
+        "latitude": 37.797101457943704,
+        "longitude": 128.881841328222
+      }
     },
     {
       "id": "kgba-1-22",
@@ -10805,8 +10850,8 @@
       "id": "kgba-4-01",
       "name": "화성상록CC",
       "region": "경기도",
-      "city": "화성시 동탄면",
-      "address": "경기도 화성시 동탄면",
+      "city": "화성시 동탄구 중동",
+      "address": "경기도 화성시 동탄구 풀무골로60번길 80",
       "provider": "화성상록",
       "webcams": [],
       "roadCameras": [],
@@ -10815,7 +10860,11 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "coords": {
+        "latitude": 37.197114911430006,
+        "longitude": 127.13337253892449
+      }
     },
     {
       "id": "kgba-4-03",
@@ -12288,27 +12337,35 @@
       "id": "kgba-5-01",
       "name": "예미지CC",
       "region": "충청남도",
-      "city": "",
-      "address": "",
+      "city": "청양군 대치면 주정리",
+      "address": "충남 청양군 대치면 주정리 65-17",
       "provider": "예미지",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "coords": {
+        "latitude": 36.460160014558966,
+        "longitude": 126.84211766871177
+      }
     },
     {
       "id": "kgba-5-02",
       "name": "포웰CC 프린세스",
       "region": "충청남도",
-      "city": "",
-      "address": "",
+      "city": "공주시 정안면",
+      "address": "충청남도 공주시 정안면 방자들길 81-50",
       "provider": "포웰CC 프린세스",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "coords": {
+        "latitude": 36.6493645698447,
+        "longitude": 127.11617810668396
+      }
     },
     {
       "id": "kgba-5-05",
@@ -12579,15 +12636,19 @@
     {
       "id": "kgba-5-15",
       "name": "썬밸리CC",
-      "region": "충청남도",
-      "city": "",
-      "address": "",
+      "region": "충청북도",
+      "city": "음성군 삼성면",
+      "address": "충청북도 음성군 삼성면 범말길 49",
       "provider": "썬밸리",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "coords": {
+        "latitude": 37.03597543990849,
+        "longitude": 127.4648736095017
+      }
     },
     {
       "id": "kgba-5-16",
@@ -12733,14 +12794,18 @@
       "id": "kgba-5-26",
       "name": "계룡대CC",
       "region": "충청남도",
-      "city": "",
-      "address": "",
+      "city": "계룡시 신도안면",
+      "address": "충청남도 계룡시 신도안면 계룡대로 976",
       "provider": "계룡대",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "coords": {
+        "latitude": 36.3232101764454,
+        "longitude": 127.247797123608
+      }
     },
     {
       "id": "kgba-6-01",
@@ -13164,8 +13229,8 @@
       "id": "kgba-6-12",
       "name": "무등산CC",
       "region": "전라남도",
-      "city": "",
-      "address": "",
+      "city": "화순군 화순읍",
+      "address": "전남광주통합특별시 화순군 화순읍 오성로 292-90",
       "provider": "무등산",
       "webcams": [],
       "roadCameras": [],
@@ -13174,7 +13239,11 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "coords": {
+        "latitude": 35.047410191787044,
+        "longitude": 126.9358254124728
+      }
     },
     {
       "id": "kgba-6-13",
@@ -13258,8 +13327,8 @@
       "id": "kgba-6-14",
       "name": "다산베아채CC",
       "region": "전라남도",
-      "city": "",
-      "address": "",
+      "city": "강진군 도암면",
+      "address": "전남광주통합특별시 강진군 도암면 학장용산길 101",
       "provider": "다산베아채",
       "webcams": [],
       "roadCameras": [],
@@ -13268,7 +13337,11 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "coords": {
+        "latitude": 34.54803519378948,
+        "longitude": 126.75852886958688
+      }
     },
     {
       "id": "kgba-6-15",
@@ -13458,8 +13531,8 @@
       "id": "kgba-6-18",
       "name": "골드레이크CC",
       "region": "전라남도",
-      "city": "",
-      "address": "",
+      "city": "나주시 남평읍",
+      "address": "전남광주통합특별시 나주시 남평읍 나주호로 442-129",
       "provider": "골드레이크",
       "webcams": [],
       "roadCameras": [],
@@ -13468,7 +13541,11 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "coords": {
+        "latitude": 34.9579497970781,
+        "longitude": 126.875533847308
+      }
     },
     {
       "id": "kgba-6-19",
@@ -13601,8 +13678,8 @@
       "id": "kgba-7-04",
       "name": "해운대비치CC",
       "region": "경상남도",
-      "city": "",
-      "address": "",
+      "city": "기장군 기장읍",
+      "address": "부산광역시 기장군 기장읍 대변로 74",
       "provider": "해운대비치",
       "webcams": [],
       "roadCameras": [],
@@ -13611,7 +13688,11 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "coords": {
+        "latitude": 35.22492938715379,
+        "longitude": 129.22032211500095
+      }
     },
     {
       "id": "kgba-7-05",
@@ -14353,8 +14434,8 @@
       "id": "kgba-7-16",
       "name": "서경타니CC",
       "region": "경상남도",
-      "city": "",
-      "address": "",
+      "city": "사천시 곤양면",
+      "address": "경상남도 사천시 곤양면 흥신로 210",
       "provider": "서경타니",
       "webcams": [
         {
@@ -14375,6 +14456,10 @@
         "streamUrl": "https://live.iscs.co.kr/tanicc/tanicc.sdp.stream/playlist.m3u8",
         "description": "공식 실시간 정보 페이지 videojs 설정에서 HLS 주소 확인. 재생 버튼으로 시작해 브라우저에서 1920×1080 영상, readyState 4, 재생시간 증가 확인.",
         "checkedDate": "2026-12-03"
+      },
+      "coords": {
+        "latitude": 35.099511135977615,
+        "longitude": 128.0158901800214
       }
     },
     {
@@ -15836,14 +15921,18 @@
       "id": "kgba-8-12",
       "name": "볼카노CC",
       "region": "제주특별자치도",
-      "city": "",
-      "address": "",
+      "city": "서귀포시 중문동",
+      "address": "제주특별자치도 서귀포시 산록남로 1391",
       "provider": "볼카노",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "coords": {
+        "latitude": 33.30183317309766,
+        "longitude": 126.43546374597676
+      }
     },
     {
       "id": "kgba-8-13",
@@ -15900,14 +15989,18 @@
       "id": "kgba-8-15",
       "name": "그린필드CC",
       "region": "제주특별자치도",
-      "city": "",
-      "address": "",
+      "city": "제주시 조천읍",
+      "address": "제주특별자치도 제주시 조천읍 번영로 1040-70",
       "provider": "그린필드",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "coords": {
+        "latitude": 33.4638317398555,
+        "longitude": 126.645392616648
+      }
     },
     {
       "id": "kgba-8-16",
