@@ -1,0 +1,50 @@
+name: Audit all golf course addresses and regions
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/audit-golf-course-addresses.py'
+      - 'data/golf-courses.json'
+      - '.github/workflows/audit-golf-course-addresses.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit golf course locations against Kakao Local
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+        run: python scripts/audit-golf-course-addresses.py
+      - name: Commit refreshed audit report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add golf-course-address-audit.json
+          if git diff --cached --quiet; then
+            echo "No report changes."
+          else
+            git commit -m "Refresh golf course address audit"
+            git push
+          fi
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: golf-course-address-audit
+          path: golf-course-address-audit.json
+          if-no-files-found: warn
+          retention-days: 14
