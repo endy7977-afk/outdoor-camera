@@ -22,9 +22,10 @@ jobs:
     timeout-minutes: 120
     steps:
       - name: Checkout
+        id: checkout
         uses: actions/checkout@v4
         with:
-          token: \${{ secrets.GITHUB_TOKEN }}
+          token: ${{ github.token }}
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -33,12 +34,12 @@ jobs:
         run: python -m pip install --disable-pip-version-check pyproj
       - name: Search official addresses and geocode eligible courses
         env:
-          NAVER_API_HUB_CLIENT_ID: \${{ secrets.NAVER_API_HUB_CLIENT_ID }}
-          NAVER_API_HUB_CLIENT_SECRET: \${{ secrets.NAVER_API_HUB_CLIENT_SECRET }}
-          KAKAO_REST_API_KEY: \${{ secrets.KAKAO_REST_API_KEY }}
-          SGIS_CONSUMER_KEY: \${{ secrets.SGIS_CONSUMER_KEY }}
-          SGIS_CONSUMER_SECRET: \${{ secrets.SGIS_CONSUMER_SECRET }}
-          SGIS_COMMERCIAL_USE_APPROVED: \${{ vars.SGIS_COMMERCIAL_USE_APPROVED }}
+          NAVER_API_HUB_CLIENT_ID: ${{ secrets.NAVER_API_HUB_CLIENT_ID }}
+          NAVER_API_HUB_CLIENT_SECRET: ${{ secrets.NAVER_API_HUB_CLIENT_SECRET }}
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          SGIS_CONSUMER_KEY: ${{ secrets.SGIS_CONSUMER_KEY }}
+          SGIS_CONSUMER_SECRET: ${{ secrets.SGIS_CONSUMER_SECRET }}
+          SGIS_COMMERCIAL_USE_APPROVED: ${{ vars.SGIS_COMMERCIAL_USE_APPROVED }}
         run: python scripts/enrich-golf-course-addresses.py
       - name: Commit verified addresses, coordinates, and status report
         if: always() && steps.checkout.outcome == 'success'
