@@ -30,9 +30,9 @@ COURSES = [
 # twice for every golf course. This greatly reduces load on the ITS service.
 TILE_SIZE = 1.5
 TILE_PADDING = 0.15
-MAX_WORKERS = 4
-REQUEST_TIMEOUT = 20
-REQUEST_ATTEMPTS = 2
+MAX_WORKERS = 2
+REQUEST_TIMEOUT = 30
+REQUEST_ATTEMPTS = 4
 MAX_DISTANCE_KM = 5.0
 
 
@@ -55,11 +55,11 @@ def get_json(url):
             if exc.code in (401, 403):
                 raise
             if attempt + 1 < REQUEST_ATTEMPTS:
-                time.sleep(2)
+                time.sleep(2 ** (attempt + 1))
         except Exception as exc:
             last_error = exc
             if attempt + 1 < REQUEST_ATTEMPTS:
-                time.sleep(2)
+                time.sleep(2 ** (attempt + 1))
     raise last_error
 
 
@@ -280,6 +280,7 @@ report = {
     "queryConcurrency": MAX_WORKERS,
     "requestTimeoutSeconds": REQUEST_TIMEOUT,
     "requestAttempts": REQUEST_ATTEMPTS,
+    "retryBackoffSeconds": [2, 4, 8],
     "maxNearbyDistanceKm": MAX_DISTANCE_KM,
     "registrationRule": "Only national expressway/national-road ITS API feeds; no local-government CCTV. API-listed cameras are registered without browser playback verification, as requested.",
     "added": added,
