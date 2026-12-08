@@ -87,8 +87,8 @@ def main():
                     found = matches[0][1]
                     if region and not region_matches(region, found):
                         row_issues.append("STORED_REGION_DIFFERS_FROM_KAKAO_ADDRESS")
-                    compact_city = re.sub(r"\\s+", "", city)
-                    compact_found = re.sub(r"\\s+", "", found)
+                    compact_city = re.sub(r"\s+", "", city)
+                    compact_found = re.sub(r"\s+", "", found)
                     if city and compact_city not in compact_found:
                         row_issues.append("STORED_CITY_DIFFERS_FROM_KAKAO_ADDRESS")
         except Exception:
