@@ -74,6 +74,7 @@ def main():
         city = str(course.get("city") or "").strip()
         region = str(course.get("region") or "").strip()
         row_issues = []
+        audit_detail = {"courseId": course_id, "name": name, "storedRegion": region, "storedCity": city, "storedAddress": address}
         if not address:
             row_issues.append("MISSING_ADDRESS")
         if not city:
@@ -99,6 +100,9 @@ def main():
                 row_issues.append("AMBIGUOUS_GOLF_PLACE_MATCH")
             else:
                 found = next(iter(unique))[1]
+                audit_detail["kakaoAddress"] = found
+                audit_detail["kakaoCityCounty"] = city_county(found)
+                audit_detail["storedCityCounty"] = city_county(city)
                 if region and not province_matches(region, found):
                     row_issues.append("STORED_REGION_DIFFERS_FROM_KAKAO_ADDRESS")
                 expected_city = city_county(city)
@@ -113,7 +117,8 @@ def main():
         if row_issues:
             issues.append({"courseId": course_id, "issues": row_issues})
             counts.update(row_issues)
-            print(json.dumps({"courseId": course_id, "issues": row_issues}, ensure_ascii=False), flush=True)
+            audit_detail["issues"] = row_issues
+            print(json.dumps(audit_detail, ensure_ascii=False), flush=True)
         if index % 50 == 0:
             print(f"Audited {index}/{len(courses)} | API calls: {api_calls}", flush=True)
     print(json.dumps({
