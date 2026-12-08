@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T13:51:49.042004+00:00",
-  "coursesEligibleForSelection": 102,
-  "coursesWithThreeExistingCamerasSkipped": 525,
-  "geographicTiles": 9,
-  "apiRequestsExpected": 18,
+  "generatedAt": "2026-12-08T14:15:36.456623+00:00",
+  "coursesEligibleForSelection": 89,
+  "coursesWithThreeExistingCamerasSkipped": 533,
+  "geographicTiles": 8,
+  "apiRequestsExpected": 16,
   "queryConcurrency": 2,
   "requestTimeoutSeconds": 30,
   "requestAttempts": 4,
@@ -16,427 +16,388 @@
   "registrationRule": "Only national expressway/national-road ITS API feeds; no local-government CCTV. API-listed cameras are registered without browser playback verification, as requested.",
   "added": [
     {
-      "courseId": "evendale",
-      "courseName": "이븐데일CC",
-      "name": "[국도25] 청주 용정교차로",
+      "courseId": "stonebeach",
+      "courseName": "스톤비치CC",
+      "name": "[국도32] 태안 남문IC지하차도",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/40970/b1Tqf/N89H0OWUWj0EoYyGl6JtzjwtugJXKKq7oRHWU+pI0SbmRFapFTjAphEL6bjCgvjb4VQ+tGaeeHdYIAYns8B4Z7QNpkPM6Ng5VwuQM=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/75409/c3RqWLD9Zzbyu30q7mIaE+/rVZ0oBlsXDAOx57tOVGZeY1FhWUSOk11dRRV+qG47Qtpj53xS6Oq9KffCrGXLHjS/gM1nPNDEOrNFK41S+7A=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.526,
-        "latitude": 36.6309
+        "longitude": 126.295,
+        "latitude": 36.7456
       },
-      "distanceKm": 3.375
+      "distanceKm": 0.261
     },
     {
-      "courseId": "evendale",
-      "courseName": "이븐데일CC",
-      "name": "[국도25] 청주 낙가천교",
+      "courseId": "kgba-2-24",
+      "courseName": "노스팜CC",
+      "name": "[국도 1호선] 파주 등원교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/40971/vAAAfqm9Evm8z6GrhbwHHSOBa3+qUFwiqv6YdBdtRjcX9bXTxgYds3gfJwnk5RjTwlWm+hSHiP4DSRkfgTN6g21HYu1NA3v1T1qhTBUB2xY=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/4014/XYN6cu1LBf2Q3hZq+9uKVz6UG7aNH+BkTBl2prcehfEMI58eUEFhRFMZbqm538lxVCabE9/bkuyZRi+DWdw5e84vMpUPwTHiF2Axr0PezcU=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.528,
-        "latitude": 36.6188
+        "longitude": 126.802,
+        "latitude": 37.7556
       },
-      "distanceKm": 3.944
+      "distanceKm": 4.896
     },
     {
-      "courseId": "evendale",
-      "courseName": "이븐데일CC",
-      "name": "[국도25] 청주 백운교차로",
+      "courseId": "kgba-2-24",
+      "courseName": "노스팜CC",
+      "name": "[국도1호선] 파주 봉일천4리",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/40972///imCk+Eelb/WeCQLzTItZkIwHJj1MiiBz6xjIf/uJjfyv6knLFWuzUPNZA2k68PKflycyH/NChNv19pPJxb0zMZ7waEifPWhNyYYZCMh50=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/4013/XsQofqWAXd9avP/kNjXnKc3WtW7EqDROmI3I1k5RrTS+hGG4ntU3db4ut+j9mtrt+w9l1CGYd4aFWb4ibz0wDGMVF8bNlSG8n404i/SuIkk=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.531,
-        "latitude": 36.6054
+        "longitude": 126.82,
+        "latitude": 37.7388
       },
-      "distanceKm": 4.999
+      "distanceKm": 4.98
     },
     {
-      "courseId": "gu-ryongdae",
-      "courseName": "구룡대CC",
-      "name": "[국도 1호선] 대전 중세교차로",
+      "courseId": "directory-491",
+      "courseName": "베스트밸리GC",
+      "name": "[국도 1호선] 파주 등원교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/4026/CihShLy4XdN5+v6ltGHU1RfkKGvJ1jaYvs/CEkR4xvGhzEdSL2cR1Swi5NpwCTdY+QV09JKvGZE9tCdYMJUxE2/UMWcwQMIbMK/UhpQNlK8=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/4014/XYN6cu1LBf2Q3hZq+9uKVz6UG7aNH+BkTBl2prcehfEMI58eUEFhRFMZbqm538lxVCabE9/bkuyZRi+DWdw5e84vMpUPwTHiF2Axr0PezcU=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.271,
-        "latitude": 36.2938
+        "longitude": 126.802,
+        "latitude": 37.7556
       },
-      "distanceKm": 2.681
+      "distanceKm": 4.896
     },
     {
-      "courseId": "kgba-6-11",
-      "courseName": "무주덕유산CC",
-      "name": "[국도19호선] 당산육교",
+      "courseId": "directory-491",
+      "courseName": "베스트밸리GC",
+      "name": "[국도1호선] 파주 봉일천4리",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/73639/AB9w9fbdLnQCE+fW3QY9PtRqjNEyTmoIrl7OFvzcE3sTS4LWKg+mNT2IxHr0/ywdrCo25bM8+qe70eSicSn4fdjr26zotM0ibkv5VwUnm5I=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/4013/XsQofqWAXd9avP/kNjXnKc3WtW7EqDROmI3I1k5RrTS+hGG4ntU3db4ut+j9mtrt+w9l1CGYd4aFWb4ibz0wDGMVF8bNlSG8n404i/SuIkk=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.671,
-        "latitude": 36.0005
+        "longitude": 126.82,
+        "latitude": 37.7388
       },
-      "distanceKm": 1.157
+      "distanceKm": 4.98
     },
     {
-      "courseId": "kgba-6-11",
-      "courseName": "무주덕유산CC",
-      "name": "[국도19호선] 싸리재터널",
+      "courseId": "kgba-6-10",
+      "courseName": "석정힐CC",
+      "name": "[국도1호선] 정읍 용호교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/73715/qj7JNW4UsC/bHdfpn37iKqoTVr2ymZ9vVFxwO2EuqFuWzXb0hMtTsXXVYIZ46Bp1Im89ejr05nwIFs406gu9isC5qDiOz4mr4RQ2r4ouE14=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/74034/bjedBQ5e90QH2VjhjtGf5xo+2pxcvY8EVrTYAdAnWPg7XMWUDmbGeC3L/TOjZRYIkhVaj/JqGWHqUGi39IGY5dghIHsSPo9HIBGGUvSgWkU=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.644,
-        "latitude": 35.987
+        "longitude": 126.87,
+        "latitude": 35.5775
       },
-      "distanceKm": 2.675
+      "distanceKm": 1.526
     },
     {
-      "courseId": "kgba-6-11",
-      "courseName": "무주덕유산CC",
-      "name": "[국도19호선] 압치터널",
+      "courseId": "kgba-6-17",
+      "courseName": "골프존카운티 선운CC",
+      "name": "[국도23호선] 세곡삼거리",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/73717/o+YfSofi386QDdj2tLF+86EFsCLEH8SFlQ6q4WySrFZ09ZGYGX37m4Ll0EIO6BRYrrlRUVme1bW4akg40YXMn0yW82OMpB2WM2Cl7sEV8A8=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/74060/xR0JOlr8h88Umt7AIVWg+uDtWEAj45wjAUvSZI1nVUMUAadg7VUO3gbae5XGEcBqJXHGEvnareuSb5MewIz+pMiUrbNmphPzx3tRkX9yTp0=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.672,
-        "latitude": 36.0324
+        "longitude": 126.696,
+        "latitude": 35.4525
       },
-      "distanceKm": 3.015
+      "distanceKm": 1.949
     },
     {
-      "courseId": "kgba-7-17",
-      "courseName": "블루원상주CC",
-      "name": "[국도3] 상주 상주농협",
+      "courseId": "kgba-6-17",
+      "courseName": "골프존카운티 선운CC",
+      "name": "[국도23호선] 와촌교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/41256/DlJv6AW/mVP251Er2lsgmQjjFOspgAqA9gs6Z055xlfXrFOG2NZH6rAjxwn5qvJ5rIDfeXsC9buAzWZzvJkiiX1Ov+C+iQ2DzZL3ztoSI+E=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/73099/yQ5xASulUsq8fMhS1abXKbi7pNXu+6vgb8CkGUwgSp9Tb+a0HS+NAdbJM8rR6yr347XHM2xJm72RBGVT1yPlTiZ+l8qo6ZVooWFeRJgpDeM=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 128.151,
-        "latitude": 36.4098
+        "longitude": 126.69,
+        "latitude": 35.419
       },
-      "distanceKm": 0.74
+      "distanceKm": 2.157
     },
     {
-      "courseId": "kgba-7-17",
-      "courseName": "블루원상주CC",
-      "name": "[국도3] 상주 개운교차로",
+      "courseId": "kgba-6-17",
+      "courseName": "골프존카운티 선운CC",
+      "name": "[국도23호선] 남고창교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/41728/flU3a1unRXT1d9i/yuC35Csa4U2rXJsd03OmLMDeVQUeVmqKpv+oYxw8gsG6PdhAy6gH7UQ2xbefsF53Ad9e6qJggOau5t+gx6L0D+dN5Y4=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/74059/e7acCtHP8HsvU++y9oj7orqF5z7pGlMAYkqP3VdegWsZndp/W8r46MfB8Ujdin5N9UoJJUngNukrr2qMBimcNYfjAunNfdNNqIg1n7ht9tk=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 128.149,
-        "latitude": 36.4009
+        "longitude": 126.676,
+        "latitude": 35.4043
       },
-      "distanceKm": 1.439
+      "distanceKm": 4.218
     },
     {
-      "courseId": "kgba-7-17",
-      "courseName": "블루원상주CC",
-      "name": "[국도3] 상주 북천교사거리",
+      "courseId": "kgba-6-19",
+      "courseName": "고창CC",
+      "name": "[국도23호선] 세곡삼거리",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/41260/2xFpa2u4UCJDDxpGf+L63r3+tjknDAaKCVmdLbM+SndxuG9Wvzd/mnw122aDyzpP2TF2UFWqE3IEMAdGI78gooJLvZlCPE7BRiQ8dAIaMy8=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/74060/xR0JOlr8h88Umt7AIVWg+uDtWEAj45wjAUvSZI1nVUMUAadg7VUO3gbae5XGEcBqJXHGEvnareuSb5MewIz+pMiUrbNmphPzx3tRkX9yTp0=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 128.151,
-        "latitude": 36.4234
+        "longitude": 126.696,
+        "latitude": 35.4525
       },
-      "distanceKm": 1.566
+      "distanceKm": 1.949
     },
     {
-      "courseId": "directory-224",
-      "courseName": "상주CC",
-      "name": "[국도3] 상주 상주농협",
+      "courseId": "kgba-6-19",
+      "courseName": "고창CC",
+      "name": "[국도23호선] 와촌교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/41256/DlJv6AW/mVP251Er2lsgmQjjFOspgAqA9gs6Z055xlfXrFOG2NZH6rAjxwn5qvJ5rIDfeXsC9buAzWZzvJkiiX1Ov+C+iQ2DzZL3ztoSI+E=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/73099/yQ5xASulUsq8fMhS1abXKbi7pNXu+6vgb8CkGUwgSp9Tb+a0HS+NAdbJM8rR6yr347XHM2xJm72RBGVT1yPlTiZ+l8qo6ZVooWFeRJgpDeM=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 128.151,
-        "latitude": 36.4098
+        "longitude": 126.69,
+        "latitude": 35.419
       },
-      "distanceKm": 0.74
+      "distanceKm": 2.157
     },
     {
-      "courseId": "directory-224",
-      "courseName": "상주CC",
-      "name": "[국도3] 상주 개운교차로",
+      "courseId": "kgba-6-19",
+      "courseName": "고창CC",
+      "name": "[국도23호선] 남고창교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/41728/flU3a1unRXT1d9i/yuC35Csa4U2rXJsd03OmLMDeVQUeVmqKpv+oYxw8gsG6PdhAy6gH7UQ2xbefsF53Ad9e6qJggOau5t+gx6L0D+dN5Y4=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/74059/e7acCtHP8HsvU++y9oj7orqF5z7pGlMAYkqP3VdegWsZndp/W8r46MfB8Ujdin5N9UoJJUngNukrr2qMBimcNYfjAunNfdNNqIg1n7ht9tk=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 128.149,
-        "latitude": 36.4009
+        "longitude": 126.676,
+        "latitude": 35.4043
       },
-      "distanceKm": 1.439
+      "distanceKm": 4.218
     },
     {
-      "courseId": "directory-224",
-      "courseName": "상주CC",
-      "name": "[국도3] 상주 북천교사거리",
+      "courseId": "directory-107",
+      "courseName": "익산CC",
+      "name": "[국도27호선] 익산 장신교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/41260/2xFpa2u4UCJDDxpGf+L63r3+tjknDAaKCVmdLbM+SndxuG9Wvzd/mnw122aDyzpP2TF2UFWqE3IEMAdGI78gooJLvZlCPE7BRiQ8dAIaMy8=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/74072/sJqjzyzrifmSUYE4Z1W8FekCgntqWVXi5O/2KA2Oi8FQK+s2VIhPga+hZC4mVFWUEYVHZubspjPK3kp43AvB0PNyOCKsEyGPx/Q8HOT2aIk=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 128.151,
-        "latitude": 36.4234
+        "longitude": 126.916,
+        "latitude": 35.9539
       },
-      "distanceKm": 1.566
+      "distanceKm": 3.811
     },
     {
-      "courseId": "directory-367",
-      "courseName": "골프존카운티 천안",
-      "name": "[국도 21호선] 아산 휴대리",
+      "courseId": "directory-107",
+      "courseName": "익산CC",
+      "name": "백구소공원 월남참전기념비",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/9032/P/TIQoHhyZPvcPADl0LsSUy0vVEDMIkFZPr739IPtrW8gBbzING7AGLKZXJtOwrmVmrwFZaWfNU+2zjEW94J6j5RITxt0sdx570KBt0EZnU=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/73885/40yiQVIE82MpaIAVMmv1h7AzK33Dc84d5VSsmJWeid3lmHL2VHto1xUZi2lh6y2ay/m5+acbpRgwdvbUkmyFm4jKQA7DMXZ0vW2lHvLOdjc=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.113,
-        "latitude": 36.7847
+        "longitude": 126.948,
+        "latitude": 35.9079
       },
-      "distanceKm": 3.378
+      "distanceKm": 4.625
     },
     {
-      "courseId": "kgba-1-11",
-      "courseName": "용평CC",
-      "name": "[영동선] 대관령1터널(강릉)-외부",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/8298/rHgnh++rZsXgkXluuESo1aZHkHAYlTISUMSKrEHir/7lCUr5dcXm+PP8CtwM0vVnNsfMYXe+xzh7gsJxq9jxfbQWrc6T5R30aEMSA+AvetM=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.728,
-        "latitude": 37.6698
-      },
-      "distanceKm": 2.881
-    },
-    {
-      "courseId": "kgba-1-11",
-      "courseName": "용평CC",
-      "name": "[영동선] 횡계리",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/2649/brmvg5Pqo4Z4GHj1vTkKI3k+ZSUewyhfImo5IqdPpyAfBo4kQ0HRjNYCkoJOYnguesafpXRaRjab1IOFh6axPIXgEV7/odj0HYX7EOVACzA=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.713,
-        "latitude": 37.6781
-      },
-      "distanceKm": 3.09
-    },
-    {
-      "courseId": "kgba-1-11",
-      "courseName": "용평CC",
-      "name": "[영동선] 횡계2교",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/3734/yLAt6s6T+4LOfPOzciwLy/oFjiq4rNGWiFH3EF32XQViQYusXHLbzKfgZZH47PywjmhXuUrt3vKk9X23yBwjSz1kNv9LBo1WjULIT6WoYmM=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.707,
-        "latitude": 37.6794
-      },
-      "distanceKm": 3.167
-    },
-    {
-      "courseId": "kgba-1-16",
-      "courseName": "알펜시아CC",
-      "name": "[영동선] 차항리",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/8002/fLmMk+wSsNY0EyYx8VQcelLyL7cL0r3070k/8486Ih0A71M0ZueibOFUnxOxJ1sEG/k4jrEOM0DvZqOsVTbu7F4QO1AQjC6fuXmp4IMlmC0=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.679,
-        "latitude": 37.6798
-      },
-      "distanceKm": 2.327
-    },
-    {
-      "courseId": "kgba-1-16",
-      "courseName": "알펜시아CC",
-      "name": "[영동선] 대관령",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/2211/kLObjl+H9NWRrKnMZh9kg2NuEaCEG8c+VdYT91XDNFc/QNzu4WzLaGlflXwXOii9iVkaoO2VBb756DSUDE9W/pgKee1cgKiM6tARh8HApjk=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.696,
-        "latitude": 37.6789
-      },
-      "distanceKm": 2.426
-    },
-    {
-      "courseId": "kgba-1-16",
-      "courseName": "알펜시아CC",
-      "name": "[영동선] 횡계2교",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/3734/yLAt6s6T+4LOfPOzciwLy/oFjiq4rNGWiFH3EF32XQViQYusXHLbzKfgZZH47PywjmhXuUrt3vKk9X23yBwjSz1kNv9LBo1WjULIT6WoYmM=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.707,
-        "latitude": 37.6794
-      },
-      "distanceKm": 3.019
-    },
-    {
-      "courseId": "directory-077",
-      "courseName": "소노펠리체CC 비발디파크",
-      "name": "[국도44] 홍천 갈마곡교차로",
+      "courseId": "directory-108",
+      "courseName": "군산CC",
+      "name": "[국도21호선] 옥산2교",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/71597/mjP5YJTpHJIa7kVT/45tzga76IepO/OAoU37oDNjOfXaMAtLFuJ6fhdbqmzbd37leUncmCollpgDsFdZvFGxozuuUtFYc3Sx3+zCAZQ/1V8=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/73878/3XxwalCZ2BDgGBl0WxK/xTC/L3bFnV+F89jK1/xntGBSjQj8xa2kq0ivdXhX7Ti8AyOZMf+YXvE7PhBdjr1IoO3rREmGSJQmj/vEfve0f5U=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.895,
-        "latitude": 37.6893
+        "longitude": 126.728,
+        "latitude": 35.9433
       },
-      "distanceKm": 1.036
+      "distanceKm": 2.803
     },
     {
-      "courseId": "directory-077",
-      "courseName": "소노펠리체CC 비발디파크",
-      "name": "[국도44] 홍천 연봉리",
+      "courseId": "directory-108",
+      "courseName": "군산CC",
+      "name": "[국도4호선] 군산 동백대교2 (군산)",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/79760/Vmx26Q5SyFWlQd7Bx1qCsJ1tYU2nZvRQJJSjrICVzf3um0MwNH11gzg4+fI/TEwpBBLtMrvOtXlZC4P+XGx9FAaDyhsWjbn2jIdeXCXEGGs=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/72988/0Ab0/se+olO26ply5GVSgSAIFrqh7sXHFZfq0dO9J526c4cf53LGpCdvBLRY4egQRI3TqiDP66Z0XX06drDhcVSSYadBVyxlGjpbeP+10rk=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.884,
-        "latitude": 37.6827
+        "longitude": 126.707,
+        "latitude": 36.0001
       },
-      "distanceKm": 1.661
+      "distanceKm": 4.514
     },
     {
-      "courseId": "directory-077",
-      "courseName": "소노펠리체CC 비발디파크",
-      "name": "[국도44] 홍천 검율교차로",
+      "courseId": "directory-108",
+      "courseName": "군산CC",
+      "name": "[국도27호선] 군산 고봉교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/79761/pTnna07hmRhy5l8QpQjcPuCF4ojjLnFw0w3A3dqmXIEuhO6WXh/OcZNL6lk1n/jGAaBIA5CFQ31Fc9gt3GWsS4HPA9YH7TkL6jt4IRUkmo0=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/71269/ujWjod5QaiUzA1/hh2ez9NhaqOGvfx9IM4PRsbLMnQshOcSgAG7LV/0l2EkUvkKNScA3cVb0+u/7Z2d6HaIpVJudsPI0lv5Br0WxeI6RNV8=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.911,
-        "latitude": 37.6964
+        "longitude": 126.78,
+        "latitude": 35.9889
       },
-      "distanceKm": 1.965
+      "distanceKm": 4.557
     },
     {
-      "courseId": "kgba-2-18",
-      "courseName": "서서울CC",
-      "name": "[서울문산선]아동육교",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/5707/M1QNR/cCZhvYFnGjWI2HqAWLqFtdnwbhM2IpAQxSM84g9WKybZZHOagzYr4FdXg5sNvXb2NAWw6WSeSt2vmvIQQZy200iFSjZmZb8fGVdn8=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.791,
-        "latitude": 37.7578
-      },
-      "distanceKm": 1.009
-    },
-    {
-      "courseId": "directory-065",
-      "courseName": "인서울27골프클럽",
-      "name": "[경인선] 도당",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/2487/nlddh6vsPTzTw8GPSM5eMANp94iKdT80ihVDPBu8AMTugewtc0VBNoNZNkUJuIxrriTnF5HOmsU3teS60Dgryok4NRSqm9FaG2j96hYpu8I=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.794,
-        "latitude": 37.5225
-      },
-      "distanceKm": 2.356
-    },
-    {
-      "courseId": "directory-065",
-      "courseName": "인서울27골프클럽",
-      "name": "[경인선] 도당육교",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/3779/4JgyRp77nlSNoQvCZZqcR4Vg4n5QwUCTk4Lpb0qWdG/VhzMJ9wd9Fg0COkBTAAwuGxVXKJ1ruz7CsW9D8b6ERWK79OIim6lw5eCGxAIM1ZQ=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.791,
-        "latitude": 37.5226
-      },
-      "distanceKm": 2.398
-    },
-    {
-      "courseId": "directory-110",
-      "courseName": "골프존카운티 드래곤",
-      "name": "[국도24호선] 남원IC교차로",
+      "courseId": "directory-115",
+      "courseName": "웅포CC",
+      "name": "[국도27호선] 익산 장신교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/73991/F8k8PefsNuCq8mjMcWJc93quF6+xriPZ8sDS5jUYSS0/T5MaHC0raZEvKKCNBAdSWTVdeCpsmlQyFunZVBIazZbvT9Mh7jIG8E/ZZLU3Nqg=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/74072/sJqjzyzrifmSUYE4Z1W8FekCgntqWVXi5O/2KA2Oi8FQK+s2VIhPga+hZC4mVFWUEYVHZubspjPK3kp43AvB0PNyOCKsEyGPx/Q8HOT2aIk=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.4,
-        "latitude": 35.4262
+        "longitude": 126.916,
+        "latitude": 35.9539
       },
-      "distanceKm": 1.398
+      "distanceKm": 3.811
     },
     {
-      "courseId": "directory-110",
-      "courseName": "골프존카운티 드래곤",
-      "name": "[국도 19호선] 남원 용담교",
+      "courseId": "directory-115",
+      "courseName": "웅포CC",
+      "name": "백구소공원 월남참전기념비",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/4763/mD+Rhdr8ZIIFxvQv2d2FA5JZ52CVN5AgMfSJRy2Di0imdXmwvMOxbsnZqTl5DNahch8zomwdv3NKMuwD8m6N9iCPU7I5fdadkZocAacxI+8=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/73885/40yiQVIE82MpaIAVMmv1h7AzK33Dc84d5VSsmJWeid3lmHL2VHto1xUZi2lh6y2ay/m5+acbpRgwdvbUkmyFm4jKQA7DMXZ0vW2lHvLOdjc=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 127.416,
-        "latitude": 35.413
+        "longitude": 126.948,
+        "latitude": 35.9079
       },
-      "distanceKm": 2.35
+      "distanceKm": 4.625
     },
     {
-      "courseId": "directory-171",
-      "courseName": "진해CC",
-      "name": "[국도2] 창원 석동1교",
+      "courseId": "directory-115",
+      "courseName": "웅포CC",
+      "name": "[국도27호선] 익산 신평교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/41656/a9dXWQMrXxmXdpx9xKW2tq36dxNO9rInJvQ2+u8WqL3+blR4gwkg1n4Rq2YRiD7HqW3ZMAuvbYLf0dv4UihQGfcNnavcoBrKXqLoSz2AMsw=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/74078/UOpyo5hq0x07BjJAdSmaHqvYZq547tlOIBxS7YnmoQ3pVrWQn816cy1Ht83XtbnsPyv8ls4G3k1kEEfenVrZEotnLz5NuDe+OB6j8p0+wPQ=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 128.701,
-        "latitude": 35.1641
+        "longitude": 126.987,
+        "latitude": 35.9118
       },
-      "distanceKm": 3.511
+      "distanceKm": 4.872
     },
     {
-      "courseId": "directory-237",
-      "courseName": "진해신항CC",
-      "name": "[국도2] 창원 석동1교",
+      "courseId": "directory-268",
+      "courseName": "화순엘리체CC",
+      "name": "[국도 22호선] 교리교차로",
       "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/41656/a9dXWQMrXxmXdpx9xKW2tq36dxNO9rInJvQ2+u8WqL3+blR4gwkg1n4Rq2YRiD7HqW3ZMAuvbYLf0dv4UihQGfcNnavcoBrKXqLoSz2AMsw=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/4775/jNJ+XfJQOJ4hO64m5jPlKAEvwR5XhgU7H14vu6GoQdrYGd1ClcGZ6qKDm+A4OowCrWPkRwwEZdpkRlq4aSSGOMzdN7YJCGjefB4NOZgvHRk=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 128.701,
-        "latitude": 35.1641
+        "longitude": 126.977,
+        "latitude": 35.0681
       },
-      "distanceKm": 3.511
+      "distanceKm": 0.952
+    },
+    {
+      "courseId": "directory-281",
+      "courseName": "무안CC",
+      "name": "[국도 77호선] 팔학교차로",
+      "roadType": "국도",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/9561/P8V1a9M7F7srQmt9gqGO6EfGC1hmeJU2xz58VxQ9ZyfPEYywRpTOfa8tPIwQ1RGCVIgbU21gpiNjSgAtFEFBWn7ziI5Iw8OqdAh3liJjTWA=/ZS/ZSze!hls",
+      "coordinates": {
+        "longitude": 126.349,
+        "latitude": 34.9611
+      },
+      "distanceKm": 4.781
+    },
+    {
+      "courseId": "directory-282",
+      "courseName": "웨스트오션CC",
+      "name": "[국도 1호선] 무안 교촌IC",
+      "roadType": "국도",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/4326/TxKslXcXGBnJtz/1eDSFuCQoIdBiVbjE6fDTbREtn05WWsQszEHB7DcfH2wxszz65Bjos5uDY+wNNH7N4QWCz5rxollb0ovycZBjRx1zg9A=/ZS/ZSze!hls",
+      "coordinates": {
+        "longitude": 126.463,
+        "latitude": 34.9969
+      },
+      "distanceKm": 1.853
+    },
+    {
+      "courseId": "directory-282",
+      "courseName": "웨스트오션CC",
+      "name": "[국도24호선] 무안 도산삼거리.",
+      "roadType": "국도",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/74005/dg+e4dIKt+43VTyxV5wgJZvSmcEPa5K0WRhUdgDoV96fF0leOPWtavUqNK0XXpUphsc5HVfMiKpJCTVdg0GZsMwPdhHpwpajvXcJxtXR6tk=/ZS/ZSze!hls",
+      "coordinates": {
+        "longitude": 126.456,
+        "latitude": 35.0248
+      },
+      "distanceKm": 4.49
     }
   ],
   "results": [
     {
       "tile": [
         1,
-        0
-      ],
-      "roadType": "고속도로",
-      "status": "http-error",
-      "httpStatus": 502,
-      "error": "HTTP Error 502: Bad Gateway",
-      "responsePreview": "{\"error\":\"ITS CCTV upstream connection failed\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"failureName\":\"TimeoutError\",\"elapsedMs\":25000}"
-    },
-    {
-      "tile": [
-        1,
         1
       ],
       "roadType": "고속도로",
       "status": "http-error",
       "httpStatus": 502,
       "error": "HTTP Error 502: Bad Gateway",
-      "responsePreview": "{\"error\":\"ITS CCTV returned a non-JSON response\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"upstreamStatus\":522,\"upstreamStatusText\":\"<none>\",\"upstreamContentType\":\"text/plain; charset=UTF-8\",\"upstreamServer\":\"cloudflare\",\"upstreamCfRay\":\"a66c37b60fe90784-IAD\",\"elapsedMs\":19429,\"responsePreview\":\"error code: 522\\n\"}"
+      "responsePreview": "{\"error\":\"ITS CCTV upstream connection failed\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"failureName\":\"TimeoutError\",\"elapsedMs\":25001}"
     },
     {
       "tile": [
-        1,
-        1
-      ],
-      "roadType": "국도",
-      "status": "http-error",
-      "httpStatus": 502,
-      "error": "HTTP Error 502: Bad Gateway",
-      "responsePreview": "{\"error\":\"ITS CCTV returned a non-JSON response\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"upstreamStatus\":522,\"upstreamStatusText\":\"<none>\",\"upstreamContentType\":\"text/plain; charset=UTF-8\",\"upstreamServer\":\"cloudflare\",\"upstreamCfRay\":\"a66c3a3c7cf64ba7-IAD\",\"elapsedMs\":19628,\"responsePreview\":\"error code: 522\\n\"}"
-    },
-    {
-      "tile": [
-        1,
+        2,
         2
       ],
       "roadType": "국도",
       "status": "http-error",
       "httpStatus": 502,
       "error": "HTTP Error 502: Bad Gateway",
+      "responsePreview": "{\"error\":\"ITS CCTV upstream connection failed\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"failureName\":\"TimeoutError\",\"elapsedMs\":25001}"
+    },
+    {
+      "tile": [
+        2,
+        1
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway",
       "responsePreview": "{\"error\":\"ITS CCTV upstream connection failed\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"failureName\":\"TimeoutError\",\"elapsedMs\":25000}"
     },
     {
       "tile": [
-        1,
+        2,
+        1
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway",
+      "responsePreview": "{\"error\":\"ITS CCTV returned a non-JSON response\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"upstreamStatus\":522,\"upstreamStatusText\":\"<none>\",\"upstreamContentType\":\"text/plain; charset=UTF-8\",\"upstreamServer\":\"cloudflare\",\"upstreamCfRay\":\"a66c5cb0da9d6e6f-DFW\",\"elapsedMs\":19664,\"responsePreview\":\"error code: 522\\n\"}"
+    },
+    {
+      "tile": [
+        2,
+        3
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway",
+      "responsePreview": "{\"error\":\"ITS CCTV returned a non-JSON response\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"upstreamStatus\":522,\"upstreamStatusText\":\"<none>\",\"upstreamContentType\":\"text/plain; charset=UTF-8\",\"upstreamServer\":\"cloudflare\",\"upstreamCfRay\":\"a66c5d23cee2d3be-ATL\",\"elapsedMs\":19566,\"responsePreview\":\"error code: 522\\n\"}"
+    },
+    {
+      "tile": [
+        2,
         3
       ],
       "roadType": "국도",
       "status": "http-error",
       "httpStatus": 502,
       "error": "HTTP Error 502: Bad Gateway",
-      "responsePreview": "{\"error\":\"ITS CCTV returned a non-JSON response\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"upstreamStatus\":522,\"upstreamStatusText\":\"<none>\",\"upstreamContentType\":\"text/plain; charset=UTF-8\",\"upstreamServer\":\"cloudflare\",\"upstreamCfRay\":\"a66c3e0b7861481c-IAD\",\"elapsedMs\":19602,\"responsePreview\":\"error code: 522\\n\"}"
+      "responsePreview": "{\"error\":\"ITS CCTV returned a non-JSON response\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"upstreamStatus\":522,\"upstreamStatusText\":\"<none>\",\"upstreamContentType\":\"text/plain; charset=UTF-8\",\"upstreamServer\":\"cloudflare\",\"upstreamCfRay\":\"a66c5f864aebebc5-IAD\",\"elapsedMs\":19573,\"responsePreview\":\"error code: 522\\n\"}"
+    },
+    {
+      "tile": [
+        3,
+        1
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway",
+      "responsePreview": "{\"error\":\"ITS CCTV upstream connection failed\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"failureName\":\"TimeoutError\",\"elapsedMs\":25000}"
+    },
+    {
+      "tile": [
+        3,
+        1
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway",
+      "responsePreview": "{\"error\":\"ITS CCTV returned a non-JSON response\",\"endpoint\":\"https://openapi.its.go.kr:9443/cctvInfo\",\"upstreamStatus\":522,\"upstreamStatusText\":\"<none>\",\"upstreamContentType\":\"text/plain; charset=UTF-8\",\"upstreamServer\":\"cloudflare\",\"upstreamCfRay\":\"a66c61996b3c6589-IAD\",\"elapsedMs\":19718,\"responsePreview\":\"error code: 522\\n\"}"
     }
   ],
   "summary": {
-    "tilesQueried": 9,
-    "newCameras": 30,
-    "requestErrors": 5,
+    "tilesQueried": 8,
+    "newCameras": 24,
+    "requestErrors": 8,
     "authorizationErrors": 0
   }
 }
