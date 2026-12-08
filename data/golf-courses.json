@@ -6111,7 +6111,7 @@
       "name": "오크힐스CC",
       "region": "강원도",
       "city": "강원 원주시 지정면",
-      "address": "강원 원주시 지정면",
+      "address": "강원특별자치도 원주시 지정면 오크밸리2길 58",
       "provider": "오크힐스",
       "webcams": [],
       "roadCameras": [
@@ -39523,6 +39523,20 @@
       "cameraStatus": "nearby-road-cctv",
       "registrySource": "골프장별 실명 확인 · 오펠골프클럽 공식 홈페이지 및 주소 확인",
       "directoryStatus": "user-confirmed-distinct-course"
+    },
+    {
+      "id": "sonofelice-vivaldi-mountain",
+      "name": "소노펠리체CC 비발디파크 MOUNTAIN",
+      "region": "강원도",
+      "city": "강원 홍천군 서면",
+      "address": "강원특별자치도 홍천군 서면 한치골길 262",
+      "provider": "소노펠리체",
+      "webcams": [],
+      "roadCameras": [],
+      "cameraStatus": "camera-research-pending",
+      "registrySource": "소노펠리체CC 공식 홈페이지",
+      "directoryStatus": "official-verified",
+      "bookingPlatforms": []
     }
   ],
   "registryMetadata": {
