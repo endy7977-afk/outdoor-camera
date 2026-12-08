@@ -56,6 +56,10 @@ def get_json(url):
             with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as res:
                 return json.loads(res.read().decode("utf-8"))
         except urllib.error.HTTPError as exc:
+            try:
+                exc.response_preview = exc.read(1200).decode("utf-8", errors="replace")
+            except Exception:
+                exc.response_preview = ""
             last_error = exc
             # An authorization failure will not be fixed by retrying the same key.
             if exc.code in (401, 403):
@@ -170,6 +174,7 @@ def discover_tile(tile):
                 "tile": list(tile), "roadType": label,
                 "status": "http-error", "httpStatus": exc.code,
                 "error": str(exc)[:300],
+                "responsePreview": getattr(exc, "response_preview", "")[:1200],
             })
         except Exception as exc:
             errors.append({
