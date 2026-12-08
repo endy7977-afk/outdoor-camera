@@ -211,24 +211,14 @@ def main():
         if index % 50 == 0:
             print(f"Audited {index}/{len(courses)} | API calls: {api_calls}", flush=True)
 
-    report = {
-        "generatedAt": datetime.now(timezone.utc).isoformat(),
-        "provider": "Kakao Local API (live verification; response content not retained)",
+    counts = Counter(issue for row in report_rows for issue in row["issues"])
+    # Do not persist or print Kakao-derived place/address/coordinate results.
+    # Only aggregate issue counts are emitted to the ephemeral workflow log.
+    print(json.dumps({
         "totalCourses": len(courses),
         "flaggedCount": len(report_rows),
         "apiCalls": api_calls,
-        "issueCounts": Counter(issue for row in report_rows for issue in row["issues"]),
-        "flagged": report_rows,
-    }
-    Path("golf-course-address-audit.json").write_text(
-        json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-    )
-    counts = Counter(issue for row in report_rows for issue in row["issues"])
-    print(json.dumps({
-        "total": len(courses),
-        "flagged": len(report_rows),
-        "apiCalls": api_calls,
-        "issueTypes": counts,
+        "issueCounts": dict(counts),
     }, ensure_ascii=False))
 
 
