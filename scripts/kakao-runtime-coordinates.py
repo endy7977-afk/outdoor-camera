@@ -1,6 +1,5 @@
 import json
 import os
-import re
 import time
 import urllib.parse
 import urllib.request
@@ -33,23 +32,24 @@ def request_json(url):
     with urllib.request.urlopen(req, timeout=20) as response:
         return json.loads(response.read().decode("utf-8"))
 
-def normalize(value):
-    return re.sub(r"\\s+", "", str(value or ""))
-
 def region_matches(course, address):
     region = str(course.get("region") or "").strip()
     if not region:
         return True
-    aliases = REGION_ALIASES.get(region, ())
-    return region in address or any(alias in address for alias in aliases)
+    return region in address or any(x in address for x in REGION_ALIASES.get(region, ()))
 
 def city_token(value):
-    match = re.search(r"([가-힣]+(?:시|군|구))", str(value or ""))
-    return match.group(1) if match else ""
+    value = str(value or "")
+    for suffix in ("시", "군", "구"):
+        pos = value.find(suffix)
+        if pos >= 0:
+            start = max(value.rfind(" ", 0, pos), value.rfind("도", 0, pos)) + 1
+            return value[start:pos + 1]
+    return ""
 
 def city_matches(course, address):
     expected = city_token(course.get("city"))
-    return not expected or expected in address
+    return not expected or expected in "".join(address.split())
 
 def camera_count(course):
     return len(course.get("webcams") or []) + len(course.get("roadCameras") or [])
@@ -62,26 +62,18 @@ def main():
     for index, course in enumerate(courses, 1):
         course_id = course.get("id")
         address = str(course.get("address") or "").strip()
-        region = str(course.get("region") or "").strip()
-        city = str(course.get("city") or "").strip()
-
-        # Kakao is used only to geocode the already-recorded address.
-        # Course-name keyword search is intentionally not used for address verification.
         if not address:
             results.append({"id": course_id, "status": "missing-address"})
             continue
-
         try:
             delay = 0.35 - (time.monotonic() - last_call)
             if delay > 0:
                 time.sleep(delay)
-
             payload = request_json(
                 "https://dapi.kakao.com/v2/local/search/address.json?" +
                 urllib.parse.urlencode({"query": address, "size": 10})
             )
             last_call = time.monotonic()
-
             matches = {}
             for item in payload.get("documents", []):
                 road = item.get("road_address") or {}
@@ -99,7 +91,6 @@ def main():
                 except (KeyError, TypeError, ValueError):
                     continue
                 matches[point] = found_text
-
             if len(matches) == 1:
                 (longitude, latitude), _ = next(iter(matches.items()))
                 coords[course_id] = {"latitude": latitude, "longitude": longitude}
@@ -109,16 +100,11 @@ def main():
             else:
                 results.append({"id": course_id, "status": "not-found"})
         except Exception as exc:
-            results.append({
-                "id": course_id,
-                "status": "lookup-error",
-                "errorType": type(exc).__name__,
-            })
-
+            results.append({"id": course_id, "status": "lookup-error", "errorType": type(exc).__name__})
         if index % 25 == 0:
-            print("Progress: " + str(index) + "/" + str(len(courses)), flush=True)
+            print(f"Progress: {index}/{len(courses)}", flush=True)
 
-    OUT.write_text(json.dumps(coords, ensure_ascii=False) + "\\n", encoding="utf-8")
+    OUT.write_text(json.dumps(coords, ensure_ascii=False), encoding="utf-8")
     summary = {
         "eligible": len(courses),
         "matched": len(coords),
@@ -130,9 +116,9 @@ def main():
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "summary": summary,
         "results": results,
-        "coordinateRetention": "Kakao coordinates are temporary workflow-run data and are not committed or included in artifacts.",
-        "geocodingPolicy": "Address API only. No Kakao keyword search or golf-course name matching is used.",
-    }, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        "coordinateRetention": "Temporary workflow-run data only; never committed or included in artifacts.",
+        "geocodingPolicy": "Kakao address API only; no keyword search or golf-course name matching.",
+    }, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False))
 
 if __name__ == "__main__":
