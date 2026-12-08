@@ -41,7 +41,7 @@ jobs:
           SGIS_COMMERCIAL_USE_APPROVED: \${{ vars.SGIS_COMMERCIAL_USE_APPROVED }}
         run: python scripts/enrich-golf-course-addresses.py
       - name: Commit verified addresses, coordinates, and status report
-        if: always()
+        if: always() && steps.checkout.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
