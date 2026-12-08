@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: golf-course-address-audit
+  cancel-in-progress: true
+
 jobs:
   audit:
     runs-on: ubuntu-latest
@@ -33,7 +37,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add golf-course-address-audit.json golf-course-kakao-cache.json
+          git add golf-course-address-audit.json
           if git diff --cached --quiet; then
             echo "No report changes."
           else
