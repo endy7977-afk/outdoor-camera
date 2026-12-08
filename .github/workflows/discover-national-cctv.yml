@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - 'scripts/discover-national-cctv.py'
+      - 'scripts/kakao-runtime-coordinates.py'
       - 'data/golf-courses.json'
       - '.github/workflows/discover-national-cctv.yml'
 
@@ -29,7 +30,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Discover national-road and expressway CCTV for every geocoded course
+      - name: Resolve temporary Kakao coordinates for courses needing CCTV
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+        run: python scripts/kakao-runtime-coordinates.py
+      - name: Discover national-road and expressway CCTV using temporary coordinates
         run: python scripts/discover-national-cctv.py
       - name: Commit discovered CCTV and report
         if: always() && steps.checkout.outcome == 'success'
