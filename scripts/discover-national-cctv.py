@@ -213,6 +213,63 @@ with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
         completed += 1
         print(f"Progress: {completed}/{len(tiles)} geographic tiles", flush=True)
 
+
+# Retry only failed tile/road-type requests. Successful responses are retained,
+# so a transient ITS 502/522 does not force a full rediscovery or replace cameras.
+retry_recovered = []
+for retry_round in range(1, 3):
+    pending = list(results)
+    if not pending:
+        break
+    still_failed = []
+    for failure in pending:
+        tile = tuple(failure.get("tile") or [])
+        road_label = failure.get("roadType")
+        if len(tile) != 2 or road_label not in ("고속도로", "국도"):
+            still_failed.append(failure)
+            continue
+        min_x, max_x, min_y, max_y = tile_bounds(tile)
+        road_type = "ex" if road_label == "고속도로" else "its"
+        params = {
+            "minX": min_x, "maxX": max_x,
+            "minY": min_y, "maxY": max_y,
+            "type": road_type,
+        }
+        endpoint = WORKER + "/cctv?" + urllib.parse.urlencode(params)
+        try:
+            payload = get_json(endpoint)
+            tile_data.setdefault(tile, []).extend(parse_candidates(payload, road_label))
+            retry_recovered.append({
+                "tile": list(tile), "roadType": road_label,
+                "retryRound": retry_round, "status": "recovered",
+            })
+        except urllib.error.HTTPError as exc:
+            try:
+                exc.response_preview = exc.read(1200).decode("utf-8", errors="replace")
+            except Exception:
+                exc.response_preview = ""
+            still_failed.append({
+                "tile": list(tile), "roadType": road_label,
+                "status": "http-error", "httpStatus": exc.code,
+                "error": str(exc)[:300],
+                "responsePreview": getattr(exc, "response_preview", "")[:1200],
+                "retryRound": retry_round,
+            })
+        except Exception as exc:
+            still_failed.append({
+                "tile": list(tile), "roadType": road_label,
+                "status": "request-failed", "error": str(exc)[:300],
+                "retryRound": retry_round,
+            })
+        time.sleep(1)
+    results = still_failed
+    print(
+        f"ITS failed-request retry {retry_round}: "
+        f"{len(retry_recovered)} recovered, {len(results)} still failing",
+        flush=True,
+    )
+
+
 added = []
 for tile, tile_courses in courses_by_tile.items():
     candidates = tile_data.get(tile, [])
@@ -297,10 +354,12 @@ report = {
     "registrationRule": "Only national expressway/national-road ITS API feeds; no local-government CCTV. API-listed cameras are registered without browser playback verification, as requested.",
     "added": added,
     "results": results,
+    "retryRecovered": retry_recovered,
     "summary": {
         "tilesQueried": len(tiles),
         "newCameras": len(added),
         "requestErrors": len(results),
+        "retryRecovered": len(retry_recovered),
         "authorizationErrors": len(auth_errors),
     },
 }
