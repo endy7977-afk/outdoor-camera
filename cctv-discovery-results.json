@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T04:14:16.362747+00:00",
-  "coursesEligibleForSelection": 0,
+  "generatedAt": "2026-12-08T04:33:55.994761+00:00",
+  "coursesEligibleForSelection": 81,
   "coursesWithThreeExistingCamerasSkipped": 475,
-  "geographicTiles": 0,
-  "apiRequestsExpected": 0,
+  "geographicTiles": 9,
+  "apiRequestsExpected": 18,
   "queryConcurrency": 2,
   "requestTimeoutSeconds": 30,
   "requestAttempts": 4,
@@ -15,11 +15,192 @@
   "maxNearbyDistanceKm": 5.0,
   "registrationRule": "Only national expressway/national-road ITS API feeds; no local-government CCTV. API-listed cameras are registered without browser playback verification, as requested.",
   "added": [],
-  "results": [],
+  "results": [
+    {
+      "tile": [
+        1,
+        0
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        0
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        1
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        1
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        2
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        2
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        3
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        3
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        2,
+        1
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        2,
+        1
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        2,
+        2
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        2,
+        2
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        2,
+        3
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        2,
+        3
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        3,
+        1
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        3,
+        1
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        3,
+        3
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        3,
+        3
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    }
+  ],
   "summary": {
-    "tilesQueried": 0,
+    "tilesQueried": 9,
     "newCameras": 0,
-    "requestErrors": 0,
+    "requestErrors": 18,
     "authorizationErrors": 0
   }
 }
