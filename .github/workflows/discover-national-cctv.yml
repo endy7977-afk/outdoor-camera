@@ -1,15 +1,23 @@
-name: Discover CCTV for Opel and Nobel golf courses
+name: Discover national CCTV for all golf courses
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/discover-national-cctv.py'
+      - '.github/workflows/discover-national-cctv.yml'
 
 permissions:
   contents: write
 
+concurrency:
+  group: national-cctv-discovery
+  cancel-in-progress: false
+
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -19,9 +27,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Discover national-road and expressway CCTV within 5 km
-        env:
-          COURSE_IDS: gunwi-opel,goryeong-opel,miryang-nobel
+      - name: Discover national-road and expressway CCTV for every geocoded course
         run: python scripts/discover-national-cctv.py
       - name: Commit discovered CCTV and report
         if: always()
@@ -32,14 +38,14 @@ jobs:
           if git diff --cached --quiet; then
             echo "No CCTV data changes."
           else
-            git commit -m "Add nearby national CCTV for Opel and Nobel courses"
+            git commit -m "Discover nearby national CCTV for all golf courses"
             git push
           fi
       - name: Upload discovery report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: opel-nobel-cctv-discovery
+          name: national-cctv-discovery
           path: cctv-discovery-results.json
           if-no-files-found: warn
           retention-days: 14
