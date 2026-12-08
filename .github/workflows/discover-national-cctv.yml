@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - 'scripts/discover-national-cctv.py'
+      - 'data/golf-courses.json'
       - '.github/workflows/discover-national-cctv.yml'
 
 permissions:
