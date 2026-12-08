@@ -6111,7 +6111,7 @@
       "name": "오크힐스CC",
       "region": "강원도",
       "city": "강원 원주시 지정면",
-      "address": "강원특별자치도 원주시 지정면 오크밸리2길 58",
+      "address": "강원 원주시 지정면",
       "provider": "오크힐스",
       "webcams": [],
       "roadCameras": [
@@ -28562,13 +28562,13 @@
       "name": "소노펠리체CC 비발디파크 WEST",
       "region": "강원도",
       "city": "강원 홍천군 서면",
-      "address": "강원 홍천군 서면",
+      "address": "강원특별자치도 홍천군 서면 한치골길 200",
       "provider": "소노펠리체CC 비발디파크 WEST",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "registrySource": "소노펠리체 컨트리클럽 공식 홈페이지",
+      "directoryStatus": "official-verified"
     },
     {
       "id": "directory-339",
@@ -28861,8 +28861,8 @@
       "id": "directory-344",
       "name": "소노펠리체CC 델피노",
       "region": "강원도",
-      "city": "강원 고성군",
-      "address": "강원 고성군",
+      "city": "강원 고성군 토성면",
+      "address": "강원특별자치도 고성군 토성면 미시령옛길 1153",
       "provider": "소노펠리체CC 델피노",
       "webcams": [],
       "roadCameras": [
@@ -28906,8 +28906,8 @@
         }
       ],
       "cameraStatus": "nearby-road-cctv",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "registrySource": "소노펠리체 컨트리클럽 공식 홈페이지",
+      "directoryStatus": "official-verified"
     },
     {
       "id": "directory-345",
@@ -39534,8 +39534,8 @@
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
-      "registrySource": "소노펠리체CC 공식 홈페이지",
-      "directoryStatus": "official-verified",
+      "registrySource": "소노펠리체 공식 홈페이지에 9홀 코스로 등재. 2026년 미운영 안내 확인",
+      "directoryStatus": "candidate-unverified",
       "bookingPlatforms": []
     }
   ],
