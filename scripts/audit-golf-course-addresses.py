@@ -208,6 +208,11 @@ def main():
 
         if rec["issues"]:
             report_rows.append(rec)
+            print(json.dumps({
+                "courseId": rec["id"],
+                "courseName": name,
+                "issues": rec["issues"],
+            }, ensure_ascii=False), flush=True)
         if index % 50 == 0:
             print(f"Audited {index}/{len(courses)} | API calls: {api_calls}", flush=True)
 
