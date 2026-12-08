@@ -52,10 +52,17 @@ def province_matches(expected, address):
     return any(token in address for token in candidates)
 
 def city_county(value):
-    """Compare only si/gun/gu. Ignore eup/myeon/dong and province prefixes."""
+    """Return the first si/gun/gu after the province/metro prefix."""
     value = str(value or "")
-    match = re.search(r"([가-힣]+(?:시|군|구))", value)
-    return match.group(1) if match else ""
+    province_tokens = {
+        "서울특별시", "부산광역시", "대구광역시", "인천광역시",
+        "광주광역시", "대전광역시", "울산광역시", "세종특별자치시",
+        "경기도", "강원도", "강원특별자치도", "충청북도", "충청남도",
+        "전라북도", "전북특별자치도", "전라남도", "경상북도",
+        "경상남도", "제주특별자치도", "전남광주통합특별시",
+    }
+    matches = re.findall(r"[가-힣]+(?:시|군|구)", value)
+    return next((item for item in matches if item not in province_tokens), "")
 
 def main():
     issues = []
