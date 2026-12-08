@@ -13074,19 +13074,6 @@
       "coordinatesQuery": "전남 장성군 동화면"
     },
     {
-      "id": "kgba-6-06",
-      "name": "포라이즌(구.승주)CC",
-      "region": "전라남도",
-      "city": "순천시 별량면",
-      "address": "전라남도 순천시 별량면 오실길 333",
-      "provider": "포라이즌(구.승주)",
-      "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
-    },
-    {
       "id": "kgba-6-07",
       "name": "파인비치CC",
       "region": "전라남도",
@@ -18971,7 +18958,7 @@
     },
     {
       "id": "directory-111",
-      "name": "포라이즌CC",
+      "name": "포라이즌CC (구 승주CC)",
       "region": "전라남도",
       "city": "순천시",
       "address": "전라남도 순천시 별량면 오실길 333",
@@ -19037,7 +19024,7 @@
         }
       ],
       "cameraStatus": "nearby-road-cctv",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
+      "registrySource": "한국골프장경영협회 및 기존 골프장 목록 대조",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡",
