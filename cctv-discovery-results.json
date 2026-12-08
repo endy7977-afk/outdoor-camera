@@ -1,312 +1,20 @@
 {
-  "generatedAt": "2026-12-08T02:18:36.119221+00:00",
+  "generatedAt": "2026-12-08T02:41:55.486878+00:00",
   "coursesWithCoordinates": 596,
   "geographicTiles": 10,
   "apiRequestsExpected": 20,
-  "queryConcurrency": 4,
-  "requestTimeoutSeconds": 20,
-  "requestAttempts": 2,
+  "queryConcurrency": 2,
+  "requestTimeoutSeconds": 30,
+  "requestAttempts": 4,
+  "retryBackoffSeconds": [
+    2,
+    4,
+    8
+  ],
   "maxNearbyDistanceKm": 5.0,
   "registrationRule": "Only national expressway/national-road ITS API feeds; no local-government CCTV. API-listed cameras are registered without browser playback verification, as requested.",
-  "added": [
-    {
-      "courseId": "kgba-7-22",
-      "courseName": "문경CC",
-      "name": "문경 남호교차로",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/75088/tQDsY+x82pAGKxRl6viZGEJ1i+I/+ujk4MoxuL8ItrMGbSS7NsyU7YXjHmJ53Wi8kKDFw14OoMm6YkHRLgKHxfMx5BQIxZnyNme1zvohEaU=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.113,
-        "latitude": 36.7101
-      },
-      "distanceKm": 4.381
-    },
-    {
-      "courseId": "directory-463",
-      "courseName": "스타힐스CC",
-      "name": "[국도 45호선] 안성 양성교차로",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/5434/M94JXUANgigglk9YVEvV3gKeK6aBFvdPsnGryi/0SF4lJ4G3djTM4fsAw8Xd4dm7z4FW3IjcqqfTz66Dc+Xn0B1z4ez+RE2X/HAYn8OIrwI=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 127.208,
-        "latitude": 37.0719
-      },
-      "distanceKm": 1.795
-    },
-    {
-      "courseId": "directory-484",
-      "courseName": "한림안성CC",
-      "name": "[국도 45호선] 안성 양성교차로",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/5434/M94JXUANgigglk9YVEvV3gKeK6aBFvdPsnGryi/0SF4lJ4G3djTM4fsAw8Xd4dm7z4FW3IjcqqfTz66Dc+Xn0B1z4ez+RE2X/HAYn8OIrwI=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 127.208,
-        "latitude": 37.0719
-      },
-      "distanceKm": 1.561
-    },
-    {
-      "courseId": "directory-484",
-      "courseName": "한림안성CC",
-      "name": "[국도45] 용인 묘봉교",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/41245/vIP7kQVsQ+uMz8fkFbNaKSB0oMXQ70GgJlZftPGe1yW33toPa29OdIHSVnm/3tdIwJ3T1RuGs/9063OC3+HuqOGXQoCL3PCeOvUV3ndH9ak=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 127.213,
-        "latitude": 37.1198
-      },
-      "distanceKm": 4.031
-    },
-    {
-      "courseId": "golfzon-anseongw",
-      "courseName": "골프존카운티 안성W",
-      "name": "[국도 45호선] 안성 양성교차로",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/5434/M94JXUANgigglk9YVEvV3gKeK6aBFvdPsnGryi/0SF4lJ4G3djTM4fsAw8Xd4dm7z4FW3IjcqqfTz66Dc+Xn0B1z4ez+RE2X/HAYn8OIrwI=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 127.208,
-        "latitude": 37.0719
-      },
-      "distanceKm": 1.215
-    },
-    {
-      "courseId": "adonis",
-      "courseName": "아도니스CC",
-      "name": "[국도87호선] 아노니스CC 앞",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/74609/iTWK0QOToRipRO3WgO1xmVYvIlZ9s/dAVLuIjBmQrZGhMQGnXVIht34ITiXhPXT0Lqn1jiSkLxba9P86/aODfV0KVkVsncaPc0Yur9I21ns=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 127.188,
-        "latitude": 37.9704
-      },
-      "distanceKm": 2.081
-    },
-    {
-      "courseId": "adonis",
-      "courseName": "아도니스CC",
-      "name": "[국도87호선] 포천 추동삼거리",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/74617/Ks+tfgdROr24NqYbVh4AhfZynnRHaDdapR5HtSTgGqnbH8aPCBJDdYJEozcgzAK3Ia8AfqylFailAJ+HuWtDoZpDgP7hxUV3LiHn4WJJeLo=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 127.178,
-        "latitude": 37.9867
-      },
-      "distanceKm": 2.626
-    },
-    {
-      "courseId": "kgba-4-21",
-      "courseName": "발리오스CC",
-      "name": "[국도82] 화성 석포3교",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/41250/K8ROysu5AZYtAly+2bPJLZ1HsH6xk8LOAoiWHz2gTn3QkTbj4KC47qVLWy6NAd5nRBSAVYSnlDxe5pcChI+eHVBtsEGAdwWa2xNF290bUjA=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.837,
-        "latitude": 37.1258
-      },
-      "distanceKm": 2.398
-    },
-    {
-      "courseId": "directory-146",
-      "courseName": "평택CC",
-      "name": "[국도77호선] 평택 서평택골프클럽",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/74576/gSrhz9aBq1hB9LP3e3fb76FQTCqEpaWLhwxLiA4MXof3tZEX4IL1gmAlk7hnJ5mntTrJYKqiDsGfz6SGOXdeh/zELYcM6Z9lyaJS1IhwLYE=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.858,
-        "latitude": 36.991
-      },
-      "distanceKm": 0.135
-    },
-    {
-      "courseId": "directory-146",
-      "courseName": "평택CC",
-      "name": "[국도 77호선] 평택 원정2리사거리",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/5439/Eq1pXj1qNmGjXVNHtnAqA+hQ0WHSbBEnxnVhJF7U0M9YcMNuQnWOQODC16iFOTL8xa46emdA162FwEBLlsSz+zyIyGkCTvERVpUpAXiLEhg=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.846,
-        "latitude": 36.9962
-      },
-      "distanceKm": 1.194
-    },
-    {
-      "courseId": "directory-146",
-      "courseName": "평택CC",
-      "name": "[국도 38호선] 평택 내기삼거리",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/4158/rsxYYiya2nUWpKtaPLp+xa0h+A+sDwvcOQYvmCd8Dj7jKVomirKBA4oFCBdpvcACWmKUUCt4QrO6t6rQzZpiKXZI1TeuwuqrPeRCXx1nj2k=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.881,
-        "latitude": 36.9823
-      },
-      "distanceKm": 2.282
-    },
-    {
-      "courseId": "directory-416",
-      "courseName": "제왕CC",
-      "name": "[국도 77호선] 화성 멱우교남측",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/4253/QMr9xOyggjgVE74MUX3xl7HncZN7ZJqKah+48uKM15fsHFEqzWD4RmMjLiTiLl8EnfUKNTxqKThUvOQeVsftV4Hfs6T3/81k9S5D7dpjozw=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.805,
-        "latitude": 37.094
-      },
-      "distanceKm": 1.026
-    },
-    {
-      "courseId": "directory-416",
-      "courseName": "제왕CC",
-      "name": "[국도 77호선] 화성 멱우교차로",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/4254/ntR69dwsCnqGdQQyu6f86UirZhR80SoTxL7EGJrCluY+zDU8ZYNVcySMB/Z3fvsCR6B567KEO+AXe+KNB6DJRA+OU3RlxX0en29qbplPCE4=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.813,
-        "latitude": 37.1037
-      },
-      "distanceKm": 1.557
-    },
-    {
-      "courseId": "directory-416",
-      "courseName": "제왕CC",
-      "name": "[국도77호선] 화성 멱우1리",
-      "roadType": "국도",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/74577/slnr/LhXs+Ja6cPkSvejGvpuAs/+shxmmnFqqiGmaVdKd9OovvbF0cIzGdprQ7r0C3M40U4LeMJXxGaaEMVG0n2qcCVOqJhLZhYj0plKWRA=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.805,
-        "latitude": 37.1075
-      },
-      "distanceKm": 2.168
-    },
-    {
-      "courseId": "gunwi-opel",
-      "courseName": "군위오펠CC",
-      "name": "[상주영천선] 동군위IC",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/5335/UvN/s7bIUvB7/fm8sa0szsnnZwaF14iWyvpS5Xf/FHM5rzwByYwYHOuDuJBsxmW0Nnty/yrrmFCAov6yaqXAul47UfMsXRcc9M8wMQvk5C4=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.667,
-        "latitude": 36.093
-      },
-      "distanceKm": 2.436
-    },
-    {
-      "courseId": "gunwi-opel",
-      "courseName": "군위오펠CC",
-      "name": "[상주영천선] 창평교",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/5334/xnrZkOj9I5/puximsCe51xrk8kOIlgPxaJn2GTYMNuWGJeP3o9QmHEpf5PLUG3L+y2hG15xuzxJtQRLaqK5l4Jz0n4fTgVmH2xaHJWzbSqU=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.651,
-        "latitude": 36.1057
-      },
-      "distanceKm": 2.658
-    },
-    {
-      "courseId": "gunwi-opel",
-      "courseName": "군위오펠CC",
-      "name": "[상주영천선] 가호교",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/5336/TQ4i0eCWHcIB5+++I2Nu1BgNtvWjd7e0+shnDm4oQJ8xpmT6KwuTRGik06z0UtYZX+X16Yp30bN1zMX9n0rkPlch4xBmF8BVVwUdGmdWjgg=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.685,
-        "latitude": 36.083
-      },
-      "distanceKm": 3.319
-    },
-    {
-      "courseId": "miryang-nobel",
-      "courseName": "밀양노벨CC",
-      "name": "[함양울산선] [울산]단장2터널(울산 1/12)",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/621/Izhjk99uQ+PXDGO1KdfwYxEF3mVZyMeWnNgvzuZkoK6ZNpCv7i63Ux8+9sUrztdcnYsRb/pc5+MyaEPNHtRoxQQCj0ItsLRn4buafsRmyLI=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.88,
-        "latitude": 35.4926
-      },
-      "distanceKm": 2.372
-    },
-    {
-      "courseId": "miryang-nobel",
-      "courseName": "밀양노벨CC",
-      "name": "[함양울산선] [울산]단장4터널(울산 2/12)",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/626/tufHazcLVEi7N2c/2YAZUN2Eon6sxvBIuVQTMe/n/yy6FuWGZL3zX3AkZxojqM38XVPvccPifSGz9u9U7QYNdXt7fea/iw2Aa+tDavBWZBA=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.894,
-        "latitude": 35.4924
-      },
-      "distanceKm": 3.309
-    },
-    {
-      "courseId": "miryang-nobel",
-      "courseName": "밀양노벨CC",
-      "name": "[함양울산선] [울산]단장1터널(울산 3/6)",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/618/GAEf2vj8AWfayxenkWCIYS8YJP7HGX1fHaBdnUZBBAWGmGMqJbulAGwAwIc+/SnPay0yddL8kE+NCLGsYdT0/uDZVqFJh2dL4+fPPXLTd24=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 128.847,
-        "latitude": 35.5045
-      },
-      "distanceKm": 3.495
-    },
-    {
-      "courseId": "directory-189",
-      "courseName": "서라벌GC",
-      "name": "[동해선] [포항]외동2터널(포항외부1)",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/369/C8h6qxVJBPo7P9PnK/fBFR0ERr76fsTkNDT8XDgWuXQbGUFA7ayGPsYE6YfLaKeFqakxG0ZKlO1vsOmfWqeCpq7r+GQTJOHhp/BKmWEpQfw=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 129.289,
-        "latitude": 35.684
-      },
-      "distanceKm": 1.415
-    },
-    {
-      "courseId": "directory-189",
-      "courseName": "서라벌GC",
-      "name": "[동해선] [울산]외동2터널(울산외부1)",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/371/spBoU26gZzoIo9U6FrlsBeW8lFNhpYJUDWQHlPmKQ9I0bY8pVCTE+oE79irQzB/Lr301DooANtLsArYr2MuqyIUS96ElYzI300UmTJxtY8s=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 129.286,
-        "latitude": 35.7114
-      },
-      "distanceKm": 1.896
-    },
-    {
-      "courseId": "directory-189",
-      "courseName": "서라벌GC",
-      "name": "[동해선] [울산]외동3터널(울산외부1)",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/370/Jo3xEO7UwJ/MZ7YXbdpIurdSVdSA3owEJCIf09cJUPg2UQIyrI3/eHuIx9/4aCVJS9+npGHzlCJXBZ4gyrLYG/Wt3l+iq7+WF5p8QW3SvYw=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 129.287,
-        "latitude": 35.712
-      },
-      "distanceKm": 1.984
-    }
-  ],
+  "added": [],
   "results": [
-    {
-      "tile": [
-        1,
-        1
-      ],
-      "roadType": "고속도로",
-      "status": "http-error",
-      "httpStatus": 502,
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "tile": [
-        1,
-        2
-      ],
-      "roadType": "고속도로",
-      "status": "http-error",
-      "httpStatus": 502,
-      "error": "HTTP Error 502: Bad Gateway"
-    },
     {
       "tile": [
         1,
@@ -320,16 +28,16 @@
     {
       "tile": [
         1,
-        3
+        0
       ],
-      "roadType": "고속도로",
+      "roadType": "국도",
       "status": "http-error",
       "httpStatus": 502,
       "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "tile": [
-        2,
+        1,
         1
       ],
       "roadType": "고속도로",
@@ -339,21 +47,73 @@
     },
     {
       "tile": [
-        2,
-        3
-      ],
-      "roadType": "고속도로",
-      "status": "request-failed",
-      "error": "The read operation timed out"
-    },
-    {
-      "tile": [
-        3,
+        1,
         1
       ],
       "roadType": "국도",
-      "status": "request-failed",
-      "error": "The read operation timed out"
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        2
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        2
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        3
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        1,
+        3
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        2,
+        1
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        2,
+        1
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "tile": [
@@ -367,6 +127,76 @@
     },
     {
       "tile": [
+        2,
+        2
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        3,
+        1
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        3,
+        1
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        2,
+        3
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        2,
+        3
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        3,
+        2
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        3,
+        2
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
         3,
         3
       ],
@@ -374,12 +204,22 @@
       "status": "http-error",
       "httpStatus": 502,
       "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "tile": [
+        3,
+        3
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway"
     }
   ],
   "summary": {
     "tilesQueried": 10,
-    "newCameras": 23,
-    "requestErrors": 9,
+    "newCameras": 0,
+    "requestErrors": 20,
     "authorizationErrors": 0
   }
 }
