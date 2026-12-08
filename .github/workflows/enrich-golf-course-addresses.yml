@@ -1,0 +1,62 @@
+name: Enrich golf course addresses and coordinates
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '45 18 * * 0'
+  push:
+    paths:
+      - 'scripts/enrich-golf-course-addresses.py'
+      - '.github/workflows/enrich-golf-course-addresses.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: golf-course-address-enrichment
+  cancel-in-progress: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          token: \${{ secrets.GITHUB_TOKEN }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install coordinate transformation dependency
+        run: python -m pip install --disable-pip-version-check pyproj
+      - name: Search official addresses and geocode eligible courses
+        env:
+          NAVER_API_HUB_CLIENT_ID: \${{ secrets.NAVER_API_HUB_CLIENT_ID }}
+          NAVER_API_HUB_CLIENT_SECRET: \${{ secrets.NAVER_API_HUB_CLIENT_SECRET }}
+          KAKAO_REST_API_KEY: \${{ secrets.KAKAO_REST_API_KEY }}
+          SGIS_CONSUMER_KEY: \${{ secrets.SGIS_CONSUMER_KEY }}
+          SGIS_CONSUMER_SECRET: \${{ secrets.SGIS_CONSUMER_SECRET }}
+          SGIS_COMMERCIAL_USE_APPROVED: \${{ vars.SGIS_COMMERCIAL_USE_APPROVED }}
+        run: python scripts/enrich-golf-course-addresses.py
+      - name: Commit verified addresses, coordinates, and status report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/golf-courses.json golf-course-address-enrichment-report.json
+          if git diff --cached --quiet; then
+            echo "No verified address or coordinate changes."
+          else
+            git commit -m "Enrich verified golf course addresses and coordinates"
+            git push
+          fi
+      - name: Upload enrichment report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: golf-course-address-enrichment
+          path: golf-course-address-enrichment-report.json
+          if-no-files-found: warn
+          retention-days: 30
