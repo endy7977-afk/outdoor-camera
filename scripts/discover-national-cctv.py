@@ -13,17 +13,23 @@ WORKER = os.environ.get("CCTV_WORKER", "https://outdoor-camera-stream-proxy.endy
 DATA_PATH = Path("data/golf-courses.json")
 REPORT_PATH = Path("cctv-discovery-results.json")
 DATA = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+RUNTIME_COORDS_PATH = Path("golf-course-runtime-coordinates.json")
+RUNTIME_COORDS = json.loads(RUNTIME_COORDS_PATH.read_text(encoding="utf-8")) if RUNTIME_COORDS_PATH.exists() else {}
 COURSE_IDS = {
     value.strip()
     for value in os.environ.get("COURSE_IDS", "").split(",")
     if value.strip()
 }
+def registered_camera_count(course):
+    return len(course.get("webcams") or []) + len(course.get("roadCameras") or [])
+
+# Kakao coordinates are runtime-only and are used solely to select nearby cameras.
+# Courses that already have three cameras are left untouched.
 COURSES = [
     c for c in DATA.get("courses", [])
     if (not COURSE_IDS or c.get("id") in COURSE_IDS)
-    and isinstance(c.get("coordinates"), dict)
-    and c["coordinates"].get("latitude") is not None
-    and c["coordinates"].get("longitude") is not None
+    and registered_camera_count(c) < 3
+    and c.get("id") in RUNTIME_COORDS
 ]
 
 # Query a small number of padded geographic tiles instead of calling the API
@@ -176,8 +182,8 @@ def discover_tile(tile):
 # Group courses into geographic tiles so the ITS API is queried once per tile/type.
 courses_by_tile = {}
 for course in COURSES:
-    lat = float(course["coordinates"]["latitude"])
-    lon = float(course["coordinates"]["longitude"])
+    lat = float(RUNTIME_COORDS[course["id"]]["latitude"])
+    lon = float(RUNTIME_COORDS[course["id"]]["longitude"])
     if 33 <= lat <= 39.5 and 124 <= lon <= 132:
         courses_by_tile.setdefault(tile_for(lat, lon), []).append(course)
 
@@ -206,8 +212,8 @@ added = []
 for tile, tile_courses in courses_by_tile.items():
     candidates = tile_data.get(tile, [])
     for course in tile_courses:
-        lat = float(course["coordinates"]["latitude"])
-        lon = float(course["coordinates"]["longitude"])
+        lat = float(RUNTIME_COORDS[course["id"]]["latitude"])
+        lon = float(RUNTIME_COORDS[course["id"]]["longitude"])
         nearby = []
         for item in candidates:
             x = item["coordinates"]["longitude"]
@@ -274,7 +280,8 @@ for tile, tile_courses in courses_by_tile.items():
 auth_errors = [x for x in results if x.get("httpStatus") in (401, 403)]
 report = {
     "generatedAt": datetime.now(timezone.utc).isoformat(),
-    "coursesWithCoordinates": len(COURSES),
+    "coursesEligibleForSelection": len(COURSES),
+    "coursesWithThreeExistingCamerasSkipped": sum(1 for c in DATA.get("courses", []) if registered_camera_count(c) >= 3),
     "geographicTiles": len(tiles),
     "apiRequestsExpected": len(tiles) * 2,
     "queryConcurrency": MAX_WORKERS,
