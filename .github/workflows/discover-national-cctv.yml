@@ -23,9 +23,8 @@ jobs:
     timeout-minutes: 60
     steps:
       - name: Checkout
+        id: checkout
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -33,7 +32,7 @@ jobs:
       - name: Discover national-road and expressway CCTV for every geocoded course
         run: python scripts/discover-national-cctv.py
       - name: Commit discovered CCTV and report
-        if: always()
+        if: always() && steps.checkout.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
