@@ -60,6 +60,8 @@ def city_county(value):
         "경기도", "강원도", "강원특별자치도", "충청북도", "충청남도",
         "전라북도", "전북특별자치도", "전라남도", "경상북도",
         "경상남도", "제주특별자치도", "전남광주통합특별시",
+        # Kakao road-address strings often abbreviate metro names (e.g. "대구 군위군").
+        "서울", "부산", "대구", "인천", "광주", "대전", "울산", "세종",
     }
     matches = re.findall(r"[가-힣]+(?:시|군|구)", value)
     return next((item for item in matches if item not in province_tokens), "")
