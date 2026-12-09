@@ -300,6 +300,10 @@ export default {
 
     if (isPlaylist && request.method !== "HEAD" && upstream.status === 200) {
       const body = await upstream.text();
+      // The manifest is rewritten to proxy its child URLs, so the origin Content-Length is no longer valid.
+      responseHeaders.delete("Content-Length");
+      responseHeaders.delete("Content-Range");
+      responseHeaders.delete("Accept-Ranges");
       responseHeaders.set("Content-Type", "application/vnd.apple.mpegurl; charset=utf-8");
       const ttl = 3;
       if (cacheableRequest) {
