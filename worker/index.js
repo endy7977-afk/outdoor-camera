@@ -207,9 +207,11 @@ export default {
     if (range) headers.set("Range", range);
     headers.set("User-Agent", "Mozilla/5.0 OutdoorCameraStreamProxy");
     headers.set("Accept", "application/vnd.apple.mpegurl, application/x-mpegURL, video/*, audio/*, */*");
-    // The ITS map is the official page that exposes these CCTV streams.
-    headers.set("Referer", "https://www.its.go.kr/map/cctv");
-    headers.set("Origin", "https://www.its.go.kr");
+    // Apply ITS-specific origin headers only to ITS CCTV; leave ski/resort streams unchanged.
+    if (finalTarget.hostname === "cctvsec.ktict.co.kr") {
+      headers.set("Referer", "https://www.its.go.kr/map/cctv");
+      headers.set("Origin", "https://www.its.go.kr");
+    }
 
     let upstream;
     let finalTarget = target;
