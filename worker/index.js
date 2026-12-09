@@ -17,7 +17,7 @@ const CORS = {
   "Access-Control-Allow-Origin": "https://endy7977-afk.github.io",
   "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
   "Access-Control-Allow-Headers": "Range, Content-Type",
-  "Access-Control-Expose-Headers": "Content-Length, Content-Range, Accept-Ranges",
+  "Access-Control-Expose-Headers": "Content-Length, Content-Range, Accept-Ranges, X-Outdoor-Camera-Cache, X-Outdoor-Camera-Upstream-Status, X-Outdoor-Camera-Upstream-Host, X-Outdoor-Camera-Upstream-Content-Type",
   "Vary": "Origin"
 };
 
@@ -188,10 +188,28 @@ export default {
     const target = mujuCam ? await resolveMujuTarget(mujuCam) : allowedTarget(incoming.searchParams.get("url") || "");
     if (!target) return new Response(mujuCam ? "Muju stream redirect unavailable" : "Target not allowed", { status: 403, headers: CORS });
 
+    // Cache successful HLS manifests and media segments at the Worker edge.
+    // Never cache Range requests or upstream errors such as 401/403.
+    const cacheableRequest = request.method === "GET" && !request.headers.has("Range");
+    const cacheKey = new Request(incoming.toString(), { method: "GET" });
+    const streamCache = caches.default;
+    if (cacheableRequest) {
+      const cached = await streamCache.match(cacheKey);
+      if (cached) {
+        const hitHeaders = new Headers(cached.headers);
+        hitHeaders.set("X-Outdoor-Camera-Cache", "HIT");
+        return new Response(cached.body, { status: cached.status, headers: hitHeaders });
+      }
+    }
+
     const headers = new Headers();
     const range = request.headers.get("Range");
     if (range) headers.set("Range", range);
     headers.set("User-Agent", "Mozilla/5.0 OutdoorCameraStreamProxy");
+    headers.set("Accept", "application/vnd.apple.mpegurl, application/x-mpegURL, video/*, audio/*, */*");
+    // The ITS map is the official page that exposes these CCTV streams.
+    headers.set("Referer", "https://www.its.go.kr/map/cctv");
+    headers.set("Origin", "https://www.its.go.kr");
 
     let upstream;
     let finalTarget = target;
@@ -266,23 +284,51 @@ export default {
       const value = upstream.headers.get(key);
       if (value) responseHeaders.set(key, value);
     }
+    const type = upstream.headers.get("Content-Type") || "";
+    responseHeaders.set("X-Outdoor-Camera-Upstream-Status", String(upstream.status));
+    responseHeaders.set("X-Outdoor-Camera-Upstream-Host", finalTarget.hostname);
+    responseHeaders.set("X-Outdoor-Camera-Upstream-Content-Type", type.slice(0, 120));
+    responseHeaders.set("X-Outdoor-Camera-Cache", "BYPASS");
     responseHeaders.set("Cache-Control", "no-store");
 
-    const type = upstream.headers.get("Content-Type") || "";
-    const isPlaylist = /\.m3u8(?:$|\?)/i.test(target.pathname) ||
-      type.includes("mpegurl") || type.includes("vnd.apple");
-    if (isPlaylist && request.method !== "HEAD" && upstream.ok) {
+    const isPlaylist = /\.m3u8(?:$|\?)/i.test(finalTarget.pathname) ||
+      /!hls/i.test(finalTarget.pathname) ||
+      type.toLowerCase().includes("mpegurl") || type.toLowerCase().includes("vnd.apple");
+    const isMediaSegment = /\.(?:ts|m4s|mp4|aac|m4a|mp3)$/i.test(finalTarget.pathname) ||
+      /^video\//i.test(type) || /^audio\//i.test(type) ||
+      /application\/octet-stream/i.test(type);
+
+    if (isPlaylist && request.method !== "HEAD" && upstream.status === 200) {
       const body = await upstream.text();
       responseHeaders.set("Content-Type", "application/vnd.apple.mpegurl; charset=utf-8");
-      return new Response(rewritePlaylist(body, finalTarget), {
+      const ttl = 3;
+      if (cacheableRequest) {
+        responseHeaders.set("Cache-Control", `public, max-age=${ttl}, s-maxage=${ttl}`);
+        responseHeaders.set("X-Outdoor-Camera-Cache", "MISS");
+      }
+      const response = new Response(rewritePlaylist(body, finalTarget), {
         status: upstream.status,
         headers: responseHeaders
       });
+      if (cacheableRequest) {
+        try { await streamCache.put(cacheKey, response.clone()); } catch { /* Do not interrupt playback if edge caching is unavailable. */ }
+      }
+      return response;
     }
 
-    return new Response(request.method === "HEAD" ? null : upstream.body, {
+    if (isMediaSegment && request.method === "GET" && upstream.status === 200 && cacheableRequest) {
+      const ttl = 20;
+      responseHeaders.set("Cache-Control", `public, max-age=${ttl}, s-maxage=${ttl}`);
+      responseHeaders.set("X-Outdoor-Camera-Cache", "MISS");
+    }
+
+    const response = new Response(request.method === "HEAD" ? null : upstream.body, {
       status: upstream.status,
       headers: responseHeaders
     });
+    if (isMediaSegment && request.method === "GET" && upstream.status === 200 && cacheableRequest) {
+      try { await streamCache.put(cacheKey, response.clone()); } catch { /* Do not interrupt playback if edge caching is unavailable. */ }
+    }
+    return response;
   }
 };
