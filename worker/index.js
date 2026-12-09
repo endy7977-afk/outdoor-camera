@@ -309,6 +309,7 @@ export default {
       if (cacheableRequest) {
         responseHeaders.set("Cache-Control", `public, max-age=${ttl}, s-maxage=${ttl}`);
         responseHeaders.set("X-Outdoor-Camera-Cache", "MISS");
+        responseHeaders.delete("Vary");
       }
       const response = new Response(rewritePlaylist(body, finalTarget), {
         status: upstream.status,
@@ -324,6 +325,7 @@ export default {
       const ttl = 20;
       responseHeaders.set("Cache-Control", `public, max-age=${ttl}, s-maxage=${ttl}`);
       responseHeaders.set("X-Outdoor-Camera-Cache", "MISS");
+        responseHeaders.delete("Vary");
     }
 
     const response = new Response(request.method === "HEAD" ? null : upstream.body, {
