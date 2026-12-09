@@ -7818,14 +7818,16 @@
       "id": "kgba-2-12",
       "name": "인천국제컨트리클럽",
       "region": "인천광역시",
-      "city": "인천광역시 서구 경서동",
-      "address": "인천광역시 서구 도요지로 37 (경서동)",
+      "city": "서해구",
+      "address": "인천광역시 서해구 도요지로 37 (경서동)",
       "provider": "인천국제컨트리클럽",
       "webcams": [],
       "roadCameras": [],
       "cameraStatus": "camera-research-pending",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
-      "directoryStatus": "candidate-unverified"
+      "directoryStatus": "candidate-unverified",
+      "addressVerifiedAt": "2026-12-09",
+      "addressVerificationSource": "인천경제자유구역청(IFEZ) 골프장 안내 및 공식 골프장 주소 대조"
     },
     {
       "id": "kgba-2-13",
@@ -16722,8 +16724,8 @@
       "id": "directory-003",
       "name": "베어즈베스트 청라GC",
       "region": "인천광역시",
-      "city": "인천 서구 청라",
-      "address": "인천 서구 청라",
+      "city": "서해구",
+      "address": "인천광역시 서해구 청라대로316번길 45 (청라동)",
       "provider": "베어즈베스트 청라GC",
       "webcams": [],
       "roadCameras": [],
@@ -16732,7 +16734,9 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골팡"
-      ]
+      ],
+      "addressVerifiedAt": "2026-12-09",
+      "addressVerificationSource": "인천경제자유구역청(IFEZ) 골프장 안내 및 공식 골프장 주소 대조"
     },
     {
       "id": "directory-004",
@@ -17901,8 +17905,8 @@
       "id": "directory-061",
       "name": "인천그랜드CC",
       "region": "인천광역시",
-      "city": "인천 서구 원창동",
-      "address": "인천 서구 원창동",
+      "city": "서해구",
+      "address": "인천광역시 서해구 원석로 195 (원창동)",
       "provider": "인천그랜드CC",
       "webcams": [],
       "roadCameras": [],
@@ -17911,7 +17915,9 @@
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
         "골프존 티스캐너"
-      ]
+      ],
+      "addressVerifiedAt": "2026-12-09",
+      "addressVerificationSource": "인천경제자유구역청(IFEZ) 골프장 안내 및 공식 골프장 주소 대조"
     },
     {
       "id": "directory-062",
@@ -40885,7 +40891,7 @@
       "note": "플랫폼 제휴/입점 명단은 특정 날짜의 실시간 티타임 판매 여부와 다릅니다. bookingPlatforms는 공개 명단에서 확인한 제휴·입점 근거이며, 실시간 예약 가능을 보장하지 않습니다."
     }
   },
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "researchLog": {
     "roadCctvAudit": {
       "date": "2026-11-30",
