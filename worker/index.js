@@ -192,8 +192,13 @@ export default {
     // Never cache Range requests or upstream errors such as 401/403.
     const cacheableRequest = request.method === "GET" && !request.headers.has("Range");
     const cacheKey = new Request(incoming.toString(), { method: "GET" });
-    const streamCache = caches.default;
-    if (cacheableRequest) {
+    let streamCache = null;
+    try {
+      if (typeof caches !== "undefined") streamCache = caches.default;
+    } catch (cacheInitError) {
+      console.warn("Stream cache unavailable; bypassing cache:", cacheInitError);
+    }
+    if (cacheableRequest && streamCache) {
       try {
         const cached = await streamCache.match(cacheKey);
         if (cached) {
