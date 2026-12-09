@@ -7822,8 +7822,66 @@
       "address": "인천광역시 서해구 도요지로 37 (경서동)",
       "provider": "인천국제컨트리클럽",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "roadCameras": [
+        {
+          "name": "[인천국제공항] 서울 20.2",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F5140%2FQkw1W5jFWMZl%2F%2FQ1v0M%2BqDh%2Fi%2FkWJ8kmmUiUz1m0mgqg04a6ucct8D1vBilVy19YghaVrvVhUJH5gDbTY%2FUpF3Gp7IvNHN4Uom28KO%2FHAYg%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/5140/Qkw1W5jFWMZl//Q1v0M+qDh/i/kWJ8kmmUiUz1m0mgqg04a6ucct8D1vBilVy19YghaVrvVhUJH5gDbTY/UpF3Gp7IvNHN4Uom28KO/HAYg=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 0.809,
+          "coordinates": {
+            "longitude": 126.664,
+            "latitude": 37.5693
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-09",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        },
+        {
+          "name": "[인천국제공항선] 신공항영업소 (공항 20.4)",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F5026%2FDCnkgcSpi%2FqKhJPjjeFBswF%2FqsbuU8z2NqYQ%2BU9DKaRWVR7aaj98gUADvytmNkVQF8xfyZ4pugaecJguJG6kOlsIuVcFKBtJXgDhfjI5ngQ%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/5026/DCnkgcSpi/qKhJPjjeFBswF/qsbuU8z2NqYQ+U9DKaRWVR7aaj98gUADvytmNkVQF8xfyZ4pugaecJguJG6kOlsIuVcFKBtJXgDhfjI5ngQ=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 0.992,
+          "coordinates": {
+            "longitude": 126.667,
+            "latitude": 37.5697
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-09",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        },
+        {
+          "name": "[인천국제공항선] 공항 22.0K",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F5723%2FbsyR9EBeYCdHxKcRNM35c4IHfO%2F2Bgjjc%2FO2Uowndg7WdGehNSvLt7IjDm%2FMrWzjxXHvsvn%2FtWVlQXPsnBjt4X7vyNQRLKvwfIUnNDoILfk%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/5723/bsyR9EBeYCdHxKcRNM35c4IHfO/2Bgjjc/O2Uowndg7WdGehNSvLt7IjDm/MrWzjxXHvsvn/tWVlQXPsnBjt4X7vyNQRLKvwfIUnNDoILfk=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 2.275,
+          "coordinates": {
+            "longitude": 126.684,
+            "latitude": 37.57
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-09",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "addressVerifiedAt": "2026-12-09",
@@ -16728,8 +16786,66 @@
       "address": "인천광역시 서해구 청라대로316번길 45 (청라동)",
       "provider": "베어즈베스트 청라GC",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "roadCameras": [
+        {
+          "name": "[인천국제공항선] 북인천영업소 (공항 16.0)",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F5024%2FJ5EcLOXgOOqWxSKJppbiPnHrLNn69jnXlw5ALpLI9ebVqNaqTf%2FzkRJOUW%2FLoo19A3DmqPeTr%2Ba%2B4KpNZgUiPlGJzCGaJ6TBBPg6aQfAbb8%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/5024/J5EcLOXgOOqWxSKJppbiPnHrLNn69jnXlw5ALpLI9ebVqNaqTf/zkRJOUW/Loo19A3DmqPeTr+a+4KpNZgUiPlGJzCGaJ6TBBPg6aQfAbb8=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 1.627,
+          "coordinates": {
+            "longitude": 126.62,
+            "latitude": 37.5558
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-09",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        },
+        {
+          "name": "[제2외곽순환선] 북청라IC",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F2728%2FsFxLbkwz5XjNWtjqVQbUddPv0FaUfSnPIGrUWoNNZPU%2Bh6UCyaepe8vJwD9gBRkp4zPabVG%2BUDcr50t7WelQGKzo%2Bay6oRSQ%2Ff%2BzBsypPus%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/2728/sFxLbkwz5XjNWtjqVQbUddPv0FaUfSnPIGrUWoNNZPU+h6UCyaepe8vJwD9gBRkp4zPabVG+UDcr50t7WelQGKzo+ay6oRSQ/f+zBsypPus=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 1.648,
+          "coordinates": {
+            "longitude": 126.623,
+            "latitude": 37.5592
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-09",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        },
+        {
+          "name": "[인천국제공항선] 공항 15.7K",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F5722%2FGWrUWO0GAk7fAb8cjdPcxU0Q%2F7b%2FFs4rk2Ex24V1g%2FumXLUP38ovCs0fP1DxSinW4qd5kjllCqWeHXQPZsobIp3%2Bh1b8HQOEJdmfjxMRKkA%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/5722/GWrUWO0GAk7fAb8cjdPcxU0Q/7b/Fs4rk2Ex24V1g/umXLUP38ovCs0fP1DxSinW4qd5kjllCqWeHXQPZsobIp3+h1b8HQOEJdmfjxMRKkA=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 1.843,
+          "coordinates": {
+            "longitude": 126.617,
+            "latitude": 37.5554
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-09",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
@@ -17909,8 +18025,66 @@
       "address": "인천광역시 서해구 원석로 195 (원창동)",
       "provider": "인천그랜드CC",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "roadCameras": [
+        {
+          "name": "[제2외곽순환선] 청라원창영업소",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F2726%2FLmk52cfgXC1lJweYVTldAK2FQ6yJZ1oXd8o%2BU1X4X7exiJckxLFoZQ12I8tBc5ANQ52layUnKB0NJDY3LkOKN5xH2dhSc1vJg%2Ba15LzAgWQ%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/2726/Lmk52cfgXC1lJweYVTldAK2FQ6yJZ1oXd8o+U1X4X7exiJckxLFoZQ12I8tBc5ANQ52layUnKB0NJDY3LkOKN5xH2dhSc1vJg+a15LzAgWQ=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 1.429,
+          "coordinates": {
+            "longitude": 126.625,
+            "latitude": 37.5146
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-09",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        },
+        {
+          "name": "[경인선] 가정동",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F3777%2FqLusXCrlqSkq%2FU4q4K1XDoHO9%2BcQUp9FK7imFpcZiwBIxnHy9rhFIx7Fafsq9LBQeSXtDW7OzcHIDyWQiG5bm%2BujvSxEUO9jpKkulSeOyAc%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/3777/qLusXCrlqSkq/U4q4K1XDoHO9+cQUp9FK7imFpcZiwBIxnHy9rhFIx7Fafsq9LBQeSXtDW7OzcHIDyWQiG5bm+ujvSxEUO9jpKkulSeOyAc=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 4.005,
+          "coordinates": {
+            "longitude": 126.685,
+            "latitude": 37.5232
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-09",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        },
+        {
+          "name": "[경인선] 청천교",
+          "type": "hls",
+          "url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2Fcctvsec.ktict.co.kr%2F521%2FeiF1hzxCKW7dcxqOYfHU6ROHHgKVCsoOPO3YiHIrBkniAWjqsorLismJU%2BGatKFucwKYqKCo5FiRH6P5X%2B16u2mPuezrnRCTKHcSCsP%2Bacw%3D%2FZS%2FZSze%21hls",
+          "sourceUrl": "http://cctvsec.ktict.co.kr/521/eiF1hzxCKW7dcxqOYfHU6ROHHgKVCsoOPO3YiHIrBkniAWjqsorLismJU+GatKFucwKYqKCo5FiRH6P5X+16u2mPuezrnRCTKHcSCsP+acw=/ZS/ZSze!hls",
+          "sourceLabel": "국토교통부 ITS API · 고속도로 실시간 CCTV",
+          "sourcePageUrl": "https://www.its.go.kr/map/cctv",
+          "distanceKm": 4.435,
+          "coordinates": {
+            "longitude": 126.69,
+            "latitude": 37.5233
+          },
+          "coordinatesSource": "국토교통부 ITS CCTV API",
+          "cctvFormat": "HLS",
+          "checkedDate": "2026-12-09",
+          "playbackStatus": "api-registered",
+          "playbackCheckedDate": null,
+          "registrationNote": "국토교통부 ITS API 응답으로 등록. 사용자 지침에 따라 실제 영상 재생 테스트 생략."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T14:36:45.157037+00:00",
-  "coursesEligibleForSelection": 82,
-  "coursesWithThreeExistingCamerasSkipped": 539,
+  "generatedAt": "2026-12-09T00:23:26.880965+00:00",
+  "coursesEligibleForSelection": 79,
+  "coursesWithThreeExistingCamerasSkipped": 542,
   "geographicTiles": 8,
   "apiRequestsExpected": 16,
   "queryConcurrency": 2,
@@ -16,181 +16,140 @@
   "registrationRule": "Only national expressway/national-road ITS API feeds; no local-government CCTV. API-listed cameras are registered without browser playback verification, as requested.",
   "added": [
     {
-      "courseId": "kgba-4-11",
-      "courseName": "제일CC",
-      "name": "[서해안선] 팔곡터널(목포)",
+      "courseId": "kgba-2-12",
+      "courseName": "인천국제컨트리클럽",
+      "name": "[인천국제공항] 서울 20.2",
       "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/2841/onNuac2xRqzDOHclCAj/wp0LQ1qmpn0J/i095f0gvyCvXK+b4xFbcew6l4Q13qoRrQm9od+xApRoNUQ8koyr/qKYRBf8Cwil1GRhH5fjlec=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/5140/Qkw1W5jFWMZl//Q1v0M+qDh/i/kWJ8kmmUiUz1m0mgqg04a6ucct8D1vBilVy19YghaVrvVhUJH5gDbTY/UpF3Gp7IvNHN4Uom28KO/HAYg=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 126.884,
-        "latitude": 37.3171
+        "longitude": 126.664,
+        "latitude": 37.5693
       },
-      "distanceKm": 1.5
+      "distanceKm": 0.809
     },
     {
-      "courseId": "kgba-4-11",
-      "courseName": "제일CC",
-      "name": "[서해안선] 순산터널2",
+      "courseId": "kgba-2-12",
+      "courseName": "인천국제컨트리클럽",
+      "name": "[인천국제공항선] 신공항영업소 (공항 20.4)",
       "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/94786/9AbRVbo0XAzoaz5KogAtLue3WGUi1dhgifXdB6gPm5AaS2R03dQd6jF13oM8qPQOInSGdKnKkgIH1vBBbl7H4Augh8xAAF/7WM+7Aao9vsA=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/5026/DCnkgcSpi/qKhJPjjeFBswF/qsbuU8z2NqYQ+U9DKaRWVR7aaj98gUADvytmNkVQF8xfyZ4pugaecJguJG6kOlsIuVcFKBtJXgDhfjI5ngQ=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 126.874,
-        "latitude": 37.3367
+        "longitude": 126.667,
+        "latitude": 37.5697
       },
-      "distanceKm": 1.636
+      "distanceKm": 0.992
     },
     {
-      "courseId": "kgba-4-11",
-      "courseName": "제일CC",
-      "name": "[영동선] 반월터널(강릉)",
+      "courseId": "kgba-2-12",
+      "courseName": "인천국제컨트리클럽",
+      "name": "[인천국제공항선] 공항 22.0K",
       "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/54/KrAO4zoiCb0gRtjydNB5IIck6rmpNxZr9o/lyzJeEH7vfJAATzEQUhPAe8kY0ImFwdiE/QxFaqLSX7CjpoufIdemECTALBH9T0P4MJLZetg=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/5723/bsyR9EBeYCdHxKcRNM35c4IHfO/2Bgjjc/O2Uowndg7WdGehNSvLt7IjDm/MrWzjxXHvsvn/tWVlQXPsnBjt4X7vyNQRLKvwfIUnNDoILfk=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 126.885,
-        "latitude": 37.3295
+        "longitude": 126.684,
+        "latitude": 37.57
       },
-      "distanceKm": 1.644
+      "distanceKm": 2.275
     },
     {
-      "courseId": "kgba-6-08",
-      "courseName": "어등산CC",
-      "name": "[무안광주선] [무안]어등산호남대터널(무안외부)",
+      "courseId": "directory-003",
+      "courseName": "베어즈베스트 청라GC",
+      "name": "[인천국제공항선] 북인천영업소 (공항 16.0)",
       "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/8451/68fkel08uMDVvFVLhnbeDXoMhY3+KWtHoMhm3rErSCJu2SxW4eBdu1ymXJ0HXQugbDGkaPu2nRVeSMYavBkMuRM3Wh/n/UNXK0Hbys7ZyjE=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/5024/J5EcLOXgOOqWxSKJppbiPnHrLNn69jnXlw5ALpLI9ebVqNaqTf/zkRJOUW/Loo19A3DmqPeTr+a+4KpNZgUiPlGJzCGaJ6TBBPg6aQfAbb8=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 126.779,
-        "latitude": 35.1594
+        "longitude": 126.62,
+        "latitude": 37.5558
       },
-      "distanceKm": 1.785
+      "distanceKm": 1.627
     },
     {
-      "courseId": "kgba-6-08",
-      "courseName": "어등산CC",
-      "name": "[광주외곽순환선] 남광산",
+      "courseId": "directory-003",
+      "courseName": "베어즈베스트 청라GC",
+      "name": "[제2외곽순환선] 북청라IC",
       "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/5785/xBlhXyGzibJElY2w6JfFqjqYHVMe5nFomTo8dglx+sPwYtL/wxyleX2R0IvauZkWwUGMdnLqXn87BEZvqCvCh0ePy+XGkQvH5AKEJKKabhk=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/2728/sFxLbkwz5XjNWtjqVQbUddPv0FaUfSnPIGrUWoNNZPU+h6UCyaepe8vJwD9gBRkp4zPabVG+UDcr50t7WelQGKzo+ay6oRSQ/f+zBsypPus=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 126.753,
-        "latitude": 35.1891
+        "longitude": 126.623,
+        "latitude": 37.5592
       },
-      "distanceKm": 2.427
+      "distanceKm": 1.648
     },
     {
-      "courseId": "kgba-6-08",
-      "courseName": "어등산CC",
-      "name": "[광주외곽순환선] 남광산영업소",
+      "courseId": "directory-003",
+      "courseName": "베어즈베스트 청라GC",
+      "name": "[인천국제공항선] 공항 15.7K",
       "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/5786/2XUz1vBVJqONS8LNg4S5avwKKvQvZ/TuZql8oMgt4apXoRR3HHwm9LGFhrj1uTiFE6gqyeqnh7flXDTKJNBGDO/YkuBmJSdDLnE8PQnhGuM=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/5722/GWrUWO0GAk7fAb8cjdPcxU0Q/7b/Fs4rk2Ex24V1g/umXLUP38ovCs0fP1DxSinW4qd5kjllCqWeHXQPZsobIp3+h1b8HQOEJdmfjxMRKkA=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 126.756,
-        "latitude": 35.1917
+        "longitude": 126.617,
+        "latitude": 37.5554
       },
-      "distanceKm": 2.445
+      "distanceKm": 1.843
     },
     {
-      "courseId": "directory-036",
-      "courseName": "광주라온CC",
-      "name": "[무안광주선] [무안]어등산호남대터널(무안외부)",
+      "courseId": "directory-061",
+      "courseName": "인천그랜드CC",
+      "name": "[제2외곽순환선] 청라원창영업소",
       "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/8451/68fkel08uMDVvFVLhnbeDXoMhY3+KWtHoMhm3rErSCJu2SxW4eBdu1ymXJ0HXQugbDGkaPu2nRVeSMYavBkMuRM3Wh/n/UNXK0Hbys7ZyjE=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/2726/Lmk52cfgXC1lJweYVTldAK2FQ6yJZ1oXd8o+U1X4X7exiJckxLFoZQ12I8tBc5ANQ52layUnKB0NJDY3LkOKN5xH2dhSc1vJg+a15LzAgWQ=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 126.779,
-        "latitude": 35.1594
+        "longitude": 126.625,
+        "latitude": 37.5146
       },
-      "distanceKm": 2.577
+      "distanceKm": 1.429
     },
     {
-      "courseId": "directory-036",
-      "courseName": "광주라온CC",
-      "name": "[무안광주선] [광주]어등산호남대터널(광주외부)",
+      "courseId": "directory-061",
+      "courseName": "인천그랜드CC",
+      "name": "[경인선] 가정동",
       "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/8452/w2HLSjooETWsZcViYz1HiEulDNeoiqTarDYC0Jip90uTDDNv3Sbpokq0O+BDNQKasC7d8d99MCa6THXIIGsv2tY2U6W+F7tFx84uLsGkALk=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/3777/qLusXCrlqSkq/U4q4K1XDoHO9+cQUp9FK7imFpcZiwBIxnHy9rhFIx7Fafsq9LBQeSXtDW7OzcHIDyWQiG5bm+ujvSxEUO9jpKkulSeOyAc=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 126.759,
-        "latitude": 35.1467
+        "longitude": 126.685,
+        "latitude": 37.5232
       },
-      "distanceKm": 3.248
+      "distanceKm": 4.005
     },
     {
-      "courseId": "directory-036",
-      "courseName": "광주라온CC",
-      "name": "[무안광주선] 동광산",
+      "courseId": "directory-061",
+      "courseName": "인천그랜드CC",
+      "name": "[경인선] 청천교",
       "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/2785/KtBPnN/oW3n+vubEzfBey05y2LwpPktYxLaW0d1sHQ/1T8wZQAUYCWRkUhBa8VkUuDOqV7kHkK5QL/T4IIPJ/+mtCn1dLrJO1Ud1eviYGXM=/ZS/ZSze!hls",
+      "sourceUrl": "http://cctvsec.ktict.co.kr/521/eiF1hzxCKW7dcxqOYfHU6ROHHgKVCsoOPO3YiHIrBkniAWjqsorLismJU+GatKFucwKYqKCo5FiRH6P5X+16u2mPuezrnRCTKHcSCsP+acw=/ZS/ZSze!hls",
       "coordinates": {
-        "longitude": 126.753,
-        "latitude": 35.1434
+        "longitude": 126.69,
+        "latitude": 37.5233
       },
-      "distanceKm": 3.719
-    },
-    {
-      "courseId": "directory-257",
-      "courseName": "광산CC",
-      "name": "[무안광주선] [무안]어등산호남대터널(무안외부)",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/8451/68fkel08uMDVvFVLhnbeDXoMhY3+KWtHoMhm3rErSCJu2SxW4eBdu1ymXJ0HXQugbDGkaPu2nRVeSMYavBkMuRM3Wh/n/UNXK0Hbys7ZyjE=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.779,
-        "latitude": 35.1594
-      },
-      "distanceKm": 2.577
-    },
-    {
-      "courseId": "directory-257",
-      "courseName": "광산CC",
-      "name": "[무안광주선] [광주]어등산호남대터널(광주외부)",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/8452/w2HLSjooETWsZcViYz1HiEulDNeoiqTarDYC0Jip90uTDDNv3Sbpokq0O+BDNQKasC7d8d99MCa6THXIIGsv2tY2U6W+F7tFx84uLsGkALk=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.759,
-        "latitude": 35.1467
-      },
-      "distanceKm": 3.248
-    },
-    {
-      "courseId": "directory-257",
-      "courseName": "광산CC",
-      "name": "[무안광주선] 동광산",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/2785/KtBPnN/oW3n+vubEzfBey05y2LwpPktYxLaW0d1sHQ/1T8wZQAUYCWRkUhBa8VkUuDOqV7kHkK5QL/T4IIPJ/+mtCn1dLrJO1Ud1eviYGXM=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.753,
-        "latitude": 35.1434
-      },
-      "distanceKm": 3.719
-    },
-    {
-      "courseId": "directory-281",
-      "courseName": "무안CC",
-      "name": "[무안광주선] 무안공항",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/2137/cdrjH3FiNOv9EPlQY/de/4AWv9/JNKSev5emwq6+yDUkNd+UTTjKlYRvppaX9z0FjrHOKKRAGWiecsGdr8VIVoLA5/+eVq0dXxxkAtvoJWg=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.392,
-        "latitude": 35.0028
-      },
-      "distanceKm": 4.174
-    },
-    {
-      "courseId": "directory-282",
-      "courseName": "웨스트오션CC",
-      "name": "[서해안선] 무안1터널",
-      "roadType": "고속도로",
-      "sourceUrl": "http://cctvsec.ktict.co.kr/8091//jxMEOaV8eFRNKXAtHONWEPdmK39P6b1brYDliWUIBrKXp58w414ncvUe1Rlzh8t2Ebeh7RdZjZvyhnMqOFNFsyk8MpVaeHxRbbBubifEog=/ZS/ZSze!hls",
-      "coordinates": {
-        "longitude": 126.493,
-        "latitude": 34.9881
-      },
-      "distanceKm": 1.059
+      "distanceKm": 4.435
     }
   ],
   "results": [],
-  "retryRecovered": [],
+  "retryRecovered": [
+    {
+      "tile": [
+        1,
+        0
+      ],
+      "roadType": "고속도로",
+      "retryRound": 1,
+      "status": "recovered"
+    },
+    {
+      "tile": [
+        2,
+        2
+      ],
+      "roadType": "국도",
+      "retryRound": 1,
+      "status": "recovered"
+    }
+  ],
   "summary": {
     "tilesQueried": 8,
-    "newCameras": 14,
+    "newCameras": 9,
     "requestErrors": 0,
-    "retryRecovered": 0,
+    "retryRecovered": 2,
     "authorizationErrors": 0
   }
 }
