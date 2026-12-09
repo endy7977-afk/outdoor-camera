@@ -194,14 +194,22 @@ export default {
     const cacheKey = new Request(incoming.toString(), { method: "GET" });
     const streamCache = caches.default;
     if (cacheableRequest) {
-      const cached = await streamCache.match(cacheKey);
-      if (cached) {
-        const hitHeaders = new Headers(cached.headers);
-        hitHeaders.set("X-Outdoor-Camera-Cache", "HIT");
-        return new Response(cached.body, { status: cached.status, headers: hitHeaders });
+      try {
+        const cached = await streamCache.match(cacheKey);
+        if (cached) {
+          const hitHeaders = new Headers(cached.headers);
+          hitHeaders.set("X-Outdoor-Camera-Cache", "HIT");
+          return new Response(cached.body, { status: cached.status, headers: hitHeaders });
+        }
+      } catch (cacheError) {
+        // Cache API availability can vary by Worker deployment environment; playback must continue.
+        console.warn("Stream cache lookup failed; bypassing cache:", cacheError);
       }
     }
 
+    let upstream;
+    let finalTarget = target;
+    const redirectTrace = [];
     const headers = new Headers();
     const range = request.headers.get("Range");
     if (range) headers.set("Range", range);
@@ -213,9 +221,6 @@ export default {
       headers.set("Origin", "https://www.its.go.kr");
     }
 
-    let upstream;
-    let finalTarget = target;
-    const redirectTrace = [];
     try {
       for (let hop = 0; hop <= 3; hop++) {
         upstream = await fetch(finalTarget.toString(), {
