@@ -1,78 +1,116 @@
 import json
 import math
-import os
-import re
-import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-WORKER = "https://outdoor-camera-stream-proxy.endy7977.workers.dev/cctv"
-DB = Path("data/golf-courses.json")
+WORKER = "https://outdoor-camera-stream-proxy.endy7977.workers.dev"
+DB = json.loads(Path("data/golf-courses.json").read_text(encoding="utf-8"))
+COURSE_ID = "hallim-yongin"
+CAMERA_NAME = "[국도45호선] 용인 원덕성교"
+course = next(c for c in DB["courses"] if c["id"] == COURSE_ID)
+camera = next(c for c in course["roadCameras"] if c["name"] == CAMERA_NAME)
+coord = camera["coordinates"]
+lon = float(coord["longitude"])
+lat = float(coord["latitude"])
+print(f"TARGET course={course['name']} camera={camera['name']} lon={lon} lat={lat}")
+print(f"STORED_SOURCE_URL={camera['sourceUrl']}")
 
-def find_rows(obj):
+def request(url, headers=None, timeout=30):
+    req = urllib.request.Request(url, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as response:
+            body = response.read(500)
+            return response.status, response.headers.get("Content-Type"), body.decode("utf-8", errors="replace")
+    except Exception as exc:
+        status = getattr(exc, "code", None)
+        body = ""
+        if hasattr(exc, "read"):
+            try:
+                body = exc.read(500).decode("utf-8", errors="replace")
+            except Exception:
+                pass
+        return status or type(exc).__name__, getattr(exc, "headers", {}).get("Content-Type") if getattr(exc, "headers", None) else None, body or str(exc)
+
+# Ask ITS for a fresh listing around this one known camera. No golf-course
+# coordinates are involved; the stored coordinates belong to the CCTV itself.
+bounds = {
+    "minX": f"{lon - 0.08:.6f}", "maxX": f"{lon + 0.08:.6f}",
+    "minY": f"{lat - 0.08:.6f}", "maxY": f"{lat + 0.08:.6f}",
+    "type": "its",
+}
+api_url = WORKER + "/cctv?" + urllib.parse.urlencode(bounds)
+api_status, api_type, api_body = request(api_url, {"Accept": "application/json", "User-Agent": "OutdoorCamera-OneCamera-Diagnostic/1.0"})
+print(f"ITS_API_HTTP_STATUS={api_status} CONTENT_TYPE={api_type}")
+try:
+    payload = json.loads(api_body)
+except Exception:
+    print(f"ITS_API_BODY_PREVIEW={api_body[:400]!r}")
+    raise SystemExit("ITS API response was not JSON or could not be read.")
+
+if isinstance(payload, dict) and payload.get("error"):
+    print(f"ITS_API_ERROR={payload['error']}")
+    raise SystemExit("ITS API did not return CCTV data.")
+
+def flatten(obj):
     if isinstance(obj, dict):
-        for key, value in obj.items():
-            if isinstance(value, list) and value and any(isinstance(x, dict) and any(k.lower() in x for k in ("cctvurl", "url")) for x in value):
-                return value
+        yield obj
         for value in obj.values():
-            found = find_rows(value)
-            if found is not None:
-                return found
+            yield from flatten(value)
     elif isinstance(obj, list):
         for value in obj:
-            found = find_rows(value)
-            if found is not None:
-                return found
+            yield from flatten(value)
+
+def get(row, *keys):
+    lowered = {str(k).lower(): v for k, v in row.items()}
+    for key in keys:
+        value = lowered.get(key.lower())
+        if value not in (None, ""):
+            return value
     return None
 
-def pick(row, *names):
-    lower = {str(k).lower(): v for k, v in row.items()}
-    for name in names:
-        if name.lower() in lower:
-            return lower[name.lower()]
-    return None
+matches = []
+for row in flatten(payload):
+    raw = get(row, "cctvurl", "url", "videoUrl", "video_url")
+    name = str(get(row, "cctvname", "name", "cctv_nm") or "")
+    x = get(row, "coordx", "longitude", "lon", "x")
+    y = get(row, "coordy", "latitude", "lat", "y")
+    if not raw or x is None or y is None:
+        continue
+    try:
+        x, y = float(x), float(y)
+    except (TypeError, ValueError):
+        continue
+    distance = 6371 * 2 * math.asin(math.sqrt(
+        math.sin(math.radians(y-lat)/2)**2 +
+        math.cos(math.radians(lat))*math.cos(math.radians(y))*math.sin(math.radians(x-lon)/2)**2
+    ))
+    if distance <= 0.5 or ("원덕성교" in name):
+        source = str(raw).strip()
+        if "!hls" not in source.lower() and ".m3u8" not in source.lower():
+            source = source.rstrip("/") + "/ZS/ZSze!hls"
+        matches.append((distance, name, source, x, y))
 
-db = json.loads(DB.read_text(encoding="utf-8"))
-courses = [c for c in db["courses"] if isinstance(c.get("coordinates"), dict)
-           and c["coordinates"].get("longitude") is not None
-           and c["coordinates"].get("latitude") is not None]
-print(f"COURSES_WITH_COORDINATES={len(courses)}")
-total = 0
-for course in courses:
-    lon = float(course["coordinates"]["longitude"])
-    lat = float(course["coordinates"]["latitude"])
-    params = {
-        "minX": f"{lon-0.08:.6f}", "maxX": f"{lon+0.08:.6f}",
-        "minY": f"{lat-0.08:.6f}", "maxY": f"{lat+0.08:.6f}"
-    }
-    for road_type, label in (("ex", "EXPRESSWAY"), ("its", "NATIONAL_ROAD")):
-        url = WORKER + "?" + urllib.parse.urlencode({**params, "type": road_type})
-        req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "OutdoorCamera-CCTV-Discovery/1.0"})
-        try:
-            with urllib.request.urlopen(req, timeout=35) as response:
-                raw = response.read().decode("utf-8")
-                payload = json.loads(raw)
-        except Exception as exc:
-            print(f"API_ERROR course={course['id']} type={label} error={type(exc).__name__}:{exc}")
-            continue
-        if isinstance(payload, dict) and payload.get("error"):
-            print(f"API_ERROR course={course['id']} type={label} error={payload['error']}")
-            continue
-        rows = find_rows(payload) or []
-        found = 0
-        for row in rows:
-            name = pick(row, "cctvname", "CCTVName", "name") or "unnamed"
-            stream = pick(row, "cctvurl", "CCTVurl", "url")
-            x = pick(row, "coordx", "CoordX", "longitude")
-            y = pick(row, "coordy", "CoordY", "latitude")
-            fmt = pick(row, "cctvformat", "CCTVFormat", "format")
-            ctype = pick(row, "cctvtype", "CCTVType", "type")
-            if not stream:
-                continue
-            host = urllib.parse.urlparse(str(stream)).hostname or "unknown-host"
-            total += 1
-            found += 1
-            print(f"CANDIDATE course={course['id']} road={label} name={str(name)[:80]!r} lon={x} lat={y} format={fmt} type={ctype} host={host}")
-        print(f"RESULT course={course['id']} type={label} candidates={found}")
-print(f"TOTAL_STREAM_CANDIDATES={total}")
+matches.sort(key=lambda item: item[0])
+print(f"NEARBY_MATCH_COUNT={len(matches)}")
+if not matches:
+    raise SystemExit("ITS API returned no matching camera within 500m; no existing data was changed.")
+
+for index, (distance, name, source, x, y) in enumerate(matches[:5], 1):
+    print(f"CANDIDATE_{index} name={name!r} distance_km={distance:.3f} lon={x} lat={y}")
+    print(f"CANDIDATE_{index}_URL={source}")
+    direct_status, direct_type, direct_body = request(source, {
+        "Accept": "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
+        "Referer": "https://www.its.go.kr/map/cctv",
+        "Origin": "https://www.its.go.kr",
+        "User-Agent": "Mozilla/5.0 OutdoorCameraStreamProxy",
+    })
+    print(f"CANDIDATE_{index}_DIRECT_STATUS={direct_status} CONTENT_TYPE={direct_type} BODY={direct_body[:120]!r}")
+    proxied = WORKER + "/?url=" + urllib.parse.quote(source, safe="")
+    proxy_status, proxy_type, proxy_body = request(proxied, {
+        "Accept": "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
+        "User-Agent": "Mozilla/5.0 OutdoorCameraStreamProxy",
+    })
+    print(f"CANDIDATE_{index}_PROXY_STATUS={proxy_status} CONTENT_TYPE={proxy_type} BODY={proxy_body[:120]!r}")
+
+print("DIAGNOSTIC_COMPLETE_EXISTING_GOLF_COURSE_DATA_UNCHANGED=YES")
