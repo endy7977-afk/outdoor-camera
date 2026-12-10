@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ITS CCTV 직접 재생 테스트</title><style>
+body{font-family:system-ui,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#17221f}h1{font-size:1.35rem}.note{background:#f1f5f4;padding:12px;border-radius:10px;line-height:1.6}select,button{font:inherit;padding:10px;margin:6px 6px 6px 0}video{display:block;width:100%;aspect-ratio:16/9;background:#101820;border-radius:12px;margin-top:12px}.status{white-space:pre-wrap;background:#f5f5f5;padding:12px;border-radius:8px;line-height:1.55;margin-top:12px}small{color:#53615d}
+</style></head><body>
+<h1>ITS CCTV 브라우저 직접 재생 테스트</h1>
+<p class="note">이 페이지는 Cloudflare를 영상 프록시로 사용하지 않습니다. Worker는 최신 CCTV 주소 목록을 조회하는 데만 사용하고, 영상은 브라우저가 ITS CCTV 서버에 직접 연결합니다. 원본 주소가 HTTP이면 HTTPS로 전환해 시험합니다. 이 방식은 원본 서버의 HTTPS 및 CORS 허용 여부에 따라 재생이 차단될 수 있습니다.</p>
+<button id="load">최신 CCTV 목록 불러오기</button><select id="camera" disabled><option>먼저 목록을 불러오세요</option></select><button id="play" disabled>직접 재생</button>
+<video id="video" controls muted playsinline></video><div id="status" class="status">대기 중</div>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script><script>
+const endpoint="https://outdoor-camera-stream-proxy.endy7977.workers.dev/cctv?minX=127.12&maxX=127.29&minY=37.10&maxY=37.23&type=its";
+const $=id=>document.getElementById(id);let cams=[],hls=null;
+function status(s){$("status").textContent=s}
+$("load").onclick=async()=>{ $("load").disabled=true;status("Worker를 통해 ITS 최신 CCTV 목록을 조회 중…");try{const r=await fetch(endpoint);const j=await r.json();const data=j.response?.data||j.data||[];if(!r.ok)throw Error(JSON.stringify(j));cams=data.filter(x=>x.cctvurl);$("camera").innerHTML=cams.map((c,i)=>'<option value="'+i+'">'+c.cctvname+'</option>').join("");$("camera").disabled=!cams.length;$("play").disabled=!cams.length;status("목록 조회 성공: "+cams.length+"개\n영상 연결은 아직 시도하지 않았습니다.");}catch(e){status("목록 조회 실패: "+e.message);}finally{$("load").disabled=false;}};
+$("play").onclick=()=>{const c=cams[Number($("camera").value)];if(!c)return;if(hls){hls.destroy();hls=null;}const v=$("video");v.pause();v.removeAttribute("src");v.load();let url=c.cctvurl.replace(/^http:/i,"https:");status("직접 연결 시도\n카메라: "+c.cctvname+"\n원본 호스트: "+new URL(url).host+"\n프로토콜: HTTPS\nCloudflare 영상 프록시: 사용 안 함");
+v.onerror=()=>status($("status").textContent+"\nvideo error: "+(v.error?.code||"unknown")+" "+(v.error?.message||""));
+v.onplaying=()=>status("성공: 브라우저에서 ITS CCTV 직접 재생 중\n"+c.cctvname);
+v.onwaiting=()=>status("직접 연결됨 또는 재생 데이터 대기 중… CORS/manifest 응답을 확인하는 중");
+if(v.canPlayType("application/vnd.apple.mpegurl")){v.src=url;v.load();v.play().catch(e=>status($("status").textContent+"\n재생 호출 실패: "+e.message));}
+else if(window.Hls&&Hls.isSupported()){hls=new Hls({manifestLoadingTimeOut:15000,manifestLoadingMaxRetry:1,levelLoadingTimeOut:15000,fragLoadingTimeOut:15000});hls.on(Hls.Events.ERROR,(_,d)=>{if(d.fatal)status($("status").textContent+"\nHLS 오류: "+d.type+" / "+d.details+" / "+(d.response?.code||""));});hls.on(Hls.Events.MANIFEST_PARSED,()=>v.play().catch(e=>status($("status").textContent+"\n재생 호출 실패: "+e.message)));hls.loadSource(url);hls.attachMedia(v);}else status("이 브라우저는 HLS.js 재생을 지원하지 않습니다.");};
+</script></body></html>
