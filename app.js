@@ -261,14 +261,20 @@ panel.innerHTML='<div class="golf-course-heading"><div><span class="eyebrow">'+e
    }finally{clearTimeout(timeout);}
   };
   Promise.all([fetchGroup("its",groups.its),fetchGroup("ex",groups.ex)]).then(results=>{
-   const rows=results.flat(),fresh={};
+   const rows=results.flat(),fresh={},used=new Set();
    roads.forEach(cam=>{
     const wanted=normalize(cam.name);
-    const match=rows.find(row=>normalize(row.cctvname)===wanted)||rows.find(row=>{
+    const exact=rows.filter(row=>normalize(row.cctvname)===wanted&&!used.has(row));
+    if(exact.length===1&&exact[0].cctvurl){fresh[cam.name]=exact[0].cctvurl;used.add(exact[0]);}
+   });
+   roads.forEach(cam=>{
+    if(fresh[cam.name])return;
+    const wanted=normalize(cam.name);
+    const candidates=rows.filter(row=>{
      const name=normalize(row.cctvname);
-     return name&&wanted&&(name.includes(wanted)||wanted.includes(name));
+     return !used.has(row)&&name&&wanted&&Math.min(name.length,wanted.length)>=5&&(name.includes(wanted)||wanted.includes(name));
     });
-    if(match?.cctvurl)fresh[cam.name]=match.cctvurl;
+    if(candidates.length===1&&candidates[0].cctvurl){fresh[cam.name]=candidates[0].cctvurl;used.add(candidates[0]);}
    });
    startCoursePlayers(fresh);
    roads.forEach((cam,i)=>{if(!fresh[cam.name]){const state=stateFor(i);if(state)state.textContent="최신 목록에서 미일치 · 저장된 영상 경로로 연결 중";}});
