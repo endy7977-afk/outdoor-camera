@@ -238,7 +238,7 @@ panel.innerHTML='<div class="golf-course-heading"><div><span class="eyebrow">'+e
   roads.forEach((cam,i)=>{const state=document.querySelector("#golf-road-live-"+course.id+"-"+i)?.closest(".golf-cam-player-wrap")?.querySelector(".golf-live-state");if(state)state.textContent="최신 ITS CCTV 주소 조회 중…";});
   fetch(endpoint).then(r=>r.json().then(data=>{if(!r.ok)throw new Error(data.error||"ITS CCTV 목록 조회 실패");return data;})).then(payload=>{
    const rows=payload.response?.data||payload.data||[];
-   const normalize=v=>String(v||"").replace(/[\\s\\[\\]【】()（）]/g,"").toLowerCase();
+   const normalize=v=>String(v||"").replace(/[\s\[\]【】()（）]/g,"").toLowerCase();
    const fresh={};
    roads.forEach(cam=>{
     const wanted=normalize(cam.name);
