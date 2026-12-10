@@ -230,7 +230,7 @@ panel.innerHTML='<div class="golf-course-heading"><div><span class="eyebrow">'+e
   const golfStream=cam=>{
    const fresh=freshByName[cam.name];
    return fresh
-    ?{primary:String(fresh).replace(/^http:/i,"https:"),fallback:"https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url="+encodeURIComponent(fresh)}
+    ?{primary:String(fresh).replace(/^http:/i,"https:"),fallback:cam.directOnly?null:"https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url="+encodeURIComponent(fresh)}
     :{primary:cam.url,fallback:null};
   };
   cams.forEach((cam,i)=>{if(cam.type==="hls"){const stream=golfStream(cam);startGolfHls(document.getElementById("golf-live-"+course.id+"-"+i),stream.primary,stream.fallback);}});
