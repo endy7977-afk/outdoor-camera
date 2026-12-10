@@ -61,8 +61,23 @@ except Exception:
     raise SystemExit("ITS API response was not JSON or could not be read.")
 
 if isinstance(payload, dict) and payload.get("error"):
-    print(f"ITS_API_ERROR={payload['error']}")
-    raise SystemExit("ITS API did not return CCTV data.")
+    print(f"ITS_API_ERROR_DETAIL={json.dumps(payload, ensure_ascii=False)}")
+    print("FALLBACK_TESTING_STORED_SOURCE_URL=YES")
+    source = camera["sourceUrl"]
+    direct_status, direct_type, direct_body = request(source, {
+        "Accept": "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
+        "Referer": "https://www.its.go.kr/map/cctv",
+        "Origin": "https://www.its.go.kr",
+        "User-Agent": "Mozilla/5.0 OutdoorCameraStreamProxy",
+    })
+    print(f"STORED_DIRECT_STATUS={direct_status} CONTENT_TYPE={direct_type} BODY={direct_body[:300]!r}")
+    proxied = WORKER + "/?url=" + urllib.parse.quote(source, safe="")
+    proxy_status, proxy_type, proxy_body = request(proxied, {
+        "Accept": "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
+        "User-Agent": "Mozilla/5.0 OutdoorCameraStreamProxy",
+    })
+    print(f"STORED_PROXY_STATUS={proxy_status} CONTENT_TYPE={proxy_type} BODY={proxy_body[:300]!r}")
+    raise SystemExit("ITS API did not return CCTV data; stored stream checks completed.")
 
 def flatten(obj):
     if isinstance(obj, dict):
