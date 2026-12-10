@@ -232,26 +232,42 @@ panel.innerHTML='<div class="golf-course-heading"><div><span class="eyebrow">'+e
   roads.forEach((cam,i)=>{if(cam.type==="hls"||String(cam.cctvFormat||"").toUpperCase()==="HLS"){const stream=golfStream(cam);startGolfHls(document.getElementById("golf-road-live-"+course.id+"-"+i),stream.primary,stream.fallback);}});
  };
  if(pilotDirect&&roads.length){
-  const first=roads[0],coords=first.coordinates||{};
   const box={minX:127.12,maxX:127.29,minY:37.10,maxY:37.23};
   const endpoint="https://outdoor-camera-stream-proxy.endy7977.workers.dev/cctv?"+new URLSearchParams({...box,type:"its"}).toString();
   roads.forEach((cam,i)=>{const state=document.querySelector("#golf-road-live-"+course.id+"-"+i)?.closest(".golf-cam-player-wrap")?.querySelector(".golf-live-state");if(state)state.textContent="최신 ITS CCTV 주소 조회 중…";});
-  fetch(endpoint).then(r=>r.json().then(data=>{if(!r.ok)throw new Error(data.error||"ITS CCTV 목록 조회 실패");return data;})).then(payload=>{
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),12000);
+  fetch(endpoint,{signal:controller.signal,cache:"no-store"}).then(async r=>{
+   const body=await r.json().catch(()=>({}));
+   if(!r.ok)throw new Error(body.error||("HTTP "+r.status));
+   return body;
+  }).then(payload=>{
    const rows=payload.response?.data||payload.data||[];
-   const normalize=v=>String(v||"").replace(/[\s\[\]【】()（）]/g,"").toLowerCase();
+   const normalize=v=>String(v||"").replace(/^\s*\[[^\]]+\]\s*/,"").replace(/[\s【】()（）]/g,"").toLowerCase();
    const fresh={};
    roads.forEach(cam=>{
     const wanted=normalize(cam.name);
-    const match=rows.find(row=>normalize(row.cctvname)===wanted)||rows.find(row=>{const name=normalize(row.cctvname);return name&&wanted&&(name.includes(wanted)||wanted.includes(name));});
+    const match=rows.find(row=>normalize(row.cctvname)===wanted)||rows.find(row=>{
+     const name=normalize(row.cctvname);
+     return name&&wanted&&(name.includes(wanted)||wanted.includes(name));
+    });
     if(match?.cctvurl)fresh[cam.name]=match.cctvurl;
    });
    startCoursePlayers(fresh);
-   roads.forEach((cam,i)=>{if(!fresh[cam.name]){const state=document.querySelector("#golf-road-live-"+course.id+"-"+i)?.closest(".golf-cam-player-wrap")?.querySelector(".golf-live-state");if(state)state.textContent="최신 주소에서 카메라를 찾지 못해 저장 주소로 시도 중…";}});
+   roads.forEach((cam,i)=>{
+    if(!fresh[cam.name]){
+     const state=document.querySelector("#golf-road-live-"+course.id+"-"+i)?.closest(".golf-cam-player-wrap")?.querySelector(".golf-live-state");
+     if(state)state.textContent="최신 목록에서 일치 항목 없음 · 기존 프록시 주소로 시도 중";
+    }
+   });
   }).catch(error=>{
    startCoursePlayers();
-   roads.forEach((cam,i)=>{const state=document.querySelector("#golf-road-live-"+course.id+"-"+i)?.closest(".golf-cam-player-wrap")?.querySelector(".golf-live-state");if(state)state.textContent="최신 주소 조회 실패 · 저장된 주소로 연결 시도 중";});
+   roads.forEach((cam,i)=>{
+    const state=document.querySelector("#golf-road-live-"+course.id+"-"+i)?.closest(".golf-cam-player-wrap")?.querySelector(".golf-live-state");
+    if(state)state.textContent=(error.name==="AbortError"?"최신 주소 조회 12초 초과":"최신 주소 조회 실패")+" · 기존 프록시 주소로 시도 중";
+   });
    console.warn("Hanlim Yongin fresh ITS URL lookup failed:",error);
-  });
+  }).finally(()=>clearTimeout(timeout));
  }else startCoursePlayers();
 }
 function renderPlaces(){const grid=$("#cameraGrid");if(!grid)return;const q=$("#searchInput").value.trim().toLocaleLowerCase(),region=$("#regionFilter").value,list=cameras.filter(c=>(selected==="all"||c.category===selected)&&(!q||[c.name,c.region,c.description,c.provider].join(" ").toLocaleLowerCase().includes(q))&&(!region||c.region.startsWith(region))&&(!favoritesOnly||favorites.includes(c.id)));$("#categoryTitle").textContent=selected==="all"?"전국 장소 둘러보기":(categories.find(c=>c.id===selected)?.name||"장소 둘러보기");$("#resultCount").textContent=list.length+"개 장소";grid.innerHTML=list.length?list.map(c=>'<article class="place"><small>'+esc(c.region)+' · '+esc(categories.find(x=>x.id===c.category)?.name||"기타")+'</small><h3>'+esc(c.name)+'</h3><p>'+esc(c.description||c.provider||"공식 원본 페이지 안내")+'<br>공식 원본 페이지 연결 · 임베딩 권리 미확인</p><div class="place-actions"><a href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">원본 사이트 보기 ↗</a><button class="favorite-button" data-fav="'+esc(c.id)+'">'+(favorites.includes(c.id)?"♥":"♡")+'</button></div></article>').join(""):'<div class="empty-state"><b>등록된 장소가 없습니다.</b><p>공식 공개 영상과 이용 조건을 확인한 장소부터 추가합니다.</p></div>';document.querySelectorAll("[data-fav]").forEach(b=>b.onclick=()=>{const id=b.dataset.fav;favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];localStorage.setItem("oc-favorites",JSON.stringify(favorites));renderPlaces();});const fb=$("#favoritesOnly");if(fb){fb.classList.toggle("is-active",favoritesOnly);fb.setAttribute("aria-pressed",String(favoritesOnly));fb.textContent=favoritesOnly?"♥ 즐겨찾기만":"♡ 즐겨찾기";}}async function start(){if(document.body.dataset.page==="home"){renderCategories();return;}$("#categoryTitle").textContent=selected==="all"?"전국 장소 둘러보기":(categories.find(c=>c.id===selected)?.name||"장소 둘러보기");if(selected==="mountain"){ $("#generalTools").hidden=true;$("#mountainExperience").hidden=false;try{mountainCameras=await CameraDatabase.load("mountain");if(!Array.isArray(mountainCameras))throw Error("명산 데이터 형식 오류");selectedMountainId=null;renderMountainMap();return;}catch(e){$("#mountainMap").textContent="명산 카메라 목록을 불러오지 못했습니다.";console.error(e);return;}}if(selected==="golf"){ $("#generalTools").hidden=true;$("#golfExperience").hidden=false;try{const data=await CameraDatabase.load("golf");if(!data||!Array.isArray(data.courses))throw Error("골프장 데이터 형식 오류");golfCourses=data.courses;selectedGolfRegion=golfCourses.some(c=>c.region==="경기도")?"경기도":(golfCourses[0]?.region||"강원도");selectedGolfCourseId=null;golfFavorites=[...new Set(golfFavorites.map(id=>GOLF_ID_MERGES[id]||id).filter(id=>golfCourses.some(c=>c.id===id)))];golfRecents=[...new Set(golfRecents.map(id=>GOLF_ID_MERGES[id]||id).filter(id=>golfCourses.some(c=>c.id===id)))].slice(0,3);writeGolfStore(GOLF_FAVORITES_KEY,golfFavorites);writeGolfStore(GOLF_RECENTS_KEY,golfRecents);renderGolfExperience();}catch(e){$("#golfCoursePicker").textContent="골프장 목록을 불러오지 못했습니다.";console.error(e);}return;}if(selected==="ski"){ $("#generalTools").hidden=true;$("#skiExperience").hidden=false;try{skiResorts=await CameraDatabase.load("ski");if(!Array.isArray(skiResorts))throw Error("스키장 데이터 형식 오류");const resortOrder=["yongpyong","high1","muju","phoenix","wellihilli","jisan","vivaldi","oakvalley","konjiam","alpensia","elysian","oto"];skiResorts.sort((a,b)=>resortOrder.indexOf(a.id)-resortOrder.indexOf(b.id));selectedSkiId="yongpyong";renderSkiPicker();}catch(e){$("#skiResortPicker").textContent="스키장 목록을 불러오지 못했습니다.";console.error(e);}return;}try{const data=await CameraDatabase.load(selected);if(!Array.isArray(data))throw Error("장소 데이터 형식 오류");cameras=data;}catch(error){$("#cameraGrid").innerHTML='<div class="empty-state"><b>장소 정보를 불러오지 못했습니다.</b><p>잠시 후 다시 접속해 주세요.</p></div>';$("#resultCount").textContent="데이터 로딩 오류";return;}$("#searchInput").oninput=renderPlaces;$("#regionFilter").onchange=renderPlaces;$("#favoritesOnly").onclick=()=>{favoritesOnly=!favoritesOnly;renderPlaces();};$("#resetFilter").onclick=()=>{$("#searchInput").value="";$("#regionFilter").value="";favoritesOnly=false;renderPlaces();};renderPlaces();}start();
