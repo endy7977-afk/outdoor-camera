@@ -56,7 +56,7 @@ def camera_count(course):
 
 def main():
     coords, results = {}, []
-    courses = [c for c in DATA.get("courses", []) if camera_count(c) < 3]
+    course_ids = {value.strip() for value in os.environ.get("COURSE_IDS", "").split(",") if value.strip()}\n    courses = [c for c in DATA.get("courses", []) if camera_count(c) < 3 and (not course_ids or c.get("id") in course_ids)]
     last_call = 0.0
 
     for index, course in enumerate(courses, 1):
