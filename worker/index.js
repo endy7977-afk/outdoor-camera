@@ -24,6 +24,43 @@ const CORS = {
 };
 
 
+
+function decodeXmlText(value) {
+  return value
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&amp;/g, "&")
+    .replace(/&#(\\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([\\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .trim();
+}
+
+function parseItsXml(xml) {
+  const value = (source, tag) => {
+    const match = source.match(new RegExp("<" + tag + ">([\\s\\S]*?)</" + tag + ">"));
+    return match ? decodeXmlText(match[1]) : "";
+  };
+  const rows = [...xml.matchAll(/<data>([\\s\\S]*?)<\\/data>/g)].map(match => {
+    const row = {};
+    for (const tag of ["roadsectionid", "filecreatetime", "cctvtype", "cctvurl", "cctvresolution", "coordy", "cctvformat", "cctvname", "coordx"]) {
+      row[tag] = value(match[1], tag);
+    }
+    return row;
+  });
+  const resultCode = value(xml, "resultCode");
+  const resultMsg = value(xml, "resultMsg");
+  if (resultCode || resultMsg) {
+    return { header: { resultCode, resultMsg }, body: { data: rows } };
+  }
+  return {
+    coordtype: value(xml, "coordtype"),
+    datacount: Number(value(xml, "datacount") || rows.length),
+    data: rows
+  };
+}
+
 const ITS_CCTV_API = "https://openapi.its.go.kr:9443/cctvInfo";
 
 function validBounds(params) {
@@ -90,18 +127,26 @@ async function getItsCctv(request, env) {
   }
   const body = await upstream.text();
   let data;
-  try { data = JSON.parse(body); } catch {
-    return new Response(JSON.stringify({
-      error: "ITS CCTV returned a non-JSON response",
-      endpoint: upstreamUrl.origin + upstreamUrl.pathname,
-      upstreamStatus: upstream.status,
-      upstreamStatusText: upstream.statusText,
-      upstreamContentType: upstream.headers.get("Content-Type"),
-      upstreamServer: upstream.headers.get("Server"),
-      upstreamCfRay: upstream.headers.get("CF-Ray"),
-      elapsedMs: Date.now() - startedAt,
-      responsePreview: body.slice(0, 300)
-    }), { status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
+  try {
+    data = JSON.parse(body);
+  } catch {
+    // The ITS CCTV endpoint can return XML even when getType=json is requested.
+    // Normalize successful XML responses so the existing discovery scripts receive JSON.
+    if (/^\\s*<response[\\s>]/i.test(body)) {
+      data = parseItsXml(body);
+    } else {
+      return new Response(JSON.stringify({
+        error: "ITS CCTV returned an unrecognized response format",
+        endpoint: upstreamUrl.origin + upstreamUrl.pathname,
+        upstreamStatus: upstream.status,
+        upstreamStatusText: upstream.statusText,
+        upstreamContentType: upstream.headers.get("Content-Type"),
+        upstreamServer: upstream.headers.get("Server"),
+        upstreamCfRay: upstream.headers.get("CF-Ray"),
+        elapsedMs: Date.now() - startedAt,
+        responsePreview: body.slice(0, 300)
+      }), { status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" } });
+    }
   }
   const result = new Response(JSON.stringify(data), {
     status: upstream.ok ? 200 : upstream.status,
