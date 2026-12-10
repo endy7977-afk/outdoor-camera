@@ -57,6 +57,18 @@ jobs:
           timeout 15 openssl s_client -connect "$HOST:$PORT" -servername "$HOST" -tls1_3 -brief < /dev/null 2>&1 | head -25
           echo "TLS13_PIPE_EXIT=${PIPESTATUS[*]}"
 
+          echo "=== CURRENT API DEMO KEY TEST (9443) ==="
+          curl -sS -D /tmp/its-demo-headers.txt --connect-timeout 8 --max-time 18 "https://$HOST:$PORT/cctvInfo?apiKey=test&type=its&cctvType=1&minX=127.12&maxX=127.29&minY=37.10&maxY=37.23&getType=json" -o /tmp/its-demo-body.txt
+          echo "DEMO_API_EXIT=$?"
+          head -20 /tmp/its-demo-headers.txt 2>/dev/null
+          if [ -f /tmp/its-demo-body.txt ]; then head -c 700 /tmp/its-demo-body.txt; echo; fi
+
+          echo "=== LEGACY API TEST (HTTP 80) ==="
+          curl -sS -D /tmp/its-legacy-headers.txt --connect-timeout 5 --max-time 12 "http://openapi.its.go.kr/api/NCCTVInfo?key=test&ReqType=2&MinX=127.12&MaxX=127.29&MinY=37.10&MaxY=37.23&type=its" -o /tmp/its-legacy-body.txt
+          echo "LEGACY_API_EXIT=$?"
+          head -20 /tmp/its-legacy-headers.txt 2>/dev/null
+          if [ -f /tmp/its-legacy-body.txt ]; then head -c 700 /tmp/its-legacy-body.txt; echo; fi
+
           echo "=== HTTPS CURL ==="
           curl -vk --connect-timeout 8 --max-time 15 "https://$HOST:$PORT/cctvInfo" -o /tmp/its-https.txt 2>&1 | tail -25
           echo "HTTPS_EXIT=${PIPESTATUS[0]}"
