@@ -10,7 +10,9 @@ const ALLOWED = [
   { host: "cctvsec.ktict.co.kr", protocol: "https:", prefix: "/mstrm0701hls/", port: "8082" },
   { host: "cctvsec.ktict.co.kr", protocol: "http:", prefix: "/mstrm0502hls/", port: "8081" },
   { host: "cctvsec.ktict.co.kr", protocol: "http:", prefix: "/mstrm0201hls/", port: "8081" },
-  { host: "cctvsec.ktict.co.kr", protocol: "http:", prefix: "/mstrm0301hls/", port: "8081" }
+  { host: "cctvsec.ktict.co.kr", protocol: "http:", prefix: "/mstrm0301hls/", port: "8081" },
+  // ITS signed HLS endpoints can return a manifest URL as plain text.
+  { host: "cctvsec.ktict.co.kr", protocol: "http:", prefix: "/mstrm0601hls/", port: "8081" }
 ];
 
 const CORS = {
@@ -311,7 +313,50 @@ export default {
       /application\/octet-stream/i.test(type);
 
     if (isPlaylist && request.method !== "HEAD" && upstream.status === 200) {
-      const body = await upstream.text();
+      let body = await upstream.text();
+
+      // ITS signed HLS endpoints may return the actual manifest URL as plain text.
+      const embeddedUrl = body.trim();
+      if (/^https?:\/\//i.test(embeddedUrl) && !/^#EXTM3U/m.test(body)) {
+        let embeddedTarget = allowedTarget(embeddedUrl);
+        if (!embeddedTarget) {
+          return new Response(JSON.stringify({ error: "ITS embedded stream URL is not allowlisted" }), {
+            status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
+          });
+        }
+        let embeddedResponse;
+        for (let hop = 0; hop <= 3; hop++) {
+          embeddedResponse = await fetch(embeddedTarget.toString(), { method: "GET", headers, redirect: "manual" });
+          if (embeddedResponse.status < 300 || embeddedResponse.status >= 400) break;
+          const location = embeddedResponse.headers.get("Location");
+          if (!location) break;
+          let next;
+          try { next = new URL(location, embeddedTarget); } catch { break; }
+          const approved = allowedTarget(next.toString());
+          if (!approved || hop === 3) {
+            return new Response(JSON.stringify({ error: "ITS embedded stream redirect is not allowed", redirectHost: next.hostname }), {
+              status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
+            });
+          }
+          embeddedTarget = approved;
+        }
+        if (!embeddedResponse || embeddedResponse.status !== 200) {
+          return new Response(JSON.stringify({ error: "ITS embedded stream manifest request failed", upstreamStatus: embeddedResponse ? embeddedResponse.status : null }), {
+            status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
+          });
+        }
+        finalTarget = embeddedTarget;
+        upstream = embeddedResponse;
+        body = await embeddedResponse.text();
+        responseHeaders.set("X-Outdoor-Camera-Upstream-Status", String(embeddedResponse.status));
+        responseHeaders.set("X-Outdoor-Camera-Upstream-Host", finalTarget.hostname);
+        responseHeaders.set("X-Outdoor-Camera-Upstream-Content-Type", (embeddedResponse.headers.get("Content-Type") || "").slice(0, 120));
+      }
+      if (!/^#EXTM3U/m.test(body)) {
+        return new Response(JSON.stringify({ error: "ITS stream response is not an HLS manifest", upstreamHost: finalTarget.hostname, responsePreview: body.slice(0, 240) }), {
+          status: 502, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8" }
+        });
+      }
       // The manifest is rewritten to proxy its child URLs, so the origin Content-Length is no longer valid.
       responseHeaders.delete("Content-Length");
       responseHeaders.delete("Content-Range");
