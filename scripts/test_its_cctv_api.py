@@ -16,11 +16,11 @@ lat = float(coord["latitude"])
 print(f"TARGET course={course['name']} camera={camera['name']} lon={lon} lat={lat}")
 print(f"STORED_SOURCE_URL={camera['sourceUrl']}")
 
-def request(url, headers=None, timeout=30):
+def request(url, headers=None, timeout=30, read_limit=500):
     req = urllib.request.Request(url, headers=headers or {})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as response:
-            body = response.read(500)
+            body = response.read(read_limit)
             return response.status, response.headers.get("Content-Type"), body.decode("utf-8", errors="replace")
     except Exception as exc:
         status = getattr(exc, "code", None)
@@ -40,7 +40,7 @@ bounds = {
     "type": "its",
 }
 api_url = WORKER + "/cctv?" + urllib.parse.urlencode(bounds)
-api_status, api_type, api_body = request(api_url, {"Accept": "application/json", "User-Agent": "OutdoorCamera-OneCamera-Diagnostic/1.0"})
+api_status, api_type, api_body = request(api_url, {"Accept": "application/json", "User-Agent": "OutdoorCamera-OneCamera-Diagnostic/1.0"}, read_limit=8_000_000)
 print(f"ITS_API_HTTP_STATUS={api_status} CONTENT_TYPE={api_type}")
 try:
     payload = json.loads(api_body)
