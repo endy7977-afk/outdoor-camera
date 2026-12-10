@@ -40,7 +40,19 @@ bounds = {
     "type": "its",
 }
 api_url = WORKER + "/cctv?" + urllib.parse.urlencode(bounds)
-api_status, api_type, api_body = request(api_url, {"Accept": "application/json", "User-Agent": "OutdoorCamera-OneCamera-Diagnostic/1.0"}, read_limit=8_000_000)
+api_status = api_type = api_body = None
+for attempt in range(1, 4):
+    api_status, api_type, api_body = request(
+        api_url,
+        {"Accept": "application/json", "User-Agent": "OutdoorCamera-OneCamera-Diagnostic/1.0"},
+        read_limit=8_000_000,
+    )
+    print(f"ITS_API_ATTEMPT_{attempt}_STATUS={api_status} CONTENT_TYPE={api_type}")
+    if api_status == 200:
+        break
+    if attempt < 3:
+        import time
+        time.sleep(attempt * 5)
 print(f"ITS_API_HTTP_STATUS={api_status} CONTENT_TYPE={api_type}")
 try:
     payload = json.loads(api_body)
