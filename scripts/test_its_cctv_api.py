@@ -14,7 +14,7 @@ coord = camera["coordinates"]
 lon = float(coord["longitude"])
 lat = float(coord["latitude"])
 print(f"TARGET course={course['name']} camera={camera['name']} lon={lon} lat={lat}")
-print(f"STORED_SOURCE_URL={camera['sourceUrl']}")
+print("STORED_SOURCE_URL_PRESENT=YES")
 
 def request(url, headers=None, timeout=30, read_limit=500):
     req = urllib.request.Request(url, headers=headers or {})
@@ -125,7 +125,7 @@ if not matches:
 
 for index, (distance, name, source, x, y) in enumerate(matches[:5], 1):
     print(f"CANDIDATE_{index} name={name!r} distance_km={distance:.3f} lon={x} lat={y}")
-    print(f"CANDIDATE_{index}_URL={source}")
+    print(f"CANDIDATE_{index}_URL_HOST_PATH={urllib.parse.urlsplit(source).netloc}/[REDACTED]")
     direct_status, direct_type, direct_body = request(source, {
         "Accept": "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
         "Referer": "https://www.its.go.kr/map/cctv",
