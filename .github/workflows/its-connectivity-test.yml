@@ -23,9 +23,22 @@ jobs:
           echo "=== DNS ==="
           getent ahostsv4 "$HOST" | head -5
 
-          echo "=== TCP ==="
-          timeout 15 bash -c ":</dev/tcp/$HOST/$PORT"
-          echo "TCP_EXIT=$?"
+          echo "=== TCP 9443 ==="
+          timeout 10 bash -c ":</dev/tcp/$HOST/$PORT"
+          echo "TCP_9443_EXIT=$?"
+
+          echo "=== TCP 443 ==="
+          timeout 10 bash -c ":</dev/tcp/$HOST/443"
+          echo "TCP_443_EXIT=$?"
+
+          echo "=== HTTPS 443 ==="
+          curl -vk --connect-timeout 5 --max-time 10 "https://$HOST/cctvInfo" -o /tmp/its-443.txt 2>&1 | tail -22
+          echo "HTTPS_443_EXIT=${PIPESTATUS[0]}"
+          if [ -f /tmp/its-443.txt ]; then
+            echo "HTTPS_443_BODY:"
+            head -c 300 /tmp/its-443.txt
+            echo
+          fi
 
           echo "=== PLAIN HTTP ON 9443 ==="
           curl -v --connect-timeout 8 --max-time 15 "http://$HOST:$PORT/cctvInfo" -o /tmp/its-http.txt 2>&1 | tail -30
