@@ -27,40 +27,46 @@ const CORS = {
 
 function decodeXmlText(value) {
   return value
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&apos;/g, "'")
-    .replace(/&amp;/g, "&")
-    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-    .replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .split("&lt;").join("<")
+    .split("&gt;").join(">")
+    .split("&quot;").join('"')
+    .split("&apos;").join("'")
+    .split("&amp;").join("&")
     .trim();
 }
 
 function parseItsXml(xml) {
-  const value = (source, tag) => {
-    const match = source.match(new RegExp("<" + tag + ">([\\s\\S]*?)</" + tag + ">"));
-    return match ? decodeXmlText(match[1]) : "";
-  };
-  const rows = [...xml.matchAll(/<data>([\\s\\S]*?)<\\/data>/g)].map(match => {
+  function readTag(source, tag) {
+    const open = "<" + tag + ">";
+    const close = "</" + tag + ">";
+    const begin = source.indexOf(open);
+    if (begin < 0) return "";
+    const valueStart = begin + open.length;
+    const valueEnd = source.indexOf(close, valueStart);
+    if (valueEnd < 0) return "";
+    return decodeXmlText(source.slice(valueStart, valueEnd));
+  }
+
+  const rows = xml.split("<data>").slice(1).map(block => {
+    const rowXml = block.split("</data>")[0];
     const row = {};
     for (const tag of ["roadsectionid", "filecreatetime", "cctvtype", "cctvurl", "cctvresolution", "coordy", "cctvformat", "cctvname", "coordx"]) {
-      row[tag] = value(match[1], tag);
+      row[tag] = readTag(rowXml, tag);
     }
     return row;
   });
-  const resultCode = value(xml, "resultCode");
-  const resultMsg = value(xml, "resultMsg");
+
+  const resultCode = readTag(xml, "resultCode");
+  const resultMsg = readTag(xml, "resultMsg");
   if (resultCode || resultMsg) {
     return { header: { resultCode, resultMsg }, body: { data: rows } };
   }
   return {
-    coordtype: value(xml, "coordtype"),
-    datacount: Number(value(xml, "datacount") || rows.length),
+    coordtype: readTag(xml, "coordtype"),
+    datacount: Number(readTag(xml, "datacount") || rows.length),
     data: rows
   };
 }
-
 const ITS_CCTV_API = "https://openapi.its.go.kr:9443/cctvInfo";
 
 function validBounds(params) {
