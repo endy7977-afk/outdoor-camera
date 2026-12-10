@@ -168,12 +168,12 @@ function renderGolfExperience(){
  const roadCards=roads.map((cam,i)=>{const km=Number(cam.distanceKm),distance=Number.isFinite(km)&&km>0?(km<1?Math.round(km*1000)+"m":"약 "+(Math.round(km*10)/10)+"km"):"거리 확인 필요",isHls=cam.type==="hls"||String(cam.cctvFormat||"").toUpperCase()==="HLS",videoId="golf-road-live-"+esc(course.id)+"-"+i,savedStatus=cam.playbackStatus||"browser-check-required",statusText=savedStatus==="verified"?"최근 재생 확인 완료":savedStatus==="unavailable"?"현재 미재생 · 다시 확인 가능":savedStatus==="url-expired-suspected"?"주소 만료 의심":savedStatus==="stream-responsive"?"영상 서버 응답 확인":"브라우저 재생 확인 필요";const view=isHls?'<div class="golf-cam-player-wrap"><video class="golf-live-video" id="'+videoId+'" controls muted playsinline autoplay preload="metadata"></video><span class="golf-live-state" data-camera-state>'+statusText+'</span><button type="button" class="golf-camera-retry" data-camera-retry hidden>이 카메라만 다시 연결</button></div>':'<div class="golf-cam-placeholder"><span>🚗</span><b>'+esc(cam.name)+'</b><p>골프장 주변 도로 영상</p><a href="'+esc(cam.url)+'" target="_blank" rel="noopener noreferrer">도로 CCTV 열기 ↗</a><small class="golf-camera-status">'+statusText+'</small></div>';return '<article class="golf-cam-card"><div class="golf-cam-title"><span>'+(cams.length+i+1)+'</span><strong>'+esc(cam.name)+'</strong><small>인근 도로 CCTV · '+distance+'</small></div><div class="golf-cam-view">'+view+'</div></article>';}).join("");
  const platformBadges=(course.bookingPlatforms||[]).map(p=>'<span class="golf-platform-badge">'+esc(p)+' 부킹</span>').join('');
 panel.innerHTML='<div class="golf-course-heading"><div><span class="eyebrow">'+esc(course.region)+' · '+esc(course.city||"")+'</span><h2>'+esc(course.name)+'</h2><p>'+esc(course.address||"")+'</p><div class="golf-platform-badges">'+platformBadges+'</div></div><span class="golf-cam-count">'+Math.min(3,cams.length+roads.length)+' / 최대 3개</span></div><div class="golf-cam-grid">'+cards+roadCards+'</div>'+(cams.length+roads.length===0?'<div class="golf-empty">공식 웹캠이 확인되지 않았습니다. 가까운 도로 CCTV를 조사해 추가할 예정입니다.</div>':"")+'<div class="golf-source-note">웹캠은 날씨·현장 상태 확인용 참고 영상입니다. 실제 코스 운영 판단은 골프장 공지를 우선해 주세요.</div>';
- const startGolfHls=(video,url)=>{
+ const startGolfHls=(video,url,fallbackUrl=null)=>{
   if(!video||!url)return;
   const wrap=video.closest(".golf-cam-player-wrap");
   const state=wrap?.querySelector(".golf-live-state");
   const retryButton=wrap?.querySelector("[data-camera-retry]");
-  let player=null,attempt=0;
+  let player=null,attempt=0,currentUrl=url,fallbackUsed=false;
   const setState=(value,kind)=>{if(state){state.textContent=value;state.dataset.state=kind||"info";}};
   const clearPlayer=()=>{
    if(player){try{player.destroy();}catch(e){}player=null;}
@@ -183,38 +183,51 @@ panel.innerHTML='<div class="golf-course-heading"><div><span class="eyebrow">'+e
    setState(message,"error");
    if(retryButton)retryButton.hidden=false;
   };
+  const switchToFallback=(reason)=>{
+   if(!fallbackUrl||fallbackUsed||currentUrl===fallbackUrl)return false;
+   fallbackUsed=true;
+   if(player){try{player.destroy();}catch(e){}player=null;}
+   video.pause();video.removeAttribute("src");video.load();
+   currentUrl=fallbackUrl;
+   setState("직접 연결이 되지 않아 기존 영상 경로로 전환 중…","warn");
+   attach();
+   return true;
+  };
   const play=()=>video.play().then(()=>{
    if(retryButton)retryButton.hidden=true;
   }).catch(()=>setState("자동 재생 제한 · 영상의 재생 버튼을 눌러주세요","warn"));
   const attach=()=>{
    attempt++;
    if(retryButton)retryButton.hidden=true;
-   setState(attempt===1?"영상 연결 중…":"해당 카메라 재연결 중…","info");
+   setState(attempt===1?(fallbackUrl?"브라우저 직접 연결 중…":"영상 연결 중…"):"해당 카메라 재연결 중…","info");
    if(video.canPlayType("application/vnd.apple.mpegurl")){
-    video.src=url;video.load();play();return;
+    video.src=currentUrl;video.load();play();return;
    }
    if(!(window.Hls&&Hls.isSupported())){
     showRetry("이 브라우저는 HLS 재생을 지원하지 않습니다");return;
    }
    player=new Hls({enableWorker:true,lowLatencyMode:false,backBufferLength:20,maxBufferLength:20,manifestLoadingTimeOut:20000,manifestLoadingMaxRetry:4,manifestLoadingRetryDelay:1000,levelLoadingTimeOut:20000,levelLoadingMaxRetry:4,fragLoadingTimeOut:30000,fragLoadingMaxRetry:5});
-   player.loadSource(url);player.attachMedia(video);
+   player.loadSource(currentUrl);player.attachMedia(video);
    player.on(Hls.Events.MANIFEST_PARSED,play);
    player.on(Hls.Events.ERROR,(_,info)=>{
     if(!info.fatal)return;
+    if(switchToFallback())return;
     const message=info.type===Hls.ErrorTypes.NETWORK_ERROR?"이 카메라의 영상 서버 응답이 없습니다":"이 카메라에서 영상 재생 오류가 발생했습니다";
     showRetry(message);
     if(player){player.destroy();player=null;}
    });
   };
-  video.addEventListener("playing",()=>{setState("정상 재생 중","ok");if(retryButton)retryButton.hidden=true;});
+  video.addEventListener("playing",()=>{setState(fallbackUsed?"기존 프록시 경로로 정상 재생 중":"정상 재생 중"+(fallbackUrl?" · 브라우저 직접 연결":""),"ok");if(retryButton)retryButton.hidden=true;});
   video.addEventListener("waiting",()=>setState("영상 데이터 수신 대기 중","warn"));
   video.addEventListener("stalled",()=>setState("영상 수신 지연 · 재연결 대기","warn"));
-  video.addEventListener("error",()=>showRetry("개별 영상 재생 오류 · 이 카메라만 확인 필요"));
+  video.addEventListener("error",()=>{if(!switchToFallback())showRetry("개별 영상 재생 오류 · 이 카메라만 확인 필요");});
   video.addEventListener("ended",()=>setState("영상이 종료됨 · 다시 재생해 주세요","warn"));
-  if(retryButton)retryButton.addEventListener("click",()=>{attempt=0;clearPlayer();attach();});
+  if(retryButton)retryButton.addEventListener("click",()=>{attempt=0;fallbackUsed=false;currentUrl=url;clearPlayer();attach();});
   attach();
  };
- cams.forEach((cam,i)=>{if(cam.type==="hls")startGolfHls(document.getElementById("golf-live-"+course.id+"-"+i),cam.url);});
- roads.forEach((cam,i)=>{if(cam.type==="hls"||String(cam.cctvFormat||"").toUpperCase()==="HLS")startGolfHls(document.getElementById("golf-road-live-"+course.id+"-"+i),cam.url);});
+ const pilotDirect=course.id==="hallim-yongin";
+ const golfStream=(cam)=>pilotDirect&&cam.sourceUrl?{primary:String(cam.sourceUrl).replace(/^http:/i,"https:"),fallback:cam.url||null}:{primary:cam.url,fallback:null};
+ cams.forEach((cam,i)=>{if(cam.type==="hls"){const stream=golfStream(cam);startGolfHls(document.getElementById("golf-live-"+course.id+"-"+i),stream.primary,stream.fallback);}});
+ roads.forEach((cam,i)=>{if(cam.type==="hls"||String(cam.cctvFormat||"").toUpperCase()==="HLS"){const stream=golfStream(cam);startGolfHls(document.getElementById("golf-road-live-"+course.id+"-"+i),stream.primary,stream.fallback);}});
 }
 function renderPlaces(){const grid=$("#cameraGrid");if(!grid)return;const q=$("#searchInput").value.trim().toLocaleLowerCase(),region=$("#regionFilter").value,list=cameras.filter(c=>(selected==="all"||c.category===selected)&&(!q||[c.name,c.region,c.description,c.provider].join(" ").toLocaleLowerCase().includes(q))&&(!region||c.region.startsWith(region))&&(!favoritesOnly||favorites.includes(c.id)));$("#categoryTitle").textContent=selected==="all"?"전국 장소 둘러보기":(categories.find(c=>c.id===selected)?.name||"장소 둘러보기");$("#resultCount").textContent=list.length+"개 장소";grid.innerHTML=list.length?list.map(c=>'<article class="place"><small>'+esc(c.region)+' · '+esc(categories.find(x=>x.id===c.category)?.name||"기타")+'</small><h3>'+esc(c.name)+'</h3><p>'+esc(c.description||c.provider||"공식 원본 페이지 안내")+'<br>공식 원본 페이지 연결 · 임베딩 권리 미확인</p><div class="place-actions"><a href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">원본 사이트 보기 ↗</a><button class="favorite-button" data-fav="'+esc(c.id)+'">'+(favorites.includes(c.id)?"♥":"♡")+'</button></div></article>').join(""):'<div class="empty-state"><b>등록된 장소가 없습니다.</b><p>공식 공개 영상과 이용 조건을 확인한 장소부터 추가합니다.</p></div>';document.querySelectorAll("[data-fav]").forEach(b=>b.onclick=()=>{const id=b.dataset.fav;favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];localStorage.setItem("oc-favorites",JSON.stringify(favorites));renderPlaces();});const fb=$("#favoritesOnly");if(fb){fb.classList.toggle("is-active",favoritesOnly);fb.setAttribute("aria-pressed",String(favoritesOnly));fb.textContent=favoritesOnly?"♥ 즐겨찾기만":"♡ 즐겨찾기";}}async function start(){if(document.body.dataset.page==="home"){renderCategories();return;}$("#categoryTitle").textContent=selected==="all"?"전국 장소 둘러보기":(categories.find(c=>c.id===selected)?.name||"장소 둘러보기");if(selected==="mountain"){ $("#generalTools").hidden=true;$("#mountainExperience").hidden=false;try{mountainCameras=await CameraDatabase.load("mountain");if(!Array.isArray(mountainCameras))throw Error("명산 데이터 형식 오류");selectedMountainId=null;renderMountainMap();return;}catch(e){$("#mountainMap").textContent="명산 카메라 목록을 불러오지 못했습니다.";console.error(e);return;}}if(selected==="golf"){ $("#generalTools").hidden=true;$("#golfExperience").hidden=false;try{const data=await CameraDatabase.load("golf");if(!data||!Array.isArray(data.courses))throw Error("골프장 데이터 형식 오류");golfCourses=data.courses;selectedGolfRegion=golfCourses.some(c=>c.region==="경기도")?"경기도":(golfCourses[0]?.region||"강원도");selectedGolfCourseId=null;golfFavorites=[...new Set(golfFavorites.map(id=>GOLF_ID_MERGES[id]||id).filter(id=>golfCourses.some(c=>c.id===id)))];golfRecents=[...new Set(golfRecents.map(id=>GOLF_ID_MERGES[id]||id).filter(id=>golfCourses.some(c=>c.id===id)))].slice(0,3);writeGolfStore(GOLF_FAVORITES_KEY,golfFavorites);writeGolfStore(GOLF_RECENTS_KEY,golfRecents);renderGolfExperience();}catch(e){$("#golfCoursePicker").textContent="골프장 목록을 불러오지 못했습니다.";console.error(e);}return;}if(selected==="ski"){ $("#generalTools").hidden=true;$("#skiExperience").hidden=false;try{skiResorts=await CameraDatabase.load("ski");if(!Array.isArray(skiResorts))throw Error("스키장 데이터 형식 오류");const resortOrder=["yongpyong","high1","muju","phoenix","wellihilli","jisan","vivaldi","oakvalley","konjiam","alpensia","elysian","oto"];skiResorts.sort((a,b)=>resortOrder.indexOf(a.id)-resortOrder.indexOf(b.id));selectedSkiId="yongpyong";renderSkiPicker();}catch(e){$("#skiResortPicker").textContent="스키장 목록을 불러오지 못했습니다.";console.error(e);}return;}try{const data=await CameraDatabase.load(selected);if(!Array.isArray(data))throw Error("장소 데이터 형식 오류");cameras=data;}catch(error){$("#cameraGrid").innerHTML='<div class="empty-state"><b>장소 정보를 불러오지 못했습니다.</b><p>잠시 후 다시 접속해 주세요.</p></div>';$("#resultCount").textContent="데이터 로딩 오류";return;}$("#searchInput").oninput=renderPlaces;$("#regionFilter").onchange=renderPlaces;$("#favoritesOnly").onclick=()=>{favoritesOnly=!favoritesOnly;renderPlaces();};$("#resetFilter").onclick=()=>{$("#searchInput").value="";$("#regionFilter").value="";favoritesOnly=false;renderPlaces();};renderPlaces();}start();
