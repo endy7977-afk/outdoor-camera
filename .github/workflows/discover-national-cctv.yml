@@ -30,11 +30,14 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Resolve temporary Kakao coordinates for courses needing CCTV
+      - name: Resolve temporary Kakao coordinates for Jeju courses needing CCTV
         env:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          COURSE_IDS: "kgba-8-01,kgba-8-02,kgba-8-03,kgba-8-04,kgba-8-05,kgba-8-06,kgba-8-07,kgba-8-08,kgba-8-09,kgba-8-10,kgba-8-11,kgba-8-12,kgba-8-13,kgba-8-14,kgba-8-15,kgba-8-16,directory-116,directory-117,directory-120,directory-121,directory-122,directory-123,directory-124,directory-127,directory-128,directory-132,directory-134,directory-434,directory-452,shineville-park,plaza-jeju"
         run: python scripts/kakao-runtime-coordinates.py
-      - name: Discover national-road and expressway CCTV using temporary coordinates
+      - name: Discover national-road and expressway CCTV for Jeju only
+        env:
+          COURSE_IDS: "kgba-8-01,kgba-8-02,kgba-8-03,kgba-8-04,kgba-8-05,kgba-8-06,kgba-8-07,kgba-8-08,kgba-8-09,kgba-8-10,kgba-8-11,kgba-8-12,kgba-8-13,kgba-8-14,kgba-8-15,kgba-8-16,directory-116,directory-117,directory-120,directory-121,directory-122,directory-123,directory-124,directory-127,directory-128,directory-132,directory-134,directory-434,directory-452,shineville-park,plaza-jeju"
         run: python scripts/discover-national-cctv.py
       - name: Commit discovered CCTV and report
         if: always() && steps.checkout.outcome == 'success'
