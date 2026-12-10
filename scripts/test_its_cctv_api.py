@@ -138,6 +138,6 @@ for index, (distance, name, source, x, y) in enumerate(matches[:5], 1):
         "Accept": "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
         "User-Agent": "Mozilla/5.0 OutdoorCameraStreamProxy",
     })
-    print(f"CANDIDATE_{index}_PROXY_STATUS={proxy_status} CONTENT_TYPE={proxy_type} IS_HLS_PLAYLIST={proxy_body.lstrip().startswith(chr(35) + \"EXTM3U\")} BODY={proxy_body[:240]!r}")
+print(f"CANDIDATE_{index}_PROXY_STATUS={proxy_status} CONTENT_TYPE={proxy_type} IS_HLS_PLAYLIST={proxy_body.lstrip().startswith(chr(35) + 'EXTM3U')} BODY={proxy_body[:240]!r}")
 
 print("DIAGNOSTIC_COMPLETE_EXISTING_GOLF_COURSE_DATA_UNCHANGED=YES")
