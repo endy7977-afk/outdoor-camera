@@ -63,6 +63,12 @@ jobs:
           head -20 /tmp/its-demo-headers.txt 2>/dev/null
           if [ -f /tmp/its-demo-body.txt ]; then head -c 700 /tmp/its-demo-body.txt; echo; fi
 
+          echo "=== LEGACY API FOLLOW REDIRECT ==="
+          curl -sS -L -D /tmp/its-legacy-follow-headers.txt --connect-timeout 5 --max-time 18 "http://openapi.its.go.kr/api/NCCTVInfo?key=test&ReqType=2&MinX=127.12&MaxX=127.29&MinY=37.10&MaxY=37.23&type=its" -o /tmp/its-legacy-follow-body.txt
+          echo "LEGACY_FOLLOW_EXIT=$?"
+          head -30 /tmp/its-legacy-follow-headers.txt 2>/dev/null
+          if [ -f /tmp/its-legacy-follow-body.txt ]; then head -c 1000 /tmp/its-legacy-follow-body.txt; echo; fi
+
           echo "=== LEGACY API TEST (HTTP 80) ==="
           curl -sS -D /tmp/its-legacy-headers.txt --connect-timeout 5 --max-time 12 "http://openapi.its.go.kr/api/NCCTVInfo?key=test&ReqType=2&MinX=127.12&MaxX=127.29&MinY=37.10&MaxY=37.23&type=its" -o /tmp/its-legacy-body.txt
           echo "LEGACY_API_EXIT=$?"
