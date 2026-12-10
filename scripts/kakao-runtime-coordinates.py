@@ -63,8 +63,8 @@ def main():
     for index, course in enumerate(courses, 1):
         course_id = course.get("id")
         address = str(course.get("address") or "").strip()
-        if not address:
-            results.append({"id": course_id, "status": "missing-address"})
+        if not address or not any(ch.isdigit() for ch in address) or not any(token in address for token in ("로", "길", "리", "동")):
+            results.append({"id": course_id, "status": "needs-naver-address-verification"})
             continue
         try:
             delay = 0.35 - (time.monotonic() - last_call)
