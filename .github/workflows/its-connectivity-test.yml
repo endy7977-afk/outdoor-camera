@@ -2,6 +2,9 @@ name: ITS API Connectivity Test
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/its-connectivity-test.yml"
 
 permissions:
   contents: read
