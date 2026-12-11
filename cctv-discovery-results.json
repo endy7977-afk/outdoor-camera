@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T14:29:55.027854+00:00",
-  "coursesEligibleForSelection": 14,
+  "generatedAt": "2026-12-11T02:08:35.866096+00:00",
+  "coursesEligibleForSelection": 15,
   "coursesWithThreeExistingCamerasSkipped": 542,
   "geographicTiles": 1,
   "apiRequestsExpected": 2,
@@ -22,17 +22,8 @@
         1,
         0
       ],
-      "roadType": "국도",
-      "retryRound": 1,
-      "status": "recovered"
-    },
-    {
-      "tile": [
-        1,
-        0
-      ],
       "roadType": "고속도로",
-      "retryRound": 2,
+      "retryRound": 1,
       "status": "recovered"
     }
   ],
@@ -40,7 +31,7 @@
     "tilesQueried": 1,
     "newCameras": 0,
     "requestErrors": 0,
-    "retryRecovered": 2,
+    "retryRecovered": 1,
     "authorizationErrors": 0
   }
 }
