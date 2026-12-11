@@ -20173,8 +20173,8 @@
       "id": "directory-134",
       "name": "라헨느GC 제주",
       "region": "제주특별자치도",
-      "city": "제주 서귀포시",
-      "address": "제주 서귀포시",
+      "city": "제주시 봉개동",
+      "address": "제주특별자치도 제주시 명림로 384",
       "provider": "라헨느GC 제주",
       "webcams": [
         {
@@ -20191,7 +20191,7 @@
       "cameraStatus": "single-camera-playback-verified",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
       "directoryStatus": "candidate-unverified",
-      "researchLog": "사용자가 제주 ITS 원본 HLS 주소를 브라우저에서 직접 재생 확인함(2026-12-11). 인증값 만료 여부 및 장기 안정성은 추가 관찰 필요."
+      "researchLog": "사용자가 제주 ITS 원본 HLS 주소를 브라우저에서 직접 재생 확인함(2026-12-11). 인증값 만료 여부 및 장기 안정성은 추가 관찰 필요.\n2026-12-11 주소/지역 재검증: 라헨느CC는 제주 서귀포시가 아니라 제주시 봉개동 명림로 384. 골프장 인허가/지역정보 및 지도 검색 자료와 일치. CCTV '라헨느골프장(앞)'은 사용자 직접 재생 확인."
     },
     {
       "id": "directory-138",
