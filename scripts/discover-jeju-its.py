@@ -24,7 +24,7 @@ try:
 except Exception as e:
  print("PAGE_FETCH_ERROR",repr(e))
  raise
-scripts=re.findall(r'<script[^>]+src=["\\']([^"\\']+)["\\']',html,re.I)
+scripts=re.findall(r"<script[^>]+src=[\"']([^\"']+)[\"']",html,re.I)
 print("SCRIPT_COUNT",len(scripts))
 needles=re.compile(r"cctv|camera|hls|m3u8|media[0-9]|device_kind|facility|map",re.I)
 for raw in scripts:
