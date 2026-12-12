@@ -16456,8 +16456,25 @@
       "address": "제주 서귀포시 안덕면",
       "provider": "핀크스",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "roadCameras": [
+        {
+          "name": "상예입구(중산간서로)",
+          "type": "hls",
+          "url": "https://media4.jejuits.go.kr:7001/hls/9f52d153-8b88-f687-4b4f-296ec3488766.m3u8?authKey=42583f78-c14a-4eb5-9a15-30f74154758e&chunked&sessionID=245717&hi",
+          "sourceUrl": "https://media4.jejuits.go.kr:7001/hls/9f52d153-8b88-f687-4b4f-296ec3488766.m3u8?authKey=42583f78-c14a-4eb5-9a15-30f74154758e&chunked&sessionID=245717&hi",
+          "sourceLabel": "제주 ITS CCTV · 직접 연결",
+          "sourcePageUrl": "https://www.jejuits.go.kr/jido/mainView.do?DEVICE_KIND=CCTV",
+          "sourceProvider": "제주 ITS",
+          "deviceId": "9f52d153-8b88-f687-4b4f-296ec3488766",
+          "cctvFormat": "HLS",
+          "directOnly": true,
+          "checkedDate": "2026-12-12",
+          "playbackStatus": "playlist-verified",
+          "playbackCheckedDate": null,
+          "registrationNote": "사용자 제공 HLS 플레이리스트 HTTP 200 OK 확인. 실제 사이트 재생은 미확인. 인증키·세션이 포함된 URL은 만료될 수 있음."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
