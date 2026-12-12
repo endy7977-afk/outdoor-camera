@@ -16551,8 +16551,25 @@
       "address": "제주특별자치도 제주시 애월읍 평화로 1693-75",
       "provider": "에버리스 골프리조트",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "roadCameras": [
+        {
+          "name": "삼리목장(앞)",
+          "type": "hls",
+          "url": "https://media6.jejuits.go.kr:7001/hls/f7e7947a-318a-d85f-ff2a-05cc1f00753f.m3u8?authKey=8c1568b8-fc78-4d79-822e-d3b392fd1733&chunked&sessionID=277771&hi",
+          "sourceUrl": "https://media6.jejuits.go.kr:7001/hls/f7e7947a-318a-d85f-ff2a-05cc1f00753f.m3u8?authKey=8c1568b8-fc78-4d79-822e-d3b392fd1733&chunked&sessionID=277771&hi",
+          "sourceLabel": "제주 ITS CCTV · 직접 연결",
+          "sourcePageUrl": "https://www.jejuits.go.kr/jido/mainView.do?DEVICE_KIND=CCTV",
+          "sourceProvider": "제주 ITS",
+          "deviceId": "f7e7947a-318a-d85f-ff2a-05cc1f00753f",
+          "cctvFormat": "HLS",
+          "directOnly": true,
+          "checkedDate": "2026-12-12",
+          "playbackStatus": "verified",
+          "playbackCheckedDate": "2026-12-12",
+          "registrationNote": "사용자 확인: m3u8 HTTP 200 OK 및 실제 영상 정상 재생. 에버리스 골프리조트 인근 CCTV로 등록. 거리값은 별도 측정하지 않음. 인증키·세션이 포함된 URL은 만료될 수 있음."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
@@ -41076,7 +41093,7 @@
       "note": "플랫폼 제휴/입점 명단은 특정 날짜의 실시간 티타임 판매 여부와 다릅니다. bookingPlatforms는 공개 명단에서 확인한 제휴·입점 근거이며, 실시간 예약 가능을 보장하지 않습니다."
     }
   },
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-12",
   "researchLog": {
     "roadCctvAudit": {
       "date": "2026-11-30",
