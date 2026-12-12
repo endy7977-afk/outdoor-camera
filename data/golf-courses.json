@@ -16676,8 +16676,25 @@
       "address": "제주특별자치도 서귀포시 상예로 530",
       "provider": "롯데스카이힐 제주 C.C",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "roadCameras": [
+        {
+          "name": "우남육교",
+          "type": "hls",
+          "url": "https://media8.jejuits.go.kr:7001/hls/653e74b2-6e4e-3dce-b077-15a96472b144.m3u8?authKey=d41f7704-c4bb-45c6-a455-4de3597552be&chunked&sessionID=245696&hi",
+          "sourceUrl": "https://media8.jejuits.go.kr:7001/hls/653e74b2-6e4e-3dce-b077-15a96472b144.m3u8?authKey=d41f7704-c4bb-45c6-a455-4de3597552be&chunked&sessionID=245696&hi",
+          "sourceLabel": "제주 ITS CCTV · 직접 연결",
+          "sourcePageUrl": "https://www.jejuits.go.kr/jido/mainView.do?DEVICE_KIND=CCTV",
+          "sourceProvider": "제주 ITS",
+          "deviceId": "653e74b2-6e4e-3dce-b077-15a96472b144",
+          "cctvFormat": "HLS",
+          "directOnly": true,
+          "checkedDate": "2026-12-12",
+          "playbackStatus": "playlist-verified",
+          "playbackCheckedDate": null,
+          "registrationNote": "사용자 제공 HLS 플레이리스트 HTTP 200 OK 확인. 실제 사이트 재생은 미확인. 인증키·세션이 포함된 URL은 만료될 수 있음."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
