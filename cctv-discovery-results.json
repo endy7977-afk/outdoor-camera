@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:52:27.175373+00:00",
+  "generatedAt": "2026-12-12T09:43:55.220905+00:00",
   "coursesEligibleForSelection": 15,
   "coursesWithThreeExistingCamerasSkipped": 542,
   "geographicTiles": 1,
@@ -15,12 +15,37 @@
   "maxNearbyDistanceKm": 5.0,
   "registrationRule": "Only national expressway/national-road ITS API feeds; no local-government CCTV. API-listed cameras are registered without browser playback verification, as requested.",
   "added": [],
-  "results": [],
+  "results": [
+    {
+      "tile": [
+        1,
+        0
+      ],
+      "roadType": "고속도로",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway",
+      "responsePreview": "",
+      "retryRound": 2
+    },
+    {
+      "tile": [
+        1,
+        0
+      ],
+      "roadType": "국도",
+      "status": "http-error",
+      "httpStatus": 502,
+      "error": "HTTP Error 502: Bad Gateway",
+      "responsePreview": "",
+      "retryRound": 2
+    }
+  ],
   "retryRecovered": [],
   "summary": {
     "tilesQueried": 1,
     "newCameras": 0,
-    "requestErrors": 0,
+    "requestErrors": 2,
     "retryRecovered": 0,
     "authorizationErrors": 0
   }
