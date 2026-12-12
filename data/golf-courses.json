@@ -20299,11 +20299,24 @@
       "city": "제주 서귀포시",
       "address": "제주 서귀포시",
       "provider": "스프링데일GC 제주",
-      "webcams": [],
+      "webcams": [
+        {
+          "name": "서중2교(서성로)@",
+          "type": "hls",
+          "url": "https://media8.jejuits.go.kr:7001/hls/b4b737d7-99d7-7f8c-27ac-c3a85cf66e6e.m3u8?authKey=c0cf7ff1-94d0-4589-9204-a67026e0ff6c&chunked&sessionID=277984&hi",
+          "deviceId": "b4b737d7-99d7-7f8c-27ac-c3a85cf66e6e",
+          "sourceLabel": "제주 ITS CCTV · 직접 연결",
+          "sourceUrl": "https://www.jejuits.go.kr/jido/mainView.do?DEVICE_KIND=CCTV#",
+          "playbackStatus": "manifest-verified",
+          "playbackCheckedDate": "2026-12-12",
+          "directOnly": true
+        }
+      ],
       "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
-      "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
-      "directoryStatus": "candidate-unverified"
+      "cameraStatus": "single-camera-manifest-verified",
+      "registrySource": "사용자 제공 제주 ITS CCTV 원본 HLS 및 DEVICE_ID 확인",
+      "directoryStatus": "candidate-unverified",
+      "updatedAt": "2026-12-12"
     },
     {
       "id": "directory-124",
@@ -41300,90 +41313,8 @@
     }
   },
   "updatedAt": "2026-12-12",
-  "researchLog": {
-    "roadCctvAudit": {
-      "date": "2026-11-30",
-      "finding": "현재 데이터 전체 점검 결과 roadCameras 배열이 존재하는 골프장은 기존 1곳뿐이며, 그 항목도 개별 카메라가 아니라 CCTV 조회 페이지 단일 링크였음. 베어크리크 포천 주변 조회 페이지는 개별 채널명과 거리 표시가 확인되어 1개 외부 조회 항목으로 정리. 골드나인CC는 CCTV 목록 로딩 실패 상태이므로 등록 해제하고 브라우저 확인 대기 유지.",
-      "addressCoverage": "주소에 번지·건물번호 등 숫자 정보가 있는지 기준으로 계산한 지역별 주소 보완 현황",
-      "byRegion": {
-        "경기도": {
-          "total": 226,
-          "streetAddress": 27,
-          "needsAddress": 199
-        },
-        "강원도": {
-          "total": 66,
-          "streetAddress": 1,
-          "needsAddress": 65
-        },
-        "충청북도": {
-          "total": 45,
-          "streetAddress": 19,
-          "needsAddress": 26
-        },
-        "충청남도": {
-          "total": 55,
-          "streetAddress": 4,
-          "needsAddress": 51
-        },
-        "인천광역시": {
-          "total": 12,
-          "streetAddress": 2,
-          "needsAddress": 10
-        },
-        "전라남도": {
-          "total": 56,
-          "streetAddress": 0,
-          "needsAddress": 56
-        },
-        "경상남도": {
-          "total": 71,
-          "streetAddress": 2,
-          "needsAddress": 69
-        },
-        "경상북도": {
-          "total": 39,
-          "streetAddress": 4,
-          "needsAddress": 35
-        },
-        "제주특별자치도": {
-          "total": 29,
-          "streetAddress": 10,
-          "needsAddress": 19
-        },
-        "대구광역시": {
-          "total": 3,
-          "streetAddress": 0,
-          "needsAddress": 3
-        },
-        "부산광역시": {
-          "total": 3,
-          "streetAddress": 0,
-          "needsAddress": 3
-        },
-        "전북특별자치도": {
-          "total": 17,
-          "streetAddress": 0,
-          "needsAddress": 17
-        },
-        "광주광역시": {
-          "total": 3,
-          "streetAddress": 0,
-          "needsAddress": 3
-        },
-        "서울특별시": {
-          "total": 1,
-          "streetAddress": 0,
-          "needsAddress": 1
-        },
-        "울산광역시": {
-          "total": 2,
-          "streetAddress": 1,
-          "needsAddress": 1
-        }
-      },
-      "rule": "실제 카메라 좌표/설치 위치 또는 검증된 외부 페이지에 골프장 기준 거리값이 표시되는 경우만 등록. CCTV가 존재한다는 일반 보안정책, 지자체 CCTV 지도 전체 링크, 로딩 실패 페이지는 개별 도로 CCTV로 등록하지 않음."
-    }
-  },
+  "researchLog": [
+    "2026-12-12: 스프링데일GC 제주에 사용자 제공 '서중2교(서성로)@' 제주 ITS HLS CCTV 등록. HLS manifest HTTP 200 및 라이브 TS 세그먼트 확인; 브라우저 실제 재생은 별도 확인 필요."
+  ],
   "notes": "\n2026-11-30 데이터 전수 점검: roadCameras는 실질적으로 1개 골프장에만 존재했고 골드나인CC 링크는 CCTV 로딩 실패라 등록 해제. 베어크리크 포천은 외부 조회 페이지에서 국도37호선 포천 SK셀프주유소 부근 1.2km 채널 확인되어 거리 포함 등록. 주소의 상세도 부족으로 전국 골프장 주소 보완이 선행되어야 함.\n2026-12-02 ITS CCTV API 실응답 확인: 레이크사이드CC 주소 좌표(경도 127.1752676, 위도 37.3241162)를 기준으로 3km 이내 ITS 국도 CCTV 3대(능원1교 1.631km, 양촌교 1.651km, 동림리 1.945km)를 직선거리로 등록. 영상 재생은 Worker allowlist 배포 및 브라우저 재생 확인 후 최종 검증.\n2026-12-02: 레이크사이드CC 주소 좌표를 주소 지오코딩 자료로 재확인하고 직선거리를 보정(능원1교 1.579km, 양촌교 1.626km, 동림리 1.891km).\n2026-12-07 브랜드 단위 중복 정리: 오펠CC 단일 후보를 영천·군위·고령오펠CC 3개 개별 골프장으로 분리하고, 노벨CC 단일 후보를 고성·밀양노벨CC 2개 개별 골프장으로 분리. 군위군은 2023-07-01부터 대구광역시 관할이므로 대구광역시로 분류. 기존 영천오펠·고성노벨의 CCTV 데이터는 유지하고 상세 주소를 보완.\n2026-12-07 주소 전수검증 2차: 좌표 기반 역주소와 골프장명 일치가 확인된 20개 항목의 광역시·시군구·도로명주소를 보정. 팔공CC는 대구 동구, 군위권 이지스카이·구니는 대구 군위군, 울산CC·보라CC는 울산 울주군, 부산권 베이사이드·아시아드·스톤게이트는 부산 기장군 등으로 수정. 좌표와 이름이 불일치하거나 후보가 모호한 항목은 자동 수정하지 않고 감사 대상으로 유지.\n2026-12-07 주소 전수검증 3차: 공식 홈페이지 또는 골프장업협회 주소자료, 동일 골프장 카테고리 좌표가 일치하는 24개 골프장의 지역·시군구·주소를 보정. 전남 곡성 르오네뜨CC 등 호남권 주소와 부산·경북 경계지역 주소를 확인. 파크골프장/시청 등 잘못된 역주소 후보 및 좌표가 다른 항목은 자동 수정하지 않음.\n2026-12-12 테디밸리CC: 사용자 제공 제주 ITS CCTV '테디벨리골프장(앞)' 등록. HLS 매니페스트 HTTP 200 및 라이브 세그먼트 확인, 원본 직접 연결(프록시 미사용). 브라우저 실제 재생 여부는 별도 확인 필요.\n2026-12-12 중문골프장: 사용자 제공 제주 ITS CCTV '예래입구교차로@' 등록. HLS 매니페스트 HTTP 200 및 라이브 세그먼트 확인, 원본 직접 연결(프록시 미사용). 브라우저 실제 재생 여부는 별도 확인 필요."
 }
