@@ -16697,8 +16697,24 @@
       "address": "제주 서귀포시 안덕면",
       "provider": "나인브릿지",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "roadCameras": [
+        {
+          "name": "제2봉성교(북측)",
+          "type": "hls",
+          "url": "https://media6.jejuits.go.kr:7001/hls/e48114ac-8106-3d40-e5d9-2890c7fe6dd7.m3u8?authKey=ff0e4042-696a-4ca8-8641-432737c4f0a6&chunked&sessionID=277853&hi",
+          "sourceUrl": "https://media6.jejuits.go.kr:7001/hls/e48114ac-8106-3d40-e5d9-2890c7fe6dd7.m3u8?authKey=ff0e4042-696a-4ca8-8641-432737c4f0a6&chunked&sessionID=277853&hi",
+          "sourceLabel": "제주 ITS CCTV · 직접 연결",
+          "sourcePageUrl": "https://www.jejuits.go.kr/jido/mainView.do?DEVICE_KIND=CCTV",
+          "sourceProvider": "제주 ITS",
+          "deviceId": "e48114ac-8106-3d40-e5d9-2890c7fe6dd7",
+          "cctvFormat": "HLS",
+          "directOnly": true,
+          "checkedDate": "2026-12-12",
+          "playbackStatus": "playlist-verified",
+          "registrationNote": "사용자 요청에 따라 아덴힐CC에 등록된 동일한 제2봉성교(북측) CCTV를 나인브릿지CC에도 연결. 원본 등록 시 사용자 제공 m3u8 HTTP 200 OK 및 플레이리스트 확인. 이 골프장 기준 거리값은 별도 측정하지 않음. 실제 사이트 재생은 별도 확인 필요. 인증키·세션이 포함된 URL은 만료될 수 있음."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
@@ -20184,8 +20200,24 @@
       "address": "제주 서귀포시",
       "provider": "타미우스CC 제주",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "roadCameras": [
+        {
+          "name": "제2봉성교(북측)",
+          "type": "hls",
+          "url": "https://media6.jejuits.go.kr:7001/hls/e48114ac-8106-3d40-e5d9-2890c7fe6dd7.m3u8?authKey=ff0e4042-696a-4ca8-8641-432737c4f0a6&chunked&sessionID=277853&hi",
+          "sourceUrl": "https://media6.jejuits.go.kr:7001/hls/e48114ac-8106-3d40-e5d9-2890c7fe6dd7.m3u8?authKey=ff0e4042-696a-4ca8-8641-432737c4f0a6&chunked&sessionID=277853&hi",
+          "sourceLabel": "제주 ITS CCTV · 직접 연결",
+          "sourcePageUrl": "https://www.jejuits.go.kr/jido/mainView.do?DEVICE_KIND=CCTV",
+          "sourceProvider": "제주 ITS",
+          "deviceId": "e48114ac-8106-3d40-e5d9-2890c7fe6dd7",
+          "cctvFormat": "HLS",
+          "directOnly": true,
+          "checkedDate": "2026-12-12",
+          "playbackStatus": "playlist-verified",
+          "registrationNote": "사용자 요청에 따라 아덴힐CC에 등록된 동일한 제2봉성교(북측) CCTV를 타미우스CC 제주에도 연결. 원본 등록 시 사용자 제공 m3u8 HTTP 200 OK 및 플레이리스트 확인. 이 골프장 기준 거리값은 별도 측정하지 않음. 실제 사이트 재생은 별도 확인 필요. 인증키·세션이 포함된 URL은 만료될 수 있음."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "registrySource": "외부 전국 골프장 종합목록 · 운영 여부와 중복 여부 확인 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [
