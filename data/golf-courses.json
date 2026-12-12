@@ -16674,8 +16674,25 @@
       "address": "제주특별자치도 제주시 한림읍 한창로 925-122",
       "provider": "블랙스톤 제주",
       "webcams": [],
-      "roadCameras": [],
-      "cameraStatus": "camera-research-pending",
+      "roadCameras": [
+        {
+          "name": "금악리교차로+1116@",
+          "type": "hls",
+          "url": "https://media4.jejuits.go.kr:7001/hls/4096f1c6-39be-bf96-66bc-ff569f43fdd3.m3u8?authKey=e4d4ffe7-7ddc-4175-972b-2b03671c2818&chunked&sessionID=495717&hi",
+          "sourceUrl": "https://media4.jejuits.go.kr:7001/hls/4096f1c6-39be-bf96-66bc-ff569f43fdd3.m3u8?authKey=e4d4ffe7-7ddc-4175-972b-2b03671c2818&chunked&sessionID=495717&hi",
+          "sourceLabel": "제주 ITS CCTV · 직접 연결",
+          "sourcePageUrl": "https://www.jejuits.go.kr/jido/mainView.do?DEVICE_KIND=CCTV",
+          "sourceProvider": "제주 ITS",
+          "deviceId": "4096f1c6-39be-bf96-66bc-ff569f43fdd3",
+          "cctvFormat": "HLS",
+          "directOnly": true,
+          "checkedDate": "2026-12-12",
+          "playbackStatus": "playlist-verified",
+          "playbackCheckedDate": null,
+          "registrationNote": "사용자 제공 HLS 플레이리스트 HTTP 200 OK 확인. 실제 사이트 재생은 미확인. 인증키·세션이 포함된 URL은 만료될 수 있음."
+        }
+      ],
+      "cameraStatus": "nearby-road-cctv",
       "registrySource": "보조 후보목록 · 한국골프장경영협회 공식 회원사 목록과 개별 대조 필요",
       "directoryStatus": "candidate-unverified",
       "bookingPlatforms": [],
