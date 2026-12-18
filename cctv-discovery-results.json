@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T22:06:27.835176+00:00",
-  "coursesEligibleForSelection": 15,
+  "generatedAt": "2026-12-18T22:03:47.312965+00:00",
+  "coursesEligibleForSelection": 0,
   "coursesWithThreeExistingCamerasSkipped": 542,
-  "geographicTiles": 1,
-  "apiRequestsExpected": 2,
+  "geographicTiles": 0,
+  "apiRequestsExpected": 0,
   "queryConcurrency": 2,
   "requestTimeoutSeconds": 30,
   "requestAttempts": 4,
@@ -18,7 +18,7 @@
   "results": [],
   "retryRecovered": [],
   "summary": {
-    "tilesQueried": 1,
+    "tilesQueried": 0,
     "newCameras": 0,
     "requestErrors": 0,
     "retryRecovered": 0,
