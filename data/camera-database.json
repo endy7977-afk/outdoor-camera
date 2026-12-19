@@ -10,7 +10,7 @@
     "camping": "data/cameras.json",
     "water": "data/cameras.json",
     "tour": "data/cameras.json",
-    "beach": "data/cameras.json",
+    "beach": "data/beach-cameras.json",
     "themepark": "data/cameras.json",
     "concert": "data/cameras.json",
     "stadium": "data/cameras.json",
