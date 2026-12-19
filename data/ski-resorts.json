@@ -30,11 +30,10 @@
       },
       {
         "name": "메가그린 슬로프",
-        "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
+        "url": "https://www.yongpyong.co.kr/mobile/kor/realTime/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://live.yongpyong.co.kr/Ycam1/cam01.stream/playlist.m3u8"
+        "playback": "external"
       },
       {
         "name": "발왕산 氣 스카이워크",
@@ -61,7 +60,7 @@
         "stream_url": "https://live.yongpyong.co.kr/cam05/index.m3u8"
       }
     ],
-    "source": "모나용평 공식 HD 웹캠 페이지의 7개 카메라 구성 반영. 메가그린 슬로프 HLS 주소는 공개된 실시간 스트림 주소를 등록했으며, 실제 사이트 재생은 배포 후 확인 필요.",
+    "source": "모나용평 공식 웹캠 페이지에서 메가그린 슬로프 항목 확인. 공식 페이지 연결로 등록하며, 검증되지 않은 직접 HLS 주소는 사용하지 않음.",
     "webcam_count": 7,
     "official_url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
     "logo_text": "MONA"
