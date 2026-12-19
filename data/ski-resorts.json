@@ -22,7 +22,7 @@
         "stream_url": "https://live.yongpyong.co.kr/cam02/index.m3u8"
       },
       {
-        "name": "CAM03 (명칭 확인 필요)",
+        "name": "골드 정상",
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
@@ -30,7 +30,7 @@
         "stream_url": "https://live.yongpyong.co.kr/cam03/index.m3u8"
       },
       {
-        "name": "CAM04 (명칭 확인 필요)",
+        "name": "메가그린 슬로프",
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
@@ -46,7 +46,7 @@
         "stream_url": "https://live.yongpyong.co.kr/cam05/index.m3u8"
       },
       {
-        "name": "CAM06 (명칭 확인 필요)",
+        "name": "레인보우 파라다이스 입구",
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
@@ -54,7 +54,7 @@
         "stream_url": "https://live.yongpyong.co.kr/cam06/index.m3u8"
       },
       {
-        "name": "CAM07 (명칭 확인 필요)",
+        "name": "레인보우 전경",
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
@@ -70,7 +70,7 @@
         "stream_url": "https://live.yongpyong.co.kr/cam08/index.m3u8"
       },
       {
-        "name": "CAM09 (명칭 확인 필요)",
+        "name": "골드 베이스",
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
@@ -78,7 +78,7 @@
         "stream_url": "https://live.yongpyong.co.kr/cam09/index.m3u8"
       },
       {
-        "name": "CAM10 (명칭 확인 필요)",
+        "name": "핑크 슬로프",
         "url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
         "embed_allowed": false,
         "source_type": "official_page",
@@ -94,7 +94,7 @@
         "stream_url": "https://live.yongpyong.co.kr/cam11/index.m3u8"
       }
     ],
-    "source": "SnowThing HAR 확인: cam01~cam11의 HLS 재생목록 요청이 모두 HTTP 200으로 응답. 기존 확인된 카메라 명칭만 연결하고, 나머지는 CAM번호로 임시 표시해 실제 영상 확인 후 명칭을 확정합니다.",
+    "source": "SnowThing HAR 확인: cam01~cam11 HLS 재생목록 요청이 모두 HTTP 200으로 응답. 카메라 명칭은 사용자 확인 정보를 반영.",
     "webcam_count": 11,
     "official_url": "https://www.yongpyong.co.kr/kor/guide/realTimeNews/ypResortWebcam.do",
     "logo_text": "MONA"
