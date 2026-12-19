@@ -1,35 +1,38 @@
 [
   {
-    "id": "coast-erosion-monitoring",
-    "category": "beach",
-    "name": "전국 해변 연안 CCTV",
-    "region": "전국",
-    "provider": "해양수산부 연안포털",
-    "description": "고래불·구조라·남항진·상주·강문·경포·영진·공현진·교암·봉포·초도·선유도·하맹방·대천·중문·영랑·대광·방아머리·정자·진하·월송정·꽃지·만리포·해운대 등 전국 해변 선택 가능. 원본 페이지에서 해변명을 선택하세요. 일부 지역은 실시간 영상 대신 최근 촬영 사진으로 표시될 수 있습니다.",
-    "url": "https://www.infomarina.go.kr/coastScene/coastMediaService.do",
-    "mode": "official-page-link",
-    "rights_status": "commercial_embedding_not_verified"
-  },
-  {
     "id": "gangmun-beach-live",
     "category": "beach",
-    "name": "강문해변 실시간 웹캠",
+    "name": "강문해변",
     "region": "강원 강릉",
-    "provider": "KT GiGAeyes · Ski Live Cam",
-    "description": "강문해변 백사장과 파도를 보여주는 실시간 영상. 원본 제공 페이지에서 재생합니다.",
+    "provider": "KT GiGAeyes",
+    "description": "강문해변 모래사장·파도·해변 뒤 소나무숲을 보여주는 실시간 영상. 외부 페이지에서 바로 재생할 수 있습니다.",
     "url": "https://skilivecam.com/kr-ko/resorts/gangneung",
     "mode": "external-page-link",
+    "playback_status": "live_page_verified",
     "rights_status": "third_party_page_only_embedding_not_verified"
   },
   {
     "id": "gwangalli-beach-live",
     "category": "beach",
-    "name": "광안리해수욕장·광안대교 실시간 웹캠",
+    "name": "광안리해수욕장·광안대교",
     "region": "부산 수영구",
-    "provider": "KT Telecop GiGAeyes · Ski Live Cam",
-    "description": "광안리 해변과 광안대교 방향의 실시간 영상. 원본 제공 페이지에서 재생합니다.",
+    "provider": "KT Telecop GiGAeyes Live TV",
+    "description": "광안리 해변과 광안대교를 보여주는 실시간 영상. 외부 페이지에서 바로 재생할 수 있습니다.",
     "url": "https://skilivecam.com/kr-ko/resorts/busan",
     "mode": "external-page-link",
+    "playback_status": "live_page_verified",
     "rights_status": "third_party_page_only_embedding_not_verified"
+  },
+  {
+    "id": "coast-erosion-monitoring",
+    "category": "beach",
+    "name": "전국 해변 연안 CCTV",
+    "region": "전국",
+    "provider": "해양수산부 연안포털",
+    "description": "고래불·구조라·남항진·상주·강문·경포·영진·공현진·교암·봉포·초도·선유도·하맹방·대천·중문·영랑·대광·방아머리·정자·진하·월송정·꽃지·만리포·해운대 등. 원본 페이지에서 해변을 선택하세요. 일부 지역은 실시간 영상 대신 최근 촬영 사진으로 표시될 수 있습니다.",
+    "url": "https://www.infomarina.go.kr/coastScene/coastMediaService.do",
+    "mode": "official-page-link",
+    "playback_status": "source_directory",
+    "rights_status": "commercial_embedding_not_verified"
   }
 ]
