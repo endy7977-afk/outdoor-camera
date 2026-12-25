@@ -1,6 +1,7 @@
 const ALLOWED = [
   { host: "59-30-12-195.sslip.io", protocol: "http:", prefix: "/live/_definst_/", port: "1935" },
   { host: "konjiam.live.cdn.cloudn.co.kr", protocol: "http:", prefix: "/konjiam/", port: "" },
+  { host: "118.46.149.144", protocol: "http:", prefix: "/ramdisk/", port: "8080" },
   { host: "muju.cache.cdn.cloudn.co.kr", protocol: "http:", prefix: "/mujuresort/", port: "" },
   { host: "cctvsec.ktict.co.kr", protocol: "http:", prefix: "/", port: "" },
   // ITS CCTV signed HLS paths use changing numeric camera IDs; keep the host locked and allow HTTPS paths on that host.
