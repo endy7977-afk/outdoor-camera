@@ -223,6 +223,71 @@ function rewritePlaylist(text, baseUrl) {
   return lines.join("\n");
 }
 
+const O2_CAMERA_CHANNELS = [0, 1, 2, 3, 20, 21, 22, 23];
+
+// Closed diagnostic endpoint: callers can select only one of the eight known O2 channels.
+// It reports upstream reachability without exposing an unrestricted proxy.
+async function diagnoseO2(request) {
+  const incoming = new URL(request.url);
+  const camText = incoming.searchParams.get("cam") || "0";
+  if (!/^[0-7]$/.test(camText)) {
+    return new Response(JSON.stringify({ error: "cam must be an integer from 0 to 7" }), {
+      status: 400, headers: { ...CORS, "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }
+    });
+  }
+  const channel = O2_CAMERA_CHANNELS[Number(camText)];
+  const sourceUrl = "http://118.46.149.144:8080/ramdisk/cam" + channel + ".m3u8";
+  const startedAt = Date.now();
+  try {
+    const upstream = await fetch(sourceUrl, {
+      method: "GET",
+      headers: {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "application/vnd.apple.mpegurl, application/x-mpegURL, */*",
+        "Referer": "http://www.o2resort.com/"
+      },
+      redirect: "manual",
+      signal: AbortSignal.timeout(12000)
+    });
+    const body = await upstream.text();
+    const lines = body.split(/\\r?\\n/).map(x => x.trim()).filter(Boolean);
+    const childUrls = lines.filter(x => x && !x.startsWith("#")).slice(0, 5).map(x => {
+      try { return new URL(x, sourceUrl).toString(); } catch { return x; }
+    });
+    return new Response(JSON.stringify({
+      cam: Number(camText),
+      channel,
+      sourceUrl,
+      upstreamStatus: upstream.status,
+      upstreamStatusText: upstream.statusText,
+      contentType: upstream.headers.get("Content-Type"),
+      finalUrl: upstream.url || sourceUrl,
+      isHlsManifest: /^#EXTM3U/m.test(body),
+      manifestLines: lines.length,
+      childUrlCount: childUrls.length,
+      childUrls,
+      responsePreview: body.slice(0, 700),
+      elapsedMs: Date.now() - startedAt
+    }, null, 2), {
+      status: 200,
+      headers: { ...CORS, "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }
+    });
+  } catch (error) {
+    return new Response(JSON.stringify({
+      cam: Number(camText),
+      channel,
+      sourceUrl,
+      error: "O2 upstream request failed",
+      failureName: error && error.name ? error.name : "UnknownError",
+      failureMessage: error && error.message ? error.message.slice(0, 240) : "",
+      elapsedMs: Date.now() - startedAt
+    }, null, 2), {
+      status: 502,
+      headers: { ...CORS, "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }
+    });
+  }
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin");
@@ -238,6 +303,7 @@ export default {
 
     const incoming = new URL(request.url);
     if (incoming.pathname === "/cctv") return getItsCctv(request, env);
+    if (incoming.pathname === "/o2-check") return diagnoseO2(request);
     const mujuCam = incoming.searchParams.get("muju");
     const target = mujuCam ? await resolveMujuTarget(mujuCam) : allowedTarget(incoming.searchParams.get("url") || "");
     if (!target) return new Response(mujuCam ? "Muju stream redirect unavailable" : "Target not allowed", { status: 403, headers: CORS });
