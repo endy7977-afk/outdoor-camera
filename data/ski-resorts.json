@@ -763,70 +763,62 @@
     "webcams": [
       {
         "name": "글로리2 / 스키광장",
-        "url": "https://www.o2resort.com/new_m/liftInfo.jsp",
+        "url": "http://118.46.149.144:8080/streaming/streamhls.jsp?ch=0",
         "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2F118.46.149.144%3A8080%2Framdisk%2Fcam0.m3u8"
+        "source_type": "official_camera_popup",
+        "playback": "external"
       },
       {
         "name": "드림1 (오렌지)",
-        "url": "https://www.o2resort.com/new_m/liftInfo.jsp",
+        "url": "http://118.46.149.144:8080/streaming/streamhls.jsp?ch=1",
         "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2F118.46.149.144%3A8080%2Framdisk%2Fcam1.m3u8"
+        "source_type": "official_camera_popup",
+        "playback": "external"
       },
       {
         "name": "버금마루 (해피)",
-        "url": "https://www.o2resort.com/new_m/liftInfo.jsp",
+        "url": "http://118.46.149.144:8080/streaming/streamhls.jsp?ch=2",
         "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2F118.46.149.144%3A8080%2Framdisk%2Fcam2.m3u8"
+        "source_type": "official_camera_popup",
+        "playback": "external"
       },
       {
         "name": "으뜸마루 (헤드)",
-        "url": "https://www.o2resort.com/new_m/liftInfo.jsp",
+        "url": "http://118.46.149.144:8080/streaming/streamhls.jsp?ch=3",
         "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2F118.46.149.144%3A8080%2Framdisk%2Fcam3.m3u8"
+        "source_type": "official_camera_popup",
+        "playback": "external"
       },
       {
         "name": "글로리1 (타워콘도)",
-        "url": "https://www.o2resort.com/new_m/liftInfo.jsp",
+        "url": "http://118.46.149.144:8080/streaming/streamhls.jsp?ch=4",
         "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2F118.46.149.144%3A8080%2Framdisk%2Fcam20.m3u8"
+        "source_type": "official_camera_popup",
+        "playback": "external"
       },
       {
         "name": "해피 / 패션2",
-        "url": "https://www.o2resort.com/new_m/liftInfo.jsp",
+        "url": "http://118.46.149.144:8080/streaming/streamhls.jsp?ch=5",
         "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2F118.46.149.144%3A8080%2Framdisk%2Fcam21.m3u8"
+        "source_type": "official_camera_popup",
+        "playback": "external"
       },
       {
         "name": "드림2",
-        "url": "https://www.o2resort.com/new_m/liftInfo.jsp",
+        "url": "http://118.46.149.144:8080/streaming/streamhls.jsp?ch=6",
         "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2F118.46.149.144%3A8080%2Framdisk%2Fcam22.m3u8"
+        "source_type": "official_camera_popup",
+        "playback": "external"
       },
       {
         "name": "글로리3",
-        "url": "https://www.o2resort.com/new_m/liftInfo.jsp",
+        "url": "http://118.46.149.144:8080/streaming/streamhls.jsp?ch=7",
         "embed_allowed": false,
-        "source_type": "official_page",
-        "playback": "hls",
-        "stream_url": "https://outdoor-camera-stream-proxy.endy7977.workers.dev/?url=http%3A%2F%2F118.46.149.144%3A8080%2Framdisk%2Fcam23.m3u8"
+        "source_type": "official_camera_popup",
+        "playback": "external"
       }
     ],
-    "source": "오투리조트 공식 리프트맵에서 웹캠 8개 위치를 확인하고 공개 HLS 채널 매핑을 등록. HTTP 원본은 Outdoor Camera Worker를 통해 HTTPS로 재생하도록 구성했으며 Worker allowlist 업데이트 및 Cloudflare 재배포 후 브라우저 재생 확인 필요.",
+    "source": "오투리조트 공식 리프트맵에서 제공하는 카메라별 팝업 페이지를 직접 연결. 원본이 HTTP 전용이므로 HTTPS 사이트 내부 HLS 재생 대신 새 창에서 원본 플레이어를 연다. 원본 서버 응답 및 실제 재생은 사용자 브라우저에서 확인 필요.",
     "webcam_count": 8,
     "logo_text": "O₂ RESORT",
     "official_url": "https://www.o2resort.com/new_m/liftInfo.jsp"
